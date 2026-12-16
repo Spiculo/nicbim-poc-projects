@@ -18,7 +18,7 @@ projects/<slug>/
   docs/
     brief.md             client, site, programme, area targets
     decisions.md         project decisions (<slug>-1, <slug>-2, ...)
-    graphic-standard.md  changes to the shared standard, with reasons
+    graphic-standard.md  project identity, and changes to the shared base
     roadmap.md           milestones M0 to M10 and their status
   outputs/<release>/     sheet PDFs, IFC and renders for each release
 ```

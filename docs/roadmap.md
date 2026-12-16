@@ -16,20 +16,20 @@ The phases of the programme. Each project also has its own roadmap in `projects/
 |---|---|---|---|---|
 | 0 | Set-up | Workflow, rules, decisions, graphic standard, project template | These docs are on `main` | **Done** |
 | 1 | Graphic standard in NicBim | Build `standards/nicbim-poc.nic` and `standards/nicbim-poc-attributes.json`; test one A3 sheet | A test sheet meets the [release checklist](graphic-standard.md#checklist-before-a-release); the owner approves the standard | Next |
-| 2 | Choose the projects | Pick the projects, write each brief | Briefs approved; slugs fixed; open question Q1 closed | Planned |
+| 2 | Choose the projects | Six candidates proposed in [project-proposals.md](project-proposals.md); the owner picks; write each brief and identity | Briefs approved; slugs fixed; open question Q1 closed | In progress |
 | 3 | Repository tooling | `.gitattributes` (mark `projects/*/model/**` as generated), a scope check for commits, a `tools/pull-model.sh` script | A commit that breaks the scope rule fails the check | Planned |
-| 4 | Project 1 | Model, drawings, sheets and renders up to the first release | Release `concept-v1` on NicGit, mirrored, outputs committed, tagged | Planned |
-| 5 | Project 2 | Same as phase 4; it reuses what project 1 taught | Release `concept-v1` mirrored and tagged | Planned |
+| 4 | First project | Model, drawings, sheets and renders up to the first release (recommended: F, Club Neptuno) | Release `concept-v1` on NicGit, mirrored, outputs committed, tagged | Planned |
+| 5 | Next projects | One after the other, each larger than the last; each reuses what the previous one taught | Release `concept-v1` of each project mirrored and tagged | Planned |
 | 6 | Review | Compare the projects; sort the findings; update the standard | A findings summary goes to the NicBim and NicGit teams | Planned |
 
-Phases 4 and 5 can overlap once project 1 has passed milestone M3.
+Phases 4 and 5 can overlap: the next project can start once the previous one has passed milestone M3.
 
 ## Timeline
 
 Dates are not set yet. Each phase starts when the previous one meets its exit criteria.
 
 ```text
-Phase    0 Set-up     1 Standard   2 Projects   3 Tooling    4 Project 1        5 Project 2        6 Review
+Phase    0 Set-up     1 Standard   2 Projects   3 Tooling    4 First project    5 Next projects    6 Review
          [done]-----> [........] > [........] > [........]
                                                  [.................]---->
                                                                       [..................]-->

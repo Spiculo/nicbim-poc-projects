@@ -13,7 +13,7 @@
 
 - [Brief](docs/brief.md)
 - [Decisions](docs/decisions.md)
-- [Graphic standard changes](docs/graphic-standard.md)
+- [Graphic identity and changes](docs/graphic-standard.md)
 - [Roadmap](docs/roadmap.md)
 
 ## Folders

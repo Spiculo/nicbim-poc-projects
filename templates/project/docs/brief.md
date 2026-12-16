@@ -4,6 +4,8 @@
 
 <Two or three sentences: building type, size, site, main idea.>
 
+This is an independent design study. It is not an official project of the city or of the site owner.
+
 ## Client
 
 | Item | Value |
@@ -30,6 +32,27 @@
 | | | | |
 | **Total net area** | | | |
 | **Target gross area** | | | |
+
+## Make architecture human
+
+How the project meets each [design principle](../../../docs/project-proposals.md#design-principles).
+
+| Principle | How this project meets it |
+|---|---|
+| People first | |
+| Open ground floor | |
+| Shade, water, a place to sit | |
+| Use what is there | |
+| Free and for everyone | |
+| Day and night | |
+
+## Today
+
+<What is on the site now, its history and its problems. Cite public sources.>
+
+## Sensitivities
+
+- <Heritage, people who use the site today, official plans, owners>
 
 ## Goals
 

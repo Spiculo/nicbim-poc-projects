@@ -6,10 +6,14 @@ Proof-of-concept building projects made with [NicBim](https://github.com/Spiculo
 Each project has its own repository on NicGit. This GitHub repository is a monorepo that collects all of
 them, with their docs, in one place.
 
+Our motto: **make architecture human.** The projects are real places in Montevideo: welcoming to people,
+built around their surroundings, each with its own character.
+
 ## Status
 
-Set-up phase. The workflow, the graphic standard and the roadmap are written. The projects are not chosen
-yet (see [open questions](docs/open-questions.md)).
+Choosing the projects. The workflow, the graphic standard and the roadmap are written. Six projects are
+proposed in [docs/project-proposals.md](docs/project-proposals.md): a plaza, a beach, a heritage station, a
+skyscraper, a heritage building and a facade. The owner chooses (open question Q1).
 
 ## How it works
 
@@ -36,7 +40,8 @@ README.md                this file
 CONTRIBUTING.md          commit rules and message format
 docs/
   workflow.md            NicBim -> NicGit -> GitHub, step by step
-  graphic-standard.md    how every project looks on paper and on screen
+  project-proposals.md   candidate projects, design principles and identities
+  graphic-standard.md    shared technical base and project identity
   roadmap.md             phases of the programme
   decisions.md           record of decisions (P1, P2, ...)
   open-questions.md      what is not decided yet

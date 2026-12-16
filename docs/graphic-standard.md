@@ -1,7 +1,13 @@
 # Graphic standard
 
-How every project in this repository looks on paper and on screen. All projects follow it. A project can
-change a rule in its own `docs/graphic-standard.md`, and it must give the reason.
+How every project in this repository looks on paper and on screen. The standard has two parts (decision
+P16):
+
+- **Shared base:** the technical rules that make a drawing readable: paper, scales, pens, line types, fills,
+  text sizes, names, layers and file names. All projects follow it. A project can change a rule in its own
+  `docs/graphic-standard.md`, and it must give the reason.
+- **Project identity:** the character of each project: style, fonts, base and accent colours, render mood
+  and cover sheet. Each project sets its own (see [Project identity](#project-identity)).
 
 Status: **proposed**. The owner confirms it before the first project starts (see
 [open questions](open-questions.md)). Every value here must be possible in NicBim today. Where NicBim cannot
@@ -15,7 +21,10 @@ do something yet, the rule says so, and the gap goes into [findings.md](findings
 3. **Few sizes.** A short, fixed list of line weights, text sizes and scales. No values in between.
 4. **Check at the real print size.** Look at each sheet at 100 % on screen and print one test page before a
    release.
-5. **Same look in every project.** A reader who knows one project can read the next one without a legend.
+5. **Same rules, own character.** A reader who knows one project can read the next one's drawings without a
+   legend. The identity changes the mood, not the meaning of a line.
+6. **Lines stay black.** Identity colours appear in fills, renders, covers and diagrams. Cut and projection
+   lines are always black or grey.
 
 ## Delivery in NicBim
 
@@ -140,7 +149,7 @@ at every scale (decision D176 in NicBim). The pen set is named **POC Print**.
 | 10 | Grid lines (dash-dot) | 0.13 | `#404040` |
 | 11 | Section, elevation and detail markers | 0.35 | `#000000` |
 | 12 | Site, terrain and context | 0.18 | `#606060` |
-| 13 | Accent: revision clouds, issue marks | 0.35 | `#C8553D` |
+| 13 | Accent: revision clouds, issue marks | 0.35 | the project's accent 1 |
 
 ### Line types
 
@@ -179,8 +188,10 @@ Sizes follow ISO 3098. They are heights on paper, in millimetres (NicBim *KIMBIM
 
 - Case: sentence case for everything ("Level 1 plan", "Living room"). Grid tags are upper case letters and
   numbers.
-- Font: NicBim prints sheets with the generic `sans-serif` font. There is no font choice in NicBim today.
-  Accept the default and log a finding.
+- Font: each project chooses a heading font and a body font (see [Project identity](#project-identity)).
+  NicBim prints every drawing and sheet with the generic `sans-serif` font, and has no font setting yet
+  (finding F1). Until NicBim can do it, the project fonts apply to covers, boards and docs made outside
+  NicBim, and sheets keep the default. Open question Q8 asks how to close the gap.
 - Room tags show the name on the first line and the area on the second line: `Living room` /
   `24.50 m²`.
 
@@ -244,13 +255,17 @@ Colour appears in room fills, renders and diagrams. It never appears in cut or p
 | Commercial | Pale coral | `#F6D5C8` |
 | Work (office, studio) | Pale green | `#DDEBCF` |
 | Outdoor (terrace, patio) | Pale olive | `#E8ECD2` |
+| Public (plaza, hall, passage, market) | Pale lavender | `#E7E2F1` |
+| Learning and culture (library, school, workshop) | Pale rose | `#F5DCE3` |
+| Sport (pool, court, gym) | Pale lime | `#EEF3C8` |
 
-The fills are light, so text and lines on top stay readable in black and white.
+The fills are light, so text and lines on top stay readable in black and white. They are the same in every
+project, so a reader can compare programmes across projects.
 
 ### Accent
 
-One accent colour for marks that need attention (revision clouds, issue marks, the active design option in
-diagrams): terracotta `#C8553D`. Use it sparingly.
+Each project has two accent colours (see [Project identity](#project-identity)). Accent 1 marks what needs
+attention: revision clouds, issue marks, the active design option in diagrams. Use it sparingly.
 
 ## Renders
 
@@ -267,7 +282,9 @@ annotations and 2x supersampling.
 | Aerial view | From the south-east (or the main approach), about 30° down |
 | Eye-level view | Camera at 1.60 m above the ground, lens close to human view (no wide-angle distortion) |
 | Context | Terrain and neighbours as plain massing in light grey |
-| People, cars, trees | None in the POC (no entourage library is chosen) |
+| People and trees | Always, in eye-level views. Use the NicBim library (*People, plants and cars*). People at real scale, doing what the place is for: sitting, walking, swimming, buying. |
+| Cars | Only where the street needs them to read as a street. |
+| Mood | Set by the project identity: time of day, light, activity. |
 
 ### Surfaces
 
@@ -297,6 +314,43 @@ The template defines these NicBim surfaces. Projects use them first, and add new
 Use lowercase slugs and no spaces. NicBim exports one PDF per sheet. Joining them into a set is a manual
 step for now.
 
+## Project identity
+
+Each project has its own character, set by what the project is: a heritage station does not look like a
+beach park. The identity is written in the project's `docs/graphic-standard.md`, in the **Identity**
+section. Proposed identities for the candidate projects are in [project-proposals.md](project-proposals.md).
+
+### What an identity defines
+
+| Item | Rule |
+|---|---|
+| Name | One or two words that sum up the character, for example "Platform" or "Estuary". |
+| Style | One or two sentences: materials, forms, mood. |
+| Heading font | Free font under the SIL Open Font License (for example from Google Fonts), so it can be shared. |
+| Body font | Same licence rule. Must be easy to read at small sizes. |
+| Base colours | Two: one dark, one light. The dark one is for text on covers and boards. |
+| Accent 1 | Marks what needs attention (pen 13, revision clouds, the active option in diagrams). |
+| Accent 2 | A second colour for boards, diagrams and render highlights. |
+| Render mood | Time of day, light and the human activity the images show. |
+
+### Where the identity appears
+
+| Output | Uses the identity | Uses the shared base |
+|---|---|---|
+| Cover sheet (`A000`) | Fonts (when possible), base colours, accents, one hero render | Title block, sheet size |
+| Drawings and sheets | Pen 13 (accent 1), surfaces in elevations | Pens 1–12, line types, fills, text sizes, room fills |
+| Renders | Mood, surfaces, accent highlights | Sizes, view set, people and trees |
+| Boards, diagrams, docs | Everything | — |
+| NicGit project page | Accent 1 and a hero render, where NicGit allows it | — |
+
+### Rules
+
+- Text on a colour must pass WCAG AA contrast (4.5:1 for small text).
+- Two projects must not share the same accent 1.
+- Colour never carries meaning alone (principle 1).
+- In NicBim: start from the shared template, set pen 13 to accent 1, add the identity surfaces, and save a
+  version named "Project identity".
+
 ## Checklist before a release
 
 - [ ] Every sheet uses a `POC A3` or `POC A1` title block, and every title block field is filled.
@@ -304,5 +358,6 @@ step for now.
 - [ ] Every scale is in the scale list.
 - [ ] No text is smaller than 2.5 mm.
 - [ ] Each sheet reads well printed in black and white.
-- [ ] Renders use the `render` style and the release size.
+- [ ] Renders use the `render` style and the release size, and the eye-level views show people.
+- [ ] The cover sheet and the renders follow the project identity.
 - [ ] Output files follow the file names.
