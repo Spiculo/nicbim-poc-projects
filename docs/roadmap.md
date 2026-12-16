@@ -1,0 +1,63 @@
+# Roadmap
+
+The phases of the programme. Each project also has its own roadmap in `projects/<slug>/docs/roadmap.md`
+(start from [the template](../templates/project/docs/roadmap.md)).
+
+## Goals
+
+1. Show that a real architectural project can be made from start to finish with NicBim and NicGit.
+2. Find the gaps in both tools and report them (see [findings.md](findings.md)).
+3. Leave a public set of example projects: model, history, drawings, renders and the decisions behind
+   them.
+
+## Phases
+
+| Phase | Name | Scope | Exit criteria | Status |
+|---|---|---|---|---|
+| 0 | Set-up | Workflow, rules, decisions, graphic standard, project template | These docs are on `main` | **Done** |
+| 1 | Graphic standard in NicBim | Build `standards/nicbim-poc.nic` and `standards/nicbim-poc-attributes.json`; test one A3 sheet | A test sheet meets the [release checklist](graphic-standard.md#checklist-before-a-release); the owner approves the standard | Next |
+| 2 | Choose the projects | Pick the projects, write each brief | Briefs approved; slugs fixed; open question Q1 closed | Planned |
+| 3 | Repository tooling | `.gitattributes` (mark `projects/*/model/**` as generated), a scope check for commits, a `tools/pull-model.sh` script | A commit that breaks the scope rule fails the check | Planned |
+| 4 | Project 1 | Model, drawings, sheets and renders up to the first release | Release `concept-v1` on NicGit, mirrored, outputs committed, tagged | Planned |
+| 5 | Project 2 | Same as phase 4; it reuses what project 1 taught | Release `concept-v1` mirrored and tagged | Planned |
+| 6 | Review | Compare the projects; sort the findings; update the standard | A findings summary goes to the NicBim and NicGit teams | Planned |
+
+Phases 4 and 5 can overlap once project 1 has passed milestone M3.
+
+## Timeline
+
+Dates are not set yet. Each phase starts when the previous one meets its exit criteria.
+
+```text
+Phase    0 Set-up     1 Standard   2 Projects   3 Tooling    4 Project 1        5 Project 2        6 Review
+         [done]-----> [........] > [........] > [........]
+                                                 [.................]---->
+                                                                      [..................]-->
+                                                                                           [........]
+```
+
+## Project milestones
+
+Every project uses the same milestones. Each milestone ends with a pull into the monorepo (see
+[workflow step 5](workflow.md#5-pull-the-model-into-the-monorepo)).
+
+| Milestone | Content | NicBim tools it tests |
+|---|---|---|
+| M0 Brief | Brief, site, programme, area targets | — (docs only) |
+| M1 Site and levels | Terrain, building pad, levels, grid, georeferencing | Terrain, building pad, levels, grid lines, georeferencing |
+| M2 Massing and walls | Outer walls, main inner walls, structure | Walls, columns, beams, sketch conversion |
+| M3 Floors and roof | Slabs, roof, stairs | Slabs, roofs, stairs, openings in slabs |
+| M4 Openings | Doors, windows, curtain walls | Doors, windows, curtain walls |
+| M5 Rooms and areas | Rooms, areas, room schedule | Rooms, areas, schedules |
+| M6 Design options | At least one option, compared and combined through a NicGit proposal | Branches, compare, proposals, record merge |
+| M7 Drawings | Plans, elevations, sections, one detail | Drawings, annotation, dimensions, details |
+| M8 Sheets | Sheet set per the graphic standard | Sheets, title block templates, schedules on sheets, PDF export |
+| M9 Renders | Release render set | Renders, NicGit render upload |
+| M10 Release | NicGit release, checks, outputs, monorepo tag | Releases, checks, IFC export |
+
+## Not in scope (for now)
+
+- Structural or MEP engineering design beyond simple placeholders.
+- Permit sets for a real authority.
+- Live collaboration (NicBim live sessions are still in development).
+- Automatic sync from NicGit to GitHub. Pulls are manual until phase 3 adds a script.

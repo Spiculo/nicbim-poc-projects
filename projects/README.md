@@ -1,0 +1,29 @@
+# Projects
+
+One folder per project. Each folder is its own scope: a commit changes one project folder only (see
+[CONTRIBUTING.md](../CONTRIBUTING.md)).
+
+## Index
+
+| Project | Slug | NicGit | Latest release | Status |
+|---|---|---|---|---|
+| To be chosen | | | | |
+
+## Folder layout
+
+```text
+projects/<slug>/
+  README.md              summary, links, status
+  model/                 subtree mirror of NicGit main (do not edit)
+  docs/
+    brief.md             client, site, programme, area targets
+    decisions.md         project decisions (<slug>-1, <slug>-2, ...)
+    graphic-standard.md  changes to the shared standard, with reasons
+    roadmap.md           milestones M0 to M10 and their status
+  outputs/<release>/     sheet PDFs, IFC and renders for each release
+```
+
+## Add a project
+
+Follow [workflow step 3](../docs/workflow.md#3-add-the-project-to-the-monorepo). Start the docs from
+[templates/project](../templates/project/).

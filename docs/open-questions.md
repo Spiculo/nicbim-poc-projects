@@ -1,0 +1,14 @@
+# Open questions
+
+Questions that block or shape later work. Each one has a recommended answer. When the owner answers, add a
+decision row in [decisions.md](decisions.md) and remove the question here.
+
+| ID | Question | Recommended answer | Blocks |
+|---|---|---|---|
+| Q1 | Which projects, how many, and where are the sites? | Two projects of different scale: a small house (2 levels, about 150 m²) and a small mixed-use building (shop on the ground floor, flats above). Sites in Montevideo, Uruguay. | Phase 2 |
+| Q2 | Does the owner accept the proposed graphic standard (P8, P9)? | Yes, then adjust it after the phase 1 test sheet. | Phase 1 |
+| Q3 | Which license applies to the building designs and models? The repository is GPL-3.0, which is written for software. | CC BY 4.0 for the models, drawings and renders; keep GPL-3.0 for any scripts. Add a note to the README. | Publishing outputs |
+| Q4 | Real sites or hypothetical sites? | Hypothetical sites based on real plot sizes. No real addresses or client data. | Phase 2 |
+| Q5 | Are release outputs committed to git (P12), or attached to GitHub releases? | Commit them while they stay small (under 50 MB per release). Move to GitHub releases or Git LFS above that. | Phase 4 |
+| Q6 | Are the NicGit repositories public or private? | Public, so the monorepo and NicGit tell the same story. NicGit allows public projects for examples and demos. | Phase 4 |
+| Q7 | Which renovation colours apply if a project needs a permit set? | Decide per project, from the local authority rules. NicBim keeps these as editable presets. | Permit sets only |
