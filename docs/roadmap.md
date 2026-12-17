@@ -15,10 +15,10 @@ The phases of the programme. Each project also has its own roadmap in `projects/
 | Phase | Name | Scope | Exit criteria | Status |
 |---|---|---|---|---|
 | 0 | Set-up | Workflow, rules, decisions, graphic standard, project template | These docs are on `main` | **Done** |
-| 1 | Graphic standard in NicBim | Build `standards/nicbim-poc.nic` and `standards/nicbim-poc-attributes.json`; test one A3 sheet | A test sheet meets the [release checklist](graphic-standard.md#checklist-before-a-release); the owner approves the standard | Next |
-| 2 | Choose the projects | Six candidates proposed in [project-proposals.md](project-proposals.md); the owner picks; write each brief and identity | Briefs approved; slugs fixed; open question Q1 closed | In progress |
-| 3 | Repository tooling | `.gitattributes` (mark `projects/*/model/**` as generated), a scope check for commits, a `tools/pull-model.sh` script | A commit that breaks the scope rule fails the check | Planned |
-| 4 | First project | Model, drawings, sheets and renders up to the first release (recommended: F, Club Neptuno) | Release `concept-v1` on NicGit, mirrored, outputs committed, tagged | Planned |
+| 1 | Graphic standard in NicBim | Project fonts in NicBim (D389); identity fonts in `standards/fonts`; each project sets its identity from `identity.json` (the shared template was replaced by per-project identities, P16) | Fonts print in sheet PDFs | **Done** |
+| 2 | Choose the projects | All six go ahead (P24) | Q1 closed | **Done** |
+| 3 | Repository tooling | `tools/nbkit` (build scripts, renders, booklets) done; still planned: `.gitattributes` for `projects/*/model/**`, a scope check for commits | A commit that breaks the scope rule fails the check | In progress |
+| 4 | First project | F, Club Neptuno: model, options, drawings, sheets, renders, booklet | Release `concept-v1` mirrored (from the local repository, P19), outputs committed, tagged | In progress |
 | 5 | Next projects | One after the other, each larger than the last; each reuses what the previous one taught | Release `concept-v1` of each project mirrored and tagged | Planned |
 | 6 | Review | Compare the projects; sort the findings; update the standard | A findings summary goes to the NicBim and NicGit teams | Planned |
 

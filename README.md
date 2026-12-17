@@ -11,9 +11,9 @@ built around their surroundings, each with its own character.
 
 ## Status
 
-Choosing the projects. The workflow, the graphic standard and the roadmap are written. Six projects are
-proposed in [docs/project-proposals.md](docs/project-proposals.md): a plaza, a beach, a heritage station, a
-skyscraper, a heritage building and a facade. The owner chooses (open question Q1).
+Building the projects. All six projects in [docs/project-proposals.md](docs/project-proposals.md) go ahead
+(decision P24). NicBim now prints each project's own fonts (NicBim D389). NicGit is not reachable yet, so
+the mirror reads each project's local NicBim repository (decision P19).
 
 ## How it works
 
@@ -46,7 +46,9 @@ docs/
   decisions.md           record of decisions (P1, P2, ...)
   open-questions.md      what is not decided yet
   findings.md            gaps and bugs found in NicBim and NicGit
-standards/               shared NicBim template and attribute files (planned)
+standards/fonts/         the identity fonts (SIL Open Font License)
+tools/fonts/             fetch and cut the fonts
+tools/nbkit/             build the models with NicBim's agent tools, print the booklets
 templates/project/       starting docs for a new project
 projects/                one folder per project (none yet)
 ```

@@ -77,6 +77,14 @@ Or, in the app: *Versions › Git…*.
 
 On NicGit, protect `main` (no force push). A subtree mirror breaks if `main` is rewritten.
 
+### Before NicGit is online (decision P19)
+
+The project folder in `~/nicbim-projects/<slug>` is the source. Replace
+`https://nicgit.com/Spiculo/<slug>.git` with `~/nicbim-projects/<slug>/.git` in the `git subtree` commands
+below. NicBim milestones are git tags in that repository, so `git subtree add` and `pull` can take a
+milestone name as the ref. When NicGit is online, `kimbim nicgit create Spiculo/<slug>` pushes the same
+history, and later pulls use the NicGit URL.
+
 ## 3. Add the project to the monorepo
 
 Run these steps in this checkout, on `main`, with a clean working tree.
