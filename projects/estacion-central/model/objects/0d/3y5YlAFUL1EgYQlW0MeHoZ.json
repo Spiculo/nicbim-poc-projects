@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3y5YlAFUL1EgYQlW0MeHoZ","RelatedObjects":[{"@o":"01oBpWmG1Ewwb008$Twc$A"}],"RelatingMaterial":{"a":{"LayerSetName":"Context 158m","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":158000.0,"Material":{"@n":"88f0c30226b65eccf6aefc038c02567d"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

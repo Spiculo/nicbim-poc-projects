@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2amUHtVBLCl8JgeXGaFt0s","RelatedObjects":[{"@o":"0FZFoE_rz0RPMwAo4JXoNe"}],"RelatingMaterial":{"a":{"LayerSetName":"Existing stone 600","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":600.0,"Material":{"@n":"3e70ef46bd5632430ca8fb8164727e48"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

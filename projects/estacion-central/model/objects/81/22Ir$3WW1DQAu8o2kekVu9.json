@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"22Ir$3WW1DQAu8o2kekVu9","RelatedObjects":[{"@o":"0pJINzrrr1mwYew6ZhnAAS"}],"RelatingMaterial":{"a":{"LayerSetName":"Floor 300","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":300.0,"Material":{"@n":"3e70ef46bd5632430ca8fb8164727e48"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
