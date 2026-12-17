@@ -310,7 +310,12 @@ class Studio:
             args = {"elements": query, "limit": 1000}
             if cursor:
                 args["cursor"] = cursor
-            r = self.t("elements.find", **args)
+            try:
+                r = self.t("elements.find", **args)
+            except ToolError as ex:
+                if '"no_match"' in str(ex):
+                    return out
+                raise
             out += [e["guid"] for e in r["items"]]
             cursor = r.get("next_cursor") or ""
             if not cursor:
