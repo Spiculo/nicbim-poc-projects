@@ -1,0 +1,11 @@
+#!/bin/sh
+# Run a Python file in the NicBim pixi environment, with NicBim and tools/nbkit on the path.
+#   NICBIM_HOME          NicBim checkout whose python/ and app build to use (default: the project-fonts worktree)
+#   NICBIM_ENV_MANIFEST  pixi.toml of the environment to run in (default: ~/nicbim/pixi.toml)
+#   POC_WORK             where the NicBim project folders live (default: ~/nicbim-projects)
+set -eu
+root=$(cd "$(dirname "$0")/../.." && pwd)
+home="${NICBIM_HOME:-$HOME/nicbim-worktrees/project-fonts}"
+manifest="${NICBIM_ENV_MANIFEST:-$HOME/nicbim/pixi.toml}"
+exec pixi run -q --manifest-path "$manifest" env PYTHONPATH="$home/python:$root/tools/nbkit" \
+    KIMBIM_APP="$home/build/app/kimbim-app" KIMBIM_PYTHON_PATH="$home/python" python "$@"

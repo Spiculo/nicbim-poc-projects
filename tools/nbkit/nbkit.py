@@ -1,0 +1,379 @@
+"""nbkit: build the POC projects with NicBim's own agent tools (decision P21).
+
+Every change goes through the same tools an AI agent or the app uses (kimbim.agent tools and the
+bridge), so the projects test NicBim, not a private shortcut. Each milestone is a task in "direct"
+mode: finishing it saves one NicBim version, authored "claude (agent)". Design options are NicBim
+options (git branches in the project's own repository).
+
+Run project scripts with tools/nbkit/run, which puts NicBim and this folder on the Python path.
+"""
+from __future__ import annotations
+
+import contextlib
+import json
+import math
+import os
+import pathlib
+import subprocess
+import sys
+
+from kimbim import app_bridge as B
+from kimbim import settings as S
+from kimbim import sheets as SH
+from kimbim import versioning as V
+from kimbim.agent.catalogue import call_tool
+from kimbim.agent.session import Session
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]  # the monorepo
+WORK = pathlib.Path(os.environ.get("POC_WORK", pathlib.Path.home() / "nicbim-projects"))
+FONTS = ROOT / "standards" / "fonts"
+CLIENT = "claude"
+
+
+class ToolError(RuntimeError):
+    pass
+
+
+# ---------------------------------------------------------------- geometry helpers
+
+def rect(x0, y0, x1, y1):
+    return [[x0, y0], [x1, y0], [x1, y1], [x0, y1]]
+
+
+def box(cx, cy, w, d):
+    return rect(cx - w / 2, cy - d / 2, cx + w / 2, cy + d / 2)
+
+
+def arc(cx, cy, r, a0, a1, n):
+    return [[cx + r * math.cos(math.radians(a0 + (a1 - a0) * i / (n - 1))),
+             cy + r * math.sin(math.radians(a0 + (a1 - a0) * i / (n - 1)))] for i in range(n)]
+
+
+def along(a, b, t):
+    return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]
+
+
+def dist(a, b):
+    return math.hypot(b[0] - a[0], b[1] - a[1])
+
+
+def rotate(points, angle, cx=0.0, cy=0.0):
+    c, s = math.cos(math.radians(angle)), math.sin(math.radians(angle))
+    return [[cx + (x - cx) * c - (y - cy) * s, cy + (x - cx) * s + (y - cy) * c] for x, y in points]
+
+
+# ---------------------------------------------------------------- the project
+
+class Studio:
+    """One NicBim project folder (outside the monorepo, decision P13) driven through the agent tools."""
+
+    def __init__(self, slug: str, title: str):
+        self.slug = slug
+        self.title = title
+        self.folder = WORK / slug
+        self.out = ROOT / "projects" / slug / "outputs"
+        self.session: Session | None = None
+        self.log: list[str] = []
+
+    # -- lifecycle
+
+    def open(self, fresh: bool = False) -> "Studio":
+        if fresh and self.folder.exists():
+            raise ToolError(f"{self.folder} exists; remove it by hand to rebuild from scratch")
+        if not self.folder.exists():
+            self.folder.parent.mkdir(parents=True, exist_ok=True)
+            done = subprocess.run([sys.executable, "-m", "kimbim", "project", "new", str(self.folder)],
+                                  capture_output=True, text=True)
+            if done.returncode != 0:
+                raise ToolError(done.stderr or done.stdout)
+        self.session = Session.open(str(self.folder), client=CLIENT)
+        if S.current().get("agent_changes") != "direct":  # the architect's setting, set by the script's owner
+            S.set_project_settings(json.dumps({"agent_changes": "direct"}))
+            self.session.save()
+            V.save_version("Project setup: agent changes go straight into the model (POC build)")
+        return self
+
+    def close(self) -> None:
+        if self.session is not None:
+            self.session.close()
+            self.session = None
+
+    def __enter__(self):
+        return self.open()
+
+    def __exit__(self, *exc):
+        self.close()
+
+    # -- tools
+
+    def t(self, tool: str, /, **args):
+        r = call_tool(self.session, tool, args, client=CLIENT)
+        if not r.get("ok"):
+            raise ToolError(f"{tool}: {json.dumps(r.get('error'))[:900]}\nargs: {json.dumps(args)[:600]}")
+        return r.get("result", r)
+
+    def bridge(self, fn: str, *args):
+        out = json.loads(getattr(B, fn)(*args))
+        if isinstance(out, dict) and out.get("ok") is False:
+            raise ToolError(f"{fn}: {out.get('error')}")
+        return out
+
+    @contextlib.contextmanager
+    def milestone(self, title: str, summary: str):
+        """One task in direct mode: one NicBim version when it ends."""
+        self.t("task.start", title=title, mode="direct")
+        try:
+            yield self
+        except BaseException:
+            self.t("task.abandon")
+            raise
+        r = self.t("task.finish", summary=summary)
+        counts = (r.get("changes") or {}).get("counts", {})
+        self.log.append(f"{title}: {r.get('version', '')[:10]} {counts}")
+        print(f"[{self.slug}] {title}: version {r.get('version', '')[:10]} {counts}", flush=True)
+
+    @contextlib.contextmanager
+    def option(self, name: str, base: str = "main"):
+        """Work in a design option (a NicBim branch) made from `base`'s latest version; back to `base` after."""
+        state = self.t("versions.options")
+        names = [o if isinstance(o, str) else o.get("name") for o in state.get("options", [])]
+        if state.get("current") != base:
+            self.t("versions.switch_option", name=base)
+        if name in names:
+            self.t("versions.switch_option", name=name)
+        else:
+            self.t("versions.create_option", name=name)
+        try:
+            yield self
+        finally:
+            self.t("versions.switch_option", name=base)
+
+    def tag(self, name: str, message: str = "") -> None:
+        """A NicBim milestone (a git tag) on the current version."""
+        self.t("versions.milestone_create", name=name, message=message)
+
+    # -- project data
+
+    def info(self, **fields):
+        self.bridge("set_project_info", json.dumps(fields))
+
+    def settings(self, **changes):
+        r = json.loads(S.set_project_settings(json.dumps(changes)))
+        if not r.get("ok"):
+            raise ToolError(f"settings: {r.get('error')}")
+
+    def levels(self, spec):
+        """[(name, elevation)]: the project's first level becomes the first one, the others are added."""
+        existing = self.t("levels.list")["levels"]
+        if existing and existing[0]["name"] != spec[0][0] and spec[0][0] not in {lv["name"] for lv in existing}:
+            self.t("levels.edit", level=existing[0]["name"], name=spec[0][0], elevation=spec[0][1])
+        names = {lv["name"] for lv in self.t("levels.list")["levels"]}
+        for name, elevation in spec[1:]:
+            if name not in names:
+                self.t("levels.add", name=name, elevation=elevation)
+        return {lv["name"]: lv["guid"] for lv in self.t("levels.list")["levels"]}
+
+    # -- identity
+
+    def identity(self, ident: dict):
+        """Fonts (kept with the project), a pen set and a presentation purpose, surfaces, materials and
+        composites, room colours. `ident` comes from the project's identity.json."""
+        for family, styles in ident["fonts"]["files"].items():
+            for style in styles:
+                path = FONTS / family / f"{family.replace(' ', '')}-{style}.ttf"
+                self.t("fonts.add", path=str(path))
+        self.t("fonts.set", roles=ident["fonts"]["roles"])
+        # Stored tables replace the built-in ones (graphics.effective), so write whole tables.
+        tables = self.t("graphics.tables")["tables"]
+        pen_sets, purposes = tables["pen_sets"], tables["purposes"]
+        base = pen_sets[ident["pens"].get("base", "Presentation")]
+        pens = json.loads(json.dumps(base["pens"]))
+        for n, (colour, weight) in ident["pens"]["roles"].items():
+            pens[str(n)] = {**pens.get(str(n), {}), "color": colour, "weight": weight}
+        name = ident["pens"]["name"]
+        pen_sets[name] = {"pens": pens}
+        for spec in [ident["purpose"], *ident.get("extra_purposes", [])]:
+            purposes[spec["name"]] = {"pen_set": spec.get("pen_set", name),
+                                      "visibility": spec.get("visibility", "Everything"),
+                                      "overrides": "None", "layers": None,
+                                      "renovation": spec.get("renovation", "Everything")}
+        self.t("project.set_settings", changes={"pen_sets": pen_sets, "purposes": purposes,
+                                                "purpose": ident["purpose"]["name"]})
+        mats = json.loads(json.dumps(ident.get("materials", {})))
+        if mats:  # update what exists (by key), create the rest
+            state = self.bridge("materials_state")
+            for group in ("surfaces", "materials", "composites"):
+                keys = {e["name"]: e["key"] for e in state.get(group, [])}
+                for item in mats.get(group, []):
+                    if item["name"] in keys:
+                        item["key"] = keys[item["name"]]
+            self.bridge("apply_materials", json.dumps(mats))
+        if ident.get("sun"):
+            self.t("project.set_settings", changes={"sun": ident["sun"]})
+        if ident.get("room_colors"):
+            self.t("project.set_settings", changes={"room_colors": {"field": "name", "entries": ident["room_colors"],
+                                                                     "default": ""}})
+
+    # -- modelling
+
+    def wall(self, level, a, b, height=3.0, type=None, join=True):
+        args = dict(level=level, start=list(a), end=list(b), height=height, join=join)
+        if type:
+            args["type"] = type
+        return self.t("create.wall", **args)["guids"][0]
+
+    def walls(self, level, points, height=3.0, type=None, closed=True, join=True):
+        pts = [list(p) for p in points]
+        pairs = list(zip(pts, pts[1:] + ([pts[0]] if closed else [])))
+        return [self.wall(level, a, b, height, type, join) for a, b in pairs if dist(a, b) > 0.01]
+
+    def slab(self, level, points, type=None, offset=None):
+        args = dict(level=level, points=[list(p) for p in points])
+        if type:
+            args["type"] = type
+        if offset is not None:
+            args["offset"] = offset
+        return self.t("create.slab", **args)["guids"][0]
+
+    def column(self, level, at, height, type=None, rotation=0):
+        args = dict(level=level, at=list(at), height=height, rotation=rotation)
+        if type:
+            args["type"] = type
+        return self.t("create.column", **args)["guids"][0]
+
+    def beam(self, level, a, b, top, type=None):
+        args = dict(level=level, start=list(a), end=list(b), top=top)
+        if type:
+            args["type"] = type
+        return self.t("create.beam", **args)["guids"][0]
+
+    def curtain(self, level, a, b, height, spacing=1.5, **kw):
+        return self.t("create.curtain_wall", level=level, start=list(a), end=list(b), height=height,
+                      spacing=spacing, **kw)["guids"][0]
+
+    def opening(self, kind, wall, along_, width, height, sill=None, type=None):
+        args = dict(kind=kind, wall=wall, along=along_, width=width, height=height)
+        if sill is not None:
+            args["sill"] = sill
+        if type:
+            args["type"] = type
+        return self.t("create.opening", **args)["guids"][0]
+
+    def roof(self, level, points, kind="flat", **kw):
+        return self.t("create.roof", level=level, points=[list(p) for p in points], kind=kind, **kw)["guids"][0]
+
+    def place(self, obj, level, at, angle=0, **params):
+        args = dict(object=obj, level=level, at=list(at), angle=angle)
+        if params:
+            args["parameters"] = params
+        return self.t("objects.place", **args)["guids"][0]
+
+    def trees(self, level, points, height=8.0, width=6.0, trunk=None, surface="Foliage"):
+        params = {"height": f"{height}m", "width": f"{width}m"}
+        if trunk is not None:
+            params["trunk"] = f"{trunk}m"
+        made = [self.place("tree", level, p, **params) for p in points]
+        self.surface(made, surface)
+        return made
+
+    def people(self, level, points, surface="People"):
+        made = [self.place("person", level, p, angle=(i * 47) % 360) for i, p in enumerate(points)]
+        self.surface(made, surface)
+        return made
+
+    def surface(self, elements, surface, side="All faces"):
+        if elements:
+            self.t("elements.set_surface", elements=elements, side=side, surface=surface)
+
+    def material(self, elements, material, kind="material"):
+        if elements:
+            self.t("materials.assign", elements=list(elements), material=material, kind=kind)
+
+    def status(self, elements, status):
+        if elements:
+            self.t("elements.set_status", elements=elements, status=status)
+
+    def room(self, level, at, name):
+        return self.t("create.room", level=level, at=list(at), name=name)
+
+    def text(self, level, at, text, size=3.5):
+        return self.t("annotation.add", level=level, kind="text", points=[list(at)], text=text, size=size)
+
+    # -- documentation
+
+    def drawings(self):
+        return {d["name"]: d for d in self.t("drawings.list")["drawings"]}
+
+    def section(self, name, line, direction="left", scale=None, depth=None):
+        before = set(self.drawings())
+        self.t("drawings.create", kind="section", line=[list(p) for p in line], direction=direction)
+        new = [n for n in self.drawings() if n not in before]
+        self.t("drawings.rename", drawing=new[0], name=name)
+        if scale:
+            self.t("drawings.set_scale", drawing=name, scale=scale)
+        if depth is not None:
+            self.t("drawings.set_view", drawing=name, depth=depth)
+        return name
+
+    def elevation(self, name, line, direction="left", scale=None, depth=None):
+        before = set(self.drawings())
+        self.t("drawings.create", kind="elevation", line=[list(p) for p in line], direction=direction)
+        new = [n for n in self.drawings() if n not in before]
+        self.t("drawings.rename", drawing=new[0], name=name)
+        if scale:
+            self.t("drawings.set_scale", drawing=name, scale=scale)
+        if depth is not None:
+            self.t("drawings.set_view", drawing=name, depth=depth)
+        return name
+
+    def axo(self, name, look):
+        before = set(self.drawings())
+        self.t("drawings.create", kind="3d", direction=list(look), name=name)
+        new = [n for n in self.drawings() if n not in before]
+        return new[0] if new else name
+
+    def sheet(self, number, title, paper="A3", purpose=None, background=None):
+        sheets = {s["number"]: s for s in self.t("sheets.list")["sheets"]}
+        if number not in sheets:
+            made = self.t("sheets.create", title=title, paper=paper)["number"]
+            self.t("sheets.update", sheet=made, number=number, title=title, paper=paper,
+                   **({"background": background} if background else {}))
+        if purpose:
+            self.t("sheets.set_purpose", sheet=number, purpose=purpose)
+        return number
+
+    def put(self, sheet, drawing, at, scale):
+        self.t("sheets.place_drawing", sheet=sheet, drawing=drawing, at=list(at), scale=scale)
+
+    def title_block(self, sheet, **fields):
+        self.t("sheets.set_title_block", sheet=sheet, fields=fields)
+
+    # -- outputs
+
+    def snapshot(self, out, **args):
+        out = pathlib.Path(out)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        return self.t("snapshot.take", out=str(out), **args)
+
+    def export_sheet(self, number, out):
+        out = pathlib.Path(out)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        return self.t("sheets.export", sheet=number, format="pdf", out=str(out))
+
+    def export_drawing(self, name, out, fmt="svg"):
+        out = pathlib.Path(out)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        return self.t("drawings.export", drawing=name, format=fmt, out=str(out))
+
+    def export_ifc(self, out):
+        out = pathlib.Path(out)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        from kimbim import documents as D
+
+        r = json.loads(D.export_ifc(str(out)))
+        if not r.get("ok"):
+            raise ToolError(f"export_ifc: {r.get('error')}")
+        return r
+
+    def schedule(self, name):
+        return self.t("schedules.get", schedule=name)
