@@ -1,1 +1,1 @@
-{"a":{"GlobalId":"1J6sl_ksH5f9nTBgqH00De","Name":"South wall Ground","ObjectPlacement":{"a":{"PlacementRelTo":{"@a":"1fvYFCuYXFXOhMv3BU6dKk/ObjectPlacement"},"RelativePlacement":{"@n":"c35e9ae9022e8ffbc982b625d8c17d15"}},"t":"IfcLocalPlacement"},"Representation":{"@n":"52dbe735df66bc1de54394064fd7ec67"}},"t":"IfcWall"}
+{"a":{"GlobalId":"1J6sl_ksH5f9nTBgqH00De","Name":"South wall Ground","ObjectPlacement":{"@n":"e26df119f0578797b3295ffaf21ba88c"},"Representation":{"@n":"52dbe735df66bc1de54394064fd7ec67"}},"t":"IfcWall"}

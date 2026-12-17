@@ -1,1 +1,1 @@
-{"a":{"GlobalId":"2UNuv59VTE5PDJVSsfYsLM","Name":"Slab 300","ObjectPlacement":{"a":{"PlacementRelTo":{"@a":"1Lw22BQRzB69TUE5dNcjgM/ObjectPlacement"},"RelativePlacement":{"@n":"fa4fd65f649cd98063ad5477c4e1201e"}},"t":"IfcLocalPlacement"},"PredefinedType":"FLOOR","Representation":{"@n":"a18dab8027a2c48e1d842d571655e314"}},"t":"IfcSlab"}
+{"a":{"GlobalId":"2UNuv59VTE5PDJVSsfYsLM","Name":"Slab 300","ObjectPlacement":{"@n":"419d665ad0018936291d843b2bf82e0a"},"PredefinedType":"FLOOR","Representation":{"@n":"a18dab8027a2c48e1d842d571655e314"}},"t":"IfcSlab"}
