@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2Li6mneLH9Z8b4P45wOf4d","RelatedObjects":[{"@o":"23lHmF71TCShIO0e4i_7j7"}],"RelatingMaterial":{"a":{"LayerSetName":"Massing 16m","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":16000.0,"Material":{"@n":"88f0c30226b65eccf6aefc038c02567d"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
