@@ -1,0 +1,1 @@
+{"a":{"Points":{"a":{"CoordList":[[35.0,35.0],[1115.0,35.0],[1115.0,1515.0],[35.0,1515.0]]},"t":"IfcCartesianPointList2D"},"Segments":[{"@t":"IfcLineIndex","v":[1,2,3,4,1]}]},"t":"IfcIndexedPolyCurve"}
