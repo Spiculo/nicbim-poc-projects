@@ -6505,7 +6505,13 @@
  "selection_sets": {},
  "sheet_files": [],
  "sheet_paper": "A1",
- "sheet_purposes": {},
+ "sheet_purposes": {
+  "A000": "Civic presentation",
+  "A101": "Civic presentation",
+  "A102": "Civic presentation",
+  "A301": "Civic presentation",
+  "A901": "Civic presentation"
+ },
  "sheet_sets": {},
  "sketch_solver": "libslvs",
  "stair_arrow": "top",
