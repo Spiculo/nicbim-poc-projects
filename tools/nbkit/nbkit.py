@@ -87,6 +87,9 @@ class Studio:
             if done.returncode != 0:
                 raise ToolError(done.stderr or done.stdout)
         self.session = Session.open(str(self.folder), client=CLIENT)
+        task = (self.t("task.status") or {}).get("task") or {}
+        if task.get("status") == "open":  # left open by a run that failed: its changes are not kept
+            self.t("task.abandon")
         if S.current().get("agent_changes") != "direct":  # the architect's setting, set by the script's owner
             S.set_project_settings(json.dumps({"agent_changes": "direct"}))
             self.session.save()
@@ -134,19 +137,26 @@ class Studio:
 
     @contextlib.contextmanager
     def option(self, name: str, base: str = "main"):
-        """Work in a design option (a NicBim branch) made from `base`'s latest version; back to `base` after."""
-        state = self.t("versions.options")
-        names = [o if isinstance(o, str) else o.get("name") for o in state.get("options", [])]
+        """Work in a design option (a NicBim branch) made from `base`'s latest version; back to `base` after.
+        Options are made with the versioning functions, not the write tools, so no task opens for them."""
+        state = json.loads(V.options())
         if state.get("current") != base:
-            self.t("versions.switch_option", name=base)
-        if name in names:
-            self.t("versions.switch_option", name=name)
+            self._switch(base)
+        if name in state.get("options", []):
+            self._switch(name)
         else:
-            self.t("versions.create_option", name=name)
+            r = json.loads(V.create_option(name))
+            if not r.get("ok"):
+                raise ToolError(f"create option {name}: {r.get('error')}")
         try:
             yield self
         finally:
-            self.t("versions.switch_option", name=base)
+            self._switch(base)
+
+    def _switch(self, name: str) -> None:
+        r = json.loads(V.switch_option(name))
+        if not r.get("ok", True) or r.get("error"):
+            raise ToolError(f"switch to {name}: {r.get('error')}")
 
     def tag(self, name: str, message: str = "") -> None:
         """A NicBim milestone (a git tag) on the current version."""
@@ -293,6 +303,19 @@ class Studio:
         if elements:
             self.t("elements.set_status", elements=elements, status=status)
 
+    def find(self, **query):
+        """GlobalIds of the elements a find object matches (all pages)."""
+        out, cursor = [], ""
+        while True:
+            args = {"elements": query, "limit": 1000}
+            if cursor:
+                args["cursor"] = cursor
+            r = self.t("elements.find", **args)
+            out += [e["guid"] for e in r["items"]]
+            cursor = r.get("next_cursor") or ""
+            if not cursor:
+                return out
+
     def room(self, level, at, name):
         return self.t("create.room", level=level, at=list(at), name=name)
 
@@ -332,6 +355,38 @@ class Studio:
         new = [n for n in self.drawings() if n not in before]
         return new[0] if new else name
 
+    def context(self, types=(), classes=()):
+        """GlobalIds of context elements: slabs or walls of the given type names, and IFC classes."""
+        out = []
+        for t in types:
+            out += self.find(type=t)
+        for c in classes:
+            out += self.find(ifc_class=c)
+        return sorted(set(out))
+
+    def hide_in(self, drawings, guids):
+        for name in drawings:
+            if guids:
+                self.t("drawings.hide", drawing=name, elements=list(guids))
+
+    def crop_world(self, drawing, corners, margin=8.0):
+        """Crop a drawing to the box around world points [x, y, z] (metres), plus a margin in paper mm."""
+        from kimbim import drawgen as G
+        from kimbim import drawings as DR
+
+        guid = self.drawings()[drawing]["guid"]
+        self.t("drawings.set_view", drawing=drawing, crop=[0, 0, 0, 0])
+        raw = DR.raw_drawing(guid)
+        to_paper = G.paper_mapping(raw["svg"]) if raw.get("ok") else None
+        if to_paper is None:
+            raise ToolError(f"no paper mapping for {drawing}")
+        pts = [to_paper(*c) for c in corners]
+        xs, ys = [p[0] for p in pts], [p[1] for p in pts]
+        box = [min(xs) - margin, min(ys) - margin, max(xs) + margin, max(ys) + margin]
+        self.t("drawings.set_view", drawing=drawing, crop=box)
+        self.t("drawings.annotation_crop", drawing=drawing, crop=box)
+        return box
+
     def sheet(self, number, title, paper="A3", purpose=None, background=None):
         sheets = {s["number"]: s for s in self.t("sheets.list")["sheets"]}
         if number not in sheets:
@@ -343,7 +398,12 @@ class Studio:
         return number
 
     def put(self, sheet, drawing, at, scale):
-        self.t("sheets.place_drawing", sheet=sheet, drawing=drawing, at=list(at), scale=scale)
+        placed = {v["drawing"] for sh in self.t("sheets.list")["sheets"] if sh["number"] == sheet for v in sh["views"]}
+        guid = self.drawings()[drawing]["guid"]
+        if guid in placed:
+            self.t("sheets.set_drawing", sheet=sheet, drawing=drawing, at=list(at), scale=scale)
+        else:
+            self.t("sheets.place_drawing", sheet=sheet, drawing=drawing, at=list(at), scale=scale)
 
     def title_block(self, sheet, **fields):
         self.t("sheets.set_title_block", sheet=sheet, fields=fields)
