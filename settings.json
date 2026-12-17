@@ -6504,7 +6504,12 @@
  "sea_level": 0.0,
  "selection_criteria": {},
  "selection_sets": {},
- "sheet_files": [],
+ "sheet_files": [
+  "00a5c2513e20334bfd83e4b4a36af815b19e308e.png",
+  "5e9eca04bed5acc24cab2f12979382220c07b367.png",
+  "9b42026750e5a2fcde53e3d66ed5d618c10fd783.png",
+  "edd8e960f52cb6c848359def079e7e61fe2091aa.png"
+ ],
  "sheet_paper": "A1",
  "sheet_purposes": {
   "A000": "Ceibo presentation",
