@@ -1,0 +1,526 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Estación Central: The station returns</title><style>@font-face { font-family: "Barlow"; font-weight: 400; src: url("file:///Users/felipelecot/nicbim-poc-projects/standards/fonts/Barlow/Barlow-Regular.ttf"); }
+@font-face { font-family: "Barlow"; font-weight: 700; src: url("file:///Users/felipelecot/nicbim-poc-projects/standards/fonts/Barlow/Barlow-Bold.ttf"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 400; src: url("file:///Users/felipelecot/nicbim-poc-projects/standards/fonts/Barlow%20Condensed/BarlowCondensed-Regular.ttf"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 700; src: url("file:///Users/felipelecot/nicbim-poc-projects/standards/fonts/Barlow%20Condensed/BarlowCondensed-Bold.ttf"); }
+:root { --dark: #2E4A3F; --light: #E8DCC4; --a1: #D99A1E; --a2: #A4462E; }
+@page { size: 420mm 297mm; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Barlow"; color: var(--dark); font-size: 11.5pt; line-height: 1.45; }
+h1, h2, h3, .kicker, .num { font-family: "Barlow Condensed"; font-weight: 700; margin: 0; }
+.page { width: 420mm; height: 297mm; position: relative; overflow: hidden; background: var(--light);
+         page-break-after: always; padding: 22mm 24mm 20mm 24mm; display: flex; flex-direction: column; }
+.page.dark { background: var(--dark); color: var(--light); }
+.page.dark .meta, .page.dark .caption { color: var(--light); opacity: .8; }
+.bar { position: absolute; left: 24mm; right: 24mm; bottom: 9mm; display: flex; justify-content: space-between;
+        font-size: 8.5pt; letter-spacing: .04em; opacity: .75; }
+.bar .dot { display: inline-block; width: 3mm; height: 3mm; background: var(--a1); border-radius: 50%;
+             margin-right: 2mm; vertical-align: -0.3mm; }
+.kicker { color: var(--a1); font-size: 11pt; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 4mm; }
+h1 { font-size: 54pt; line-height: 1.02; }
+h2 { font-size: 30pt; line-height: 1.08; margin-bottom: 6mm; }
+h3 { font-size: 15pt; margin: 0 0 2mm 0; }
+p { margin: 0 0 3.2mm 0; max-width: 150mm; }
+.lead { font-size: 15pt; line-height: 1.35; max-width: 170mm; }
+.cols { display: flex; gap: 14mm; flex: 1; min-height: 0; }
+.cols > .text { flex: 0 0 120mm; }
+.cols > .fig { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.fig img, .fig svg { width: 100%; flex: 1; min-height: 0; object-fit: contain; }
+.fig img.cover { object-fit: cover; }
+.caption { font-size: 9pt; margin-top: 2mm; color: var(--dark); opacity: .75; }
+.hero { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero-shade { position: absolute; left: 0; top: 0; bottom: 0; width: 170mm;
+               background: linear-gradient(90deg, var(--dark) 0%, var(--dark) 70%, transparent 100%); opacity: .92; }
+.hero-text { position: relative; z-index: 2; color: var(--light); max-width: 140mm; margin-top: auto; margin-bottom: 18mm; }
+.hero-text .kicker { color: var(--a2); }
+.grid { display: grid; gap: 8mm; flex: 1; min-height: 0; }
+.grid.g2 { grid-template-columns: 1fr 1fr; }
+.grid.g3 { grid-template-columns: 1fr 1fr 1fr; }
+.grid.g22 { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; }
+.cell { display: flex; flex-direction: column; min-height: 0; }
+.cell img, .cell svg { width: 100%; flex: 1; min-height: 0; object-fit: cover; border-radius: 1.5mm; }
+.cell svg { object-fit: contain; border-radius: 0; background: #fff; }
+.drawing { flex: 1; min-height: 0; background: #fff; border: .3mm solid rgba(0,0,0,.12); padding: 6mm;
+            display: flex; }
+.drawing svg { width: 100%; height: 100%; }
+table { border-collapse: collapse; width: 100%; font-size: 10.5pt; }
+th { font-family: "Barlow Condensed"; text-align: left; border-bottom: .6mm solid var(--a1); padding: 2mm 3mm; }
+td { border-bottom: .2mm solid rgba(0,0,0,.15); padding: 2mm 3mm; vertical-align: top; }
+.chosen { outline: 1.2mm solid var(--a1); outline-offset: 1.5mm; }
+.tag { display: inline-block; background: var(--a1); color: var(--light); font-family: "Barlow Condensed";
+        font-size: 9pt; padding: .8mm 2.5mm; border-radius: 1mm; letter-spacing: .06em; }
+.tag.alt { background: transparent; color: var(--dark); border: .3mm solid var(--dark); }
+.num { font-size: 40pt; color: var(--a1); line-height: 1; }
+.stats { display: flex; gap: 12mm; margin: 6mm 0; }
+.stats div span { display: block; font-size: 9pt; opacity: .8; }
+ul { margin: 0; padding-left: 5mm; } li { margin-bottom: 1.8mm; max-width: 150mm; }
+.swatch { display: inline-block; width: 16mm; height: 16mm; border-radius: 1mm; margin-right: 3mm; vertical-align: middle; }
+</style></head><body><section class="page dark"><img class="hero" src="file:///Users/felipelecot/nicbim-poc-projects/projects/estacion-central/outputs/concept-v1/renders/R01_aerial_south.png"><div class="hero-shade"></div><div class="hero-text"><div class="kicker">Platform</div><h1>The city&#x27;s covered public room</h1><p class="lead" style="margin-top:6mm">The largest station in Uruguay has been empty for more than 20 years. Returned to the State in March 2026, it becomes a market hall in the 1897 headhouse and a covered park under the iron platform shed.</p></div><div class="bar"><span><span class="dot"></span>Estación Central: The station returns · La Aguada, Montevideo</span><span>01</span></div></section><section class="page "><div class="kicker">The place</div><h2>Empty since 2003, recovered in 2026</h2><div class="cols"><div class="text"><p>Engineer Luis Andreoni designed the station for the Central Uruguay Railway. It opened in 1897 with a Beaux-Arts facade and statues of Stephenson, Watt, Volta and Papin, and closed to trains in 2003.</p><p>It stayed empty through more than 20 years of legal disputes. In March 2026 the State recovered the lot; the government plans a commercial, cultural and technology centre.</p><p>This is an independent design study, not an official project of the State.</p></div><div class="fig"><img class="cover" src="file:///Users/felipelecot/nicbim-poc-projects/projects/estacion-central/outputs/concept-v1/renders/R05_isometric.png"><div class="caption">The headhouse and the iron shed, from the city entry.</div></div></div><div class="bar"><span><span class="dot"></span>Estación Central: The station returns · La Aguada, Montevideo</span><span>02</span></div></section><section class="page "><div class="kicker">The idea</div><h2>Make architecture human</h2><div class="cols"><div class="text" style="flex:0 0 200mm"><table><tr><td style="width:55mm"><b>People first</b></td><td>A free, covered public room for rain and sun, all year.</td></tr><tr><td style="width:55mm"><b>Open ground floor</b></td><td>Market stalls, a civic hall and the covered park are open to anyone.</td></tr><tr><td style="width:55mm"><b>Shade, water, a place to sit</b></td><td>The shed roof gives shade; trees, benches and a water point.</td></tr><tr><td style="width:55mm"><b>Use what is there</b></td><td>Keep the 1897 walls, the iron shed and the platforms.</td></tr><tr><td style="width:55mm"><b>Free and for everyone</b></td><td>Free entry; affordable stalls for local producers.</td></tr><tr><td style="width:55mm"><b>Day and night</b></td><td>Market, workshops and the park keep the station used from morning to evening.</td></tr></table></div><div class="fig"><img class="cover" src="file:///Users/felipelecot/nicbim-poc-projects/projects/estacion-central/outputs/concept-v1/renders/R03_platform_park.png"></div></div><div class="bar"><span><span class="dot"></span>Estación Central: The station returns · La Aguada, Montevideo</span><span>03</span></div></section><section class="page "><div class="kicker">The proposition</div><h2>A market hall and a covered park</h2><div class="cols"><div class="text"><p>Two glass screens on the south entry and two on the platform side open the headhouse to the city. An amber canopy marks the city entry.</p><p>Inside the hall, 24 timber stalls sit in two rows, leaving a wide central lane for people. The old offices on the upper floor become technology workshops.</p><p>The iron platform shed becomes a covered park: trees in planters on the platforms, seats, and a free space for culture in any weather. One platform stays free for a future rail stop.</p></div><div class="fig"><img class="cover" src="file:///Users/felipelecot/nicbim-poc-projects/projects/estacion-central/outputs/concept-v1/renders/R02_market_hall.png"><div class="caption">The market hall: timber stalls under the 1897 walls.</div></div></div><div class="bar"><span><span class="dot"></span>Estación Central: The station returns · La Aguada, Montevideo</span><span>04</span></div></section><section class="page "><div class="kicker">The drawings</div><h2>Ground floor plan</h2><div class="drawing"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ifc="http://www.ifcopenshell.org/ns" viewBox="-30.200 -43.000 1186.000 666.000" font-family="Barlow" preserveAspectRatio="xMidYMid meet">
+    <defs>
+        <marker id="arrowend" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+          <polygon points="0 0, 10 3.5, 0 7" />
+        </marker>
+        <marker id="arrowstart" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+          <polygon points="10 0, 0 3.5, 10 7" />
+        </marker>
+    </defs>
+    <g ifc:name="Elevation Ground floor plan" class="section" ifc:plane="[[1.000000,0.000000,0.000000,0.000000],[0.000000,1.000000,0.000000,0.000000],[0.000000,0.000000,1.000000,1.100000],[0.000000,0.000000,0.000000,1.000000]]" ifc:matrix3="[[10.000000,0.000000,112.799998],[0.000000,10.000000,609.999987],[0.000000,0.000000,1.000000]]">
+        <g id="product-7ceaf970-20ea-430e-99b9-cdd184dc2986-body" class="IfcWall" ifc:name="Existing stone 600" ifc:guid="1ywlbm8Ef33fcvpT64t2c6"  stroke="#2E4A3F" stroke-width="0.5" stroke-linecap="butt" fill="#DCE2DC" fill-rule="evenodd">
+            <path d="M1015.7999782951008,612.99998729838228 L1009.7999784292114,606.99998743249273 L1009.7999784292111,412.99999176873069 L1015.7999782951007,406.99999190284109 L1015.7999782951007,612.99998729838228"/>
+        </g>
+        <g id="product-f6b4b0f2-f814-4243-ba6b-758a0d8cd0e5-body" class="IfcWall" ifc:name="Existing stone 600" ifc:guid="3sjB3o_1H2GxfhTOeDZD3b"  stroke="#2E4A3F" stroke-width="0.5" stroke-linecap="butt" fill="#DCE2DC" fill-rule="evenodd">
+            <path d="M109.79999854577876,406.99999190284109 L115.79999841166833,412.99999176873064 L115.79999841166831,606.99998743249273 L109.79999854577876,612.99998729838228 L109.79999854577876,406.99999190284103"/>
+        </g>
+        <g id="product-a343dee8-6777-4aba-9c88-d168673b88bb-body" class="IfcWall" ifc:name="Glass screen 60" ifc:guid="2ZGzxePtTAkfo8qMXdEuYx"  stroke="#2E4A3F" stroke-width="0.5" stroke-linecap="butt" fill="#DCE2DC" fill-rule="evenodd">
+            <path d="M592.79998774988746,410.29999182908034 L592.79998774988746,409.69999184249139 L672.79998596174812,409.69999184249139 L672.79998596174812,410.29999182908034 L592.79998774988746,410.29999182908034"/>
+        </g>
+        <g id="product-ab9273b5-24af-4018-9f1a-e52b31a6d4f9-body" class="IfcWall" ifc:name="Glass screen 60" ifc:guid="2hadEr9Az069yQvIinfjJv"  stroke="#2E4A3F" stroke-width="0.5" stroke-linecap="butt" fill="#DCE2DC" fill-rule="evenodd">
+            <path d="M452.79999087913131,410.29999182908034 L452.79999087913131,409.69999184249139 L532.79998909099197,409.69999184249139 L532.79998909099197,410.29999182908034 L452.79999087913131,410.29999182908034"/>
+        </g>
+        <g id="product-e73f85cb-dfdc-4cba-ae0c-27d41189bd0b-body" class="IfcWall" ifc:name="Glass screen 60" ifc:guid="3dFuNBtznCkguC9zGHYRqB"  stroke="#2E4A3F" stroke-width="0.5" stroke-linecap="butt" fill="#DCE2DC" fill-rule="evenodd">
+            <path d="M592.79998774988746,610.29998735873198 L592.79998774988746,609.69998737214303 L672.79998596174812,609.69998737214303 L672.79998596174812,610.29998735873198 L592.79998774988746,610.29998735873198"/>
+        </g>
+        <g id="product-e74265c7-e0e5-45bc-b431-2cee4eb9e0e3-body" class="IfcWall" ifc:name="Glass screen 60" ifc:guid="3dGcN7uEL5lBGnBEvEkU3Z"  stroke="#2E4A3F" stroke-width="0.5" stroke-linecap="butt" fill="#DCE2DC" fill-rule="evenodd">
+            <path d="M452.79999087913131,610.29998735873198 L452.79999087913131,609.69998737214303 L532.79998909099197,609.69998737214303 L532.79998909099197,610.29998735873198 L452.79999087913131,610.29998735873198"/>
+        </g>
+        <g id="product-b828de2e-91cc-49fe-8125-85946b76af51-body" class="IfcWall" ifc:name="Existing stone 600" ifc:guid="2uADukaSn9$e4bXPHhTgzH"  stroke="#2E4A3F" stroke-width="0.5" stroke-linecap="butt" fill="#DCE2DC" fill-rule="evenodd">
+            <path d="M109.79999854577876,612.99998729838228 L115.79999841166831,606.99998743249273 L1009.7999784292114,606.99998743249273 L1015.7999782951008,612.99998729838228 L109.79999854577879,612.99998729838228"/>
+        </g>
+        <g id="product-e8ebb726-6c4a-47a2-a543-921bafdb55bd-body" class="IfcWall" ifc:name="Existing stone 600" ifc:guid="3ewxScR4f7egL3aXklsrMz"  stroke="#2E4A3F" stroke-width="0.5" stroke-linecap="butt" fill="#DCE2DC" fill-rule="evenodd">
+            <path d="M1015.7999782951008,406.99999190284109 L1009.7999784292114,412.99999176873064 L115.79999841166828,412.99999176873064 L109.79999854577879,406.99999190284109 L1015.7999782951006,406.99999190284109"/>
+        </g>
+        <g id="product-01f1968c-07b0-4c31-a008-32e1f97ae4ef-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="01yPQC1x1CCQ08Ck7vUkJl"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M831.29998241899705,351.49999314336276 L834.29998235194194,351.49999314336276 L834.29998235194194,348.49999321041798 L831.29998241899705,348.49999321041798 L831.29998241899705,351.49999314336276"/>
+        </g>
+        <g id="product-06fe0d65-5b43-4ff8-af3c-3f3bd5c92c81-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="06$WrbMqDF_AyyFplLoIo1"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M431.29999135969376,11.500000742954953 L434.29999129263859,11.500000742954953 L434.29999129263854,8.5000008100101354 L431.29999135969376,8.5000008100102065 L431.29999135969376,11.500000742955024"/>
+        </g>
+        <g id="product-06680b85-955b-424a-af1a-ce70811375f5-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="06Q0k5bLj2IgyQpd214tNr"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M31.30000030039049,351.49999314336276 L34.300000233335268,351.49999314336276 L34.300000233335268,348.49999321041798 L31.30000030039049,348.49999321041798 L31.30000030039049,351.49999314336276"/>
+        </g>
+        <g id="product-11e2eb34-ccba-4b3e-b99d-6b9c97564d01-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="0HukiqpBfBFhcTQvoNLaq1"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M331.29999359486794,11.500000742954953 L334.29999352781277,11.500000742954953 L334.29999352781272,8.5000008100101354 L331.29999359486794,8.5000008100102065 L331.29999359486794,11.500000742955024"/>
+        </g>
+        <g id="product-21da4413-2cd6-4bd9-b146-c1361e93be13-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="0XsaGJBDPBsR56mJOUaxuJ"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M331.29999359486794,351.49999314336276 L334.29999352781277,351.49999314336276 L334.29999352781272,348.49999321041798 L331.29999359486794,348.49999321041798 L331.29999359486794,351.49999314336276"/>
+        </g>
+        <g id="product-2d46693c-defb-41e9-aad8-b9ab899145bd-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="0jHcaytlj1wQhOkQk9aKMz"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M931.29998018382287,11.500000742954953 L934.29998011676776,11.500000742954953 L934.29998011676776,8.5000008100101354 L931.29998018382287,8.5000008100102065 L931.29998018382287,11.500000742955024"/>
+        </g>
+        <g id="product-402dede2-b86c-4883-a5b8-65f218900395-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="10BUtYk6n8WwMuPV8Oa0EL"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M1131.2999757134744,11.500000742954953 L1134.2999756464194,11.500000742954953 L1134.2999756464194,8.5000008100101354 L1131.2999757134744,8.5000008100102065 L1131.2999757134744,11.500000742955024"/>
+        </g>
+        <g id="product-4e6059b8-d8d4-4c61-93d9-b5b6422bf52c-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="1EO5cusDHCOPFPjRP2A$Ki"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M631.2999868893454,351.49999314336276 L634.29998682229029,351.49999314336276 L634.29998682229018,348.49999321041798 L631.2999868893454,348.49999321041798 L631.2999868893454,351.49999314336276"/>
+        </g>
+        <g id="product-5931715b-affd-42f5-a680-979443dbfbf6-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="1PCN5Rh$r2zQQ0bvH3s$ls"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M931.29998018382287,351.49999314336276 L934.29998011676776,351.49999314336276 L934.29998011676776,348.49999321041798 L931.29998018382287,348.49999321041798 L931.29998018382287,351.49999314336276"/>
+        </g>
+        <g id="product-5f3c4ad7-a927-40cb-9006-f8fddddb614c-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="1VF4hNgIT0ov06_FtTss5C"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M231.29999583004212,351.49999314336276 L234.29999576298692,351.49999314336276 L234.29999576298692,348.49999321041798 L231.29999583004212,348.49999321041798 L231.29999583004212,351.49999314336276"/>
+        </g>
+        <g id="product-77ee36ea-8249-46f2-b2ef-c7f5ed88fa0c-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="1txZRgWab6yhBln$NjYFeC"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M431.29999135969376,351.49999314336276 L434.29999129263859,351.49999314336276 L434.29999129263854,348.49999321041798 L431.29999135969376,348.49999321041798 L431.29999135969376,351.49999314336276"/>
+        </g>
+        <g id="product-7b271cd1-0ccb-4d55-873a-01d119836210-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="1x9npH3CjDLOSw0T4PWs8G"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M131.29999806521633,11.500000742954953 L134.2999979981611,11.500000742954953 L134.29999799816107,8.5000008100101354 L131.2999980652163,8.5000008100102065 L131.29999806521633,11.500000742955024"/>
+        </g>
+        <g id="product-7c937420-5006-49f0-865d-17b2a169c555-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="1yatGWK0P9y8PT5xAXQSLL"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M631.2999868893454,11.500000742954953 L634.29998682229029,11.500000742954953 L634.29998682229018,8.5000008100101354 L631.2999868893454,8.5000008100102065 L631.2999868893454,11.500000742955024"/>
+        </g>
+        <g id="product-939ebf30-5850-409e-bcd3-2899d2a4bc6e-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="2JdhymM510dhpJA9dIfBnk"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M731.29998465417123,11.500000742954953 L734.29998458711611,11.500000742954953 L734.299984587116,8.5000008100101354 L731.29998465417123,8.5000008100102065 L731.29998465417123,11.500000742955024"/>
+        </g>
+        <g id="product-98b599ea-2e89-4c3b-9b08-67f380d08469-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="2OjPdgBebCEvi8P$E0q8Hf"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M531.29998912451958,11.500000742954953 L534.29998905746447,11.500000742954953 L534.29998905746436,8.5000008100101354 L531.29998912451958,8.5000008100102065 L531.29998912451958,11.500000742955024"/>
+        </g>
+        <g id="product-ab939400-7845-4dfc-923d-3fbf2b7e10bc-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="2havG0U4LD$98zFxyhVX2y"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M231.29999583004212,11.500000742954953 L234.29999576298692,11.500000742954953 L234.29999576298692,8.5000008100101354 L231.29999583004212,8.5000008100102065 L231.29999583004212,11.500000742955024"/>
+        </g>
+        <g id="product-bb00ee1e-1705-460d-8cf0-e233f56eb336-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="2x0EuU5mL63OpmuZFrRhCs"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M1031.2999779486486,11.500000742954953 L1034.2999778815936,11.500000742954953 L1034.2999778815936,8.5000008100101354 L1031.2999779486486,8.5000008100102065 L1031.2999779486486,11.500000742955024"/>
+        </g>
+        <g id="product-c2f17ff1-c2b1-4bd3-8117-7d49bfe517ca-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="32yN$nmh5Bqu4NVKc$vHVA"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M531.29998912451958,351.49999314336276 L534.29998905746447,351.49999314336276 L534.29998905746436,348.49999321041798 L531.29998912451958,348.49999321041798 L531.29998912451958,351.49999314336276"/>
+        </g>
+        <g id="product-c49214fa-943e-4fb1-8cf6-5ec6241aef20-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="34aXJwb3vFiOpsNiOa6kyW"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M1131.2999757134744,351.49999314336276 L1134.2999756464194,351.49999314336276 L1134.2999756464194,348.49999321041798 L1131.2999757134744,348.49999321041798 L1131.2999757134744,351.49999314336276"/>
+        </g>
+        <g id="product-c7c68a9c-3218-4799-b7e6-555a9039c9c3-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="37negSCXX7cRVcLLgGESd3"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M831.29998241899705,11.500000742954953 L834.29998235194194,11.500000742954953 L834.29998235194194,8.5000008100101354 L831.29998241899705,8.5000008100102065 L831.29998241899705,11.500000742955024"/>
+        </g>
+        <g id="product-ce99bffc-680d-48d9-8433-183d753de697-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="3EcR$yQ0r8sOGp63rrFUQN"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M131.29999806521633,351.49999314336276 L134.2999979981611,351.49999314336276 L134.29999799816107,348.49999321041798 L131.2999980652163,348.49999321041798 L131.29999806521633,351.49999314336276"/>
+        </g>
+        <g id="product-d3741545-2bc4-4069-b55d-3f3cc49cb946-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="3JT1L5AyH0QRLTFpp4dBb6"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M731.29998465417123,351.49999314336276 L734.29998458711611,351.49999314336276 L734.299984587116,348.49999321041798 L731.29998465417123,348.49999321041798 L731.29998465417123,351.49999314336276"/>
+        </g>
+        <g id="product-dab66d1d-6984-4cde-8621-009853a16a2f-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="3QjcqTQOHCteOX09XJeMel"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M31.30000030039049,11.500000742954953 L34.300000233335268,11.500000742954953 L34.300000233335268,8.5000008100101354 L31.30000030039049,8.5000008100102065 L31.30000030039049,11.500000742955024"/>
+        </g>
+        <g id="product-e4257b57-1b8d-499c-a7e1-85393bb34e20-body" class="IfcColumn" ifc:name="Column 300x300" ifc:guid="3a9NjN6ur9dAVXXJaxiquW"  stroke="#A4462E" stroke-width="0.7" stroke-linecap="butt" fill="#EDD8D0" fill-rule="evenodd">
+            <path d="M1031.2999779486486,351.49999314336276 L1034.2999778815936,351.49999314336276 L1034.2999778815936,348.49999321041798 L1031.2999779486486,348.49999321041798 L1031.2999779486486,351.49999314336276"/>
+        </g>
+        <g id="product-7ceaf970-20ea-430e-99b9-cdd184dc2986" class="projection IfcWall" ifc:name="Existing stone 600" ifc:guid="1ywlbm8Ef33fcvpT64t2c6"  stroke="#5C7268" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M1015.7999782951007,612.99998729838228 L1009.7999784292111,606.99998743249273"/>
+            <path d="M1009.7999784292111,606.99998743249273 L1009.7999784292111,412.99999176873064"/>
+            <path d="M1009.7999784292111,412.99999176873064 L1015.7999782951007,406.99999190284109"/>
+            <path d="M1015.7999782951007,406.99999190284109 L1015.7999782951007,612.99998729838228"/>
+        </g>
+        <g id="product-f6b4b0f2-f814-4243-ba6b-758a0d8cd0e5" class="projection IfcWall" ifc:name="Existing stone 600" ifc:guid="3sjB3o_1H2GxfhTOeDZD3b"  stroke="#5C7268" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M109.79999854577876,406.99999190284109 L115.79999841166831,412.99999176873064"/>
+            <path d="M115.79999841166831,412.99999176873064 L115.79999841166831,606.99998743249273"/>
+            <path d="M115.79999841166831,606.99998743249273 L109.79999854577876,612.99998729838228"/>
+            <path d="M109.79999854577876,612.99998729838228 L109.79999854577876,406.99999190284109"/>
+        </g>
+        <g id="product-0904593c-b672-40e7-876b-c29395506f11" class="projection IfcSlab" ifc:name="Platform 900" ifc:guid="0915ayjd90vuThmfELK6yH"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M52.799999819828045,329.99999362392521 L1072.7999770210515,329.99999362392521"/>
+            <path d="M1072.7999770210515,329.99999362392521 L1072.7999770210515,249.99999541206455"/>
+            <path d="M1072.7999770210515,249.99999541206455 L52.799999819828045,249.99999541206455"/>
+            <path d="M52.799999819828045,249.99999541206455 L52.799999819828045,329.99999362392521"/>
+        </g>
+        <g id="product-b828de2e-91cc-49fe-8125-85946b76af51" class="projection IfcWall" ifc:name="Existing stone 600" ifc:guid="2uADukaSn9$e4bXPHhTgzH"  stroke="#5C7268" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M109.79999854577876,612.99998729838228 L115.79999841166831,606.99998743249273"/>
+            <path d="M115.79999841166831,606.99998743249273 L1009.7999784292111,606.99998743249273"/>
+            <path d="M1009.7999784292111,606.99998743249273 L1015.7999782951007,612.99998729838228"/>
+            <path d="M1015.7999782951007,612.99998729838228 L109.79999854577879,612.99998729838228"/>
+        </g>
+        <g id="product-e8ebb726-6c4a-47a2-a543-921bafdb55bd" class="projection IfcWall" ifc:name="Existing stone 600" ifc:guid="3ewxScR4f7egL3aXklsrMz"  stroke="#5C7268" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M1015.7999782951007,406.99999190284109 L1009.7999784292111,412.99999176873064"/>
+            <path d="M1009.7999784292111,412.99999176873064 L115.79999841166828,412.99999176873064"/>
+            <path d="M115.79999841166828,412.99999176873064 L109.79999854577879,406.99999190284109"/>
+            <path d="M109.79999854577879,406.99999190284109 L1015.7999782951007,406.99999190284109"/>
+        </g>
+        <g id="product-06c16864-ccb8-439b-a358-74530aa99b19" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="06mMXapBX3cwDOT5CAgPiP"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M452.79999087913131,565.99998834891414 L476.79999034268951,565.99998834891414"/>
+            <path d="M476.79999034268951,565.99998834891414 L476.79999034268951,553.99998861713505"/>
+            <path d="M476.79999034268951,553.99998861713505 L452.79999087913131,553.99998861713505"/>
+            <path d="M452.79999087913131,553.99998861713505 L452.79999087913131,565.99998834891414"/>
+        </g>
+        <g id="product-01f1968c-07b0-4c31-a008-32e1f97ae4ef" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="01yPQC1x1CCQ08Ck7vUkJl"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M831.29998241899705,351.49999314336276 L834.29998235194171,351.49999314336276"/>
+            <path d="M834.29998235194194,351.49999314336276 L834.29998235194194,348.49999321041798"/>
+            <path d="M834.29998235194194,348.49999321041798 L831.29998241899716,348.49999321041798"/>
+            <path d="M831.29998241899705,348.49999321041798 L831.29998241899705,351.49999314336276"/>
+        </g>
+        <g id="product-06fe0d65-5b43-4ff8-af3c-3f3bd5c92c81" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="06$WrbMqDF_AyyFplLoIo1"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M431.29999135969376,11.500000742954953 L434.29999129263854,11.500000742954953"/>
+            <path d="M434.29999129263854,11.500000742954953 L434.29999129263854,8.5000008100102065"/>
+            <path d="M434.29999129263854,8.5000008100102065 L431.29999135969376,8.5000008100102065"/>
+            <path d="M431.29999135969376,8.5000008100102065 L431.29999135969376,11.500000742954953"/>
+        </g>
+        <g id="product-06680b85-955b-424a-af1a-ce70811375f5" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="06Q0k5bLj2IgyQpd214tNr"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M31.30000030039049,351.49999314336276 L34.300000233335261,351.49999314336276"/>
+            <path d="M34.300000233335268,351.49999314336276 L34.300000233335268,348.49999321041798"/>
+            <path d="M34.300000233335268,348.49999321041798 L31.30000030039049,348.49999321041798"/>
+            <path d="M31.30000030039049,348.49999321041798 L31.30000030039049,351.49999314336276"/>
+        </g>
+        <g id="product-11e2eb34-ccba-4b3e-b99d-6b9c97564d01" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="0HukiqpBfBFhcTQvoNLaq1"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M331.29999359486794,11.500000742954953 L334.29999352781277,11.500000742954953"/>
+            <path d="M334.29999352781272,11.500000742954953 L334.29999352781272,8.5000008100102065"/>
+            <path d="M334.29999352781272,8.5000008100102065 L331.29999359486794,8.5000008100102065"/>
+            <path d="M331.29999359486794,8.5000008100102065 L331.29999359486794,11.500000742954953"/>
+        </g>
+        <g id="product-21da4413-2cd6-4bd9-b146-c1361e93be13" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="0XsaGJBDPBsR56mJOUaxuJ"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M331.29999359486794,351.49999314336276 L334.29999352781277,351.49999314336276"/>
+            <path d="M334.29999352781272,351.49999314336276 L334.29999352781272,348.49999321041798"/>
+            <path d="M334.29999352781272,348.49999321041798 L331.29999359486794,348.49999321041798"/>
+            <path d="M331.29999359486794,348.49999321041798 L331.29999359486794,351.49999314336276"/>
+        </g>
+        <g id="product-2d46693c-defb-41e9-aad8-b9ab899145bd" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="0jHcaytlj1wQhOkQk9aKMz"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M931.29998018382287,11.500000742954953 L934.29998011676753,11.500000742954953"/>
+            <path d="M934.29998011676776,11.500000742954953 L934.29998011676776,8.5000008100102065"/>
+            <path d="M934.29998011676776,8.5000008100102065 L931.29998018382298,8.5000008100102065"/>
+            <path d="M931.29998018382287,8.5000008100102065 L931.29998018382287,11.500000742954953"/>
+        </g>
+        <g id="product-402dede2-b86c-4883-a5b8-65f218900395" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="10BUtYk6n8WwMuPV8Oa0EL"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M1131.2999757134744,11.500000742954953 L1134.2999756464192,11.500000742954953"/>
+            <path d="M1134.2999756464194,11.500000742954953 L1134.2999756464194,8.5000008100102065"/>
+            <path d="M1134.2999756464194,8.5000008100102065 L1131.2999757134746,8.5000008100102065"/>
+            <path d="M1131.2999757134744,8.5000008100102065 L1131.2999757134744,11.500000742954953"/>
+        </g>
+        <g id="product-4e6059b8-d8d4-4c61-93d9-b5b6422bf52c" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="1EO5cusDHCOPFPjRP2A$Ki"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M631.2999868893454,351.49999314336276 L634.29998682229018,351.49999314336276"/>
+            <path d="M634.29998682229018,351.49999314336276 L634.29998682229018,348.49999321041798"/>
+            <path d="M634.29998682229018,348.49999321041798 L631.2999868893454,348.49999321041798"/>
+            <path d="M631.2999868893454,348.49999321041798 L631.2999868893454,351.49999314336276"/>
+        </g>
+        <g id="product-5931715b-affd-42f5-a680-979443dbfbf6" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="1PCN5Rh$r2zQQ0bvH3s$ls"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M931.29998018382287,351.49999314336276 L934.29998011676753,351.49999314336276"/>
+            <path d="M934.29998011676776,351.49999314336276 L934.29998011676776,348.49999321041798"/>
+            <path d="M934.29998011676776,348.49999321041798 L931.29998018382298,348.49999321041798"/>
+            <path d="M931.29998018382287,348.49999321041798 L931.29998018382287,351.49999314336276"/>
+        </g>
+        <g id="product-5f3c4ad7-a927-40cb-9006-f8fddddb614c" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="1VF4hNgIT0ov06_FtTss5C"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M231.29999583004212,351.49999314336276 L234.29999576298692,351.49999314336276"/>
+            <path d="M234.29999576298692,351.49999314336276 L234.29999576298692,348.49999321041798"/>
+            <path d="M234.29999576298692,348.49999321041798 L231.29999583004212,348.49999321041798"/>
+            <path d="M231.29999583004212,348.49999321041798 L231.29999583004212,351.49999314336276"/>
+        </g>
+        <g id="product-77ee36ea-8249-46f2-b2ef-c7f5ed88fa0c" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="1txZRgWab6yhBln$NjYFeC"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M431.29999135969376,351.49999314336276 L434.29999129263854,351.49999314336276"/>
+            <path d="M434.29999129263854,351.49999314336276 L434.29999129263854,348.49999321041798"/>
+            <path d="M434.29999129263854,348.49999321041798 L431.29999135969376,348.49999321041798"/>
+            <path d="M431.29999135969376,348.49999321041798 L431.29999135969376,351.49999314336276"/>
+        </g>
+        <g id="product-7b271cd1-0ccb-4d55-873a-01d119836210" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="1x9npH3CjDLOSw0T4PWs8G"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M131.29999806521633,11.500000742954953 L134.29999799816107,11.500000742954953"/>
+            <path d="M134.29999799816107,11.500000742954953 L134.29999799816107,8.5000008100102065"/>
+            <path d="M134.29999799816107,8.5000008100102065 L131.2999980652163,8.5000008100102065"/>
+            <path d="M131.29999806521633,8.5000008100102065 L131.29999806521633,11.500000742954953"/>
+        </g>
+        <g id="product-7c937420-5006-49f0-865d-17b2a169c555" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="1yatGWK0P9y8PT5xAXQSLL"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M631.2999868893454,11.500000742954953 L634.29998682229018,11.500000742954953"/>
+            <path d="M634.29998682229018,11.500000742954953 L634.29998682229018,8.5000008100102065"/>
+            <path d="M634.29998682229018,8.5000008100102065 L631.2999868893454,8.5000008100102065"/>
+            <path d="M631.2999868893454,8.5000008100102065 L631.2999868893454,11.500000742954953"/>
+        </g>
+        <g id="product-939ebf30-5850-409e-bcd3-2899d2a4bc6e" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="2JdhymM510dhpJA9dIfBnk"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M731.29998465417123,11.500000742954953 L734.299984587116,11.500000742954953"/>
+            <path d="M734.299984587116,11.500000742954953 L734.299984587116,8.5000008100102065"/>
+            <path d="M734.299984587116,8.5000008100102065 L731.29998465417123,8.5000008100102065"/>
+            <path d="M731.29998465417123,8.5000008100102065 L731.29998465417123,11.500000742954953"/>
+        </g>
+        <g id="product-98b599ea-2e89-4c3b-9b08-67f380d08469" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="2OjPdgBebCEvi8P$E0q8Hf"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M531.29998912451958,11.500000742954953 L534.29998905746436,11.500000742954953"/>
+            <path d="M534.29998905746436,11.500000742954953 L534.29998905746436,8.5000008100102065"/>
+            <path d="M534.29998905746436,8.5000008100102065 L531.29998912451958,8.5000008100102065"/>
+            <path d="M531.29998912451958,8.5000008100102065 L531.29998912451958,11.500000742954953"/>
+        </g>
+        <g id="product-ab939400-7845-4dfc-923d-3fbf2b7e10bc" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="2havG0U4LD$98zFxyhVX2y"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M231.29999583004212,11.500000742954953 L234.29999576298692,11.500000742954953"/>
+            <path d="M234.29999576298692,11.500000742954953 L234.29999576298692,8.5000008100102065"/>
+            <path d="M234.29999576298692,8.5000008100102065 L231.29999583004212,8.5000008100102065"/>
+            <path d="M231.29999583004212,8.5000008100102065 L231.29999583004212,11.500000742954953"/>
+        </g>
+        <g id="product-bb00ee1e-1705-460d-8cf0-e233f56eb336" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="2x0EuU5mL63OpmuZFrRhCs"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M1031.2999779486486,11.500000742954953 L1034.2999778815933,11.500000742954953"/>
+            <path d="M1034.2999778815936,11.500000742954953 L1034.2999778815936,8.5000008100102065"/>
+            <path d="M1034.2999778815936,8.5000008100102065 L1031.2999779486488,8.5000008100102065"/>
+            <path d="M1031.2999779486486,8.5000008100102065 L1031.2999779486486,11.500000742954953"/>
+        </g>
+        <g id="product-c2f17ff1-c2b1-4bd3-8117-7d49bfe517ca" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="32yN$nmh5Bqu4NVKc$vHVA"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M531.29998912451958,351.49999314336276 L534.29998905746436,351.49999314336276"/>
+            <path d="M534.29998905746436,351.49999314336276 L534.29998905746436,348.49999321041798"/>
+            <path d="M534.29998905746436,348.49999321041798 L531.29998912451958,348.49999321041798"/>
+            <path d="M531.29998912451958,348.49999321041798 L531.29998912451958,351.49999314336276"/>
+        </g>
+        <g id="product-c49214fa-943e-4fb1-8cf6-5ec6241aef20" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="34aXJwb3vFiOpsNiOa6kyW"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M1131.2999757134744,351.49999314336276 L1134.2999756464192,351.49999314336276"/>
+            <path d="M1134.2999756464194,351.49999314336276 L1134.2999756464194,348.49999321041798"/>
+            <path d="M1134.2999756464194,348.49999321041798 L1131.2999757134746,348.49999321041798"/>
+            <path d="M1131.2999757134744,348.49999321041798 L1131.2999757134744,351.49999314336276"/>
+        </g>
+        <g id="product-c7c68a9c-3218-4799-b7e6-555a9039c9c3" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="37negSCXX7cRVcLLgGESd3"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M831.29998241899705,11.500000742954953 L834.29998235194171,11.500000742954953"/>
+            <path d="M834.29998235194194,11.500000742954953 L834.29998235194194,8.5000008100102065"/>
+            <path d="M834.29998235194194,8.5000008100102065 L831.29998241899716,8.5000008100102065"/>
+            <path d="M831.29998241899705,8.5000008100102065 L831.29998241899705,11.500000742954953"/>
+        </g>
+        <g id="product-ce99bffc-680d-48d9-8433-183d753de697" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="3EcR$yQ0r8sOGp63rrFUQN"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M131.29999806521633,351.49999314336276 L134.29999799816107,351.49999314336276"/>
+            <path d="M134.29999799816107,351.49999314336276 L134.29999799816107,348.49999321041798"/>
+            <path d="M134.29999799816107,348.49999321041798 L131.2999980652163,348.49999321041798"/>
+            <path d="M131.29999806521633,348.49999321041798 L131.29999806521633,351.49999314336276"/>
+        </g>
+        <g id="product-d3741545-2bc4-4069-b55d-3f3cc49cb946" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="3JT1L5AyH0QRLTFpp4dBb6"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M731.29998465417123,351.49999314336276 L734.299984587116,351.49999314336276"/>
+            <path d="M734.299984587116,351.49999314336276 L734.299984587116,348.49999321041798"/>
+            <path d="M734.299984587116,348.49999321041798 L731.29998465417123,348.49999321041798"/>
+            <path d="M731.29998465417123,348.49999321041798 L731.29998465417123,351.49999314336276"/>
+        </g>
+        <g id="product-dab66d1d-6984-4cde-8621-009853a16a2f" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="3QjcqTQOHCteOX09XJeMel"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M31.30000030039049,11.500000742954953 L34.300000233335261,11.500000742954953"/>
+            <path d="M34.300000233335268,11.500000742954953 L34.300000233335268,8.5000008100102065"/>
+            <path d="M34.300000233335268,8.5000008100102065 L31.30000030039049,8.5000008100102065"/>
+            <path d="M31.30000030039049,8.5000008100102065 L31.30000030039049,11.500000742954953"/>
+        </g>
+        <g id="product-e4257b57-1b8d-499c-a7e1-85393bb34e20" class="projection IfcColumn" ifc:name="Column 300x300" ifc:guid="3a9NjN6ur9dAVXXJaxiquW"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M1031.2999779486486,351.49999314336276 L1034.2999778815933,351.49999314336276"/>
+            <path d="M1034.2999778815936,351.49999314336276 L1034.2999778815936,348.49999321041798"/>
+            <path d="M1034.2999778815936,348.49999321041798 L1031.2999779486488,348.49999321041798"/>
+            <path d="M1031.2999779486486,348.49999321041798 L1031.2999779486486,351.49999314336276"/>
+        </g>
+        <g id="product-0021299b-9c48-4880-9c72-669f1277eba7" class="projection IfcSlab" ifc:name="Platform 900" ifc:guid="008IcRd4X8W9noPfyIT_kd"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M52.799999819828045,169.99999720020389 L1072.7999770210515,169.99999720020389"/>
+            <path d="M1072.7999770210515,169.99999720020389 L1072.7999770210515,89.999998988343236"/>
+            <path d="M1072.7999770210515,89.999998988343236 L52.799999819828045,89.999998988343236"/>
+            <path d="M52.799999819828045,89.999998988343236 L52.799999819828045,169.99999720020389"/>
+        </g>
+        <g id="product-099c0cef-a5f6-41c2-8ac6-8a23818f9f4b" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="09d0plfVP1meh6YYE1ZvzB"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M632.79998685581779,565.99998834891414 L656.79998631937599,565.99998834891414"/>
+            <path d="M656.79998631937599,565.99998834891414 L656.79998631937599,553.99998861713505"/>
+            <path d="M656.79998631937599,553.99998861713505 L632.79998685581779,553.99998861713505"/>
+            <path d="M632.79998685581779,553.99998861713505 L632.79998685581779,565.99998834891414"/>
+        </g>
+        <g id="product-0c237195-6f25-4f6d-98bf-f2f966077963" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="0C8t6LRoLFRPY$ylbc1tbZ"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M812.79998283250427,465.99999058408832 L836.79998229606258,465.99999058408832"/>
+            <path d="M836.79998229606258,465.99999058408832 L836.79998229606258,453.99999085230922"/>
+            <path d="M836.79998229606258,453.99999085230922 L812.79998283250427,453.99999085230922"/>
+            <path d="M812.79998283250427,453.99999085230922 L812.79998283250427,465.99999058408832"/>
+        </g>
+        <g id="product-2863919e-1cf7-4fc8-a847-dc8b4772e89e" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="0eOv6U7FTFoAX7t8j7SkYU"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M212.79999624354934,565.99998834891414 L236.79999570710757,565.99998834891414"/>
+            <path d="M236.79999570710757,565.99998834891414 L236.79999570710757,553.99998861713505"/>
+            <path d="M236.79999570710757,553.99998861713505 L212.79999624354934,553.99998861713505"/>
+            <path d="M212.79999624354934,553.99998861713505 L212.79999624354934,565.99998834891414"/>
+        </g>
+        <g id="product-16741019-f62b-4547-a878-659aa660026e" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="0MT10PzYj5HwXuPPgcO09k"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M452.79999087913131,465.99999058408832 L476.79999034268951,465.99999058408832"/>
+            <path d="M476.79999034268951,465.99999058408832 L476.79999034268951,453.99999085230922"/>
+            <path d="M476.79999034268951,453.99999085230922 L452.79999087913131,453.99999085230922"/>
+            <path d="M452.79999087913131,453.99999085230922 L452.79999087913131,465.99999058408832"/>
+        </g>
+        <g id="product-13b0f176-e136-4b8f-be06-5ae046f0e500" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="0JiF5suJPBZxu6Mk16yEK0"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M392.79999222023582,565.99998834891414 L416.79999168379402,565.99998834891414"/>
+            <path d="M416.79999168379402,565.99998834891414 L416.79999168379402,553.99998861713505"/>
+            <path d="M416.79999168379402,553.99998861713505 L392.79999222023582,553.99998861713505"/>
+            <path d="M392.79999222023582,553.99998861713505 L392.79999222023582,565.99998834891414"/>
+        </g>
+        <g id="product-67834715-91ef-417e-98ef-66f76c8c496c" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="1dWqSLaUz1VfZlPlTiZ4bi"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M272.79999490244484,465.99999058408832 L296.79999436600309,465.99999058408832"/>
+            <path d="M296.79999436600309,465.99999058408832 L296.79999436600309,453.99999085230922"/>
+            <path d="M296.79999436600309,453.99999085230922 L272.79999490244484,453.99999085230922"/>
+            <path d="M272.79999490244484,453.99999085230922 L272.79999490244484,465.99999058408832"/>
+        </g>
+        <g id="product-1ef02ff5-564b-4019-b7da-bc47856654cf" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="0Uy2$rLaj06RVQl4U5PbJF"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M692.79998551471328,565.99998834891414 L716.79998497827148,565.99998834891414"/>
+            <path d="M716.79998497827148,565.99998834891414 L716.79998497827148,553.99998861713505"/>
+            <path d="M716.79998497827148,553.99998861713505 L692.79998551471328,553.99998861713505"/>
+            <path d="M692.79998551471328,553.99998861713505 L692.79998551471328,565.99998834891414"/>
+        </g>
+        <g id="product-23b65caf-16f4-48a4-ab5c-46e5949b4882" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="0Zjbol5lH8fAjSHkMKcqY2"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M752.79998417360878,465.99999058408832 L776.79998363716709,465.99999058408832"/>
+            <path d="M776.79998363716709,465.99999058408832 L776.79998363716709,453.99999085230922"/>
+            <path d="M776.79998363716709,453.99999085230922 L752.79998417360878,453.99999085230922"/>
+            <path d="M752.79998417360878,453.99999085230922 L752.79998417360878,465.99999058408832"/>
+        </g>
+        <g id="product-91291280-169a-4de8-af83-9c90109d9caa" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="2HAHA05ffDwA_3d90GdPog"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M872.79998149139976,465.99999058408832 L896.79998095495807,465.99999058408832"/>
+            <path d="M896.79998095495807,465.99999058408832 L896.79998095495807,453.99999085230922"/>
+            <path d="M896.79998095495807,453.99999085230922 L872.79998149139976,453.99999085230922"/>
+            <path d="M872.79998149139976,453.99999085230922 L872.79998149139976,465.99999058408832"/>
+        </g>
+        <g id="product-421a301a-1a75-43f8-a73b-5a84cb3a1814" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="126Z0Q6dL3_ASxMeJBEXWK"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M692.79998551471328,465.99999058408832 L716.79998497827148,465.99999058408832"/>
+            <path d="M716.79998497827148,465.99999058408832 L716.79998497827148,453.99999085230922"/>
+            <path d="M716.79998497827148,453.99999085230922 L692.79998551471328,453.99999085230922"/>
+            <path d="M692.79998551471328,453.99999085230922 L692.79998551471328,465.99999058408832"/>
+        </g>
+        <g id="product-4f6deeef-e34a-47d9-b957-b5fe684763a0" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="1FRUxluqf7sRbNjVveHsEW"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M812.79998283250427,565.99998834891414 L836.79998229606258,565.99998834891414"/>
+            <path d="M836.79998229606258,565.99998834891414 L836.79998229606258,553.99998861713505"/>
+            <path d="M836.79998229606258,553.99998861713505 L812.79998283250427,553.99998861713505"/>
+            <path d="M812.79998283250427,553.99998861713505 L812.79998283250427,565.99998834891414"/>
+        </g>
+        <g id="product-93415bf4-a619-4bb0-8e92-66208321d57c" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="2JGLlqfXbBi8wIPY238TLy"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M392.79999222023582,465.99999058408832 L416.79999168379402,465.99999058408832"/>
+            <path d="M416.79999168379402,465.99999058408832 L416.79999168379402,453.99999085230922"/>
+            <path d="M416.79999168379402,453.99999085230922 L392.79999222023582,453.99999085230922"/>
+            <path d="M392.79999222023582,453.99999085230922 L392.79999222023582,465.99999058408832"/>
+        </g>
+        <g id="product-964ebece-e1f1-4856-b5ba-d4a04adf3f08" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="2MJhxEuV58LhMwrA1Atpy8"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M632.79998685581779,465.99999058408832 L656.79998631937599,465.99999058408832"/>
+            <path d="M656.79998631937599,465.99999058408832 L656.79998631937599,453.99999085230922"/>
+            <path d="M656.79998631937599,453.99999085230922 L632.79998685581779,453.99999085230922"/>
+            <path d="M632.79998685581779,453.99999085230922 L632.79998685581779,465.99999058408832"/>
+        </g>
+        <g id="product-b9cb3a6d-a4e8-4e24-8794-17ff96df88c0" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="2vopfjfEXE98UK5$_MtuZ0"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M332.79999356134033,465.99999058408832 L356.79999302489853,465.99999058408832"/>
+            <path d="M356.79999302489853,465.99999058408832 L356.79999302489853,453.99999085230922"/>
+            <path d="M356.79999302489853,453.99999085230922 L332.79999356134033,453.99999085230922"/>
+            <path d="M332.79999356134033,453.99999085230922 L332.79999356134033,465.99999058408832"/>
+        </g>
+        <g id="product-cc1d2ffc-362e-4a0b-857e-ea04ba3b4fce" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="3C7I$yDYvA2uL_wWIwEq$E"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M572.7999881969223,465.99999058408832 L596.7999876604805,465.99999058408832"/>
+            <path d="M596.7999876604805,465.99999058408832 L596.7999876604805,453.99999085230922"/>
+            <path d="M596.7999876604805,453.99999085230922 L572.7999881969223,453.99999085230922"/>
+            <path d="M572.7999881969223,453.99999085230922 L572.7999881969223,465.99999058408832"/>
+        </g>
+        <g id="product-ddb8cab5-ace3-403e-8a13-b03a1ecf563b" class="projection IfcSlab" ifc:name="Paving 100" ifc:guid="3TkCgrhED0FeeJi3eUprOx"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M-87.199997050928104,389.9999922828207 L1212.7999738918077,389.9999922828207"/>
+            <path d="M1212.7999738918077,389.9999922828207 L1212.7999738918077,-29.999998329447749"/>
+            <path d="M1212.7999738918077,-29.999998329447749 L-87.199997050928104,-29.999998329447749"/>
+            <path d="M-87.199997050928104,-29.999998329447749 L-87.199997050928104,389.9999922828207"/>
+        </g>
+        <g id="product-d070d021-c66e-4c8c-bb08-5ea6fbfc56e9" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="3GSD0XncvCZBi8NgRx$5Rf"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M272.79999490244484,565.99998834891414 L296.79999436600309,565.99998834891414"/>
+            <path d="M296.79999436600309,565.99998834891414 L296.79999436600309,553.99998861713505"/>
+            <path d="M296.79999436600309,553.99998861713505 L272.79999490244484,553.99998861713505"/>
+            <path d="M272.79999490244484,553.99998861713505 L272.79999490244484,565.99998834891414"/>
+        </g>
+        <g id="product-b599e42c-e2f8-4a36-a70b-01aede77fa06" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="2rcUGiulXADgSB0QxUT$e6"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M752.79998417360878,565.99998834891414 L776.79998363716709,565.99998834891414"/>
+            <path d="M776.79998363716709,565.99998834891414 L776.79998363716709,553.99998861713505"/>
+            <path d="M776.79998363716709,553.99998861713505 L752.79998417360878,553.99998861713505"/>
+            <path d="M752.79998417360878,553.99998861713505 L752.79998417360878,565.99998834891414"/>
+        </g>
+        <g id="product-bc67f009-0202-46dd-9cb8-03ae32405457" class="projection IfcSlab" ifc:name="Paving 100" ifc:guid="2yP$090W96tPou0wuoG5HN"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M-187.19999481575394,809.99998289508915 L1312.7999716566335,809.99998289508915"/>
+            <path d="M1312.7999716566335,809.99998289508915 L1312.7999716566335,389.9999922828207"/>
+            <path d="M1312.7999716566335,389.9999922828207 L-187.19999481575394,389.9999922828207"/>
+            <path d="M-187.19999481575394,389.9999922828207 L-187.19999481575394,809.99998289508915"/>
+        </g>
+        <g id="product-eaddb9e8-af46-4f1d-8924-28c3d2cd8c56" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="3gtRdehqPF7OaaACFIpOnM"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M512.79998953802681,565.99998834891414 L536.799989001585,565.99998834891414"/>
+            <path d="M536.799989001585,565.99998834891414 L536.799989001585,553.99998861713505"/>
+            <path d="M536.799989001585,553.99998861713505 L512.79998953802681,553.99998861713505"/>
+            <path d="M512.79998953802681,553.99998861713505 L512.79998953802681,565.99998834891414"/>
+        </g>
+        <g id="product-f2d1d1a6-2b96-4236-a3ab-3d5ce93cadf7" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="3oqT6cAvP2DgEhFLpfFAtt"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M572.7999881969223,565.99998834891414 L596.7999876604805,565.99998834891414"/>
+            <path d="M596.7999876604805,565.99998834891414 L596.7999876604805,553.99998861713505"/>
+            <path d="M596.7999876604805,553.99998861713505 L572.7999881969223,553.99998861713505"/>
+            <path d="M572.7999881969223,553.99998861713505 L572.7999881969223,565.99998834891414"/>
+        </g>
+        <g id="product-eaf741f1-b479-4f1f-b378-efd689e6ec89" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="3gzq7nj7bF7xDuxzQ9vko9"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M872.79998149139976,565.99998834891414 L896.79998095495807,565.99998834891414"/>
+            <path d="M896.79998095495807,565.99998834891414 L896.79998095495807,553.99998861713505"/>
+            <path d="M896.79998095495807,553.99998861713505 L872.79998149139976,553.99998861713505"/>
+            <path d="M872.79998149139976,553.99998861713505 L872.79998149139976,565.99998834891414"/>
+        </g>
+        <g id="product-f6405c04-835f-4d09-b0e1-db71bea7a38a" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="3sG5m4WrzD2R3Xst6_fwEA"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M512.79998953802681,465.99999058408832 L536.799989001585,465.99999058408832"/>
+            <path d="M536.799989001585,465.99999058408832 L536.799989001585,453.99999085230922"/>
+            <path d="M536.799989001585,453.99999085230922 L512.79998953802681,453.99999085230922"/>
+            <path d="M512.79998953802681,453.99999085230922 L512.79998953802681,465.99999058408832"/>
+        </g>
+        <g id="product-ca1406ea-01fb-47e5-8c09-d4b25aa9f4fc" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="3A50Rg0Vj7vOm9rB9QgVJy"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M212.79999624354934,465.99999058408832 L236.79999570710757,465.99999058408832"/>
+            <path d="M236.79999570710757,465.99999058408832 L236.79999570710757,453.99999085230922"/>
+            <path d="M236.79999570710757,453.99999085230922 L212.79999624354934,453.99999085230922"/>
+            <path d="M212.79999624354934,453.99999085230922 L212.79999624354934,465.99999058408832"/>
+        </g>
+        <g id="product-dfdacbd7-57fb-4525-9c8f-db142a1287e1" class="projection IfcSlab" ifc:name="Stall 150" ifc:guid="3VsilNL$j59PoFsnGg4eVX"  stroke="#C07A68" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M332.79999356134033,565.99998834891414 L356.79999302489853,565.99998834891414"/>
+            <path d="M356.79999302489853,565.99998834891414 L356.79999302489853,553.99998861713505"/>
+            <path d="M356.79999302489853,553.99998861713505 L332.79999356134033,553.99998861713505"/>
+            <path d="M332.79999356134033,553.99998861713505 L332.79999356134033,565.99998834891414"/>
+        </g>
+    </g>
+<defs><clipPath id="kimbim-annotation-crop-0i49yrhhDEHxl9D-oRYBpA"><rect x="-30.200" y="-43.000" width="1186.000" height="666.000"/></clipPath></defs>
+<g clip-path="url(#kimbim-annotation-crop-0i49yrhhDEHxl9D-oRYBpA)" class="kimbim-overlay" fill="none" stroke="#000000" stroke-width="0.18" font-family="Barlow">
+<g data-kind="marker">
+<path d="M158.800,640.000 L162.800,634.000 L166.800,640.000 Z"/>
+<text fill="#000000" stroke="none" x="162.800" y="646.000" font-size="2.500" text-anchor="middle" dominant-baseline="central">South elevation</text>
+<path d="M562.800,690.000 L562.800,-90.000"/>
+<path d="M562.800,690.000 L554.800,690.000"/>
+<path d="M557.300,688.500 L554.800,690.000 L557.300,691.500"/>
+<path d="M562.800,-90.000 L554.800,-90.000"/>
+<path d="M557.300,-91.500 L554.800,-90.000 L557.300,-88.500"/>
+<text fill="#000000" stroke="none" x="562.800" y="696.000" font-size="2.500" text-anchor="middle" dominant-baseline="central">Section A-A</text>
+<path d="M-87.200,490.000 L1232.800,490.000"/>
+<path d="M-87.200,490.000 L-87.200,482.000"/>
+<path d="M-85.700,484.500 L-87.200,482.000 L-88.700,484.500"/>
+<path d="M1232.800,490.000 L1232.800,482.000"/>
+<path d="M1234.300,484.500 L1232.800,482.000 L1231.300,484.500"/>
+<text fill="#000000" stroke="none" x="-93.200" y="490.000" font-size="2.500" text-anchor="middle" dominant-baseline="central">Section B-B</text>
+<path d="M242.800,564.000 L236.800,560.000 L242.800,556.000 Z"/>
+<text fill="#000000" stroke="none" x="248.800" y="560.000" font-size="2.500" text-anchor="start" dominant-baseline="central">East elevation</text>
+<path d="M166.800,480.000 L162.800,486.000 L158.800,480.000 Z"/>
+<text fill="#000000" stroke="none" x="162.800" y="474.000" font-size="2.500" text-anchor="middle" dominant-baseline="central">North elevation</text>
+<path d="M82.800,556.000 L88.800,560.000 L82.800,564.000 Z"/>
+<text fill="#000000" stroke="none" x="76.800" y="560.000" font-size="2.500" text-anchor="end" dominant-baseline="central">West elevation</text>
+</g>
+</g>
+</svg>
+</div><div class="caption">Ground floor at 1:200 (sheet A101): market hall, entries, canopy, platforms under the shed.</div><div class="bar"><span><span class="dot"></span>Estación Central: The station returns · La Aguada, Montevideo</span><span>05</span></div></section><section class="page "><div class="kicker">The choice</div><h2>Why the station goes back to the city</h2><div class="grid g2" style="flex:1"><div class="cell"><div class="chosen" style="flex:1;display:flex;min-height:0"><img class="" src="file:///Users/felipelecot/nicbim-poc-projects/projects/estacion-central/outputs/concept-v1/renders/R01_aerial_south.png"></div><h3 style="margin-top:4mm">A. Market hall and covered park <span class="tag">Chosen</span></h3><p>Stalls inside the headhouse and a free covered park under the shed. Keeps the 1897 walls and gives the city a covered public room.</p><table><tr><td>Heritage kept</td><td>5 / 5</td></tr><tr><td>Public gain</td><td>5 / 5</td></tr><tr><td>Cost</td><td>4 / 5</td></tr><tr><td>All-weather use</td><td>5 / 5</td></tr><tr><td>Total</td><td>19 / 20</td></tr></table></div><div class="cell"><div class="" style="flex:1;display:flex;min-height:0"><img class="" src="file:///Users/felipelecot/nicbim-poc-projects/projects/estacion-central/outputs/concept-v1/options/option-b-technology-offices.png"></div><h3 style="margin-top:4mm">B. Technology offices <span class="tag alt">Not chosen</span></h3><p>The hall and shed as private offices: brick partitions every 12 m and rows of desks. Closer to the government brief, but the platforms stay private.</p><table><tr><td>Heritage kept</td><td>4 / 5</td></tr><tr><td>Public gain</td><td>2 / 5</td></tr><tr><td>Cost</td><td>3 / 5</td></tr><tr><td>All-weather use</td><td>2 / 5</td></tr><tr><td>Total</td><td>11 / 20</td></tr></table></div></div><p style="margin-top:4mm;max-width:none"><b>Decision.</b> Option A returns the station to the city. Option B stays in the NicBim project as a design option (`Option B - technology offices`) and the upper floor still leaves room for technology workshops.</p><div class="bar"><span><span class="dot"></span>Estación Central: The station returns · La Aguada, Montevideo</span><span>06</span></div></section><section class="page "><div class="kicker">Identity</div><h2>The Platform identity</h2><div class="cols"><div class="text"><p>Iron, glass and stucco, with a strong grid and clear signs: the station looks like what it was built for.</p><p>Barlow Condensed sets titles; Barlow carries the text. Iron green and stucco cream hold the drawing; signal amber is the accent (canopy, glazing); brick red marks structure and stalls.</p><p>The sheets print in the Platform print pen set; existing walls are drawn as existing, not removed.</p></div><div class="text"><div style="margin-bottom:4mm"><span class="swatch" style="background:#2E4A3F"></span>Dark <code>#2E4A3F</code></div><div style="margin-bottom:4mm"><span class="swatch" style="background:#E8DCC4"></span>Light <code>#E8DCC4</code></div><div style="margin-bottom:4mm"><span class="swatch" style="background:#D99A1E"></span>Accent 1 <code>#D99A1E</code></div><div style="margin-bottom:4mm"><span class="swatch" style="background:#A4462E"></span>Accent 2 <code>#A4462E</code></div></div><div class="text"><p style="font-family:'Barlow Condensed';font-size:30pt;font-weight:700;max-width:none">Barlow Condensed</p><p style="font-size:14pt">Barlow: Aa Bb Cc Ññ 0123456789 m²</p></div></div><div class="bar"><span><span class="dot"></span>Estación Central: The station returns · La Aguada, Montevideo</span><span>07</span></div></section><section class="page dark"><div class="kicker">Next</div><h2>What comes next</h2><div class="stats"><div><div class="num">headhouse kept</div><span>1897</span></div><div><div class="num">iron shed</div><span>114 m</span></div><div><div class="num">market stalls</div><span>24</span></div><div><div class="num">platform kept for trains</div><span>1</span></div></div><div class="cols"><div class="text" style="flex:0 0 170mm"><p>This release fixes the public use of the hall and the shed. Next: the structural survey and the agreement with the State and the heritage commission.</p><p>The south entry from the street: the 1897 facade and the amber canopy.</p></div><div class="text" style="flex:1"><ul><li>Survey the headhouse and the iron shed, closed for more than 20 years.</li><li>Agree the market operation with local producers and the Intendencia.</li><li>Keep one platform and track space free for a future rail stop.</li><li>Detail the glass screens and the canopy fixing at 1:20.</li></ul></div></div><div class="bar"><span><span class="dot"></span>Estación Central: The station returns · La Aguada, Montevideo</span><span>08</span></div></section></body></html>

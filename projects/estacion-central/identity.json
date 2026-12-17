@@ -1,0 +1,65 @@
+{
+  "name": "Platform",
+  "style": "Industrial heritage: iron, glass and stucco. Strong grid, clear signs, railway order.",
+  "colors": {"dark": "#2E4A3F", "light": "#E8DCC4", "accent1": "#D99A1E", "accent2": "#A4462E"},
+  "fonts": {
+    "roles": {"body": "Barlow", "heading": "Barlow Condensed"},
+    "files": {"Barlow": ["Regular", "Bold"], "Barlow Condensed": ["Bold"]}
+  },
+  "booklet_fonts": ["Barlow Condensed", "Barlow"],
+  "pens": {
+    "name": "Platform print",
+    "base": "Presentation",
+    "roles": {
+      "10": ["#2E4A3F", 0.5], "11": ["#5C7268", 0.18], "12": ["#DCE2DC", 0.18],
+      "13": ["#A4462E", 0.7], "14": ["#C07A68", 0.18], "15": ["#EDD8D0", 0.18],
+      "16": ["#D99A1E", 0.25], "17": ["#2E4A3F", 0.18], "18": ["#8A7A5C", 0.13],
+      "22": ["#D99A1E", 0.13], "23": ["#2E4A3F", 0.18], "24": ["#A4462E", 0.13],
+      "25": ["#5C7268", 0.18], "26": ["#D99A1E", 0.35]
+    }
+  },
+  "purpose": {"name": "Platform presentation", "visibility": "Everything", "renovation": "Planned"},
+  "extra_purposes": [{"name": "Platform renovation", "pen_set": "Permit", "visibility": "Architectural", "renovation": "Existing plan"}],
+  "sun": {"mode": "time", "latitude": -34.9, "longitude": -56.2, "date": "2027-03-20", "time": "09:00", "utc_offset": -3.0},
+  "materials": {
+    "surfaces": [
+      {"name": "Stucco cream", "colour": "#E8DCC4", "transparency": 0.0, "shine": 0.05, "reflectance": "MATT"},
+      {"name": "Iron green", "colour": "#2E4A3F", "transparency": 0.0, "shine": 0.2, "reflectance": "MATT"},
+      {"name": "Brick red", "colour": "#A4462E", "transparency": 0.0, "shine": 0.05, "reflectance": "MATT"},
+      {"name": "Signal amber", "colour": "#D99A1E", "transparency": 0.0, "shine": 0.15, "reflectance": "MATT"},
+      {"name": "Clear glass", "colour": "#B9CEC9", "transparency": 0.6, "shine": 0.9, "reflectance": "GLASS"},
+      {"name": "Slate platform", "colour": "#8C8F8C", "transparency": 0.0, "shine": 0.05, "reflectance": "MATT"},
+      {"name": "Timber", "colour": "#B48A5A", "transparency": 0.0, "shine": 0.1, "reflectance": "MATT"},
+      {"name": "Foliage", "colour": "#6B8F63", "transparency": 0.0, "shine": 0.05, "reflectance": "MATT"},
+      {"name": "Context", "colour": "#DCD8D0", "transparency": 0.0, "shine": 0.0, "reflectance": "MATT"},
+      {"name": "Paving", "colour": "#CFC8B8", "transparency": 0.0, "shine": 0.05, "reflectance": "MATT"},
+      {"name": "People", "colour": "#B5563C", "transparency": 0.0, "shine": 0.1, "reflectance": "MATT"}
+    ],
+    "materials": [
+      {"name": "Stucco", "category": "Finish", "surface": "Stucco cream", "pattern": "Solid"},
+      {"name": "Cast iron", "category": "Metal", "surface": "Iron green", "pattern": "Solid"},
+      {"name": "Brick", "category": "Masonry", "surface": "Brick red", "pattern": "Brick"},
+      {"name": "Signal amber steel", "category": "Metal", "surface": "Signal amber", "pattern": "Solid"},
+      {"name": "Glass", "category": "Glass", "surface": "Clear glass", "pattern": "Empty"},
+      {"name": "Platform stone", "category": "Stone", "surface": "Slate platform", "pattern": "Concrete"},
+      {"name": "Timber", "category": "Wood", "surface": "Timber", "pattern": "Diagonal"},
+      {"name": "Paving", "category": "Finish", "surface": "Paving", "pattern": "Empty"},
+      {"name": "Context massing", "category": "Other", "surface": "Context", "pattern": "Empty"}
+    ],
+    "composites": [
+      {"name": "Existing stone 600", "type": "IfcWallType", "layers": [{"material": "Stucco", "thickness": 0.6, "core": true}]},
+      {"name": "Market brick 300", "type": "IfcWallType", "layers": [{"material": "Brick", "thickness": 0.3, "core": true}]},
+      {"name": "Glass screen 60", "type": "IfcWallType", "layers": [{"material": "Glass", "thickness": 0.06, "core": true}]},
+      {"name": "Floor 300", "type": "IfcSlabType", "layers": [{"material": "Stucco", "thickness": 0.3, "core": true}]},
+      {"name": "Shed roof 300", "type": "IfcSlabType", "layers": [{"material": "Cast iron", "thickness": 0.3, "core": true}]},
+      {"name": "Platform 900", "type": "IfcSlabType", "layers": [{"material": "Platform stone", "thickness": 0.9, "core": true}]},
+      {"name": "Plinth 300", "type": "IfcSlabType", "layers": [{"material": "Platform stone", "thickness": 0.3, "core": true}]},
+      {"name": "Canopy 200", "type": "IfcSlabType", "layers": [{"material": "Signal amber steel", "thickness": 0.2, "core": true}]},
+      {"name": "Stall 150", "type": "IfcSlabType", "layers": [{"material": "Timber", "thickness": 0.15, "core": true}]},
+      {"name": "Paving 100", "type": "IfcSlabType", "layers": [{"material": "Paving", "thickness": 0.1, "core": true}]},
+      {"name": "Context 18m", "type": "IfcSlabType", "layers": [{"material": "Context massing", "thickness": 18.0, "core": true}]},
+      {"name": "Context 158m", "type": "IfcSlabType", "layers": [{"material": "Context massing", "thickness": 158.0, "core": true}]}
+    ]
+  },
+  "room_colors": {"Market hall": "#F6D5C8", "Civic hall": "#E7E2F1", "Market stall lane": "#F2E3C6", "Workshop": "#DDEBCF", "Covered park": "#E8ECD2"}
+}
