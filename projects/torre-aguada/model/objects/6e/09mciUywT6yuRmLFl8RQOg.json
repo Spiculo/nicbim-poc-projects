@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"09mciUywT6yuRmLFl8RQOg","RelatedObjects":[{"@o":"0FkCtXnW98NxAKJRBVWTBN"}],"RelatingMaterial":{"a":{"LayerSetName":"Glass wall 60","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":60.0,"Material":{"@n":"ee150d361cfdad20caa1a0a0bc4c84c9"},"Priority":20},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
