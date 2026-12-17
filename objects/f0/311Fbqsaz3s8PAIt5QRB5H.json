@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"311Fbqsaz3s8PAIt5QRB5H","RelatedObjects":[{"@o":"2bBTxB8_5DVe6B2GvR7Gf0"}],"RelatingMaterial":{"a":{"LayerSetName":"Platform 900","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":900.0,"Material":{"@n":"8c7cd3d0ca06e8749e3e30b85451b4c4"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

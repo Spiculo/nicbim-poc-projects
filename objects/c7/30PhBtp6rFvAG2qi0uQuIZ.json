@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"30PhBtp6rFvAG2qi0uQuIZ","RelatedObjects":[{"@o":"20ncmWlFTEBOW8ruVOfCmL"}],"RelatingMaterial":{"a":{"LayerSetName":"Market brick 300","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":300.0,"Material":{"@n":"0b47b9b0df78f534b420f26c5ac9f5e1"},"Priority":60},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

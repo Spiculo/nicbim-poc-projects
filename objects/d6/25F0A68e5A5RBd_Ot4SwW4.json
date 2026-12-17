@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"25F0A68e5A5RBd_Ot4SwW4","RelatedObjects":[{"@o":"1B_mkWxczCGeHljBXvGPte"}],"RelatingMaterial":{"a":{"LayerSetName":"Stall 150","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":150.0,"Material":{"@n":"3c2dcebde4aa6a9614e37744579972dc"},"Priority":55},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
