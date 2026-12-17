@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"37ykDfV4n3eBZhsuzrZAdo","RelatedObjects":[{"@o":"20eoKuXf11cw5unPyVrc8d"}],"RelatingMaterial":{"a":{"LayerSetName":"Promenade 120","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":120.0,"Material":{"@n":"afac1372ba241d9c1de7667be933d604"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

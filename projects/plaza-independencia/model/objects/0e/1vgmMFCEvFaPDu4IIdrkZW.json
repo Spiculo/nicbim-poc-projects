@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"1vgmMFCEvFaPDu4IIdrkZW","RelatedObjects":[{"@o":"1_zQC52$vD4B_qXCGDqs1a"}],"RelatingMaterial":{"a":{"LayerSetName":"Ochre blade 120","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":120.0,"Material":{"@n":"e441c2776975d024e527c0572d4e521b"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

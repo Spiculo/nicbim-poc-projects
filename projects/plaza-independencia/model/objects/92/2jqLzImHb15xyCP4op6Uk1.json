@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2jqLzImHb15xyCP4op6Uk1","RelatedObjects":[{"@o":"0Mut2JbaP11PpW63NmjkDl"}],"RelatingMaterial":{"a":{"LayerSetName":"Pergola louver 80","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":80.0,"Material":{"@n":"421323b4365d51bda773b1025a4daefd"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
