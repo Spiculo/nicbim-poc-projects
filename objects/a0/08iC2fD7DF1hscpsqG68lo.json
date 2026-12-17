@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"08iC2fD7DF1hscpsqG68lo","RelatedObjects":[{"@o":"3iI_Eh0Fr04gTH1R$Wg7iB"}],"RelatingMaterial":{"a":{"LayerSetName":"Block 28m","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":28000.0,"Material":{"@n":"88f0c30226b65eccf6aefc038c02567d"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

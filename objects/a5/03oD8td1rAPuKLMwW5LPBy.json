@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"03oD8td1rAPuKLMwW5LPBy","RelatedObjects":[{"@o":"3cXdIRjW54A8oxJxwdHXJ8"}],"RelatingMaterial":{"a":{"LayerSetName":"Paving 50","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":50.0,"Material":{"@n":"42834d3b888f4ba11ae7cb2fc213aa6a"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

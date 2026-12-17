@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"31JXQ5Uxf43uqCgE2wYDCV","RelatedObjects":[{"@o":"06$YqImJz3xQHdea7dC99A"}],"RelatingMaterial":{"a":{"LayerSetName":"Pergola column 200","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":200.0,"Material":{"@n":"421323b4365d51bda773b1025a4daefd"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

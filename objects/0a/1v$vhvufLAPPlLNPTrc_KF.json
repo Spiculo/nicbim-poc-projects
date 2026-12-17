@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"1v$vhvufLAPPlLNPTrc_KF","RelatedObjects":[{"@o":"3Hpd1stA50XxaWP8Gslnyz"}],"RelatingMaterial":{"a":{"LayerSetName":"Monument 250","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":2500.0,"Material":{"@n":"74352d290b01b07c0dc505283accd113"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
