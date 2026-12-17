@@ -1,0 +1,258 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Hotel Nacional: Open house</title><style>@font-face { font-family: "Playfair Display"; font-weight: 400; src: url("file:///Users/felipelecot/nicbim-poc-projects/standards/fonts/Playfair%20Display/PlayfairDisplay-Regular.ttf"); }
+@font-face { font-family: "Playfair Display"; font-weight: 700; src: url("file:///Users/felipelecot/nicbim-poc-projects/standards/fonts/Playfair%20Display/PlayfairDisplay-Bold.ttf"); }
+@font-face { font-family: "IBM Plex Sans"; font-weight: 400; src: url("file:///Users/felipelecot/nicbim-poc-projects/standards/fonts/IBM%20Plex%20Sans/IBMPlexSans-Regular.ttf"); }
+@font-face { font-family: "IBM Plex Sans"; font-weight: 700; src: url("file:///Users/felipelecot/nicbim-poc-projects/standards/fonts/IBM%20Plex%20Sans/IBMPlexSans-Bold.ttf"); }
+:root { --dark: #2B2B2B; --light: #D8CBB3; --a1: #B0306A; --a2: #C58B3B; }
+@page { size: 420mm 297mm; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "IBM Plex Sans"; color: var(--dark); font-size: 11.5pt; line-height: 1.45; }
+h1, h2, h3, .kicker, .num { font-family: "Playfair Display"; font-weight: 700; margin: 0; }
+.page { width: 420mm; height: 297mm; position: relative; overflow: hidden; background: var(--light);
+         page-break-after: always; padding: 22mm 24mm 20mm 24mm; display: flex; flex-direction: column; }
+.page.dark { background: var(--dark); color: var(--light); }
+.page.dark .meta, .page.dark .caption { color: var(--light); opacity: .8; }
+.bar { position: absolute; left: 24mm; right: 24mm; bottom: 9mm; display: flex; justify-content: space-between;
+        font-size: 8.5pt; letter-spacing: .04em; opacity: .75; }
+.bar .dot { display: inline-block; width: 3mm; height: 3mm; background: var(--a1); border-radius: 50%;
+             margin-right: 2mm; vertical-align: -0.3mm; }
+.kicker { color: var(--a1); font-size: 11pt; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 4mm; }
+h1 { font-size: 54pt; line-height: 1.02; }
+h2 { font-size: 30pt; line-height: 1.08; margin-bottom: 6mm; }
+h3 { font-size: 15pt; margin: 0 0 2mm 0; }
+p { margin: 0 0 3.2mm 0; max-width: 150mm; }
+.lead { font-size: 15pt; line-height: 1.35; max-width: 170mm; }
+.cols { display: flex; gap: 14mm; flex: 1; min-height: 0; }
+.cols > .text { flex: 0 0 120mm; }
+.cols > .fig { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.fig img, .fig svg { width: 100%; flex: 1; min-height: 0; object-fit: contain; }
+.fig img.cover { object-fit: cover; }
+.caption { font-size: 9pt; margin-top: 2mm; color: var(--dark); opacity: .75; }
+.hero { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero-shade { position: absolute; left: 0; top: 0; bottom: 0; width: 170mm;
+               background: linear-gradient(90deg, var(--dark) 0%, var(--dark) 70%, transparent 100%); opacity: .92; }
+.hero-text { position: relative; z-index: 2; color: var(--light); max-width: 140mm; margin-top: auto; margin-bottom: 18mm; }
+.hero-text .kicker { color: var(--a2); }
+.grid { display: grid; gap: 8mm; flex: 1; min-height: 0; }
+.grid.g2 { grid-template-columns: 1fr 1fr; }
+.grid.g3 { grid-template-columns: 1fr 1fr 1fr; }
+.grid.g22 { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; }
+.cell { display: flex; flex-direction: column; min-height: 0; }
+.cell img, .cell svg { width: 100%; flex: 1; min-height: 0; object-fit: cover; border-radius: 1.5mm; }
+.cell svg { object-fit: contain; border-radius: 0; background: #fff; }
+.drawing { flex: 1; min-height: 0; background: #fff; border: .3mm solid rgba(0,0,0,.12); padding: 6mm;
+            display: flex; }
+.drawing svg { width: 100%; height: 100%; }
+table { border-collapse: collapse; width: 100%; font-size: 10.5pt; }
+th { font-family: "Playfair Display"; text-align: left; border-bottom: .6mm solid var(--a1); padding: 2mm 3mm; }
+td { border-bottom: .2mm solid rgba(0,0,0,.15); padding: 2mm 3mm; vertical-align: top; }
+.chosen { outline: 1.2mm solid var(--a1); outline-offset: 1.5mm; }
+.tag { display: inline-block; background: var(--a1); color: var(--light); font-family: "Playfair Display";
+        font-size: 9pt; padding: .8mm 2.5mm; border-radius: 1mm; letter-spacing: .06em; }
+.tag.alt { background: transparent; color: var(--dark); border: .3mm solid var(--dark); }
+.num { font-size: 40pt; color: var(--a1); line-height: 1; }
+.stats { display: flex; gap: 12mm; margin: 6mm 0; }
+.stats div span { display: block; font-size: 9pt; opacity: .8; }
+ul { margin: 0; padding-left: 5mm; } li { margin-bottom: 1.8mm; max-width: 150mm; }
+.swatch { display: inline-block; width: 16mm; height: 16mm; border-radius: 1mm; margin-right: 3mm; vertical-align: middle; }
+</style></head><body><section class="page dark"><img class="hero" src="file:///Users/felipelecot/nicbim-poc-projects/projects/hotel-nacional/outputs/concept-v1/renders/R01_aerial_block.png"><div class="hero-shade"></div><div class="hero-text"><div class="kicker">Restored</div><h1>An 1890 landmark open again</h1><p class="lead" style="margin-top:6mm">The Hotel Nacional has been empty for more than 50 years. This study restores its street facades and fills the block with student and young-worker homes around two courtyards: one open, one under glass as a public library.</p></div><div class="bar"><span><span class="dot"></span>Hotel Nacional: Open house · Ciudad Vieja, Montevideo</span><span>01</span></div></section><section class="page "><div class="kicker">The place</div><h2>Empty for more than 50 years</h2><div class="cols"><div class="text"><p>Emilio Reus built the Hotel Nacional in 1890. It never opened as a hotel. It housed faculties of the Universidad de la República (Mathematics, Engineering, Architecture, then Humanities) until the dictatorship closed it.</p><p>It has the highest heritage protection in Uruguay. Recent studies say its structure can be used again. Ciudad Vieja lost more than half its population since the middle of the 20th century; the city plans to bring people back.</p><p>This is an independent design study, not an official project of the owners or the city.</p></div><div class="fig"><img class="cover" src="file:///Users/felipelecot/nicbim-poc-projects/projects/hotel-nacional/outputs/concept-v1/renders/R05_isometric.png"><div class="caption">The 1890 block around its two courtyards, Lime stone against the wrought iron of the new work.</div></div></div><div class="bar"><span><span class="dot"></span>Hotel Nacional: Open house · Ciudad Vieja, Montevideo</span><span>02</span></div></section><section class="page "><div class="kicker">The idea</div><h2>Make architecture human</h2><div class="cols"><div class="text" style="flex:0 0 200mm"><table><tr><td style="width:55mm"><b>People first</b></td><td>Homes for students and young workers around shared courtyards, with a library at the door.</td></tr><tr><td style="width:55mm"><b>Open ground floor</b></td><td>Library, reading room, café and workshops open to the neighbourhood.</td></tr><tr><td style="width:55mm"><b>Shade, water, a place to sit</b></td><td>Trees and deck in the west court; the library in the shade of its glass roof; the roof terrace.</td></tr><tr><td style="width:55mm"><b>Use what is there</b></td><td>Restore the 1890 walls; the courtyards and floors stay.</td></tr><tr><td style="width:55mm"><b>Free and for everyone</b></td><td>The library and the roof terrace are public and free.</td></tr><tr><td style="width:55mm"><b>Day and night</b></td><td>Housing on every floor; the café and library keep the ground floor alive.</td></tr></table></div><div class="fig"><img class="cover" src="file:///Users/felipelecot/nicbim-poc-projects/projects/hotel-nacional/outputs/concept-v1/renders/R02_west_court_balconies.png"></div></div><div class="bar"><span><span class="dot"></span>Hotel Nacional: Open house · Ciudad Vieja, Montevideo</span><span>03</span></div></section><section class="page "><div class="kicker">The proposition</div><h2>Two courtyards, two characters</h2><div class="cols"><div class="text"><p>The street facades are restored where they are, in lime stone. Inside, the west courtyard stays open to the sky and gets new balconies on Levels 1 to 3: a vertical garden of small homes looking into a court with trees and deck.</p><p>The east courtyard gets a glass roof. Under it, a public library with its own timber floor and glazed walls rising through the ground and first floors. The reading tables on the south side open to the street.</p><p>The roof becomes a public terrace with a railing, an ochre timber pergola and a view of the old city.</p><p>On the upper floors, homes face both the streets and the courts.</p></div><div class="fig"><img class="cover" src="file:///Users/felipelecot/nicbim-poc-projects/projects/hotel-nacional/outputs/concept-v1/renders/R03_library_atrium.png"><div class="caption">The library under its glass roof, seen in a cutaway: glazed walls, timber floor, reading room.</div></div></div><div class="bar"><span><span class="dot"></span>Hotel Nacional: Open house · Ciudad Vieja, Montevideo</span><span>04</span></div></section><section class="page "><div class="kicker">The drawings</div><h2>Ground plan</h2><div class="drawing"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ifc="http://www.ifcopenshell.org/ns" viewBox="-3.000 -5.250 666.000 526.000" font-family="IBM Plex Sans" preserveAspectRatio="xMidYMid meet">
+    <defs>
+        <marker id="arrowend" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+          <polygon points="0 0, 10 3.5, 0 7" />
+        </marker>
+        <marker id="arrowstart" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+          <polygon points="10 0, 0 3.5, 10 7" />
+        </marker>
+    </defs>
+    <g ifc:name="Elevation Ground plan" class="section" ifc:plane="[[1.000000,0.000000,0.000000,0.000000],[0.000000,1.000000,0.000000,0.000000],[0.000000,0.000000,1.000000,1.100000],[0.000000,0.000000,0.000000,1.000000]]" ifc:matrix3="[[10.000000,0.000000,10.000001],[0.000000,10.000000,507.749990],[0.000000,0.000000,1.000000]]">
+        <g id="product-4ba6c187-d30b-4260-9bc8-70299cee0b0d-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="1Bfi67qmj2O9l8S2cSxWiD"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M10.000000776482608,507.74998965090305 L14.50000067589977,503.24998975148588 L645.49998657195079,503.24998975148588 L649.99998647136783,507.74998965090305 L10.000000776482608,507.74998965090305"/>
+        </g>
+        <g id="product-ce3415cb-1360-47ee-baf6-4be0c3e07414-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="3ED1NB4s17xhhsI_33u7GK"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M649.99998647136783,7.7500008267738707 L645.49998657195079,12.250000726191061 L14.500000675899727,12.250000726191132 L10.000000776482604,7.7500008267738707 L649.99998647136783,7.7500008267739418"/>
+        </g>
+        <g id="product-4e36c6a0-5ef5-47e5-8248-b45da1bac77f-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="1EDiQWNlL7vO98j5sXkiT$"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M549.99998870654201,167.74999725049526 L545.49998880712496,172.24999714991239 L394.49999218223786,172.24999714991245 L389.99999228282064,167.74999725049531 L549.99998870654201,167.74999725049526"/>
+        </g>
+        <g id="product-e1280c95-71c8-4e5e-9654-03eb1a1f022d-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="3XA0oLSSXENfPK0_iQ7m8j"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M389.9999922828207,347.74999322718173 L394.49999218223792,343.24999332776451 L545.49998880712496,343.24999332776457 L549.99998870654201,347.74999322718168 L389.9999922828207,347.74999322718173"/>
+        </g>
+        <g id="product-650b6a38-7b36-460b-a625-26a5c90aa9df-body" class="IfcWall" ifc:name="Glass screen 60" ifc:guid="1b2seuUpP62wOb9gN92gdV"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M389.69999228952622,167.74999725049526 L390.29999227611523,167.74999725049526 L390.29999227611523,347.74999322718173 L389.69999228952622,347.74999322718173 L389.69999228952622,167.74999725049526"/>
+        </g>
+        <g id="product-ca973fc2-a445-4997-9083-f91d8cf104a6-body" class="IfcWall" ifc:name="Glass screen 60" ifc:guid="3Abp$2f4L9bv23_HsCyGIc"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M550.29998869983649,347.74999322718173 L549.69998871324754,347.74999322718173 L549.69998871324754,167.74999725049526 L550.29998869983649,167.74999725049526 L550.29998869983649,347.74999322718173"/>
+        </g>
+        <g id="product-0bd0f905-6c2c-4c18-9af1-fc2e7d037c2b-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="0BqFa5R2nC69hn$2vz0tmh"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M109.99999854130844,347.74999322718173 L114.49999844072561,343.24999332776457 L265.49999506561255,343.24999332776457 L269.99999496502971,347.74999322718173 L109.99999854130843,347.74999322718173"/>
+        </g>
+        <g id="product-a26e62ae-5071-4744-b563-a0e8af580855-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="2YRcAkK757HBLZeEYlM0XL"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M269.99999496502971,167.74999725049526 L265.49999506561261,172.24999714991245 L114.49999844072559,172.24999714991245 L109.99999854130843,167.74999725049526 L269.99999496502971,167.74999725049526"/>
+        </g>
+        <g id="product-62b8254d-bbac-46b1-bc9b-366d17739522-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="1Yk2LDkwn6iRoRDcqNSvKY"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M549.99998870654201,347.74999322718173 L545.49998880712485,343.24999332776457 L545.49998880712485,172.24999714991245 L549.99998870654201,167.7499972504952 L549.99998870654201,347.74999322718179"/>
+        </g>
+        <g id="product-816cf890-035d-43b9-a3fa-c02d83308864-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="21RFYG0rr3kQFwm2s3C8Xa"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M389.9999922828207,167.74999725049526 L394.49999218223792,172.24999714991245 L394.49999218223792,343.24999332776457 L389.9999922828207,347.74999322718179 L389.9999922828207,167.74999725049526"/>
+        </g>
+        <g id="product-cdc732f3-a0e4-48d3-b285-31cf6aa89d55-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="3DnpBpeEH8qxA5CSzgg9rL"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M109.99999854130841,167.74999725049526 L114.49999844072561,172.24999714991245 L114.49999844072559,343.24999332776457 L109.99999854130841,347.74999322718173 L109.99999854130843,167.74999725049526"/>
+        </g>
+        <g id="product-e0c06f12-a170-4488-b04c-a76050cd5e31-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="3Wm6yIeN14YB1Cfs1GpLun"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M269.99999496502971,347.74999322718173 L265.49999506561255,343.24999332776457 L265.49999506561255,172.24999714991245 L269.99999496502977,167.7499972504952 L269.99999496502971,347.74999322718179"/>
+        </g>
+        <g id="product-31fc74f8-0d75-4811-8f5b-c3357979f279-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="0n$7Ju3NL84OzRmpLvUV9v"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M10.000000776482613,7.7500008267739418 L14.500000675899791,12.250000726191132 L14.50000067589977,503.24998975148594 L10.000000776482608,507.74998965090305 L10.000000776482608,7.7500008267739418"/>
+        </g>
+        <g id="product-85024463-655d-4198-9cbd-5bfdd65a02ca-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="250aHZPLr1c9ozM$tMMWBA"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M649.99998647136783,507.74998965090305 L645.49998657195079,503.24998975148588 L645.49998657195067,12.250000726191061 L649.99998647136783,7.7500008267738707 L649.99998647136783,507.74998965090305"/>
+        </g>
+        <g id="product-507a97fc-1030-45d3-a3de-69b02bc8c85f-body" class="IfcWall" ifc:name="Glass screen 60" ifc:guid="1GUfVy4315qwFUQR0hoCXV"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M389.9999922828207,348.04999322047621 L389.9999922828207,347.44999323388726 L549.99998870654201,347.44999323388726 L549.99998870654201,348.04999322047621 L389.9999922828207,348.04999322047621"/>
+        </g>
+        <g id="product-8acf50e2-efde-4a05-b465-e91dbb414378-body" class="IfcWall" ifc:name="Glass screen 60" ifc:guid="2Apr3YxzvA1RHbwHsxGKDu"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M549.99998870654201,167.44999725720078 L549.99998870654201,168.04999724378973 L389.9999922828207,168.04999724378973 L389.9999922828207,167.44999725720078 L549.99998870654201,167.44999725720078"/>
+        </g>
+        <g id="product-4ba6c187-d30b-4260-9bc8-70299cee0b0d" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="1Bfi67qmj2O9l8S2cSxWiD"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M10.000000776482608,507.74998965090305 L14.50000067589977,503.24998975148588"/>
+            <path d="M14.50000067589977,503.24998975148588 L645.49998657195079,503.24998975148588"/>
+            <path d="M645.49998657195079,503.24998975148588 L649.99998647136783,507.74998965090305"/>
+            <path d="M649.99998647136783,507.74998965090305 L10.000000776482608,507.74998965090305"/>
+        </g>
+        <g id="product-ce3415cb-1360-47ee-baf6-4be0c3e07414" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="3ED1NB4s17xhhsI_33u7GK"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M649.99998647136783,7.7500008267739418 L645.49998657195067,12.250000726191132"/>
+            <path d="M645.49998657195067,12.250000726191132 L14.500000675899727,12.250000726191132"/>
+            <path d="M14.500000675899727,12.250000726191132 L10.000000776482608,7.7500008267739418"/>
+            <path d="M10.000000776482608,7.7500008267739418 L649.99998647136783,7.7500008267739418"/>
+        </g>
+        <g id="product-4e36c6a0-5ef5-47e5-8248-b45da1bac77f" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="1EDiQWNlL7vO98j5sXkiT$"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M549.99998870654201,167.74999725049526 L545.49998880712485,172.24999714991245"/>
+            <path d="M545.49998880712485,172.24999714991245 L394.49999218223786,172.24999714991245"/>
+            <path d="M394.49999218223786,172.24999714991245 L389.9999922828207,167.74999725049526"/>
+            <path d="M389.9999922828207,167.74999725049526 L549.99998870654201,167.74999725049526"/>
+        </g>
+        <g id="product-e1280c95-71c8-4e5e-9654-03eb1a1f022d" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="3XA0oLSSXENfPK0_iQ7m8j"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M389.9999922828207,347.74999322718173 L394.49999218223792,343.24999332776457"/>
+            <path d="M394.49999218223792,343.24999332776457 L545.49998880712496,343.24999332776457"/>
+            <path d="M545.49998880712496,343.24999332776457 L549.99998870654201,347.74999322718168"/>
+            <path d="M549.99998870654201,347.74999322718173 L389.9999922828207,347.74999322718173"/>
+        </g>
+        <g id="product-650b6a38-7b36-460b-a625-26a5c90aa9df" class="projection IfcWall" ifc:name="Glass screen 60" ifc:guid="1b2seuUpP62wOb9gN92gdV"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M389.69999228952622,167.74999725049526 L389.9999922828207,167.74999725049526"/>
+            <path d="M389.9999922828207,347.74999322718173 L389.69999228952622,347.74999322718173"/>
+            <path d="M389.69999228952622,347.74999322718173 L389.69999228952622,167.74999725049526"/>
+        </g>
+        <g id="product-ca973fc2-a445-4997-9083-f91d8cf104a6" class="projection IfcWall" ifc:name="Glass screen 60" ifc:guid="3Abp$2f4L9bv23_HsCyGIc"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M550.29998869983649,347.74999322718173 L549.99998870654201,347.74999322718173"/>
+            <path d="M549.99998870654201,167.74999725049526 L550.29998869983649,167.74999725049526"/>
+            <path d="M550.29998869983649,167.74999725049526 L550.29998869983649,347.74999322718173"/>
+        </g>
+        <g id="product-0bd0f905-6c2c-4c18-9af1-fc2e7d037c2b" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="0BqFa5R2nC69hn$2vz0tmh"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M109.99999854130843,347.74999322718173 L114.49999844072559,343.24999332776457"/>
+            <path d="M114.49999844072559,343.24999332776457 L265.49999506561255,343.24999332776457"/>
+            <path d="M265.49999506561255,343.24999332776457 L269.99999496502971,347.74999322718168"/>
+            <path d="M269.99999496502971,347.74999322718173 L109.99999854130843,347.74999322718173"/>
+        </g>
+        <g id="product-a26e62ae-5071-4744-b563-a0e8af580855" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="2YRcAkK757HBLZeEYlM0XL"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M269.99999496502971,167.74999725049526 L265.49999506561261,172.24999714991245"/>
+            <path d="M265.49999506561255,172.24999714991245 L114.49999844072559,172.24999714991245"/>
+            <path d="M114.49999844072561,172.24999714991245 L109.99999854130844,167.74999725049526"/>
+            <path d="M109.99999854130844,167.74999725049526 L269.99999496502971,167.74999725049526"/>
+        </g>
+        <g id="product-62b8254d-bbac-46b1-bc9b-366d17739522" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="1Yk2LDkwn6iRoRDcqNSvKY"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M549.99998870654201,347.74999322718173 L545.49998880712485,343.24999332776457"/>
+            <path d="M545.49998880712485,343.24999332776457 L545.49998880712485,172.24999714991245"/>
+            <path d="M545.49998880712485,172.24999714991245 L549.99998870654201,167.74999725049526"/>
+            <path d="M549.99998870654201,167.74999725049526 L549.99998870654201,347.74999322718179"/>
+        </g>
+        <g id="product-816cf890-035d-43b9-a3fa-c02d83308864" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="21RFYG0rr3kQFwm2s3C8Xa"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M389.9999922828207,167.74999725049526 L394.49999218223792,172.24999714991245"/>
+            <path d="M394.49999218223792,172.24999714991245 L394.49999218223792,343.24999332776457"/>
+            <path d="M394.49999218223792,343.24999332776457 L389.9999922828207,347.74999322718179"/>
+            <path d="M389.9999922828207,347.74999322718179 L389.9999922828207,167.74999725049526"/>
+        </g>
+        <g id="product-cdc732f3-a0e4-48d3-b285-31cf6aa89d55" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="3DnpBpeEH8qxA5CSzgg9rL"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M109.99999854130843,167.74999725049526 L114.49999844072559,172.24999714991245"/>
+            <path d="M114.49999844072559,172.24999714991245 L114.49999844072559,343.24999332776457"/>
+            <path d="M114.49999844072559,343.24999332776457 L109.99999854130843,347.74999322718179"/>
+            <path d="M109.99999854130843,347.74999322718179 L109.99999854130843,167.74999725049526"/>
+        </g>
+        <g id="product-e0c06f12-a170-4488-b04c-a76050cd5e31" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="3Wm6yIeN14YB1Cfs1GpLun"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M269.99999496502971,347.74999322718173 L265.49999506561261,343.24999332776457"/>
+            <path d="M265.49999506561255,343.24999332776457 L265.49999506561255,172.24999714991245"/>
+            <path d="M265.49999506561255,172.24999714991245 L269.99999496502971,167.74999725049526"/>
+            <path d="M269.99999496502971,167.74999725049526 L269.99999496502971,347.74999322718179"/>
+        </g>
+        <g id="product-31fc74f8-0d75-4811-8f5b-c3357979f279" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="0n$7Ju3NL84OzRmpLvUV9v"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M10.000000776482608,7.7500008267739418 L14.50000067589977,12.250000726191132"/>
+            <path d="M14.50000067589977,12.250000726191132 L14.50000067589977,503.24998975148594"/>
+            <path d="M14.50000067589977,503.24998975148594 L10.000000776482608,507.74998965090305"/>
+            <path d="M10.000000776482608,507.74998965090305 L10.000000776482608,7.7500008267739418"/>
+        </g>
+        <g id="product-85024463-655d-4198-9cbd-5bfdd65a02ca" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="250aHZPLr1c9ozM$tMMWBA"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M649.99998647136783,507.74998965090305 L645.49998657195067,503.24998975148588"/>
+            <path d="M645.49998657195067,503.24998975148588 L645.49998657195067,12.250000726191061"/>
+            <path d="M645.49998657195067,12.250000726191061 L649.99998647136783,7.7500008267739418"/>
+            <path d="M649.99998647136783,7.7500008267739418 L649.99998647136783,507.74998965090305"/>
+        </g>
+        <g id="product-583ed22e-1186-4180-a19d-f19f2f32a938" class="projection IfcSlab" ifc:name="Deck 100" ifc:guid="1OFj8k4OP1WA6TyPylCgau"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M179.9999969766865,260.74999517178327 L203.99999644024464,260.74999517178327"/>
+            <path d="M203.99999644024464,260.74999517178327 L203.99999644024464,254.74999530589372"/>
+            <path d="M203.99999644024464,254.74999530589372 L179.9999969766865,254.74999530589372"/>
+            <path d="M179.9999969766865,254.74999530589372 L179.9999969766865,260.74999517178327"/>
+        </g>
+        <g id="product-507a97fc-1030-45d3-a3de-69b02bc8c85f" class="projection IfcWall" ifc:name="Glass screen 60" ifc:guid="1GUfVy4315qwFUQR0hoCXV"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M389.9999922828207,348.04999322047621 L389.9999922828207,347.74999322718179"/>
+            <path d="M549.99998870654201,347.74999322718173 L549.99998870654201,348.04999322047621"/>
+            <path d="M549.99998870654201,348.04999322047621 L389.9999922828207,348.04999322047621"/>
+        </g>
+        <g id="product-8acf50e2-efde-4a05-b465-e91dbb414378" class="projection IfcWall" ifc:name="Glass screen 60" ifc:guid="2Apr3YxzvA1RHbwHsxGKDu"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M549.99998870654201,167.44999725720078 L549.99998870654201,167.74999725049526"/>
+            <path d="M389.9999922828207,167.74999725049526 L389.9999922828207,167.44999725720078"/>
+            <path d="M389.9999922828207,167.44999725720078 L549.99998870654201,167.44999725720078"/>
+        </g>
+        <g id="product-4d7f4334-0294-4197-b7fd-36cdc2e538c2" class="projection IfcSlab" ifc:name="Paving 100" ifc:guid="1DVqCq0fH1bxVzDit2vJZ2"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M-89.999996988343213,647.74998652165914 L749.99998423619365,647.74998652165914"/>
+            <path d="M749.99998423619365,647.74998652165914 L749.99998423619365,512.74998953914428"/>
+            <path d="M749.99998423619365,512.74998953914428 L-89.999996988343213,512.74998953914428"/>
+            <path d="M-89.999996988343213,512.74998953914428 L-89.999996988343213,647.74998652165914"/>
+        </g>
+        <g id="product-686418b5-fd32-4b96-8bed-93737d5cc226" class="projection IfcSlab" ifc:name="Deck 100" ifc:guid="1eP1Yr$J9BbeljatDzNC8c"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M179.9999969766865,310.74999405419618 L203.99999644024464,310.74999405419618"/>
+            <path d="M203.99999644024464,310.74999405419618 L203.99999644024464,304.74999418830663"/>
+            <path d="M203.99999644024464,304.74999418830663 L179.9999969766865,304.74999418830663"/>
+            <path d="M179.9999969766865,304.74999418830663 L179.9999969766865,310.74999405419618"/>
+        </g>
+        <g id="product-9dcd166a-8587-4c94-a071-ac1e0ee00510" class="projection IfcSlab" ifc:name="Deck 100" ifc:guid="2TpHPgXOTCbA1nh1uEu0KG"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M179.9999969766865,210.74999628937036 L203.99999644024464,210.74999628937036"/>
+            <path d="M203.99999644024464,210.74999628937036 L203.99999644024464,204.74999642348081"/>
+            <path d="M203.99999644024464,204.74999642348081 L179.9999969766865,204.74999642348081"/>
+            <path d="M179.9999969766865,204.74999642348081 L179.9999969766865,210.74999628937036"/>
+        </g>
+    </g>
+<defs><clipPath id="kimbim-annotation-crop-0ebUaYn1z2xBJwDYpKPULI"><rect x="-3.000" y="-5.250" width="666.000" height="526.000"/></clipPath></defs>
+<g clip-path="url(#kimbim-annotation-crop-0ebUaYn1z2xBJwDYpKPULI)" class="kimbim-overlay" fill="none" stroke="#000000" stroke-width="0.18" font-family="IBM Plex Sans">
+<g data-kind="marker">
+<path d="M330.000,567.750 L330.000,-52.250"/>
+<path d="M330.000,567.750 L322.000,567.750"/>
+<path d="M324.500,566.250 L322.000,567.750 L324.500,569.250"/>
+<path d="M330.000,-52.250 L322.000,-52.250"/>
+<path d="M324.500,-53.750 L322.000,-52.250 L324.500,-50.750"/>
+<text fill="#000000" stroke="none" x="330.000" y="573.750" font-size="2.500" text-anchor="middle" dominant-baseline="central">Section A-A</text>
+<path d="M56.000,537.750 L60.000,531.750 L64.000,537.750 Z"/>
+<text fill="#000000" stroke="none" x="60.000" y="543.750" font-size="2.500" text-anchor="middle" dominant-baseline="central">South elevation</text>
+<path d="M140.000,461.750 L134.000,457.750 L140.000,453.750 Z"/>
+<text fill="#000000" stroke="none" x="146.000" y="457.750" font-size="2.500" text-anchor="start" dominant-baseline="central">East elevation</text>
+<path d="M64.000,377.750 L60.000,383.750 L56.000,377.750 Z"/>
+<text fill="#000000" stroke="none" x="60.000" y="371.750" font-size="2.500" text-anchor="middle" dominant-baseline="central">North elevation</text>
+<path d="M-20.000,453.750 L-14.000,457.750 L-20.000,461.750 Z"/>
+<text fill="#000000" stroke="none" x="-26.000" y="457.750" font-size="2.500" text-anchor="end" dominant-baseline="central">West elevation</text>
+<path d="M-50.000,257.750 L710.000,257.750"/>
+<path d="M-50.000,257.750 L-50.000,249.750"/>
+<path d="M-48.500,252.250 L-50.000,249.750 L-51.500,252.250"/>
+<path d="M710.000,257.750 L710.000,249.750"/>
+<path d="M711.500,252.250 L710.000,249.750 L708.500,252.250"/>
+<text fill="#000000" stroke="none" x="-56.000" y="257.750" font-size="2.500" text-anchor="middle" dominant-baseline="central">Section B-B</text>
+</g>
+</g>
+</svg>
+</div><div class="caption">Ground plan at 1:200 (sheet A101): library in the east court, café on the south side, west court open, existing 1890 walls drawn as existing.</div><div class="bar"><span><span class="dot"></span>Hotel Nacional: Open house · Ciudad Vieja, Montevideo</span><span>05</span></div></section><section class="page "><div class="kicker">The choice</div><h2>Why the house opens to the city</h2><div class="grid g2" style="flex:1"><div class="cell"><div class="chosen" style="flex:1;display:flex;min-height:0"><img class="" src="file:///Users/felipelecot/nicbim-poc-projects/projects/hotel-nacional/outputs/concept-v1/renders/R02_west_court_balconies.png"></div><h3 style="margin-top:4mm">A. Open house: library and student housing <span class="tag">Chosen</span></h3><p>West court open with balconies; east court under glass as a public library; homes around both.</p><table><tr><td>Public gain</td><td>5 / 5</td></tr><tr><td>Light and air</td><td>4 / 5</td></tr><tr><td>Heritage kept</td><td>5 / 5</td></tr><tr><td>Cost</td><td>3 / 5</td></tr><tr><td>Total</td><td>17 / 20</td></tr></table></div><div class="cell"><div class="" style="flex:1;display:flex;min-height:0"><img class="" src="file:///Users/felipelecot/nicbim-poc-projects/projects/hotel-nacional/outputs/concept-v1/options/option-b-private-apartments.png"></div><h3 style="margin-top:4mm">B. Private apartments <span class="tag alt">Not chosen</span></h3><p>Apartments behind partitions every 8 m, both courts under glass. Cheaper to divide but closes both courtyards and gives the neighbourhood nothing.</p><table><tr><td>Public gain</td><td>1 / 5</td></tr><tr><td>Light and air</td><td>2 / 5</td></tr><tr><td>Heritage kept</td><td>3 / 5</td></tr><tr><td>Cost</td><td>4 / 5</td></tr><tr><td>Total</td><td>10 / 20</td></tr></table></div></div><p style="margin-top:4mm;max-width:none"><b>Decision.</b> Option A brings people back to the block and gives Ciudad Vieja a public library in a covered courtyard. Option B stays in the NicBim project as a design option (`Option B - private apartments`).</p><div class="bar"><span><span class="dot"></span>Hotel Nacional: Open house · Ciudad Vieja, Montevideo</span><span>06</span></div></section><section class="page "><div class="kicker">Identity</div><h2>The Restored identity</h2><div class="cols"><div class="text"><p>Late 19th century elegance with a light modern touch: fine lines, lime stone and wrought iron, careful details.</p><p>Playfair Display sets titles; IBM Plex Sans carries the text. Wrought iron and lime stone hold the drawing; bougainvillea is the accent for marks and openings; faded ochre is the roof pergola and the library floor.</p><p>The sheets print in the Restored print pen set; existing walls read as existing.</p></div><div class="text"><div style="margin-bottom:4mm"><span class="swatch" style="background:#2B2B2B"></span>Dark <code>#2B2B2B</code></div><div style="margin-bottom:4mm"><span class="swatch" style="background:#D8CBB3"></span>Light <code>#D8CBB3</code></div><div style="margin-bottom:4mm"><span class="swatch" style="background:#B0306A"></span>Accent 1 <code>#B0306A</code></div><div style="margin-bottom:4mm"><span class="swatch" style="background:#C58B3B"></span>Accent 2 <code>#C58B3B</code></div></div><div class="text"><p style="font-family:'Playfair Display';font-size:30pt;font-weight:700;max-width:none">Playfair Display</p><p style="font-size:14pt">IBM Plex Sans: Aa Bb Cc Ññ 0123456789 m²</p></div></div><div class="bar"><span><span class="dot"></span>Hotel Nacional: Open house · Ciudad Vieja, Montevideo</span><span>07</span></div></section><section class="page dark"><div class="kicker">Next</div><h2>What comes next</h2><div class="stats"><div><div class="num">facades restored</div><span>1890</span></div><div><div class="num">courtyards</div><span>2</span></div><div><div class="num">years empty, open again</div><span>50+</span></div><div><div class="num">library and roof terrace</div><span>free</span></div></div><div class="cols"><div class="text" style="flex:0 0 170mm"><p>This release fixes the two courtyards and the public use. Next: the structural survey and an agreement with the owner and the heritage commission.</p><p>The glass-roofed library atrium seen from above.</p></div><div class="text" style="flex:1"><ul><li>Agree with the Comisión del Patrimonio the scope of the restoration of the street facades.</li><li>Survey the structure, closed for more than 50 years.</li><li>Detail the balconies and the glass roof fixing at 1:20.</li><li>Define the cooperative or public operator for the homes and the library.</li></ul></div></div><div class="bar"><span><span class="dot"></span>Hotel Nacional: Open house · Ciudad Vieja, Montevideo</span><span>08</span></div></section></body></html>

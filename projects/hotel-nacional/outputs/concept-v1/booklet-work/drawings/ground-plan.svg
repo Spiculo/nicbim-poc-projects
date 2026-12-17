@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ifc="http://www.ifcopenshell.org/ns" width="666.00mm" height="526.00mm" viewBox="-3.000 -5.250 666.000 526.000" font-family="IBM Plex Sans">
+    <defs>
+        <marker id="arrowend" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+          <polygon points="0 0, 10 3.5, 0 7" />
+        </marker>
+        <marker id="arrowstart" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+          <polygon points="10 0, 0 3.5, 10 7" />
+        </marker>
+    </defs>
+    <g ifc:name="Elevation Ground plan" class="section" ifc:plane="[[1.000000,0.000000,0.000000,0.000000],[0.000000,1.000000,0.000000,0.000000],[0.000000,0.000000,1.000000,1.100000],[0.000000,0.000000,0.000000,1.000000]]" ifc:matrix3="[[10.000000,0.000000,10.000001],[0.000000,10.000000,507.749990],[0.000000,0.000000,1.000000]]">
+        <g id="product-4ba6c187-d30b-4260-9bc8-70299cee0b0d-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="1Bfi67qmj2O9l8S2cSxWiD"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M10.000000776482608,507.74998965090305 L14.50000067589977,503.24998975148588 L645.49998657195079,503.24998975148588 L649.99998647136783,507.74998965090305 L10.000000776482608,507.74998965090305"/>
+        </g>
+        <g id="product-ce3415cb-1360-47ee-baf6-4be0c3e07414-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="3ED1NB4s17xhhsI_33u7GK"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M649.99998647136783,7.7500008267738707 L645.49998657195079,12.250000726191061 L14.500000675899727,12.250000726191132 L10.000000776482604,7.7500008267738707 L649.99998647136783,7.7500008267739418"/>
+        </g>
+        <g id="product-4e36c6a0-5ef5-47e5-8248-b45da1bac77f-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="1EDiQWNlL7vO98j5sXkiT$"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M549.99998870654201,167.74999725049526 L545.49998880712496,172.24999714991239 L394.49999218223786,172.24999714991245 L389.99999228282064,167.74999725049531 L549.99998870654201,167.74999725049526"/>
+        </g>
+        <g id="product-e1280c95-71c8-4e5e-9654-03eb1a1f022d-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="3XA0oLSSXENfPK0_iQ7m8j"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M389.9999922828207,347.74999322718173 L394.49999218223792,343.24999332776451 L545.49998880712496,343.24999332776457 L549.99998870654201,347.74999322718168 L389.9999922828207,347.74999322718173"/>
+        </g>
+        <g id="product-650b6a38-7b36-460b-a625-26a5c90aa9df-body" class="IfcWall" ifc:name="Glass screen 60" ifc:guid="1b2seuUpP62wOb9gN92gdV"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M389.69999228952622,167.74999725049526 L390.29999227611523,167.74999725049526 L390.29999227611523,347.74999322718173 L389.69999228952622,347.74999322718173 L389.69999228952622,167.74999725049526"/>
+        </g>
+        <g id="product-ca973fc2-a445-4997-9083-f91d8cf104a6-body" class="IfcWall" ifc:name="Glass screen 60" ifc:guid="3Abp$2f4L9bv23_HsCyGIc"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M550.29998869983649,347.74999322718173 L549.69998871324754,347.74999322718173 L549.69998871324754,167.74999725049526 L550.29998869983649,167.74999725049526 L550.29998869983649,347.74999322718173"/>
+        </g>
+        <g id="product-0bd0f905-6c2c-4c18-9af1-fc2e7d037c2b-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="0BqFa5R2nC69hn$2vz0tmh"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M109.99999854130844,347.74999322718173 L114.49999844072561,343.24999332776457 L265.49999506561255,343.24999332776457 L269.99999496502971,347.74999322718173 L109.99999854130843,347.74999322718173"/>
+        </g>
+        <g id="product-a26e62ae-5071-4744-b563-a0e8af580855-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="2YRcAkK757HBLZeEYlM0XL"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M269.99999496502971,167.74999725049526 L265.49999506561261,172.24999714991245 L114.49999844072559,172.24999714991245 L109.99999854130843,167.74999725049526 L269.99999496502971,167.74999725049526"/>
+        </g>
+        <g id="product-62b8254d-bbac-46b1-bc9b-366d17739522-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="1Yk2LDkwn6iRoRDcqNSvKY"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M549.99998870654201,347.74999322718173 L545.49998880712485,343.24999332776457 L545.49998880712485,172.24999714991245 L549.99998870654201,167.7499972504952 L549.99998870654201,347.74999322718179"/>
+        </g>
+        <g id="product-816cf890-035d-43b9-a3fa-c02d83308864-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="21RFYG0rr3kQFwm2s3C8Xa"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M389.9999922828207,167.74999725049526 L394.49999218223792,172.24999714991245 L394.49999218223792,343.24999332776457 L389.9999922828207,347.74999322718179 L389.9999922828207,167.74999725049526"/>
+        </g>
+        <g id="product-cdc732f3-a0e4-48d3-b285-31cf6aa89d55-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="3DnpBpeEH8qxA5CSzgg9rL"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M109.99999854130841,167.74999725049526 L114.49999844072561,172.24999714991245 L114.49999844072559,343.24999332776457 L109.99999854130841,347.74999322718173 L109.99999854130843,167.74999725049526"/>
+        </g>
+        <g id="product-e0c06f12-a170-4488-b04c-a76050cd5e31-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="3Wm6yIeN14YB1Cfs1GpLun"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M269.99999496502971,347.74999322718173 L265.49999506561255,343.24999332776457 L265.49999506561255,172.24999714991245 L269.99999496502977,167.7499972504952 L269.99999496502971,347.74999322718179"/>
+        </g>
+        <g id="product-31fc74f8-0d75-4811-8f5b-c3357979f279-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="0n$7Ju3NL84OzRmpLvUV9v"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M10.000000776482613,7.7500008267739418 L14.500000675899791,12.250000726191132 L14.50000067589977,503.24998975148594 L10.000000776482608,507.74998965090305 L10.000000776482608,7.7500008267739418"/>
+        </g>
+        <g id="product-85024463-655d-4198-9cbd-5bfdd65a02ca-body" class="IfcWall" ifc:name="Existing stone 450" ifc:guid="250aHZPLr1c9ozM$tMMWBA"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M649.99998647136783,507.74998965090305 L645.49998657195079,503.24998975148588 L645.49998657195067,12.250000726191061 L649.99998647136783,7.7500008267738707 L649.99998647136783,507.74998965090305"/>
+        </g>
+        <g id="product-507a97fc-1030-45d3-a3de-69b02bc8c85f-body" class="IfcWall" ifc:name="Glass screen 60" ifc:guid="1GUfVy4315qwFUQR0hoCXV"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M389.9999922828207,348.04999322047621 L389.9999922828207,347.44999323388726 L549.99998870654201,347.44999323388726 L549.99998870654201,348.04999322047621 L389.9999922828207,348.04999322047621"/>
+        </g>
+        <g id="product-8acf50e2-efde-4a05-b465-e91dbb414378-body" class="IfcWall" ifc:name="Glass screen 60" ifc:guid="2Apr3YxzvA1RHbwHsxGKDu"  stroke="#2B2B2B" stroke-width="0.5" stroke-linecap="butt" fill="#E6DFD0" fill-rule="evenodd">
+            <path d="M549.99998870654201,167.44999725720078 L549.99998870654201,168.04999724378973 L389.9999922828207,168.04999724378973 L389.9999922828207,167.44999725720078 L549.99998870654201,167.44999725720078"/>
+        </g>
+        <g id="product-4ba6c187-d30b-4260-9bc8-70299cee0b0d" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="1Bfi67qmj2O9l8S2cSxWiD"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M10.000000776482608,507.74998965090305 L14.50000067589977,503.24998975148588"/>
+            <path d="M14.50000067589977,503.24998975148588 L645.49998657195079,503.24998975148588"/>
+            <path d="M645.49998657195079,503.24998975148588 L649.99998647136783,507.74998965090305"/>
+            <path d="M649.99998647136783,507.74998965090305 L10.000000776482608,507.74998965090305"/>
+        </g>
+        <g id="product-ce3415cb-1360-47ee-baf6-4be0c3e07414" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="3ED1NB4s17xhhsI_33u7GK"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M649.99998647136783,7.7500008267739418 L645.49998657195067,12.250000726191132"/>
+            <path d="M645.49998657195067,12.250000726191132 L14.500000675899727,12.250000726191132"/>
+            <path d="M14.500000675899727,12.250000726191132 L10.000000776482608,7.7500008267739418"/>
+            <path d="M10.000000776482608,7.7500008267739418 L649.99998647136783,7.7500008267739418"/>
+        </g>
+        <g id="product-4e36c6a0-5ef5-47e5-8248-b45da1bac77f" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="1EDiQWNlL7vO98j5sXkiT$"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M549.99998870654201,167.74999725049526 L545.49998880712485,172.24999714991245"/>
+            <path d="M545.49998880712485,172.24999714991245 L394.49999218223786,172.24999714991245"/>
+            <path d="M394.49999218223786,172.24999714991245 L389.9999922828207,167.74999725049526"/>
+            <path d="M389.9999922828207,167.74999725049526 L549.99998870654201,167.74999725049526"/>
+        </g>
+        <g id="product-e1280c95-71c8-4e5e-9654-03eb1a1f022d" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="3XA0oLSSXENfPK0_iQ7m8j"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M389.9999922828207,347.74999322718173 L394.49999218223792,343.24999332776457"/>
+            <path d="M394.49999218223792,343.24999332776457 L545.49998880712496,343.24999332776457"/>
+            <path d="M545.49998880712496,343.24999332776457 L549.99998870654201,347.74999322718168"/>
+            <path d="M549.99998870654201,347.74999322718173 L389.9999922828207,347.74999322718173"/>
+        </g>
+        <g id="product-650b6a38-7b36-460b-a625-26a5c90aa9df" class="projection IfcWall" ifc:name="Glass screen 60" ifc:guid="1b2seuUpP62wOb9gN92gdV"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M389.69999228952622,167.74999725049526 L389.9999922828207,167.74999725049526"/>
+            <path d="M389.9999922828207,347.74999322718173 L389.69999228952622,347.74999322718173"/>
+            <path d="M389.69999228952622,347.74999322718173 L389.69999228952622,167.74999725049526"/>
+        </g>
+        <g id="product-ca973fc2-a445-4997-9083-f91d8cf104a6" class="projection IfcWall" ifc:name="Glass screen 60" ifc:guid="3Abp$2f4L9bv23_HsCyGIc"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M550.29998869983649,347.74999322718173 L549.99998870654201,347.74999322718173"/>
+            <path d="M549.99998870654201,167.74999725049526 L550.29998869983649,167.74999725049526"/>
+            <path d="M550.29998869983649,167.74999725049526 L550.29998869983649,347.74999322718173"/>
+        </g>
+        <g id="product-0bd0f905-6c2c-4c18-9af1-fc2e7d037c2b" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="0BqFa5R2nC69hn$2vz0tmh"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M109.99999854130843,347.74999322718173 L114.49999844072559,343.24999332776457"/>
+            <path d="M114.49999844072559,343.24999332776457 L265.49999506561255,343.24999332776457"/>
+            <path d="M265.49999506561255,343.24999332776457 L269.99999496502971,347.74999322718168"/>
+            <path d="M269.99999496502971,347.74999322718173 L109.99999854130843,347.74999322718173"/>
+        </g>
+        <g id="product-a26e62ae-5071-4744-b563-a0e8af580855" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="2YRcAkK757HBLZeEYlM0XL"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M269.99999496502971,167.74999725049526 L265.49999506561261,172.24999714991245"/>
+            <path d="M265.49999506561255,172.24999714991245 L114.49999844072559,172.24999714991245"/>
+            <path d="M114.49999844072561,172.24999714991245 L109.99999854130844,167.74999725049526"/>
+            <path d="M109.99999854130844,167.74999725049526 L269.99999496502971,167.74999725049526"/>
+        </g>
+        <g id="product-62b8254d-bbac-46b1-bc9b-366d17739522" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="1Yk2LDkwn6iRoRDcqNSvKY"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M549.99998870654201,347.74999322718173 L545.49998880712485,343.24999332776457"/>
+            <path d="M545.49998880712485,343.24999332776457 L545.49998880712485,172.24999714991245"/>
+            <path d="M545.49998880712485,172.24999714991245 L549.99998870654201,167.74999725049526"/>
+            <path d="M549.99998870654201,167.74999725049526 L549.99998870654201,347.74999322718179"/>
+        </g>
+        <g id="product-816cf890-035d-43b9-a3fa-c02d83308864" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="21RFYG0rr3kQFwm2s3C8Xa"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M389.9999922828207,167.74999725049526 L394.49999218223792,172.24999714991245"/>
+            <path d="M394.49999218223792,172.24999714991245 L394.49999218223792,343.24999332776457"/>
+            <path d="M394.49999218223792,343.24999332776457 L389.9999922828207,347.74999322718179"/>
+            <path d="M389.9999922828207,347.74999322718179 L389.9999922828207,167.74999725049526"/>
+        </g>
+        <g id="product-cdc732f3-a0e4-48d3-b285-31cf6aa89d55" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="3DnpBpeEH8qxA5CSzgg9rL"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M109.99999854130843,167.74999725049526 L114.49999844072559,172.24999714991245"/>
+            <path d="M114.49999844072559,172.24999714991245 L114.49999844072559,343.24999332776457"/>
+            <path d="M114.49999844072559,343.24999332776457 L109.99999854130843,347.74999322718179"/>
+            <path d="M109.99999854130843,347.74999322718179 L109.99999854130843,167.74999725049526"/>
+        </g>
+        <g id="product-e0c06f12-a170-4488-b04c-a76050cd5e31" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="3Wm6yIeN14YB1Cfs1GpLun"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M269.99999496502971,347.74999322718173 L265.49999506561261,343.24999332776457"/>
+            <path d="M265.49999506561255,343.24999332776457 L265.49999506561255,172.24999714991245"/>
+            <path d="M265.49999506561255,172.24999714991245 L269.99999496502971,167.74999725049526"/>
+            <path d="M269.99999496502971,167.74999725049526 L269.99999496502971,347.74999322718179"/>
+        </g>
+        <g id="product-31fc74f8-0d75-4811-8f5b-c3357979f279" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="0n$7Ju3NL84OzRmpLvUV9v"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M10.000000776482608,7.7500008267739418 L14.50000067589977,12.250000726191132"/>
+            <path d="M14.50000067589977,12.250000726191132 L14.50000067589977,503.24998975148594"/>
+            <path d="M14.50000067589977,503.24998975148594 L10.000000776482608,507.74998965090305"/>
+            <path d="M10.000000776482608,507.74998965090305 L10.000000776482608,7.7500008267739418"/>
+        </g>
+        <g id="product-85024463-655d-4198-9cbd-5bfdd65a02ca" class="projection IfcWall" ifc:name="Existing stone 450" ifc:guid="250aHZPLr1c9ozM$tMMWBA"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M649.99998647136783,507.74998965090305 L645.49998657195067,503.24998975148588"/>
+            <path d="M645.49998657195067,503.24998975148588 L645.49998657195067,12.250000726191061"/>
+            <path d="M645.49998657195067,12.250000726191061 L649.99998647136783,7.7500008267739418"/>
+            <path d="M649.99998647136783,7.7500008267739418 L649.99998647136783,507.74998965090305"/>
+        </g>
+        <g id="product-583ed22e-1186-4180-a19d-f19f2f32a938" class="projection IfcSlab" ifc:name="Deck 100" ifc:guid="1OFj8k4OP1WA6TyPylCgau"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M179.9999969766865,260.74999517178327 L203.99999644024464,260.74999517178327"/>
+            <path d="M203.99999644024464,260.74999517178327 L203.99999644024464,254.74999530589372"/>
+            <path d="M203.99999644024464,254.74999530589372 L179.9999969766865,254.74999530589372"/>
+            <path d="M179.9999969766865,254.74999530589372 L179.9999969766865,260.74999517178327"/>
+        </g>
+        <g id="product-507a97fc-1030-45d3-a3de-69b02bc8c85f" class="projection IfcWall" ifc:name="Glass screen 60" ifc:guid="1GUfVy4315qwFUQR0hoCXV"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M389.9999922828207,348.04999322047621 L389.9999922828207,347.74999322718179"/>
+            <path d="M549.99998870654201,347.74999322718173 L549.99998870654201,348.04999322047621"/>
+            <path d="M549.99998870654201,348.04999322047621 L389.9999922828207,348.04999322047621"/>
+        </g>
+        <g id="product-8acf50e2-efde-4a05-b465-e91dbb414378" class="projection IfcWall" ifc:name="Glass screen 60" ifc:guid="2Apr3YxzvA1RHbwHsxGKDu"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M549.99998870654201,167.44999725720078 L549.99998870654201,167.74999725049526"/>
+            <path d="M389.9999922828207,167.74999725049526 L389.9999922828207,167.44999725720078"/>
+            <path d="M389.9999922828207,167.44999725720078 L549.99998870654201,167.44999725720078"/>
+        </g>
+        <g id="product-4d7f4334-0294-4197-b7fd-36cdc2e538c2" class="projection IfcSlab" ifc:name="Paving 100" ifc:guid="1DVqCq0fH1bxVzDit2vJZ2"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M-89.999996988343213,647.74998652165914 L749.99998423619365,647.74998652165914"/>
+            <path d="M749.99998423619365,647.74998652165914 L749.99998423619365,512.74998953914428"/>
+            <path d="M749.99998423619365,512.74998953914428 L-89.999996988343213,512.74998953914428"/>
+            <path d="M-89.999996988343213,512.74998953914428 L-89.999996988343213,647.74998652165914"/>
+        </g>
+        <g id="product-686418b5-fd32-4b96-8bed-93737d5cc226" class="projection IfcSlab" ifc:name="Deck 100" ifc:guid="1eP1Yr$J9BbeljatDzNC8c"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M179.9999969766865,310.74999405419618 L203.99999644024464,310.74999405419618"/>
+            <path d="M203.99999644024464,310.74999405419618 L203.99999644024464,304.74999418830663"/>
+            <path d="M203.99999644024464,304.74999418830663 L179.9999969766865,304.74999418830663"/>
+            <path d="M179.9999969766865,304.74999418830663 L179.9999969766865,310.74999405419618"/>
+        </g>
+        <g id="product-9dcd166a-8587-4c94-a071-ac1e0ee00510" class="projection IfcSlab" ifc:name="Deck 100" ifc:guid="2TpHPgXOTCbA1nh1uEu0KG"  stroke="#6B675F" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M179.9999969766865,210.74999628937036 L203.99999644024464,210.74999628937036"/>
+            <path d="M203.99999644024464,210.74999628937036 L203.99999644024464,204.74999642348081"/>
+            <path d="M203.99999644024464,204.74999642348081 L179.9999969766865,204.74999642348081"/>
+            <path d="M179.9999969766865,204.74999642348081 L179.9999969766865,210.74999628937036"/>
+        </g>
+    </g>
+<defs><clipPath id="kimbim-annotation-crop-0ebUaYn1z2xBJwDYpKPULI"><rect x="-3.000" y="-5.250" width="666.000" height="526.000"/></clipPath></defs>
+<g clip-path="url(#kimbim-annotation-crop-0ebUaYn1z2xBJwDYpKPULI)" class="kimbim-overlay" fill="none" stroke="#000000" stroke-width="0.18" font-family="IBM Plex Sans">
+<g data-kind="marker">
+<path d="M330.000,567.750 L330.000,-52.250"/>
+<path d="M330.000,567.750 L322.000,567.750"/>
+<path d="M324.500,566.250 L322.000,567.750 L324.500,569.250"/>
+<path d="M330.000,-52.250 L322.000,-52.250"/>
+<path d="M324.500,-53.750 L322.000,-52.250 L324.500,-50.750"/>
+<text fill="#000000" stroke="none" x="330.000" y="573.750" font-size="2.500" text-anchor="middle" dominant-baseline="central">Section A-A</text>
+<path d="M56.000,537.750 L60.000,531.750 L64.000,537.750 Z"/>
+<text fill="#000000" stroke="none" x="60.000" y="543.750" font-size="2.500" text-anchor="middle" dominant-baseline="central">South elevation</text>
+<path d="M140.000,461.750 L134.000,457.750 L140.000,453.750 Z"/>
+<text fill="#000000" stroke="none" x="146.000" y="457.750" font-size="2.500" text-anchor="start" dominant-baseline="central">East elevation</text>
+<path d="M64.000,377.750 L60.000,383.750 L56.000,377.750 Z"/>
+<text fill="#000000" stroke="none" x="60.000" y="371.750" font-size="2.500" text-anchor="middle" dominant-baseline="central">North elevation</text>
+<path d="M-20.000,453.750 L-14.000,457.750 L-20.000,461.750 Z"/>
+<text fill="#000000" stroke="none" x="-26.000" y="457.750" font-size="2.500" text-anchor="end" dominant-baseline="central">West elevation</text>
+<path d="M-50.000,257.750 L710.000,257.750"/>
+<path d="M-50.000,257.750 L-50.000,249.750"/>
+<path d="M-48.500,252.250 L-50.000,249.750 L-51.500,252.250"/>
+<path d="M710.000,257.750 L710.000,249.750"/>
+<path d="M711.500,252.250 L710.000,249.750 L708.500,252.250"/>
+<text fill="#000000" stroke="none" x="-56.000" y="257.750" font-size="2.500" text-anchor="middle" dominant-baseline="central">Section B-B</text>
+</g>
+</g>
+</svg>

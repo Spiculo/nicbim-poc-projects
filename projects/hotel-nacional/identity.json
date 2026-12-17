@@ -1,0 +1,354 @@
+{
+  "name": "Restored",
+  "style": "Late 19th century elegance with a light modern touch. Fine lines, careful details.",
+  "colors": {
+    "dark": "#2B2B2B",
+    "light": "#D8CBB3",
+    "accent1": "#B0306A",
+    "accent2": "#C58B3B"
+  },
+  "fonts": {
+    "roles": {
+      "body": "IBM Plex Sans",
+      "heading": "Playfair Display"
+    },
+    "files": {
+      "IBM Plex Sans": [
+        "Regular",
+        "Bold"
+      ],
+      "Playfair Display": [
+        "Bold"
+      ]
+    }
+  },
+  "booklet_fonts": [
+    "IBM Plex Sans",
+    "Playfair Display"
+  ],
+  "pens": {
+    "name": "Restored print",
+    "base": "Presentation",
+    "roles": {
+      "10": [
+        "#2B2B2B",
+        0.5
+      ],
+      "11": [
+        "#6B675F",
+        0.18
+      ],
+      "12": [
+        "#E6DFD0",
+        0.18
+      ],
+      "13": [
+        "#2B2B2B",
+        0.7
+      ],
+      "14": [
+        "#6B675F",
+        0.18
+      ],
+      "15": [
+        "#EDE6D6",
+        0.18
+      ],
+      "16": [
+        "#B0306A",
+        0.25
+      ],
+      "17": [
+        "#6B675F",
+        0.18
+      ],
+      "18": [
+        "#8A7A5C",
+        0.13
+      ],
+      "22": [
+        "#B0306A",
+        0.13
+      ],
+      "23": [
+        "#2B2B2B",
+        0.18
+      ],
+      "24": [
+        "#C58B3B",
+        0.13
+      ],
+      "25": [
+        "#6B675F",
+        0.18
+      ],
+      "26": [
+        "#B0306A",
+        0.35
+      ]
+    }
+  },
+  "purpose": {
+    "name": "Restored presentation",
+    "visibility": "Everything",
+    "renovation": "Planned"
+  },
+  "sun": {
+    "mode": "time",
+    "latitude": -34.907,
+    "longitude": -56.21,
+    "date": "2027-02-15",
+    "time": "16:30",
+    "utc_offset": -3.0
+  },
+  "materials": {
+    "surfaces": [
+      {
+        "name": "Lime stone",
+        "colour": "#D8CBB3",
+        "transparency": 0.0,
+        "shine": 0.05,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Wrought iron",
+        "colour": "#2B2B2B",
+        "transparency": 0.0,
+        "shine": 0.2,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Faded ochre",
+        "colour": "#C58B3B",
+        "transparency": 0.0,
+        "shine": 0.1,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Bougainvillea",
+        "colour": "#B0306A",
+        "transparency": 0.0,
+        "shine": 0.05,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Clear glass",
+        "colour": "#B9CEC9",
+        "transparency": 0.6,
+        "shine": 0.9,
+        "reflectance": "GLASS"
+      },
+      {
+        "name": "Timber",
+        "colour": "#B48A5A",
+        "transparency": 0.0,
+        "shine": 0.1,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Foliage",
+        "colour": "#6B8F63",
+        "transparency": 0.0,
+        "shine": 0.05,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Context",
+        "colour": "#DCD8D0",
+        "transparency": 0.0,
+        "shine": 0.0,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Paving",
+        "colour": "#C9C3B8",
+        "transparency": 0.0,
+        "shine": 0.05,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Library floor",
+        "colour": "#C9A66B",
+        "transparency": 0.0,
+        "shine": 0.15,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "People",
+        "colour": "#B5563C",
+        "transparency": 0.0,
+        "shine": 0.1,
+        "reflectance": "MATT"
+      }
+    ],
+    "materials": [
+      {
+        "name": "Old stone",
+        "category": "Stone",
+        "surface": "Lime stone",
+        "pattern": "Solid"
+      },
+      {
+        "name": "Wrought iron",
+        "category": "Metal",
+        "surface": "Wrought iron",
+        "pattern": "Solid"
+      },
+      {
+        "name": "Ochre timber",
+        "category": "Wood",
+        "surface": "Faded ochre",
+        "pattern": "Solid"
+      },
+      {
+        "name": "Bougainvillea",
+        "category": "Other",
+        "surface": "Bougainvillea",
+        "pattern": "Empty"
+      },
+      {
+        "name": "Glass",
+        "category": "Glass",
+        "surface": "Clear glass",
+        "pattern": "Empty"
+      },
+      {
+        "name": "Library parquet",
+        "category": "Wood",
+        "surface": "Library floor",
+        "pattern": "Diagonal"
+      },
+      {
+        "name": "Paving",
+        "category": "Finish",
+        "surface": "Paving",
+        "pattern": "Empty"
+      },
+      {
+        "name": "Context massing",
+        "category": "Other",
+        "surface": "Context",
+        "pattern": "Empty"
+      }
+    ],
+    "composites": [
+      {
+        "name": "Existing stone 450",
+        "type": "IfcWallType",
+        "layers": [
+          {
+            "material": "Old stone",
+            "thickness": 0.45,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Partition 150",
+        "type": "IfcWallType",
+        "layers": [
+          {
+            "material": "Old stone",
+            "thickness": 0.15,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Glass screen 60",
+        "type": "IfcWallType",
+        "layers": [
+          {
+            "material": "Glass",
+            "thickness": 0.06,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Floor 300",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Old stone",
+            "thickness": 0.3,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Balcony 150",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Old stone",
+            "thickness": 0.15,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Glass roof 80",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Glass",
+            "thickness": 0.08,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Library floor 60",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Library parquet",
+            "thickness": 0.06,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Deck 100",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Ochre timber",
+            "thickness": 0.1,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Paving 100",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Paving",
+            "thickness": 0.1,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Context 18m",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Context massing",
+            "thickness": 18.0,
+            "core": true
+          }
+        ]
+      }
+    ]
+  },
+  "room_colors": {
+    "Library": "#F5DCE3",
+    "Café": "#F6D5C8",
+    "Workshop": "#EEF3C8",
+    "Reading room": "#E7E2F1",
+    "Home": "#F2E3C6"
+  }
+}
