@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3jSL$Gjw11eeM5rvKUdmzN","RelatedObjects":[{"@o":"0x6GwWgujBjxHHUuzQX_Bb"}],"RelatingMaterial":{"a":{"MaterialProfiles":[{"a":{"Material":{"@n":"df737322abee5a2f52e31aaa6191afd5"},"Profile":{"@n":"efd41f9862f86a63fb50ae510e360871"}},"t":"IfcMaterialProfile"}],"Name":"Column 300x300"},"t":"IfcMaterialProfileSet"}},"t":"IfcRelAssociatesMaterial"}
