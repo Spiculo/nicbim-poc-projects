@@ -6506,7 +6506,14 @@
  "selection_sets": {},
  "sheet_files": [],
  "sheet_paper": "A1",
- "sheet_purposes": {},
+ "sheet_purposes": {
+  "A000": "Restored presentation",
+  "A101": "Restored presentation",
+  "A102": "Restored presentation",
+  "A201": "Restored presentation",
+  "A301": "Restored presentation",
+  "A901": "Restored presentation"
+ },
  "sheet_sets": {},
  "sketch_solver": "libslvs",
  "stair_arrow": "top",
