@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"1SCjNPJl5DBRBOSa9imytI","RelatedObjects":[{"@o":"3gKg$iMoX9EOcZjY2wTXbl"}],"RelatingMaterial":{"a":{"LayerSetName":"Bay 400","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":4000.0,"Material":{"@n":"0dc3f148d4dc5d1f5bf6224655a49d19"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
