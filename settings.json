@@ -6511,7 +6511,12 @@
  "sea_level": 0.0,
  "selection_criteria": {},
  "selection_sets": {},
- "sheet_files": [],
+ "sheet_files": [
+  "93122cb8634994fb133de7b0c06de886bef082b4.png",
+  "b6ce09d0c83cb8a82535417fa82e61ec76bf261a.png",
+  "c8b33b2bf381e00f8a69a810293b66357b5838ec.png",
+  "e01199faff839e2b3b1c96583b53f813835b1300.png"
+ ],
  "sheet_paper": "A1",
  "sheet_purposes": {
   "A000": "Platform presentation",
