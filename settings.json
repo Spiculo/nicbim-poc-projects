@@ -6504,7 +6504,12 @@
  "sea_level": 0.0,
  "selection_criteria": {},
  "selection_sets": {},
- "sheet_files": [],
+ "sheet_files": [
+  "8d8468e03677590c1813e62aa835f50da502dbed.png",
+  "a9b997bbec22365c1e64e15fa8874249daccadf5.png",
+  "df9363acb5f651830d8f5ed26df9072815b4cefe.png",
+  "f5785c24ca0c091ef407f353fd269e1d7989798a.png"
+ ],
  "sheet_paper": "A1",
  "sheet_purposes": {
   "A000": "Restored presentation",
