@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2frIei7sbAJB74aFw2mNGk","RelatedObjects":[{"@o":"0p4GBYvtzCTPRtl$0L9NjZ"}],"RelatingMaterial":{"a":{"LayerSetName":"Pool water 100","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":100.0,"Material":{"@a":"1wAH7iR7L0G9EMXzpfC5Q_/RelatingMaterial"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

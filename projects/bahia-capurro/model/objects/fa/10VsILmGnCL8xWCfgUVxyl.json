@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"10VsILmGnCL8xWCfgUVxyl","RelatedObjects":[{"@o":"1YTlk$oST2QOKoZ8nmYlFj"}],"RelatingMaterial":{"a":{"LayerSetName":"Kiosk wall 200","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":200.0,"Material":{"@n":"eefbed1a6b68908c2e6b8abaa0e1e7f8"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

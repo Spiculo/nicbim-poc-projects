@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3jQIhkclL5lBOK9$rrnoCq","RelatedObjects":[{"@o":"2QmlN0u5DAbuhQHSElOrDc"}],"RelatingMaterial":{"a":{"LayerSetName":"Bath deck 200","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":200.0,"Material":{"@n":"3c2dcebde4aa6a9614e37744579972dc"},"Priority":55},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

@@ -1,0 +1,1 @@
+{"e":{"a":{"Name":"People","Side":"BOTH","Styles":[{"a":{"ReflectanceMethod":"MATT","SpecularHighlight":{"@t":"IfcSpecularRoughness","v":0.9},"SurfaceColour":{"a":{"Blue":0.23529411764705882,"Green":0.33725490196078434,"Red":0.7098039215686275},"t":"IfcColourRgb"},"Transparency":0.0},"t":"IfcSurfaceStyleRendering"}]},"t":"IfcSurfaceStyle"},"n":1}

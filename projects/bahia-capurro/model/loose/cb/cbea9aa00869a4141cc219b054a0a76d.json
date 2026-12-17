@@ -1,0 +1,1 @@
+{"e":{"a":{"Name":"Timber","Side":"BOTH","Styles":[{"a":{"ReflectanceMethod":"MATT","SpecularHighlight":{"@t":"IfcSpecularRoughness","v":0.9},"SurfaceColour":{"a":{"Blue":0.4235294117647059,"Green":0.6039215686274509,"Red":0.7686274509803922},"t":"IfcColourRgb"},"Transparency":0.0},"t":"IfcSurfaceStyleRendering"}]},"t":"IfcSurfaceStyle"},"n":1}
