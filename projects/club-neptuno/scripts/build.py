@@ -41,7 +41,8 @@ def site(s: Studio):
                      "Hotel Nacional across Piedras to the south."):
         g = "Ground"
         # streets and sidewalks (top of paving at 0.00)
-        s.slab(g, rect(-90, -70, 160, 66), type="Road 100", offset=-0.15)
+        for r in STREETS:  # (fixed in M4.2: the first build had one road slab under everything)
+            s.slab(g, rect(*r), type="Road 100", offset=-0.15)
         for x0, y0, x1, y1 in [(-3, -3, W + 3, 0), (-3, D, W + 3, D + 4), (-3, -3, 0, D + 4), (W, -3, W + 3, D + 4)]:
             s.slab(g, rect(x0, y0, x1, y1), type="Paving 150")
         s.slab(g, rect(-90, 66, 160, 110), type="Paving 150")  # the port quay (Rambla 25 de Agosto side)
@@ -145,10 +146,8 @@ FACADES = {
 
 def _ground_glass(s: Studio):
     """Both street fronts of the ground floor open: the old walls go, glass comes in."""
-    old = [f"South wall Ground", f"North wall Ground"]
-    found = s.t("elements.find", elements={"kind": "wall", "level": "Ground", "where": [
-        {"field": "name", "op": "contains", "value": "wall Ground"}]})["elements"]
-    guids = [e["guid"] for e in found if any(e["label"].startswith(n) for n in old)]
+    guids = s.find(kind="wall", level="Ground", name="South wall Ground") + \
+        s.find(kind="wall", level="Ground", name="North wall Ground")
     s.status(guids, "demolish")
     made = [s.curtain("Ground", [EDGE, EDGE], [W - EDGE, EDGE], 6.0, spacing=2.0),
             s.curtain("Ground", [W - EDGE, D - EDGE], [EDGE, D - EDGE], 6.0, spacing=2.0)]
@@ -223,6 +222,46 @@ def facade(s: Studio):
         s.trees("Roof", [[8, 8], [56, 8], [8, 42], [56, 42]], height=4.0, width=3.0)
 
 
+def _hosted_windows(wall_names):
+    """GlobalIds of the windows in the named walls (read from the open IFC)."""
+    from kimbim import app_bridge as B
+
+    out = []
+    for window in B._model.by_type("IfcWindow"):
+        for fill in window.FillsVoids or ():
+            for void in fill.RelatingOpeningElement.VoidsElements or ():
+                if (void.RelatingBuildingElement.Name or "") in wall_names:
+                    out.append(window.GlobalId)
+    return out
+
+
+def refine(s: Studio):
+    with s.milestone("M4.1 Facade refinement after the first render review",
+                     "The first renders showed small 1945 windows and grey render behind the fins. The upper "
+                     "street walls are now rendered tile white and their windows are 2.6 m x 2.3 m (status new). "
+                     "The pool water reads aqua."):
+        s.identity(IDENT)
+        names = [f"{side} wall {level}" for side in ("North", "South") for level in ("Level 1", "Level 2", "Level 3", "Level 4")]
+        walls = [g for n in names for g in s.find(kind="wall", name=n)]
+        windows = _hosted_windows(set(names))
+        s.t("elements.set_dimensions", elements=windows, width=2.6, height=2.3, sill=0.7)
+        s.status(windows, "new")
+        for side in ("Reference side", "Opposite side"):
+            s.surface(walls, "Tile white", side=side)
+
+
+STREETS = [(-90, -12, 160, 0), (-90, D, 160, 66), (-12, -70, 0, 66), (W, -70, W + 12, 66)]
+
+
+def streets(s: Studio):
+    with s.milestone("M4.2 Site fix: roads only in the streets",
+                     "The M1 road was one slab under the whole area, so it showed through the pool. It is now "
+                     "four street strips around the block."):
+        s.t("elements.delete", elements=s.find(kind="slab", type="Road 100"))
+        for r in STREETS:
+            s.slab("Ground", rect(*r), type="Road 100", offset=-0.15)
+
+
 def documents(s: Studio):
     with s.milestone("M5 Drawings and sheets",
                      "Plans, two sections, the street elevations, a facade study at 1:50 and the A1 sheet set in "
@@ -255,8 +294,52 @@ def documents(s: Studio):
             s.t("sheets.place_symbol", sheet=number, kind="north", at=[760, 40])
 
 
+CONTEXT_TYPES = ("Road 100", "Paving 150", "Bay 1500", "Massing 12m", "Massing 16m", "Massing 22m")
+DOC_VIEWS = ("Ground floor plan", "Level 1 plan", "Level 2 plan", "Level 4 plan", "Roof plan", "North elevation",
+             "South elevation", "Section A-A", "Section B-B")
+
+
+def views(s: Studio):
+    with s.milestone("M5.1 Building views without the context",
+                     "The first sheet PDFs showed the 460 m bay stretching the plans and the Hotel Nacional massing "
+                     "standing in front of the south elevation. The building views now hide the context (streets, "
+                     "quay, bay, neighbours, street trees, people) and are cropped to the block."):
+        hidden = s.context(CONTEXT_TYPES, ("IfcGeographicElement", "IfcBuildingElementProxy"))
+        s.hide_in(DOC_VIEWS, hidden)
+        for name in ("Ground floor plan", "Level 1 plan", "Level 2 plan", "Level 4 plan", "Roof plan"):
+            s.crop_world(name, [[-1.5, -4.0, 0], [W + 1.5, D + 2.5, 0]])
+        s.crop_world("South elevation", [[-1, -1, -0.5], [W + 1, D + 1, 25.5]])
+        s.crop_world("North elevation", [[-1, -1, -0.5], [W + 1, D + 1, 25.5]])
+        s.crop_world("Section A-A", [[32, -4, -2.5], [32, D + 3, 25.5]])
+        s.crop_world("Section B-B", [[-1, 25, -2.5], [W + 1, 25, 25.5]])
+
+
+def layout(s: Studio):
+    with s.milestone("M5.2 Sheet layout",
+                     "Tighter crops (the annotations are cropped too) and exact positions, so every drawing fits "
+                     "its A1 sheet next to the title block."):
+        for name in ("Ground floor plan", "Level 1 plan", "Level 2 plan", "Level 4 plan", "Roof plan"):
+            s.crop_world(name, [[-0.6, -0.6, 0], [W + 0.6, D + 0.6, 0]], margin=3)
+        for name in ("South elevation", "North elevation"):
+            s.crop_world(name, [[-0.6, -0.6, -0.3], [W + 0.6, D + 0.6, 25.0]], margin=3)
+        s.crop_world("Section A-A", [[32, -3.5, -2.2], [32, D + 2.2, 25.0]], margin=3)
+        s.crop_world("Section B-B", [[-0.6, 25, -2.2], [W + 0.6, 25, 25.0]], margin=3)
+        s.put("A101", "Ground floor plan", [14, 14], 100)
+        s.put("A102", "Level 1 plan", [14, 14], 200)
+        s.put("A102", "Level 4 plan", [430, 14], 200)
+        s.put("A102", "Roof plan", [14, 305], 200)
+        s.put("A201", "South elevation", [14, 14], 100)
+        s.put("A201", "North elevation", [14, 300], 100)
+        s.put("A301", "Section A-A", [14, 14], 100)
+        s.put("A301", "Section B-B", [14, 320], 100)
+        for number in ("A101", "A102"):
+            s.t("sheets.place_symbol", sheet=number, kind="scalebar", at=[690, 470], drawing="Ground floor plan"
+                if number == "A101" else "Level 1 plan")
+
+
 STAGES = {"setup": setup, "site": site, "existing": existing, "program": program, "options": options,
-          "facade": facade, "documents": documents}
+          "facade": facade, "refine": refine, "streets": streets, "documents": documents,
+          "views": views, "layout": layout}
 
 if __name__ == "__main__":
     with Studio("club-neptuno", "Club Neptuno: Open water") as studio:

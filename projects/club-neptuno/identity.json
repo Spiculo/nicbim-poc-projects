@@ -128,9 +128,9 @@
       {
         "name": "Pool water",
         "colour": "#2BB3C0",
-        "transparency": 0.25,
-        "shine": 0.8,
-        "reflectance": "GLASS"
+        "transparency": 0.0,
+        "shine": 0.3,
+        "reflectance": "MATT"
       },
       {
         "name": "Sun yellow",
