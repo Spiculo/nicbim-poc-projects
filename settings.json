@@ -6518,7 +6518,12 @@
  "sea_level": 0.0,
  "selection_criteria": {},
  "selection_sets": {},
- "sheet_files": [],
+ "sheet_files": [
+  "1082b3fa4cb50a3fa782495e94cdda4f80c14299.png",
+  "77dace3a9c784f7073cfed2c0e3066fdff608602.png",
+  "7f2110e9f1ab05d75f9aa7ec1812e017e0ed0ca7.png",
+  "c2cc30de76874f1077249ab6a8d9d1fb70e64efe.png"
+ ],
  "sheet_paper": "A1",
  "sheet_purposes": {
   "A000": "Pool presentation",
