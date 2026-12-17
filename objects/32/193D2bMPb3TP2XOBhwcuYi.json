@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"193D2bMPb3TP2XOBhwcuYi","RelatedObjects":[{"@o":"3dTLFny9v4kxVYLeJuIl4Y"}],"RelatingMaterial":{"a":{"LayerSetName":"Road 100","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":100.0,"Material":{"@n":"ae18414d7bd08f432ed8c52e2945e2f0"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
