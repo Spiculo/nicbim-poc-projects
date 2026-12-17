@@ -1,0 +1,6 @@
+.DS_Store
+.pixi/
+__pycache__/
+*.pyc
+projects/*/site/context/
+projects/*/outputs/**/_work/

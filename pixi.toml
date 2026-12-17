@@ -1,0 +1,24 @@
+[workspace]
+name = "nicbim-poc-projects"
+channels = ["conda-forge"]
+platforms = ["osx-arm64", "linux-64", "win-64"]
+description = "Data tools for the POC projects: site data, entourage models, images. NicBim itself runs in its own environment (tools/nbkit/run)."
+
+[dependencies]
+python = "3.12.*"
+numpy = "*"
+scipy = "*"
+pyproj = "*"
+shapely = "*"
+trimesh = "*"
+pillow = "*"
+requests = "*"
+ifcopenshell = "*"
+networkx = "*"
+fonttools = "*"
+
+[tasks]
+fonts = "python -I tools/fonts/build_fonts.py"
+
+[pypi-dependencies]
+fast-simplification = "*"

@@ -25,6 +25,7 @@ from kimbim.agent.catalogue import call_tool
 from kimbim.agent.session import Session
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]  # the monorepo
+ENTOURAGE = ROOT / "standards" / "entourage"
 WORK = pathlib.Path(os.environ.get("POC_WORK", pathlib.Path.home() / "nicbim-projects"))
 FONTS = ROOT / "standards" / "fonts"
 CLIENT = "claude"
@@ -87,11 +88,24 @@ class Studio:
             if done.returncode != 0:
                 raise ToolError(done.stderr or done.stdout)
         self.session = Session.open(str(self.folder), client=CLIENT)
+        self._load_entourage()
         if S.current().get("agent_changes") != "direct":  # the architect's setting, set by the script's owner
             S.set_project_settings(json.dumps({"agent_changes": "direct"}))
             self.session.save()
             V.save_version("Project setup: agent changes go straight into the model (POC build)")
         return self
+
+    def _load_entourage(self) -> None:
+        """The CC0 entourage library (standards/entourage, decision P27) as NicBim's office library."""
+        from kimbim import library as L
+
+        self.catalogue = json.loads((ENTOURAGE / "catalogue.json").read_text()) if (ENTOURAGE / "catalogue.json").exists() else {}
+        files = sorted({str(ENTOURAGE / e["file"]) for e in self.catalogue.values()})
+        L.load_office("", files)
+
+    def ent(self, asset: str) -> str:
+        e = self.catalogue[asset]
+        return f"ifc:{ENTOURAGE / e['file']}::{e['guid']}"
 
     def close(self) -> None:
         if self.session is not None:
@@ -172,6 +186,11 @@ class Studio:
             if name not in names:
                 self.t("levels.add", name=name, elevation=elevation)
         return {lv["name"]: lv["guid"] for lv in self.t("levels.list")["levels"]}
+
+    def levels_by_name(self):
+        if not getattr(self, "_levels", None):
+            self._levels = {lv["name"]: lv["guid"] for lv in self.t("levels.list")["levels"]}
+        return self._levels
 
     # -- identity
 
@@ -263,6 +282,11 @@ class Studio:
         return self.t("create.roof", level=level, points=[list(p) for p in points], kind=kind, **kw)["guids"][0]
 
     def place(self, obj, level, at, angle=0, **params):
+        if obj.startswith("ifc:"):  # an office IFC type: objects.place takes only .nicobj objects (finding)
+            storey = self.levels_by_name()[level]
+            r = self.bridge("place_object", storey, obj, "{}", float(at[0]), float(at[1]),
+                            math.radians(angle), "", "")
+            return r["guid"]
         args = dict(object=obj, level=level, at=list(at), angle=angle)
         if params:
             args["parameters"] = params
@@ -298,6 +322,88 @@ class Studio:
 
     def text(self, level, at, text, size=3.5):
         return self.t("annotation.add", level=level, kind="text", points=[list(at)], text=text, size=size)
+
+    # -- site (decision P28)
+
+    def georeference(self, site: dict, zero: float) -> None:
+        a = site["anchor"]
+        self.bridge("set_georeferencing", json.dumps({
+            "eastings": a["eastings"], "northings": a["northings"], "height": zero, "rotation": 0.0, "scale": 1.0,
+            "true_north": a.get("true_north", 0.0), "crs_name": "EPSG:32721",
+            "crs_description": "WGS 84 / UTM zone 21S", "geodetic_datum": "WGS84", "vertical_datum": "EGM2008",
+            "map_projection": "UTM", "map_zone": "21S"}))
+
+    def terrain(self, level: str, points, name: str = "Terrain") -> str:
+        r = self.t("terrain.create", level=level, points=points, name=name)
+        return r.get("guid") or (r.get("guids") or [None])[0]
+
+    def mesh(self, level: str, path, name: str, surface: str | None = None, layer: str | None = None, **at) -> str:
+        r = self.bridge("import_mesh", str(path), self.levels_by_name()[level], json.dumps({"name": name, **at}))
+        guid = r["guid"]
+        if surface:
+            self.surface([guid], surface)
+        if layer:
+            self.t("elements.set_layer", elements=[guid], layer=layer)
+        return guid
+
+    def ground(self, x: float, y: float) -> float:
+        """The context ground height (metres above the project zero) at a point; 0 before context()."""
+        g = getattr(self, "_grid", None)
+        if not g:
+            return 0.0
+        xs, z, step = g["xs"], g["z"], g["step"]
+        n = len(xs)
+        fx = min(max((x - xs[0]) / step, 0), n - 1.001)
+        fy = min(max((y - xs[0]) / step, 0), n - 1.001)
+        i, j = int(fx), int(fy)
+        u, v = fx - i, fy - j
+        return (z[j][i] * (1 - u) * (1 - v) + z[j][i + 1] * u * (1 - v) + z[j + 1][i] * (1 - u) * v
+                + z[j + 1][i + 1] * u * v)
+
+    def eye(self, x: float, y: float, height: float = 1.6) -> list:
+        return [x, y, round(self.ground(x, y) + height, 2)]
+
+    def load_grid(self, folder) -> None:
+        self._grid = json.loads((pathlib.Path(folder) / "terrain.json").read_text())["grid"]
+
+    def place_at(self, asset: str, level: str, x: float, y: float, z: float = 0.0, angle: float = 0.0) -> str:
+        """An entourage asset (standards/entourage) at a point, raised to `z` (metres above the level)."""
+        guid = self.place(self.ent(asset), level, [x, y], angle=angle)
+        if abs(z) > 0.005:
+            self.t("elements.move", elements=[guid], dz=round(z, 3))
+        return guid
+
+    def context(self, folder, level: str = "Ground", layer: str = "C-CONTEXT", meshes=None, surfaces=None):
+        """The generated context (tools/geo/context.py): terrain, the bay, meshes. Returns the GlobalIds."""
+        folder = pathlib.Path(folder)
+        made = {}
+        surfaces = {"buildings": "Context", "roads": "Asphalt", "sidewalks": "Street paving", "squares": "Square paving",
+                    "green": "Grass", "beach": "Sand", "rails": "Ballast", **(surfaces or {})}
+        try:
+            self.t("layers.create", name=layer)
+        except ToolError:
+            pass
+        terrain = json.loads((folder / "terrain.json").read_text())
+        self._grid = terrain["grid"]
+        if terrain.get("water"):  # the bay at sea level: a 1.5 m slab whose top is 0.00 above sea
+            state = self.bridge("materials_state")
+            if "Sea 1500" not in {c["name"] for c in state.get("composites", [])}:
+                mats = {m["name"] for m in state.get("materials", [])}
+                srf = {x["name"] for x in state.get("surfaces", [])}
+                spec = {"composites": [{"name": "Sea 1500", "type": "IfcSlabType",
+                                        "layers": [{"material": "Sea water", "thickness": 1.5, "core": True}]}]}
+                if "Sea water" not in mats:
+                    spec["materials"] = [{"name": "Sea water", "category": "Other", "pattern": "Empty",
+                                          "surface": "Bay" if "Bay" in srf else ""}]
+                self.bridge("apply_materials", json.dumps(spec))
+            made["water"] = [self.slab(level, p, type="Sea 1500", offset=round(-terrain["zero"] + 0.02, 3))
+                             for p in terrain["water"]]
+            self.t("elements.set_layer", elements=made["water"], layer=layer)
+        for name in meshes or ("buildings", "roads", "sidewalks", "squares", "green", "beach", "rails"):
+            path = folder / f"{name}.obj"
+            if path.exists() and path.stat().st_size > 200:
+                made[name] = self.mesh(level, path, f"Context {name}", surfaces.get(name), layer)
+        return made
 
     # -- documentation
 
