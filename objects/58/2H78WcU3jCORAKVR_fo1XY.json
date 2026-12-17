@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2H78WcU3jCORAKVR_fo1XY","RelatedObjects":[{"@o":"2C4a25StnBjgosBLpVi7_t"}],"RelatingMaterial":{"a":{"LayerSetName":"Glass screen 60","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":60.0,"Material":{"@n":"ee150d361cfdad20caa1a0a0bc4c84c9"},"Priority":20},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3_OavJAQXB1g2BJFVZ5UvY","RelatedObjects":[{"@o":"27Khe_wYL3IR_eDuglf8W0"}],"RelatingMaterial":{"a":{"LayerSetName":"Library floor 60","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":60.0,"Material":{"@n":"76cb9b0ba27c1efe588ca14a596ba7cb"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

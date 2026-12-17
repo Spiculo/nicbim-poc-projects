@@ -1,1 +1,1 @@
-{"a":{"Elevation":0.0,"GlobalId":"06_KnC3n1EBe57XhlFgaz2","Name":"Level 1","ObjectPlacement":{"a":{"PlacementRelTo":{"@a":"1c7lAZVgnFNPOEjLA7eZaD/ObjectPlacement"},"RelativePlacement":{"@n":"0767358bac3bb0171cf69316468d18e8"}},"t":"IfcLocalPlacement"}},"t":"IfcBuildingStorey"}
+{"a":{"Elevation":0.0,"GlobalId":"06_KnC3n1EBe57XhlFgaz2","Name":"Ground","ObjectPlacement":{"a":{"PlacementRelTo":{"@a":"1c7lAZVgnFNPOEjLA7eZaD/ObjectPlacement"},"RelativePlacement":{"@n":"0767358bac3bb0171cf69316468d18e8"}},"t":"IfcLocalPlacement"}},"t":"IfcBuildingStorey"}
