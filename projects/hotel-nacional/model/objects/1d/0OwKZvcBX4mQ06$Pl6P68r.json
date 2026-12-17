@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"0OwKZvcBX4mQ06$Pl6P68r","RelatedObjects":[{"@o":"0$RV_P$5H8bBRjK3Jxp4h3"}],"RelatingMaterial":{"a":{"LayerSetName":"Glass roof 80","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":80.0,"Material":{"@n":"ee150d361cfdad20caa1a0a0bc4c84c9"},"Priority":20},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

@@ -1,0 +1,1 @@
+{"a":{"Name":"Steel","Side":"BOTH","Styles":[{"a":{"ReflectanceMethod":"METAL","SpecularHighlight":{"@t":"IfcSpecularRoughness","v":0.30000000000000004},"SurfaceColour":{"a":{"Blue":0.6,"Green":0.5647058823529412,"Red":0.5411764705882353},"t":"IfcColourRgb"},"Transparency":0.0},"t":"IfcSurfaceStyleRendering"}]},"t":"IfcSurfaceStyle"}
