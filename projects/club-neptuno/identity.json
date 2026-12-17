@@ -1,0 +1,486 @@
+{
+  "name": "Pool",
+  "style": "1940s sports modernism: white planes, round corners, tiles, water.",
+  "colors": {
+    "dark": "#1C3F6E",
+    "light": "#F2F2EE",
+    "accent1": "#2BB3C0",
+    "accent2": "#F4B942"
+  },
+  "fonts": {
+    "roles": {
+      "body": "Archivo",
+      "heading": "Archivo Expanded"
+    },
+    "files": {
+      "Archivo": [
+        "Regular",
+        "Bold"
+      ],
+      "Archivo Expanded": [
+        "Bold"
+      ]
+    }
+  },
+  "booklet_fonts": [
+    "Archivo",
+    "Archivo Expanded"
+  ],
+  "pens": {
+    "name": "Pool print",
+    "base": "Presentation",
+    "roles": {
+      "10": [
+        "#1C3F6E",
+        0.5
+      ],
+      "11": [
+        "#4A5F7E",
+        0.18
+      ],
+      "12": [
+        "#D5DEE8",
+        0.18
+      ],
+      "13": [
+        "#1C3F6E",
+        0.7
+      ],
+      "14": [
+        "#4A5F7E",
+        0.18
+      ],
+      "15": [
+        "#B8C6D6",
+        0.18
+      ],
+      "16": [
+        "#1E8F9A",
+        0.25
+      ],
+      "17": [
+        "#4A5F7E",
+        0.18
+      ],
+      "18": [
+        "#8899AA",
+        0.13
+      ],
+      "22": [
+        "#2BB3C0",
+        0.13
+      ],
+      "23": [
+        "#1C3F6E",
+        0.18
+      ],
+      "24": [
+        "#C98F12",
+        0.13
+      ],
+      "25": [
+        "#4A5F7E",
+        0.18
+      ],
+      "26": [
+        "#2BB3C0",
+        0.35
+      ]
+    }
+  },
+  "purpose": {
+    "name": "Pool presentation",
+    "visibility": "Everything",
+    "renovation": "Planned"
+  },
+  "extra_purposes": [
+    {
+      "name": "Pool renovation",
+      "pen_set": "Permit",
+      "visibility": "Architectural",
+      "renovation": "Everything"
+    }
+  ],
+  "sun": {
+    "mode": "time",
+    "latitude": -34.905,
+    "longitude": -56.212,
+    "date": "2027-01-15",
+    "time": "12:30",
+    "utc_offset": -3.0
+  },
+  "materials": {
+    "surfaces": [
+      {
+        "name": "Tile white",
+        "colour": "#F2F2EE",
+        "transparency": 0.0,
+        "shine": 0.35,
+        "reflectance": "GLASS"
+      },
+      {
+        "name": "Neptune blue",
+        "colour": "#1C3F6E",
+        "transparency": 0.0,
+        "shine": 0.2,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Pool water",
+        "colour": "#2BB3C0",
+        "transparency": 0.25,
+        "shine": 0.8,
+        "reflectance": "GLASS"
+      },
+      {
+        "name": "Sun yellow",
+        "colour": "#F4B942",
+        "transparency": 0.0,
+        "shine": 0.2,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Old render",
+        "colour": "#E3DED3",
+        "transparency": 0.0,
+        "shine": 0.05,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Exposed concrete",
+        "colour": "#A7A39A",
+        "transparency": 0.0,
+        "shine": 0.05,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Clear glass",
+        "colour": "#9CC9D3",
+        "transparency": 0.65,
+        "shine": 0.9,
+        "reflectance": "GLASS"
+      },
+      {
+        "name": "Street paving",
+        "colour": "#D8D2C4",
+        "transparency": 0.0,
+        "shine": 0.05,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Asphalt",
+        "colour": "#6B6E72",
+        "transparency": 0.0,
+        "shine": 0.05,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Timber deck",
+        "colour": "#B48A5A",
+        "transparency": 0.0,
+        "shine": 0.1,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Context",
+        "colour": "#DEDCD6",
+        "transparency": 0.0,
+        "shine": 0.0,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Foliage",
+        "colour": "#7E9B6A",
+        "transparency": 0.0,
+        "shine": 0.05,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Bay water",
+        "colour": "#5E7F8C",
+        "transparency": 0.1,
+        "shine": 0.7,
+        "reflectance": "GLASS"
+      },
+      {
+        "name": "People",
+        "colour": "#C2574A",
+        "transparency": 0.0,
+        "shine": 0.1,
+        "reflectance": "MATT"
+      }
+    ],
+    "materials": [
+      {
+        "name": "Old masonry",
+        "category": "Masonry",
+        "surface": "Old render",
+        "pattern": "Brick"
+      },
+      {
+        "name": "Concrete",
+        "category": "Concrete",
+        "surface": "Exposed concrete",
+        "pattern": "Concrete"
+      },
+      {
+        "name": "White tile cladding",
+        "category": "Finish",
+        "surface": "Tile white",
+        "pattern": "Solid"
+      },
+      {
+        "name": "Blue tile cladding",
+        "category": "Finish",
+        "surface": "Neptune blue",
+        "pattern": "Solid"
+      },
+      {
+        "name": "Aluminium fin",
+        "category": "Metal",
+        "surface": "Tile white",
+        "pattern": "Solid"
+      },
+      {
+        "name": "Water",
+        "category": "Other",
+        "surface": "Pool water",
+        "pattern": "Empty"
+      },
+      {
+        "name": "Paving",
+        "category": "Finish",
+        "surface": "Street paving",
+        "pattern": "Empty"
+      },
+      {
+        "name": "Road",
+        "category": "Finish",
+        "surface": "Asphalt",
+        "pattern": "Empty"
+      },
+      {
+        "name": "Deck",
+        "category": "Wood",
+        "surface": "Timber deck",
+        "pattern": "Diagonal"
+      },
+      {
+        "name": "Context massing",
+        "category": "Other",
+        "surface": "Context",
+        "pattern": "Empty"
+      },
+      {
+        "name": "Bay",
+        "category": "Other",
+        "surface": "Bay water",
+        "pattern": "Empty"
+      },
+      {
+        "name": "Yellow steel",
+        "category": "Metal",
+        "surface": "Sun yellow",
+        "pattern": "Solid"
+      },
+      {
+        "name": "Glazing",
+        "category": "Glass",
+        "surface": "Clear glass",
+        "pattern": "Empty"
+      }
+    ],
+    "composites": [
+      {
+        "name": "Existing wall 400",
+        "type": "IfcWallType",
+        "layers": [
+          {
+            "material": "Old masonry",
+            "thickness": 0.4,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Partition 150",
+        "type": "IfcWallType",
+        "layers": [
+          {
+            "material": "White tile cladding",
+            "thickness": 0.15,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Blue partition 150",
+        "type": "IfcWallType",
+        "layers": [
+          {
+            "material": "Blue tile cladding",
+            "thickness": 0.15,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Fin 120",
+        "type": "IfcWallType",
+        "layers": [
+          {
+            "material": "Aluminium fin",
+            "thickness": 0.12,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Glass wall 60",
+        "type": "IfcWallType",
+        "layers": [
+          {
+            "material": "Glazing",
+            "thickness": 0.06,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Pool tank 300",
+        "type": "IfcWallType",
+        "layers": [
+          {
+            "material": "White tile cladding",
+            "thickness": 0.3,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Slab 300",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Concrete",
+            "thickness": 0.3,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Canopy 250",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Yellow steel",
+            "thickness": 0.25,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Water 100",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Water",
+            "thickness": 0.1,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Deck 80",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Deck",
+            "thickness": 0.08,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Paving 150",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Paving",
+            "thickness": 0.15,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Road 100",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Road",
+            "thickness": 0.1,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Bay 1500",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Bay",
+            "thickness": 1.5,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Massing 12m",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Context massing",
+            "thickness": 12.0,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Massing 16m",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Context massing",
+            "thickness": 16.0,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Massing 22m",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Context massing",
+            "thickness": 22.0,
+            "core": true
+          }
+        ]
+      }
+    ]
+  },
+  "room_colors": {
+    "Pool hall": "#CDEFF2",
+    "Lobby": "#E7E2F1",
+    "Café": "#F6D5C8",
+    "Changing rooms": "#CFE8E2",
+    "Plant": "#D9D9D9",
+    "Gym": "#EEF3C8",
+    "Sports hall": "#EEF3C8",
+    "Gallery": "#E7E2F1",
+    "Studio": "#EEF3C8",
+    "Home": "#F2E3C6",
+    "Roof terrace": "#E8ECD2",
+    "Stair": "#ECECEC"
+  }
+}
