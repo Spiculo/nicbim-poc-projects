@@ -1,0 +1,325 @@
+{
+  "name": "Ceibo",
+  "style": "Modern and vertical. Slim lines, concrete and glass, green terraces.",
+  "colors": {
+    "dark": "#1F2A44",
+    "light": "#E9ECEF",
+    "accent1": "#D2382C",
+    "accent2": "#4E7D4F"
+  },
+  "fonts": {
+    "roles": {
+      "body": "Inter",
+      "heading": "Space Grotesk"
+    },
+    "files": {
+      "Inter": [
+        "Regular",
+        "Bold"
+      ],
+      "Space Grotesk": [
+        "Bold"
+      ]
+    }
+  },
+  "booklet_fonts": [
+    "Inter",
+    "Space Grotesk"
+  ],
+  "pens": {
+    "name": "Ceibo print",
+    "base": "Presentation",
+    "roles": {
+      "10": [
+        "#1F2A44",
+        0.5
+      ],
+      "11": [
+        "#55617A",
+        0.18
+      ],
+      "12": [
+        "#DCE0E8",
+        0.18
+      ],
+      "13": [
+        "#D2382C",
+        0.7
+      ],
+      "14": [
+        "#E07A70",
+        0.18
+      ],
+      "15": [
+        "#F5D8D4",
+        0.18
+      ],
+      "16": [
+        "#4E7D4F",
+        0.25
+      ],
+      "17": [
+        "#55617A",
+        0.18
+      ],
+      "18": [
+        "#8A8F99",
+        0.13
+      ],
+      "22": [
+        "#4E7D4F",
+        0.13
+      ],
+      "23": [
+        "#1F2A44",
+        0.18
+      ],
+      "24": [
+        "#D2382C",
+        0.13
+      ],
+      "25": [
+        "#55617A",
+        0.18
+      ],
+      "26": [
+        "#D2382C",
+        0.35
+      ]
+    }
+  },
+  "purpose": {
+    "name": "Ceibo presentation",
+    "visibility": "Everything",
+    "renovation": "Planned"
+  },
+  "sun": {
+    "mode": "time",
+    "latitude": -34.88,
+    "longitude": -56.21,
+    "date": "2027-01-15",
+    "time": "18:40",
+    "utc_offset": -3.0
+  },
+  "materials": {
+    "surfaces": [
+      {
+        "name": "Tower concrete",
+        "colour": "#C8C6C0",
+        "transparency": 0.0,
+        "shine": 0.05,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Clear glass",
+        "colour": "#9FBAC6",
+        "transparency": 0.55,
+        "shine": 0.9,
+        "reflectance": "GLASS"
+      },
+      {
+        "name": "Night blue",
+        "colour": "#1F2A44",
+        "transparency": 0.0,
+        "shine": 0.2,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Ceibo red",
+        "colour": "#D2382C",
+        "transparency": 0.0,
+        "shine": 0.15,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Garden green",
+        "colour": "#7FA36B",
+        "transparency": 0.0,
+        "shine": 0.05,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Timber",
+        "colour": "#B48A5A",
+        "transparency": 0.0,
+        "shine": 0.1,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Foliage",
+        "colour": "#4E7D4F",
+        "transparency": 0.0,
+        "shine": 0.05,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Paving",
+        "colour": "#CFCAC0",
+        "transparency": 0.0,
+        "shine": 0.05,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Context",
+        "colour": "#DDDAD2",
+        "transparency": 0.0,
+        "shine": 0.0,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "People",
+        "colour": "#C2574A",
+        "transparency": 0.0,
+        "shine": 0.1,
+        "reflectance": "MATT"
+      }
+    ],
+    "materials": [
+      {
+        "name": "Concrete",
+        "category": "Concrete",
+        "surface": "Tower concrete",
+        "pattern": "Concrete"
+      },
+      {
+        "name": "Glass",
+        "category": "Glass",
+        "surface": "Clear glass",
+        "pattern": "Empty"
+      },
+      {
+        "name": "Night blue steel",
+        "category": "Metal",
+        "surface": "Night blue",
+        "pattern": "Solid"
+      },
+      {
+        "name": "Ceibo red panels",
+        "category": "Finish",
+        "surface": "Ceibo red",
+        "pattern": "Solid"
+      },
+      {
+        "name": "Garden planting",
+        "category": "Other",
+        "surface": "Garden green",
+        "pattern": "Empty"
+      },
+      {
+        "name": "Timber deck",
+        "category": "Wood",
+        "surface": "Timber",
+        "pattern": "Diagonal"
+      },
+      {
+        "name": "Paving",
+        "category": "Finish",
+        "surface": "Paving",
+        "pattern": "Empty"
+      },
+      {
+        "name": "Context massing",
+        "category": "Other",
+        "surface": "Context",
+        "pattern": "Empty"
+      }
+    ],
+    "composites": [
+      {
+        "name": "Podium stone 400",
+        "type": "IfcWallType",
+        "layers": [
+          {
+            "material": "Concrete",
+            "thickness": 0.4,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Core wall 300",
+        "type": "IfcWallType",
+        "layers": [
+          {
+            "material": "Concrete",
+            "thickness": 0.3,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Glass wall 60",
+        "type": "IfcWallType",
+        "layers": [
+          {
+            "material": "Glass",
+            "thickness": 0.06,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Slab 300",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Concrete",
+            "thickness": 0.3,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Podium paving 150",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Paving",
+            "thickness": 0.15,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Garden deck 200",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Timber deck",
+            "thickness": 0.2,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Context 24m",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Context massing",
+            "thickness": 24.0,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Context 40m",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Context massing",
+            "thickness": 40.0,
+            "core": true
+          }
+        ]
+      }
+    ]
+  },
+  "room_colors": {
+    "School": "#DDEBCF",
+    "Health centre": "#D6E4F0",
+    "Shops": "#F6D5C8",
+    "Viewpoint": "#E7E2F1",
+    "Sky garden": "#E8ECD2"
+  }
+}
