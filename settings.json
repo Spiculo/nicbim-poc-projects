@@ -6513,7 +6513,14 @@
  "selection_sets": {},
  "sheet_files": [],
  "sheet_paper": "A1",
- "sheet_purposes": {},
+ "sheet_purposes": {
+  "A000": "Platform presentation",
+  "A101": "Platform presentation",
+  "A102": "Platform presentation",
+  "A201": "Platform presentation",
+  "A301": "Platform presentation",
+  "A901": "Platform presentation"
+ },
  "sheet_sets": {},
  "sketch_solver": "libslvs",
  "stair_arrow": "top",
