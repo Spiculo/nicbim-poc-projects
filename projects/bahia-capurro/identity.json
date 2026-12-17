@@ -1,0 +1,349 @@
+{
+  "name": "Estuary",
+  "style": "Raw, natural, built from timber, reeds and concrete. Loose, organic plans.",
+  "colors": {
+    "dark": "#43606C",
+    "light": "#EDE3D1",
+    "accent1": "#E07A3F",
+    "accent2": "#6B8F4E"
+  },
+  "fonts": {
+    "roles": {
+      "body": "Work Sans",
+      "heading": "Bricolage Grotesque"
+    },
+    "files": {
+      "Work Sans": [
+        "Regular",
+        "Bold"
+      ],
+      "Bricolage Grotesque": [
+        "Bold"
+      ]
+    }
+  },
+  "booklet_fonts": [
+    "Work Sans",
+    "Bricolage Grotesque"
+  ],
+  "pens": {
+    "name": "Estuary print",
+    "base": "Presentation",
+    "roles": {
+      "10": [
+        "#43606C",
+        0.5
+      ],
+      "11": [
+        "#6E8792",
+        0.18
+      ],
+      "12": [
+        "#DCE3E4",
+        0.18
+      ],
+      "13": [
+        "#6B8F4E",
+        0.7
+      ],
+      "14": [
+        "#8FAE78",
+        0.18
+      ],
+      "15": [
+        "#DDE8D2",
+        0.18
+      ],
+      "17": [
+        "#8A6A4A",
+        0.18
+      ],
+      "18": [
+        "#8A6A4A",
+        0.13
+      ],
+      "22": [
+        "#E07A3F",
+        0.13
+      ],
+      "23": [
+        "#33474F",
+        0.18
+      ],
+      "24": [
+        "#E07A3F",
+        0.13
+      ],
+      "25": [
+        "#6E8792",
+        0.18
+      ],
+      "26": [
+        "#E07A3F",
+        0.35
+      ]
+    }
+  },
+  "purpose": {
+    "name": "Estuary presentation",
+    "visibility": "Everything",
+    "renovation": "Everything"
+  },
+  "sun": {
+    "mode": "time",
+    "latitude": -34.87,
+    "longitude": -56.24,
+    "date": "2027-01-20",
+    "time": "19:20",
+    "utc_offset": -3.0
+  },
+  "materials": {
+    "surfaces": [
+      {
+        "name": "Bay water",
+        "colour": "#5E8794",
+        "transparency": 0.15,
+        "shine": 0.6,
+        "reflectance": "GLASS"
+      },
+      {
+        "name": "Pool water",
+        "colour": "#8FC6D6",
+        "transparency": 0.1,
+        "shine": 0.8,
+        "reflectance": "GLASS"
+      },
+      {
+        "name": "Sand",
+        "colour": "#E3D2B0",
+        "transparency": 0.0,
+        "shine": 0.05,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Timber deck",
+        "colour": "#B48A5A",
+        "transparency": 0.0,
+        "shine": 0.1,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Reed green",
+        "colour": "#6B8F4E",
+        "transparency": 0.0,
+        "shine": 0.05,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Sunset orange",
+        "colour": "#E07A3F",
+        "transparency": 0.0,
+        "shine": 0.1,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Shrub",
+        "colour": "#7FA060",
+        "transparency": 0.0,
+        "shine": 0.0,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Land grass",
+        "colour": "#9DB57F",
+        "transparency": 0.0,
+        "shine": 0.0,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Context",
+        "colour": "#DDD8CE",
+        "transparency": 0.0,
+        "shine": 0.0,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "White render",
+        "colour": "#F2EDE2",
+        "transparency": 0.0,
+        "shine": 0.1,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "People",
+        "colour": "#B5563C",
+        "transparency": 0.0,
+        "shine": 0.1,
+        "reflectance": "MATT"
+      },
+      {
+        "name": "Foliage",
+        "colour": "#6F9556",
+        "transparency": 0.0,
+        "shine": 0.05,
+        "reflectance": "MATT"
+      }
+    ],
+    "materials": [
+      {
+        "name": "Timber",
+        "category": "Wood",
+        "surface": "Timber deck",
+        "pattern": "Diagonal"
+      },
+      {
+        "name": "Reeds",
+        "category": "Other",
+        "surface": "Reed green",
+        "pattern": "Empty"
+      },
+      {
+        "name": "Sand",
+        "category": "Other",
+        "surface": "Sand",
+        "pattern": "Empty"
+      },
+      {
+        "name": "Orange steel",
+        "category": "Metal",
+        "surface": "Sunset orange",
+        "pattern": "Solid"
+      },
+      {
+        "name": "Grass",
+        "category": "Other",
+        "surface": "Land grass",
+        "pattern": "Empty"
+      },
+      {
+        "name": "Render",
+        "category": "Finish",
+        "surface": "White render",
+        "pattern": "Solid"
+      },
+      {
+        "name": "Bay water",
+        "category": "Other",
+        "surface": "Bay water",
+        "pattern": "Empty"
+      },
+      {
+        "name": "Pool water",
+        "category": "Other",
+        "surface": "Pool water",
+        "pattern": "Empty"
+      },
+      {
+        "name": "Context massing",
+        "category": "Other",
+        "surface": "Context",
+        "pattern": "Empty"
+      }
+    ],
+    "composites": [
+      {
+        "name": "Boardwalk 120",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Timber",
+            "thickness": 0.12,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Bath deck 200",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Timber",
+            "thickness": 0.2,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Bay 400",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Bay water",
+            "thickness": 4.0,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Pool water 100",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Pool water",
+            "thickness": 0.1,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Reed bed 300",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Reeds",
+            "thickness": 0.3,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Lawn 100",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Grass",
+            "thickness": 0.1,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Kiosk wall 200",
+        "type": "IfcWallType",
+        "layers": [
+          {
+            "material": "Render",
+            "thickness": 0.2,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Marker post 100",
+        "type": "IfcWallType",
+        "layers": [
+          {
+            "material": "Orange steel",
+            "thickness": 0.1,
+            "core": true
+          }
+        ]
+      },
+      {
+        "name": "Context 15m",
+        "type": "IfcSlabType",
+        "layers": [
+          {
+            "material": "Context massing",
+            "thickness": 15.0,
+            "core": true
+          }
+        ]
+      }
+    ]
+  },
+  "room_colors": {
+    "Boardwalk": "#E8ECD2",
+    "Kiosk": "#F6D5C8"
+  }
+}

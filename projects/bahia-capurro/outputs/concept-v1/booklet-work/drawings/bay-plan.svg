@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ifc="http://www.ifcopenshell.org/ns" width="1626.00mm" height="526.00mm" viewBox="-3.000 -188.000 1626.000 526.000" font-family="Work Sans">
+    <defs>
+        <marker id="arrowend" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+          <polygon points="0 0, 10 3.5, 0 7" />
+        </marker>
+        <marker id="arrowstart" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+          <polygon points="10 0, 0 3.5, 10 7" />
+        </marker>
+    </defs>
+    <g ifc:name="Elevation Bay plan" class="section" ifc:plane="[[1.000000,0.000000,0.000000,0.000000],[0.000000,1.000000,0.000000,0.000000],[0.000000,0.000000,1.000000,1.100000],[0.000000,0.000000,0.000000,1.000000]]" ifc:matrix3="[[10.000000,0.000000,10.000001],[0.000000,10.000000,594.999988],[0.000000,0.000000,1.000000]]">
+        <g id="product-35505de7-aa9c-4eb9-86e7-ed0fed00963c-body" class="IfcWall" ifc:name="Kiosk wall 200" ifc:guid="0rK5tdgfnEkORdxG$j09Oy"  stroke="#43606C" stroke-width="0.5" stroke-linecap="butt" fill="#DCE3E4" fill-rule="evenodd">
+            <path d="M1070.9999770612844,423.99999152286091 L1068.9999771059879,425.99999147815743 L1010.9999784023889,425.99999147815743 L1008.9999784470925,423.99999152286091 L1070.9999770612847,423.99999152286091"/>
+        </g>
+        <g id="product-87a320b6-8f0e-4c7f-be8b-be746b110e97-body" class="IfcWall" ifc:name="Kiosk wall 200" ifc:guid="27eo2sZmvCVxwBldHh4GwN"  stroke="#43606C" stroke-width="0.5" stroke-linecap="butt" fill="#DCE3E4" fill-rule="evenodd">
+            <path d="M1430.9999690146574,423.99999152286091 L1428.9999690593609,425.99999147815743 L1370.9999703557619,425.99999147815743 L1368.9999704004654,423.99999152286091 L1430.9999690146576,423.99999152286091"/>
+        </g>
+        <g id="product-90cd0a9f-d13e-4b1a-88b9-0a213a899765-body" class="IfcWall" ifc:name="Kiosk wall 200" ifc:guid="2GpGgVqJvB6eYv2Y4wYPTb"  stroke="#43606C" stroke-width="0.5" stroke-linecap="butt" fill="#DCE3E4" fill-rule="evenodd">
+            <path d="M1368.9999704004654,475.99999036057039 L1370.9999703557621,473.99999040527388 L1428.9999690593609,473.99999040527382 L1430.9999690146576,475.99999036057034 L1368.9999704004651,475.99999036057034"/>
+        </g>
+        <g id="product-9c58d2e5-dae4-4ee6-8c77-49501b6d39e2-body" class="IfcWall" ifc:name="Kiosk wall 200" ifc:guid="2SMDBbskHEventIL0RRJdY"  stroke="#43606C" stroke-width="0.5" stroke-linecap="butt" fill="#DCE3E4" fill-rule="evenodd">
+            <path d="M170.99999717785209,423.99999152286091 L168.99999722255555,425.99999147815743 L110.99999851895657,425.99999147815743 L108.99999856366003,423.99999152286091 L170.99999717785209,423.99999152286091"/>
+        </g>
+        <g id="product-ab96aa4c-decd-4928-857e-0b039b69995d-body" class="IfcWall" ifc:name="Kiosk wall 200" ifc:guid="2hbgfCtir9A8L_2mERQPbT"  stroke="#43606C" stroke-width="0.5" stroke-linecap="butt" fill="#DCE3E4" fill-rule="evenodd">
+            <path d="M108.99999856366007,475.99999036057034 L110.99999851895659,473.99999040527382 L168.99999722255558,473.99999040527382 L170.99999717785209,475.99999036057034 L108.99999856366007,475.99999036057034"/>
+        </g>
+        <g id="product-c1110a73-a3df-437d-9e44-6081e6cf518a-body" class="IfcWall" ifc:name="Kiosk wall 200" ifc:guid="314Gfpezz3VPv4O87cpr6A"  stroke="#43606C" stroke-width="0.5" stroke-linecap="butt" fill="#DCE3E4" fill-rule="evenodd">
+            <path d="M1008.9999784470925,475.99999036057034 L1010.999978402389,473.99999040527382 L1068.9999771059879,473.99999040527382 L1070.9999770612847,475.99999036057034 L1008.9999784470924,475.99999036057034"/>
+        </g>
+        <g id="product-09b85e62-1e33-4359-82f0-8ce610db2cab-body" class="IfcWall" ifc:name="Kiosk wall 200" ifc:guid="09k5vY7ZD3MOBmZEOGsooh"  stroke="#43606C" stroke-width="0.5" stroke-linecap="butt" fill="#DCE3E4" fill-rule="evenodd">
+            <path d="M408.99999185813749,455.99999080760517 L410.99999181343406,453.9999908523086 L588.99998783482408,453.99999085230866 L590.9999877901206,455.99999080760517 L408.99999185813749,455.99999080760517"/>
+        </g>
+        <g id="product-e0b0080e-d07b-4ea9-aee7-0b7f6311c0f7-body" class="IfcWall" ifc:name="Kiosk wall 200" ifc:guid="3Wi0WEq7jEgQxd2tzZ4S3t"  stroke="#43606C" stroke-width="0.5" stroke-linecap="butt" fill="#DCE3E4" fill-rule="evenodd">
+            <path d="M590.9999877901206,353.99999308748284 L588.99998783482408,355.99999304277935 L410.99999181343401,355.99999304277935 L408.99999185813743,353.99999308748289 L590.9999877901206,353.99999308748284"/>
+        </g>
+        <g id="product-149d6155-4de3-4845-99f4-e11fc8217e8e-body" class="IfcWall" ifc:name="Kiosk wall 200" ifc:guid="0KdM5LJUD8HPdquH$88NwE"  stroke="#43606C" stroke-width="0.5" stroke-linecap="butt" fill="#DCE3E4" fill-rule="evenodd">
+            <path d="M408.99999185813761,353.99999308748278 L410.99999181343412,355.99999304277935 L410.99999181343406,453.99999085230866 L408.99999185813749,455.99999080760523 L408.99999185813749,353.99999308748284"/>
+        </g>
+        <g id="product-8636850b-e0e1-4a4f-84ab-98fffe0355f2-body" class="IfcWall" ifc:name="Kiosk wall 200" ifc:guid="26DeKBuE5AJuIhcF$_0rNo"  stroke="#43606C" stroke-width="0.5" stroke-linecap="butt" fill="#DCE3E4" fill-rule="evenodd">
+            <path d="M590.9999877901206,455.99999080760517 L588.99998783482408,453.9999908523086 L588.99998783482397,355.99999304277935 L590.99998779012049,353.99999308748284 L590.99998779012049,455.99999080760517"/>
+        </g>
+        <g id="product-14351518-9395-40d3-8d02-b03220984664-body" class="IfcWall" ifc:name="Kiosk wall 200" ifc:guid="0KDHKOavL0quq2i38Wc4Pa"  stroke="#43606C" stroke-width="0.5" stroke-linecap="butt" fill="#DCE3E4" fill-rule="evenodd">
+            <path d="M1368.9999704004658,423.99999152286085 L1370.9999703557621,425.99999147815731 L1370.9999703557619,473.99999040527382 L1368.9999704004654,475.99999036057034 L1368.9999704004654,423.99999152286091"/>
+        </g>
+        <g id="product-540ddfad-031f-4b64-b0df-12eb66f53e64-body" class="IfcWall" ifc:name="Kiosk wall 200" ifc:guid="1K3T_j0nzBPB3V4kjczJva"  stroke="#43606C" stroke-width="0.5" stroke-linecap="butt" fill="#DCE3E4" fill-rule="evenodd">
+            <path d="M1070.9999770612844,475.99999036057034 L1068.9999771059879,473.99999040527382 L1068.9999771059879,425.99999147815743 L1070.9999770612847,423.99999152286091 L1070.9999770612844,475.99999036057034"/>
+        </g>
+        <g id="product-5a0a6dea-422e-46a3-aaa1-b2012a08d3d9-body" class="IfcWall" ifc:name="Kiosk wall 200" ifc:guid="1Q2ctgGYv6ewgXiW4g2DFP"  stroke="#43606C" stroke-width="0.5" stroke-linecap="butt" fill="#DCE3E4" fill-rule="evenodd">
+            <path d="M108.99999856366007,423.99999152286091 L110.99999851895657,425.99999147815743 L110.99999851895657,473.99999040527382 L108.99999856366007,475.99999036057034 L108.99999856366007,423.99999152286091"/>
+        </g>
+        <g id="product-79c7244c-2ba8-431b-a0ad-12159db42c35-body" class="IfcWall" ifc:name="Kiosk wall 200" ifc:guid="1vnoHCAwX36w2j4XMTj2mr"  stroke="#43606C" stroke-width="0.5" stroke-linecap="butt" fill="#DCE3E4" fill-rule="evenodd">
+            <path d="M170.99999717785212,475.99999036057034 L168.99999722255561,473.99999040527382 L168.99999722255555,425.99999147815743 L170.99999717785212,423.99999152286091 L170.99999717785209,475.99999036057034"/>
+        </g>
+        <g id="product-8d1abedd-7d6b-4146-ab88-8c5b3227e149-body" class="IfcWall" ifc:name="Kiosk wall 200" ifc:guid="2D6hxTVMj1Hgk8Z5io9_59"  stroke="#43606C" stroke-width="0.5" stroke-linecap="butt" fill="#DCE3E4" fill-rule="evenodd">
+            <path d="M1430.9999690146574,475.99999036057039 L1428.9999690593609,473.99999040527388 L1428.9999690593609,425.99999147815743 L1430.9999690146576,423.99999152286097 L1430.9999690146574,475.99999036057034"/>
+        </g>
+        <g id="product-ceda0ca9-59ca-4033-b0f6-966c7c94c495-body" class="IfcWall" ifc:name="Kiosk wall 200" ifc:guid="3EsWofMSf0Cx3sbcnybCIL"  stroke="#43606C" stroke-width="0.5" stroke-linecap="butt" fill="#DCE3E4" fill-rule="evenodd">
+            <path d="M1008.9999784470926,423.99999152286085 L1010.9999784023892,425.99999147815731 L1010.9999784023889,473.99999040527382 L1008.9999784470925,475.99999036057039 L1008.9999784470925,423.99999152286091"/>
+        </g>
+        <g id="product-29f38c8d-ed5b-4042-aca4-7f15c605664d" class="projection IfcSlab" ifc:name="Pool water 100" ifc:guid="0fyuoDxLj0GgoaVnN61MPD"  stroke="#8FAE78" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M889.99998110694969,-84.999997100102519 L609.99998736543739,-84.999997100102519"/>
+        </g>
+        <g id="product-35505de7-aa9c-4eb9-86e7-ed0fed00963c" class="projection IfcWall" ifc:name="Kiosk wall 200" ifc:guid="0rK5tdgfnEkORdxG$j09Oy"  stroke="#6E8792" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M1070.9999770612844,423.99999152286091 L1068.9999771059879,425.99999147815743"/>
+            <path d="M1068.9999771059879,425.99999147815743 L1010.999978402389,425.99999147815743"/>
+            <path d="M1010.9999784023889,425.99999147815743 L1008.9999784470924,423.99999152286091"/>
+            <path d="M1008.9999784470925,423.99999152286091 L1070.9999770612847,423.99999152286091"/>
+        </g>
+        <g id="product-87a320b6-8f0e-4c7f-be8b-be746b110e97" class="projection IfcWall" ifc:name="Kiosk wall 200" ifc:guid="27eo2sZmvCVxwBldHh4GwN"  stroke="#6E8792" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M1430.9999690146574,423.99999152286091 L1428.9999690593609,425.99999147815743"/>
+            <path d="M1428.9999690593609,425.99999147815743 L1370.9999703557619,425.99999147815743"/>
+            <path d="M1370.9999703557619,425.99999147815743 L1368.9999704004654,423.99999152286091"/>
+            <path d="M1368.9999704004654,423.99999152286091 L1430.9999690146574,423.99999152286091"/>
+        </g>
+        <g id="product-90cd0a9f-d13e-4b1a-88b9-0a213a899765" class="projection IfcWall" ifc:name="Kiosk wall 200" ifc:guid="2GpGgVqJvB6eYv2Y4wYPTb"  stroke="#6E8792" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M1368.9999704004654,475.99999036057034 L1370.9999703557619,473.99999040527382"/>
+            <path d="M1370.9999703557619,473.99999040527382 L1428.9999690593609,473.99999040527382"/>
+            <path d="M1428.9999690593609,473.99999040527382 L1430.9999690146574,475.99999036057034"/>
+            <path d="M1430.9999690146574,475.99999036057034 L1368.9999704004654,475.99999036057034"/>
+        </g>
+        <g id="product-9c58d2e5-dae4-4ee6-8c77-49501b6d39e2" class="projection IfcWall" ifc:name="Kiosk wall 200" ifc:guid="2SMDBbskHEventIL0RRJdY"  stroke="#6E8792" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M170.99999717785209,423.99999152286091 L168.99999722255558,425.99999147815743"/>
+            <path d="M168.99999722255555,425.99999147815743 L110.99999851895657,425.99999147815743"/>
+            <path d="M110.99999851895657,425.99999147815743 L108.99999856366004,423.99999152286091"/>
+            <path d="M108.99999856366004,423.99999152286091 L170.99999717785204,423.99999152286091"/>
+        </g>
+        <g id="product-ab96aa4c-decd-4928-857e-0b039b69995d" class="projection IfcWall" ifc:name="Kiosk wall 200" ifc:guid="2hbgfCtir9A8L_2mERQPbT"  stroke="#6E8792" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M108.99999856366007,475.99999036057034 L110.99999851895657,473.99999040527382"/>
+            <path d="M110.99999851895657,473.99999040527382 L168.99999722255555,473.99999040527382"/>
+            <path d="M168.99999722255555,473.99999040527382 L170.99999717785209,475.99999036057034"/>
+            <path d="M170.99999717785209,475.99999036057034 L108.99999856366009,475.99999036057034"/>
+        </g>
+        <g id="product-c1110a73-a3df-437d-9e44-6081e6cf518a" class="projection IfcWall" ifc:name="Kiosk wall 200" ifc:guid="314Gfpezz3VPv4O87cpr6A"  stroke="#6E8792" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M1008.9999784470925,475.99999036057034 L1010.999978402389,473.99999040527382"/>
+            <path d="M1010.9999784023889,473.99999040527382 L1068.9999771059879,473.99999040527382"/>
+            <path d="M1068.9999771059879,473.99999040527382 L1070.9999770612847,475.99999036057034"/>
+            <path d="M1070.9999770612844,475.99999036057034 L1008.9999784470924,475.99999036057034"/>
+        </g>
+        <g id="product-09b85e62-1e33-4359-82f0-8ce610db2cab" class="projection IfcWall" ifc:name="Kiosk wall 200" ifc:guid="09k5vY7ZD3MOBmZEOGsooh"  stroke="#6E8792" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M408.99999185813749,455.99999080760517 L410.99999181343406,453.99999085230866"/>
+            <path d="M410.99999181343406,453.99999085230866 L588.99998783482408,453.99999085230866"/>
+            <path d="M588.99998783482408,453.99999085230866 L590.99998779012049,455.99999080760517"/>
+            <path d="M590.99998779012049,455.99999080760517 L408.99999185813749,455.99999080760517"/>
+        </g>
+        <g id="product-e0b0080e-d07b-4ea9-aee7-0b7f6311c0f7" class="projection IfcWall" ifc:name="Kiosk wall 200" ifc:guid="3Wi0WEq7jEgQxd2tzZ4S3t"  stroke="#6E8792" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M590.99998779012049,353.99999308748284 L588.99998783482397,355.99999304277935"/>
+            <path d="M588.99998783482397,355.99999304277935 L410.99999181343401,355.99999304277935"/>
+            <path d="M410.99999181343401,355.99999304277935 L408.99999185813749,353.99999308748284"/>
+            <path d="M408.99999185813749,353.99999308748284 L590.99998779012049,353.99999308748284"/>
+        </g>
+        <g id="product-149d6155-4de3-4845-99f4-e11fc8217e8e" class="projection IfcWall" ifc:name="Kiosk wall 200" ifc:guid="0KdM5LJUD8HPdquH$88NwE"  stroke="#6E8792" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M408.99999185813749,353.99999308748284 L410.99999181343406,355.99999304277935"/>
+            <path d="M410.99999181343406,355.99999304277935 L410.99999181343406,453.99999085230866"/>
+            <path d="M410.99999181343406,453.99999085230866 L408.99999185813749,455.99999080760517"/>
+            <path d="M408.99999185813749,455.99999080760517 L408.99999185813749,353.99999308748284"/>
+        </g>
+        <g id="product-8636850b-e0e1-4a4f-84ab-98fffe0355f2" class="projection IfcWall" ifc:name="Kiosk wall 200" ifc:guid="26DeKBuE5AJuIhcF$_0rNo"  stroke="#6E8792" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M590.99998779012049,455.99999080760517 L588.99998783482397,453.99999085230866"/>
+            <path d="M588.99998783482397,453.99999085230866 L588.99998783482397,355.99999304277935"/>
+            <path d="M588.99998783482397,355.99999304277935 L590.99998779012049,353.99999308748284"/>
+            <path d="M590.99998779012049,353.99999308748284 L590.99998779012049,455.99999080760517"/>
+        </g>
+        <g id="product-0e9545a0-ed34-4c20-b337-5756c9094096" class="projection IfcSlab" ifc:name="Bay 400" ifc:guid="0EbKMWxJHC8BCtLrR92K2M"  stroke="#8FAE78" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M-789.9999813421241,154.99999753547945 L30.000000329447666,154.99999753547945"/>
+            <path d="M389.99999228282064,154.99999753547945 L2609.9999426619538,154.99999753547945"/>
+            <path d="M2609.9999426619538,154.99999753547945 L2609.9999426619538,-1704.9999608902808"/>
+            <path d="M2609.9999426619538,-1704.9999608902808 L-789.9999813421241,-1704.9999608902808"/>
+            <path d="M-789.9999813421241,-1704.9999608902808 L-789.9999813421241,154.99999753547945"/>
+        </g>
+        <g id="product-917c16f5-00f5-469f-a3a6-8347f0feef2f" class="projection IfcSlab" ifc:name="Reed bed 300" ifc:guid="2HV1Rr0FL6dwEcWqVm$kyl"  stroke="#8FAE78" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M30.000000329447666,154.99999753547945 L389.99999228282064,154.99999753547945"/>
+            <path d="M389.99999228282064,154.99999753547945 L389.99999228282064,94.999998876583959"/>
+            <path d="M389.99999228282064,94.999998876583959 L30.000000329447666,94.999998876583959"/>
+            <path d="M30.000000329447666,94.999998876583959 L30.000000329447666,154.99999753547945"/>
+        </g>
+        <g id="product-14351518-9395-40d3-8d02-b03220984664" class="projection IfcWall" ifc:name="Kiosk wall 200" ifc:guid="0KDHKOavL0quq2i38Wc4Pa"  stroke="#6E8792" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M1368.9999704004654,423.99999152286091 L1370.9999703557619,425.99999147815743"/>
+            <path d="M1370.9999703557619,425.99999147815743 L1370.9999703557619,473.99999040527382"/>
+            <path d="M1370.9999703557619,473.99999040527382 L1368.9999704004654,475.99999036057034"/>
+            <path d="M1368.9999704004654,475.99999036057034 L1368.9999704004654,423.99999152286091"/>
+        </g>
+        <g id="product-540ddfad-031f-4b64-b0df-12eb66f53e64" class="projection IfcWall" ifc:name="Kiosk wall 200" ifc:guid="1K3T_j0nzBPB3V4kjczJva"  stroke="#6E8792" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M1070.9999770612844,475.99999036057034 L1068.9999771059879,473.99999040527382"/>
+            <path d="M1068.9999771059879,473.99999040527382 L1068.9999771059879,425.99999147815743"/>
+            <path d="M1068.9999771059879,425.99999147815743 L1070.9999770612847,423.99999152286091"/>
+            <path d="M1070.9999770612844,423.99999152286091 L1070.9999770612844,475.99999036057034"/>
+        </g>
+        <g id="product-5a0a6dea-422e-46a3-aaa1-b2012a08d3d9" class="projection IfcWall" ifc:name="Kiosk wall 200" ifc:guid="1Q2ctgGYv6ewgXiW4g2DFP"  stroke="#6E8792" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M108.99999856366007,423.99999152286091 L110.99999851895657,425.99999147815743"/>
+            <path d="M110.99999851895657,425.99999147815743 L110.99999851895657,473.99999040527382"/>
+            <path d="M110.99999851895657,473.99999040527382 L108.99999856366007,475.99999036057034"/>
+            <path d="M108.99999856366007,475.99999036057034 L108.99999856366007,423.99999152286091"/>
+        </g>
+        <g id="product-79c7244c-2ba8-431b-a0ad-12159db42c35" class="projection IfcWall" ifc:name="Kiosk wall 200" ifc:guid="1vnoHCAwX36w2j4XMTj2mr"  stroke="#6E8792" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M170.99999717785209,475.99999036057034 L168.99999722255558,473.99999040527382"/>
+            <path d="M168.99999722255555,473.99999040527382 L168.99999722255555,425.99999147815743"/>
+            <path d="M168.99999722255555,425.99999147815743 L170.99999717785209,423.99999152286091"/>
+            <path d="M170.99999717785209,423.99999152286091 L170.99999717785209,475.99999036057034"/>
+        </g>
+        <g id="product-8d1abedd-7d6b-4146-ab88-8c5b3227e149" class="projection IfcWall" ifc:name="Kiosk wall 200" ifc:guid="2D6hxTVMj1Hgk8Z5io9_59"  stroke="#6E8792" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M1430.9999690146574,475.99999036057034 L1428.9999690593609,473.99999040527382"/>
+            <path d="M1428.9999690593609,473.99999040527382 L1428.9999690593609,425.99999147815743"/>
+            <path d="M1428.9999690593609,425.99999147815743 L1430.9999690146574,423.99999152286091"/>
+            <path d="M1430.9999690146574,423.99999152286091 L1430.9999690146574,475.99999036057034"/>
+        </g>
+        <g id="product-ceda0ca9-59ca-4033-b0f6-966c7c94c495" class="projection IfcWall" ifc:name="Kiosk wall 200" ifc:guid="3EsWofMSf0Cx3sbcnybCIL"  stroke="#6E8792" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M1008.9999784470925,423.99999152286091 L1010.999978402389,425.99999147815743"/>
+            <path d="M1010.9999784023889,425.99999147815743 L1010.9999784023889,473.99999040527382"/>
+            <path d="M1010.9999784023889,473.99999040527382 L1008.9999784470924,475.99999036057034"/>
+            <path d="M1008.9999784470925,475.99999036057034 L1008.9999784470925,423.99999152286091"/>
+        </g>
+        <g id="product-a910028f-f44d-441e-8137-08658c164cad" class="projection IfcSlab" ifc:name="Bath deck 200" ifc:guid="2f40AFz4r47e4t26MC5aoj"  stroke="#8FAE78" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M569.99998825950706,54.999999770653631 L929.99998021288002,54.999999770653631"/>
+            <path d="M929.99998021288002,54.999999770653631 L929.99998021288002,15.000000664723302"/>
+            <path d="M929.99998021288002,15.000000664723302 L569.99998825950706,15.000000664723302"/>
+            <path d="M569.99998825950706,15.000000664723302 L569.99998825950706,54.999999770653631"/>
+        </g>
+        <g id="product-c3a88e81-39b6-427f-b5eb-f00cf4bf6530" class="projection IfcSlab" ifc:name="Bath deck 200" ifc:guid="33g8w1ERP2VxNhy0pqlsKm"  stroke="#8FAE78" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M569.99998825950706,15.000000664723302 L609.99998736543739,15.000000664723302"/>
+            <path d="M609.99998736543739,15.000000664723302 L609.99998736543739,-84.999997100102519"/>
+            <path d="M609.99998736543739,-84.999997100102519 L569.99998825950706,-84.999997100102519"/>
+            <path d="M569.99998825950706,-84.999997100102519 L569.99998825950706,15.000000664723302"/>
+        </g>
+        <g id="product-a7d5518e-7c9e-44ce-aa22-77bc87e50f61" class="projection IfcSlab" ifc:name="Bath deck 200" ifc:guid="2drL6EV9v4pgeYTxo7vGzX"  stroke="#8FAE78" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M889.99998110694969,15.000000664723302 L929.99998021288002,15.000000664723302"/>
+            <path d="M929.99998021288002,15.000000664723302 L929.99998021288002,-84.999997100102519"/>
+            <path d="M929.99998021288002,-84.999997100102519 L889.99998110694969,-84.999997100102519"/>
+            <path d="M889.99998110694969,-84.999997100102519 L889.99998110694969,15.000000664723302"/>
+        </g>
+    </g>
+<defs><clipPath id="kimbim-annotation-crop-26KgGIQr51GePgG3BYGJZW"><rect x="-3.000" y="-188.000" width="1626.000" height="526.000"/></clipPath></defs>
+<g clip-path="url(#kimbim-annotation-crop-26KgGIQr51GePgG3BYGJZW)" class="kimbim-overlay" fill="none" stroke="#000000" stroke-width="0.18" font-family="Work Sans">
+<g data-kind="marker">
+<path d="M770.000,655.000 L770.000,-205.000"/>
+<path d="M770.000,655.000 L762.000,655.000"/>
+<path d="M764.500,653.500 L762.000,655.000 L764.500,656.500"/>
+<path d="M770.000,-205.000 L762.000,-205.000"/>
+<path d="M764.500,-206.500 L762.000,-205.000 L764.500,-203.500"/>
+<text fill="#000000" stroke="none" x="770.000" y="661.000" font-size="2.500" text-anchor="middle" dominant-baseline="central">Section A-A</text>
+<path d="M-20.000,541.000 L-14.000,545.000 L-20.000,549.000 Z"/>
+<text fill="#000000" stroke="none" x="-26.000" y="545.000" font-size="2.500" text-anchor="end" dominant-baseline="central">West elevation</text>
+<path d="M140.000,549.000 L134.000,545.000 L140.000,541.000 Z"/>
+<text fill="#000000" stroke="none" x="146.000" y="545.000" font-size="2.500" text-anchor="start" dominant-baseline="central">East elevation</text>
+<path d="M-50.000,95.000 L1670.000,95.000"/>
+<path d="M-50.000,95.000 L-50.000,87.000"/>
+<path d="M-48.500,89.500 L-50.000,87.000 L-51.500,89.500"/>
+<path d="M1670.000,95.000 L1670.000,87.000"/>
+<path d="M1671.500,89.500 L1670.000,87.000 L1668.500,89.500"/>
+<text fill="#000000" stroke="none" x="-56.000" y="95.000" font-size="2.500" text-anchor="middle" dominant-baseline="central">Section B-B</text>
+<path d="M56.000,625.000 L60.000,619.000 L64.000,625.000 Z"/>
+<text fill="#000000" stroke="none" x="60.000" y="631.000" font-size="2.500" text-anchor="middle" dominant-baseline="central">Park elevation</text>
+<path d="M64.000,465.000 L60.000,471.000 L56.000,465.000 Z"/>
+<text fill="#000000" stroke="none" x="60.000" y="459.000" font-size="2.500" text-anchor="middle" dominant-baseline="central">Bay elevation</text>
+</g>
+</g>
+</svg>
