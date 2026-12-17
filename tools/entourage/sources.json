@@ -1,0 +1,912 @@
+{
+ "person_man_a": {
+  "from": "polypizza",
+  "id": "HMnuH5geEG",
+  "kind": "person"
+ },
+ "person_man_b": {
+  "from": "polypizza",
+  "id": "fjHyMd5Wxw",
+  "kind": "person"
+ },
+ "person_woman_a": {
+  "from": "polypizza",
+  "id": "AQsd9ngvKU",
+  "kind": "person"
+ },
+ "person_woman_casual": {
+  "from": "polypizza",
+  "id": "jpKRgGDxhk",
+  "kind": "person"
+ },
+ "person_man_suit": {
+  "from": "polypizza",
+  "id": "mQnGoME1ez",
+  "kind": "person"
+ },
+ "person_man_sleeves": {
+  "from": "polypizza",
+  "id": "DLptRuewTn",
+  "kind": "person"
+ },
+ "person_worker": {
+  "from": "polypizza",
+  "id": "Yg2bQZO6Hj",
+  "kind": "person"
+ },
+ "person_woman_dress": {
+  "from": "polypizza",
+  "id": "zMyPlQXBzq",
+  "kind": "person"
+ },
+ "person_woman_tank": {
+  "from": "polypizza",
+  "id": "XqzeZGB7iU",
+  "kind": "person"
+ },
+ "person_casual": {
+  "from": "polypizza",
+  "id": "kZ3DmIoGip",
+  "kind": "person"
+ },
+ "person_hoodie": {
+  "from": "polypizza",
+  "id": "gKLBoRsyKe",
+  "kind": "person"
+ },
+ "person_woman_anim_a": {
+  "from": "polypizza",
+  "id": "nIItLV9nxS",
+  "kind": "person"
+ },
+ "person_woman_anim_b": {
+  "from": "polypizza",
+  "id": "9kF7eTDbhO",
+  "kind": "person"
+ },
+ "person_human_anim": {
+  "from": "polypizza",
+  "id": "c3Ibh9I3udk",
+  "kind": "person"
+ },
+ "person_pm_woman_a": {
+  "from": "polypizza",
+  "id": "MecWbYSEVe",
+  "kind": "person"
+ },
+ "person_pm_woman_b": {
+  "from": "polypizza",
+  "id": "usAZvwbH0Y",
+  "kind": "person"
+ },
+ "person_pm_woman_c": {
+  "from": "polypizza",
+  "id": "QeIc9Mzjzs",
+  "kind": "person"
+ },
+ "person_pm_man_a": {
+  "from": "polypizza",
+  "id": "nbLBTJMg0b",
+  "kind": "person"
+ },
+ "person_pm_man_b": {
+  "from": "polypizza",
+  "id": "3w4Bgw7Phn",
+  "kind": "person"
+ },
+ "person_pm_man_c": {
+  "from": "polypizza",
+  "id": "2G9QuLYmfT",
+  "kind": "person"
+ },
+ "nature_birch": {
+  "from": "polypizza",
+  "id": "1X06RgvSr6",
+  "kind": "nature-set"
+ },
+ "nature_set_a": {
+  "from": "polypizza",
+  "id": "26H2UlEtWA",
+  "kind": "nature-set"
+ },
+ "nature_set_b": {
+  "from": "polypizza",
+  "id": "etFGNvsiFv",
+  "kind": "nature-set"
+ },
+ "nature_set_c": {
+  "from": "polypizza",
+  "id": "F5I0Q7TwO5",
+  "kind": "nature-set"
+ },
+ "nature_set_d": {
+  "from": "polypizza",
+  "id": "gYhoEOKItJ",
+  "kind": "nature-set"
+ },
+ "nature_set_e": {
+  "from": "polypizza",
+  "id": "iGFtQd0PJO",
+  "kind": "nature-set"
+ },
+ "nature_set_f": {
+  "from": "polypizza",
+  "id": "J2h3HrO356",
+  "kind": "nature-set"
+ },
+ "nature_set_g": {
+  "from": "polypizza",
+  "id": "NBUxHir6FJ",
+  "kind": "nature-set"
+ },
+ "nature_set_h": {
+  "from": "polypizza",
+  "id": "R7qMWzb7nk",
+  "kind": "nature-set"
+ },
+ "nature_set_i": {
+  "from": "polypizza",
+  "id": "UGTOzcO3P2",
+  "kind": "nature-set"
+ },
+ "nature_set_j": {
+  "from": "polypizza",
+  "id": "VYslw9DEi6",
+  "kind": "nature-set"
+ },
+ "nature_set_k": {
+  "from": "polypizza",
+  "id": "w8ZaiYjK8C",
+  "kind": "nature-set"
+ },
+ "kn_tree_default": {
+  "from": "kenney",
+  "id": "nature/tree_default.glb",
+  "kind": "plant"
+ },
+ "kn_tree_oak": {
+  "from": "kenney",
+  "id": "nature/tree_oak.glb",
+  "kind": "plant"
+ },
+ "kn_tree_detailed": {
+  "from": "kenney",
+  "id": "nature/tree_detailed.glb",
+  "kind": "plant"
+ },
+ "kn_tree_fat": {
+  "from": "kenney",
+  "id": "nature/tree_fat.glb",
+  "kind": "plant"
+ },
+ "kn_tree_tall": {
+  "from": "kenney",
+  "id": "nature/tree_tall.glb",
+  "kind": "plant"
+ },
+ "kn_tree_simple": {
+  "from": "kenney",
+  "id": "nature/tree_simple.glb",
+  "kind": "plant"
+ },
+ "kn_tree_plateau": {
+  "from": "kenney",
+  "id": "nature/tree_plateau.glb",
+  "kind": "plant"
+ },
+ "kn_tree_palm": {
+  "from": "kenney",
+  "id": "nature/tree_palm.glb",
+  "kind": "plant"
+ },
+ "kn_tree_palmTall": {
+  "from": "kenney",
+  "id": "nature/tree_palmTall.glb",
+  "kind": "plant"
+ },
+ "kn_tree_palmDetailedTall": {
+  "from": "kenney",
+  "id": "nature/tree_palmDetailedTall.glb",
+  "kind": "plant"
+ },
+ "kn_tree_palmDetailedShort": {
+  "from": "kenney",
+  "id": "nature/tree_palmDetailedShort.glb",
+  "kind": "plant"
+ },
+ "kn_tree_pineRoundA": {
+  "from": "kenney",
+  "id": "nature/tree_pineRoundA.glb",
+  "kind": "plant"
+ },
+ "kn_tree_pineTallA_detailed": {
+  "from": "kenney",
+  "id": "nature/tree_pineTallA_detailed.glb",
+  "kind": "plant"
+ },
+ "kn_tree_cone": {
+  "from": "kenney",
+  "id": "nature/tree_cone.glb",
+  "kind": "plant"
+ },
+ "kn_plant_bush": {
+  "from": "kenney",
+  "id": "nature/plant_bush.glb",
+  "kind": "plant"
+ },
+ "kn_plant_bushLarge": {
+  "from": "kenney",
+  "id": "nature/plant_bushLarge.glb",
+  "kind": "plant"
+ },
+ "kn_plant_bushDetailed": {
+  "from": "kenney",
+  "id": "nature/plant_bushDetailed.glb",
+  "kind": "plant"
+ },
+ "kn_plant_flatTall": {
+  "from": "kenney",
+  "id": "nature/plant_flatTall.glb",
+  "kind": "plant"
+ },
+ "kn_grass_large": {
+  "from": "kenney",
+  "id": "nature/grass_large.glb",
+  "kind": "plant"
+ },
+ "kn_flower_purpleA": {
+  "from": "kenney",
+  "id": "nature/flower_purpleA.glb",
+  "kind": "plant"
+ },
+ "kn_flower_redA": {
+  "from": "kenney",
+  "id": "nature/flower_redA.glb",
+  "kind": "plant"
+ },
+ "kn_flower_yellowA": {
+  "from": "kenney",
+  "id": "nature/flower_yellowA.glb",
+  "kind": "plant"
+ },
+ "kn_rock_largeA": {
+  "from": "kenney",
+  "id": "nature/rock_largeA.glb",
+  "kind": "plant"
+ },
+ "kn_stone_largeA": {
+  "from": "kenney",
+  "id": "nature/stone_largeA.glb",
+  "kind": "plant"
+ },
+ "kf_bench": {
+  "from": "kenney",
+  "id": "furniture/bench.glb",
+  "kind": "furniture"
+ },
+ "kf_benchCushion": {
+  "from": "kenney",
+  "id": "furniture/benchCushion.glb",
+  "kind": "furniture"
+ },
+ "kf_bedDouble": {
+  "from": "kenney",
+  "id": "furniture/bedDouble.glb",
+  "kind": "furniture"
+ },
+ "kf_bedSingle": {
+  "from": "kenney",
+  "id": "furniture/bedSingle.glb",
+  "kind": "furniture"
+ },
+ "kf_bedBunk": {
+  "from": "kenney",
+  "id": "furniture/bedBunk.glb",
+  "kind": "furniture"
+ },
+ "kf_bookcaseOpen": {
+  "from": "kenney",
+  "id": "furniture/bookcaseOpen.glb",
+  "kind": "furniture"
+ },
+ "kf_bookcaseClosedWide": {
+  "from": "kenney",
+  "id": "furniture/bookcaseClosedWide.glb",
+  "kind": "furniture"
+ },
+ "kf_chair": {
+  "from": "kenney",
+  "id": "furniture/chair.glb",
+  "kind": "furniture"
+ },
+ "kf_chairCushion": {
+  "from": "kenney",
+  "id": "furniture/chairCushion.glb",
+  "kind": "furniture"
+ },
+ "kf_chairDesk": {
+  "from": "kenney",
+  "id": "furniture/chairDesk.glb",
+  "kind": "furniture"
+ },
+ "kf_chairModernCushion": {
+  "from": "kenney",
+  "id": "furniture/chairModernCushion.glb",
+  "kind": "furniture"
+ },
+ "kf_chairRounded": {
+  "from": "kenney",
+  "id": "furniture/chairRounded.glb",
+  "kind": "furniture"
+ },
+ "kf_desk": {
+  "from": "kenney",
+  "id": "furniture/desk.glb",
+  "kind": "furniture"
+ },
+ "kf_kitchenBar": {
+  "from": "kenney",
+  "id": "furniture/kitchenBar.glb",
+  "kind": "furniture"
+ },
+ "kf_kitchenCabinet": {
+  "from": "kenney",
+  "id": "furniture/kitchenCabinet.glb",
+  "kind": "furniture"
+ },
+ "kf_kitchenCabinetUpper": {
+  "from": "kenney",
+  "id": "furniture/kitchenCabinetUpper.glb",
+  "kind": "furniture"
+ },
+ "kf_kitchenFridgeLarge": {
+  "from": "kenney",
+  "id": "furniture/kitchenFridgeLarge.glb",
+  "kind": "furniture"
+ },
+ "kf_kitchenSink": {
+  "from": "kenney",
+  "id": "furniture/kitchenSink.glb",
+  "kind": "furniture"
+ },
+ "kf_kitchenStove": {
+  "from": "kenney",
+  "id": "furniture/kitchenStove.glb",
+  "kind": "furniture"
+ },
+ "kf_lampRoundFloor": {
+  "from": "kenney",
+  "id": "furniture/lampRoundFloor.glb",
+  "kind": "furniture"
+ },
+ "kf_lampSquareFloor": {
+  "from": "kenney",
+  "id": "furniture/lampSquareFloor.glb",
+  "kind": "furniture"
+ },
+ "kf_loungeChair": {
+  "from": "kenney",
+  "id": "furniture/loungeChair.glb",
+  "kind": "furniture"
+ },
+ "kf_loungeDesignChair": {
+  "from": "kenney",
+  "id": "furniture/loungeDesignChair.glb",
+  "kind": "furniture"
+ },
+ "kf_loungeDesignSofa": {
+  "from": "kenney",
+  "id": "furniture/loungeDesignSofa.glb",
+  "kind": "furniture"
+ },
+ "kf_loungeSofa": {
+  "from": "kenney",
+  "id": "furniture/loungeSofa.glb",
+  "kind": "furniture"
+ },
+ "kf_loungeSofaCorner": {
+  "from": "kenney",
+  "id": "furniture/loungeSofaCorner.glb",
+  "kind": "furniture"
+ },
+ "kf_loungeSofaLong": {
+  "from": "kenney",
+  "id": "furniture/loungeSofaLong.glb",
+  "kind": "furniture"
+ },
+ "kf_pottedPlant": {
+  "from": "kenney",
+  "id": "furniture/pottedPlant.glb",
+  "kind": "furniture"
+ },
+ "kf_plantSmall1": {
+  "from": "kenney",
+  "id": "furniture/plantSmall1.glb",
+  "kind": "furniture"
+ },
+ "kf_rugRectangle": {
+  "from": "kenney",
+  "id": "furniture/rugRectangle.glb",
+  "kind": "furniture"
+ },
+ "kf_rugRound": {
+  "from": "kenney",
+  "id": "furniture/rugRound.glb",
+  "kind": "furniture"
+ },
+ "kf_sideTable": {
+  "from": "kenney",
+  "id": "furniture/sideTable.glb",
+  "kind": "furniture"
+ },
+ "kf_stoolBar": {
+  "from": "kenney",
+  "id": "furniture/stoolBar.glb",
+  "kind": "furniture"
+ },
+ "kf_table": {
+  "from": "kenney",
+  "id": "furniture/table.glb",
+  "kind": "furniture"
+ },
+ "kf_tableCoffee": {
+  "from": "kenney",
+  "id": "furniture/tableCoffee.glb",
+  "kind": "furniture"
+ },
+ "kf_tableGlass": {
+  "from": "kenney",
+  "id": "furniture/tableGlass.glb",
+  "kind": "furniture"
+ },
+ "kf_tableRound": {
+  "from": "kenney",
+  "id": "furniture/tableRound.glb",
+  "kind": "furniture"
+ },
+ "kf_tableCross": {
+  "from": "kenney",
+  "id": "furniture/tableCross.glb",
+  "kind": "furniture"
+ },
+ "kf_televisionModern": {
+  "from": "kenney",
+  "id": "furniture/televisionModern.glb",
+  "kind": "furniture"
+ },
+ "kf_toilet": {
+  "from": "kenney",
+  "id": "furniture/toilet.glb",
+  "kind": "furniture"
+ },
+ "kf_bathroomSink": {
+  "from": "kenney",
+  "id": "furniture/bathroomSink.glb",
+  "kind": "furniture"
+ },
+ "kf_shower": {
+  "from": "kenney",
+  "id": "furniture/shower.glb",
+  "kind": "furniture"
+ },
+ "kf_bathtub": {
+  "from": "kenney",
+  "id": "furniture/bathtub.glb",
+  "kind": "furniture"
+ },
+ "kf_washer": {
+  "from": "kenney",
+  "id": "furniture/washer.glb",
+  "kind": "furniture"
+ },
+ "kf_computerScreen": {
+  "from": "kenney",
+  "id": "furniture/computerScreen.glb",
+  "kind": "furniture"
+ },
+ "kf_laptop": {
+  "from": "kenney",
+  "id": "furniture/laptop.glb",
+  "kind": "furniture"
+ },
+ "kf_cabinetTelevision": {
+  "from": "kenney",
+  "id": "furniture/cabinetTelevision.glb",
+  "kind": "furniture"
+ },
+ "kf_coatRackStanding": {
+  "from": "kenney",
+  "id": "furniture/coatRackStanding.glb",
+  "kind": "furniture"
+ },
+ "kf_trashcan": {
+  "from": "kenney",
+  "id": "furniture/trashcan.glb",
+  "kind": "furniture"
+ },
+ "kf_books": {
+  "from": "kenney",
+  "id": "furniture/books.glb",
+  "kind": "furniture"
+ },
+ "car_sedan": {
+  "from": "kenney",
+  "id": "car/sedan.glb",
+  "kind": "vehicle"
+ },
+ "car_suv": {
+  "from": "kenney",
+  "id": "car/suv.glb",
+  "kind": "vehicle"
+ },
+ "car_taxi": {
+  "from": "kenney",
+  "id": "car/taxi.glb",
+  "kind": "vehicle"
+ },
+ "car_van": {
+  "from": "kenney",
+  "id": "car/van.glb",
+  "kind": "vehicle"
+ },
+ "car_delivery": {
+  "from": "kenney",
+  "id": "car/delivery.glb",
+  "kind": "vehicle"
+ },
+ "car_hatchback-sports": {
+  "from": "kenney",
+  "id": "car/hatchback-sports.glb",
+  "kind": "vehicle"
+ },
+ "car_suv-luxury": {
+  "from": "kenney",
+  "id": "car/suv-luxury.glb",
+  "kind": "vehicle"
+ },
+ "car_truck": {
+  "from": "kenney",
+  "id": "car/truck.glb",
+  "kind": "vehicle"
+ },
+ "car_garbage-truck": {
+  "from": "kenney",
+  "id": "car/garbage-truck.glb",
+  "kind": "vehicle"
+ },
+ "wc_boat-fishing-small": {
+  "from": "kenney",
+  "id": "watercraft/boat-fishing-small.glb",
+  "kind": "vehicle"
+ },
+ "wc_boat-sail-a": {
+  "from": "kenney",
+  "id": "watercraft/boat-sail-a.glb",
+  "kind": "vehicle"
+ },
+ "wc_boat-sail-b": {
+  "from": "kenney",
+  "id": "watercraft/boat-sail-b.glb",
+  "kind": "vehicle"
+ },
+ "wc_boat-row-small": {
+  "from": "kenney",
+  "id": "watercraft/boat-row-small.glb",
+  "kind": "vehicle"
+ },
+ "wc_boat-row-large": {
+  "from": "kenney",
+  "id": "watercraft/boat-row-large.glb",
+  "kind": "vehicle"
+ },
+ "wc_boat-tug-a": {
+  "from": "kenney",
+  "id": "watercraft/boat-tug-a.glb",
+  "kind": "vehicle"
+ },
+ "wc_ship-cargo-a": {
+  "from": "kenney",
+  "id": "watercraft/ship-cargo-a.glb",
+  "kind": "vehicle"
+ },
+ "wc_ship-cargo-b": {
+  "from": "kenney",
+  "id": "watercraft/ship-cargo-b.glb",
+  "kind": "vehicle"
+ },
+ "wc_ship-small": {
+  "from": "kenney",
+  "id": "watercraft/ship-small.glb",
+  "kind": "vehicle"
+ },
+ "wc_cargo-container-a": {
+  "from": "kenney",
+  "id": "watercraft/cargo-container-a.glb",
+  "kind": "vehicle"
+ },
+ "wc_cargo-container-b": {
+  "from": "kenney",
+  "id": "watercraft/cargo-container-b.glb",
+  "kind": "vehicle"
+ },
+ "wc_cargo-container-c": {
+  "from": "kenney",
+  "id": "watercraft/cargo-container-c.glb",
+  "kind": "vehicle"
+ },
+ "wc_cargo-pile-a": {
+  "from": "kenney",
+  "id": "watercraft/cargo-pile-a.glb",
+  "kind": "vehicle"
+ },
+ "wc_buoy": {
+  "from": "kenney",
+  "id": "watercraft/buoy.glb",
+  "kind": "vehicle"
+ },
+ "wc_buoy-flag": {
+  "from": "kenney",
+  "id": "watercraft/buoy-flag.glb",
+  "kind": "vehicle"
+ },
+ "tr_train-locomotive-passenger-a": {
+  "from": "kenney",
+  "id": "train/train-locomotive-passenger-a.glb",
+  "kind": "vehicle"
+ },
+ "tr_train-electric-city-a": {
+  "from": "kenney",
+  "id": "train/train-electric-city-a.glb",
+  "kind": "vehicle"
+ },
+ "tr_train-electric-city-b": {
+  "from": "kenney",
+  "id": "train/train-electric-city-b.glb",
+  "kind": "vehicle"
+ },
+ "tr_train-tram-modern": {
+  "from": "kenney",
+  "id": "train/train-tram-modern.glb",
+  "kind": "vehicle"
+ },
+ "tr_train-tram-classic": {
+  "from": "kenney",
+  "id": "train/train-tram-classic.glb",
+  "kind": "vehicle"
+ },
+ "tr_train-carriage-box": {
+  "from": "kenney",
+  "id": "train/train-carriage-box.glb",
+  "kind": "vehicle"
+ },
+ "tr_track": {
+  "from": "kenney",
+  "id": "train/track.glb",
+  "kind": "vehicle"
+ },
+ "tr_track-detailed": {
+  "from": "kenney",
+  "id": "train/track-detailed.glb",
+  "kind": "vehicle"
+ },
+ "mk_display-fruit": {
+  "from": "kenney",
+  "id": "mini-market/display-fruit.glb",
+  "kind": "furniture"
+ },
+ "mk_display-bread": {
+  "from": "kenney",
+  "id": "mini-market/display-bread.glb",
+  "kind": "furniture"
+ },
+ "mk_shelf-boxes": {
+  "from": "kenney",
+  "id": "mini-market/shelf-boxes.glb",
+  "kind": "furniture"
+ },
+ "mk_shelf-bags": {
+  "from": "kenney",
+  "id": "mini-market/shelf-bags.glb",
+  "kind": "furniture"
+ },
+ "mk_cash-register": {
+  "from": "kenney",
+  "id": "mini-market/cash-register.glb",
+  "kind": "furniture"
+ },
+ "mk_freezer": {
+  "from": "kenney",
+  "id": "mini-market/freezer.glb",
+  "kind": "furniture"
+ },
+ "mk_shopping-cart": {
+  "from": "kenney",
+  "id": "mini-market/shopping-cart.glb",
+  "kind": "furniture"
+ },
+ "cc_detail-parasol-a": {
+  "from": "kenney",
+  "id": "city-commercial/detail-parasol-a.glb",
+  "kind": "street"
+ },
+ "cc_detail-parasol-b": {
+  "from": "kenney",
+  "id": "city-commercial/detail-parasol-b.glb",
+  "kind": "street"
+ },
+ "cc_detail-awning": {
+  "from": "kenney",
+  "id": "city-commercial/detail-awning.glb",
+  "kind": "street"
+ },
+ "mc_wheelchair": {
+  "from": "kenney",
+  "id": "mini-characters/wheelchair.glb",
+  "kind": "street"
+ },
+ "mc_aid-cane": {
+  "from": "kenney",
+  "id": "mini-characters/aid-cane.glb",
+  "kind": "street"
+ },
+ "ph_street_lamp_01": {
+  "from": "polyhaven",
+  "id": "street_lamp_01",
+  "kind": "street"
+ },
+ "ph_street_lamp_02": {
+  "from": "polyhaven",
+  "id": "street_lamp_02",
+  "kind": "street"
+ },
+ "ph_painted_wooden_bench": {
+  "from": "polyhaven",
+  "id": "painted_wooden_bench",
+  "kind": "street"
+ },
+ "ph_modular_street_seating": {
+  "from": "polyhaven",
+  "id": "modular_street_seating",
+  "kind": "street"
+ },
+ "ph_wooden_picnic_table": {
+  "from": "polyhaven",
+  "id": "wooden_picnic_table",
+  "kind": "street"
+ },
+ "ph_outdoor_table_chair_set_01": {
+  "from": "polyhaven",
+  "id": "outdoor_table_chair_set_01",
+  "kind": "street"
+ },
+ "ph_planter_box_01": {
+  "from": "polyhaven",
+  "id": "planter_box_01",
+  "kind": "street"
+ },
+ "ph_planter_box_02": {
+  "from": "polyhaven",
+  "id": "planter_box_02",
+  "kind": "street"
+ },
+ "ph_potted_plant_01": {
+  "from": "polyhaven",
+  "id": "potted_plant_01",
+  "kind": "street"
+ },
+ "ph_potted_plant_02": {
+  "from": "polyhaven",
+  "id": "potted_plant_02",
+  "kind": "street"
+ },
+ "ph_CoffeeCart_01": {
+  "from": "polyhaven",
+  "id": "CoffeeCart_01",
+  "kind": "street"
+ },
+ "ph_fire_hydrant": {
+  "from": "polyhaven",
+  "id": "fire_hydrant",
+  "kind": "street"
+ },
+ "ph_metal_trash_can": {
+  "from": "polyhaven",
+  "id": "metal_trash_can",
+  "kind": "street"
+ },
+ "ph_utility_box_01": {
+  "from": "polyhaven",
+  "id": "utility_box_01",
+  "kind": "street"
+ },
+ "ph_lifebuoy": {
+  "from": "polyhaven",
+  "id": "lifebuoy",
+  "kind": "street"
+ },
+ "ph_plastic_monobloc_chair_01": {
+  "from": "polyhaven",
+  "id": "plastic_monobloc_chair_01",
+  "kind": "street"
+ },
+ "ph_steel_frame_shelves_01": {
+  "from": "polyhaven",
+  "id": "steel_frame_shelves_01",
+  "kind": "street"
+ },
+ "ph_wooden_bookshelf_worn": {
+  "from": "polyhaven",
+  "id": "wooden_bookshelf_worn",
+  "kind": "street"
+ },
+ "ph_modern_coffee_table_01": {
+  "from": "polyhaven",
+  "id": "modern_coffee_table_01",
+  "kind": "street"
+ },
+ "ph_sofa_02": {
+  "from": "polyhaven",
+  "id": "sofa_02",
+  "kind": "street"
+ },
+ "ph_Sofa_01": {
+  "from": "polyhaven",
+  "id": "Sofa_01",
+  "kind": "street"
+ },
+ "ph_dining_table": {
+  "from": "polyhaven",
+  "id": "dining_table",
+  "kind": "street"
+ },
+ "ph_dining_chair_02": {
+  "from": "polyhaven",
+  "id": "dining_chair_02",
+  "kind": "street"
+ },
+ "ph_mid_century_lounge_chair": {
+  "from": "polyhaven",
+  "id": "mid_century_lounge_chair",
+  "kind": "street"
+ },
+ "ph_round_wooden_table_01": {
+  "from": "polyhaven",
+  "id": "round_wooden_table_01",
+  "kind": "street"
+ },
+ "ph_coffee_table_round_01": {
+  "from": "polyhaven",
+  "id": "coffee_table_round_01",
+  "kind": "street"
+ },
+ "ph_concrete_road_barrier": {
+  "from": "polyhaven",
+  "id": "concrete_road_barrier",
+  "kind": "street"
+ },
+ "ph_covered_car": {
+  "from": "polyhaven",
+  "id": "covered_car",
+  "kind": "street"
+ },
+ "ph_shrub_01": {
+  "from": "polyhaven",
+  "id": "shrub_01",
+  "kind": "street"
+ },
+ "ph_shrub_02": {
+  "from": "polyhaven",
+  "id": "shrub_02",
+  "kind": "street"
+ },
+ "ph_boulder_01": {
+  "from": "polyhaven",
+  "id": "boulder_01",
+  "kind": "street"
+ },
+ "ph_coast_rocks_01": {
+  "from": "polyhaven",
+  "id": "coast_rocks_01",
+  "kind": "street"
+ }
+}

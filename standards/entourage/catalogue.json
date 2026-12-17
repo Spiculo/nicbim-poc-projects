@@ -1,0 +1,2567 @@
+{
+ "plane_tree_1": {
+  "file": "trees.ifc",
+  "guid": "3DqKPSktn1awkVCQxTZFMm",
+  "name": "Plane tree 1 (pl\u00e1tano)",
+  "kind": "tree",
+  "category": "trees",
+  "size": [
+   7.136,
+   4.995,
+   12.34
+  ],
+  "triangles": 1827,
+  "tags": [
+   "street",
+   "park"
+  ]
+ },
+ "plane_tree_2": {
+  "file": "trees.ifc",
+  "guid": "2gTPG6fhD1wPduzk65EYtK",
+  "name": "Plane tree 2 (pl\u00e1tano)",
+  "kind": "tree",
+  "category": "trees",
+  "size": [
+   10.282,
+   5.998,
+   10.965
+  ],
+  "triangles": 1806,
+  "tags": [
+   "street",
+   "park"
+  ]
+ },
+ "plane_tree_3": {
+  "file": "trees.ifc",
+  "guid": "19TfIPq9rEyhv8AP6nLGaP",
+  "name": "Plane tree 3 (pl\u00e1tano)",
+  "kind": "tree",
+  "category": "trees",
+  "size": [
+   13.9,
+   11.627,
+   13.5
+  ],
+  "triangles": 1796,
+  "tags": [
+   "street",
+   "park"
+  ]
+ },
+ "jacaranda_1": {
+  "file": "trees.ifc",
+  "guid": "2yatw1Clf2fAmTsWGyozWX",
+  "name": "Jacaranda 1 (jacarand\u00e1, in flower)",
+  "kind": "tree",
+  "category": "trees",
+  "size": [
+   6.126,
+   3.8,
+   8.83
+  ],
+  "triangles": 1832,
+  "tags": [
+   "street",
+   "plaza"
+  ]
+ },
+ "jacaranda_2": {
+  "file": "trees.ifc",
+  "guid": "266q0d80HBYw6iAWnSZPgw",
+  "name": "Jacaranda 2 (jacarand\u00e1, in flower)",
+  "kind": "tree",
+  "category": "trees",
+  "size": [
+   8.849,
+   3.759,
+   8.0
+  ],
+  "triangles": 1811,
+  "tags": [
+   "street",
+   "plaza"
+  ]
+ },
+ "ceibo_1": {
+  "file": "trees.ifc",
+  "guid": "3JtyQ5Nyf2vflgTUxSgVQD",
+  "name": "Ceibo 1 (in flower)",
+  "kind": "tree",
+  "category": "trees",
+  "size": [
+   6.094,
+   4.723,
+   6.452
+  ],
+  "triangles": 1812,
+  "tags": [
+   "park",
+   "coast"
+  ]
+ },
+ "ceibo_2": {
+  "file": "trees.ifc",
+  "guid": "1G5$LeA$17zAhqfaV79WiS",
+  "name": "Ceibo 2 (in flower)",
+  "kind": "tree",
+  "category": "trees",
+  "size": [
+   4.624,
+   4.064,
+   6.0
+  ],
+  "triangles": 1256,
+  "tags": [
+   "park",
+   "coast"
+  ]
+ },
+ "ash_1": {
+  "file": "trees.ifc",
+  "guid": "3QigTqgtLDjAZ8G0Cs5wSx",
+  "name": "Ash 1 (fresno)",
+  "kind": "tree",
+  "category": "trees",
+  "size": [
+   4.87,
+   3.562,
+   9.901
+  ],
+  "triangles": 1818,
+  "tags": [
+   "street",
+   "park"
+  ]
+ },
+ "ash_2": {
+  "file": "trees.ifc",
+  "guid": "0sWzm3HxfCvPZyounqXMRa",
+  "name": "Ash 2 (fresno)",
+  "kind": "tree",
+  "category": "trees",
+  "size": [
+   5.35,
+   3.398,
+   8.834
+  ],
+  "triangles": 1792,
+  "tags": [
+   "street",
+   "park"
+  ]
+ },
+ "ash_3": {
+  "file": "trees.ifc",
+  "guid": "2GRueGDE9DvhJbqL8QWaCo",
+  "name": "Ash 3 (fresno)",
+  "kind": "tree",
+  "category": "trees",
+  "size": [
+   7.117,
+   4.74,
+   10.92
+  ],
+  "triangles": 1794,
+  "tags": [
+   "street",
+   "park"
+  ]
+ },
+ "palm_1": {
+  "file": "trees.ifc",
+  "guid": "3KAmkOzybCURAi941EUcT2",
+  "name": "Canary palm 1 (palmera f\u00e9nix)",
+  "kind": "tree",
+  "category": "trees",
+  "size": [
+   12.972,
+   12.601,
+   13.0
+  ],
+  "triangles": 472,
+  "tags": [
+   "plaza",
+   "coast"
+  ]
+ },
+ "palm_2": {
+  "file": "trees.ifc",
+  "guid": "331z0lihH2cxquuluqy$BX",
+  "name": "Canary palm 2 (palmera f\u00e9nix)",
+  "kind": "tree",
+  "category": "trees",
+  "size": [
+   10.545,
+   9.954,
+   11.0
+  ],
+  "triangles": 344,
+  "tags": [
+   "plaza",
+   "coast"
+  ]
+ },
+ "palm_tall": {
+  "file": "trees.ifc",
+  "guid": "0NWM8CMqD4exOby1mgvThF",
+  "name": "Tall palm (washingtonia)",
+  "kind": "tree",
+  "category": "trees",
+  "size": [
+   11.626,
+   11.626,
+   16.0
+  ],
+  "triangles": 336,
+  "tags": [
+   "plaza",
+   "coast"
+  ]
+ },
+ "pine_1": {
+  "file": "trees.ifc",
+  "guid": "0j$iaVmDDD3QRTryZe5ptM",
+  "name": "Maritime pine 1 (pino mar\u00edtimo)",
+  "kind": "tree",
+  "category": "trees",
+  "size": [
+   8.596,
+   8.759,
+   13.0
+  ],
+  "triangles": 1808,
+  "tags": [
+   "coast",
+   "park"
+  ]
+ },
+ "pine_2": {
+  "file": "trees.ifc",
+  "guid": "1g6HVJyQXDbPB7c7F88Vl4",
+  "name": "Maritime pine 2 (pino mar\u00edtimo)",
+  "kind": "tree",
+  "category": "trees",
+  "size": [
+   8.264,
+   8.199,
+   11.0
+  ],
+  "triangles": 1803,
+  "tags": [
+   "coast",
+   "park"
+  ]
+ },
+ "pine_3": {
+  "file": "trees.ifc",
+  "guid": "3uQ_OE5wjF59pw2lqvIftA",
+  "name": "Maritime pine 3 (pino mar\u00edtimo)",
+  "kind": "tree",
+  "category": "trees",
+  "size": [
+   9.229,
+   9.168,
+   12.0
+  ],
+  "triangles": 838,
+  "tags": [
+   "coast",
+   "park"
+  ]
+ },
+ "poplar": {
+  "file": "trees.ifc",
+  "guid": "2qrsrZQkD429qK0H5PcWPy",
+  "name": "Lombardy poplar (\u00e1lamo)",
+  "kind": "tree",
+  "category": "trees",
+  "size": [
+   3.315,
+   3.827,
+   14.0
+  ],
+  "triangles": 72,
+  "tags": [
+   "park",
+   "windbreak"
+  ]
+ },
+ "young_tree": {
+  "file": "trees.ifc",
+  "guid": "0UpYCv7jz4eRMYncwH7xSI",
+  "name": "Young street tree",
+  "kind": "tree",
+  "category": "trees",
+  "size": [
+   2.431,
+   2.106,
+   5.5
+  ],
+  "triangles": 114,
+  "tags": [
+   "street"
+  ]
+ },
+ "bush_round": {
+  "file": "plants.ifc",
+  "guid": "2B9NSD9qz7oQZivZ96bc8l",
+  "name": "Bush round",
+  "kind": "plant",
+  "category": "plants",
+  "size": [
+   2.215,
+   2.122,
+   1.4
+  ],
+  "triangles": 400,
+  "tags": [
+   "garden"
+  ]
+ },
+ "bush_flowers": {
+  "file": "plants.ifc",
+  "guid": "0RyJ8UJmv3peKQa4ED0_04",
+  "name": "Bush flowers",
+  "kind": "plant",
+  "category": "plants",
+  "size": [
+   1.875,
+   1.903,
+   1.3
+  ],
+  "triangles": 478,
+  "tags": [
+   "garden"
+  ]
+ },
+ "bush_large": {
+  "file": "plants.ifc",
+  "guid": "07VkiazyP4XxKfQqvFvzb9",
+  "name": "Large shrub",
+  "kind": "plant",
+  "category": "plants",
+  "size": [
+   2.773,
+   2.487,
+   1.8
+  ],
+  "triangles": 60,
+  "tags": [
+   "garden"
+  ]
+ },
+ "reeds": {
+  "file": "plants.ifc",
+  "guid": "2ivk2M4Gv16u9Hmo0s6ab7",
+  "name": "Reeds (junco)",
+  "kind": "plant",
+  "category": "plants",
+  "size": [
+   2.576,
+   2.569,
+   1.6
+  ],
+  "triangles": 224,
+  "tags": [
+   "wetland"
+  ]
+ },
+ "grass_tuft": {
+  "file": "plants.ifc",
+  "guid": "2xZ8FZkYrEL91fLVZieqTU",
+  "name": "Grass tuft",
+  "kind": "plant",
+  "category": "plants",
+  "size": [
+   2.142,
+   0.584,
+   0.6
+  ],
+  "triangles": 410,
+  "tags": [
+   "garden",
+   "dune"
+  ]
+ },
+ "flowers_2": {
+  "file": "plants.ifc",
+  "guid": "04yTafXSX68gC$6qRWwG3x",
+  "name": "Flowers 2",
+  "kind": "plant",
+  "category": "plants",
+  "size": [
+   0.662,
+   0.58,
+   0.7
+  ],
+  "triangles": 136,
+  "tags": [
+   "garden"
+  ]
+ },
+ "potted_plant": {
+  "file": "plants.ifc",
+  "guid": "22gnwvmiTEdh7qBL6bjw8p",
+  "name": "Potted plant",
+  "kind": "plant",
+  "category": "plants",
+  "size": [
+   0.48,
+   0.501,
+   1.1
+  ],
+  "triangles": 14682,
+  "tags": [
+   "interior"
+  ]
+ },
+ "rock_1": {
+  "file": "plants.ifc",
+  "guid": "0bwHnlZufBpeLfavHym4jT",
+  "name": "Rock 1",
+  "kind": "rock",
+  "category": "plants",
+  "size": [
+   1.442,
+   1.8,
+   2.196
+  ],
+  "triangles": 228,
+  "tags": [
+   "coast"
+  ]
+ },
+ "rock_2": {
+  "file": "plants.ifc",
+  "guid": "1HOrLJ4wv8LO$5wDbFg2bh",
+  "name": "Rock 2",
+  "kind": "rock",
+  "category": "plants",
+  "size": [
+   1.682,
+   1.8,
+   2.634
+  ],
+  "triangles": 397,
+  "tags": [
+   "coast"
+  ]
+ },
+ "man_a_standing": {
+  "file": "people.ifc",
+  "guid": "2dI_faCwb2PgS1h3ajBj7T",
+  "name": "Man (shirt), standing",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.525,
+   0.302,
+   1.78
+  ],
+  "triangles": 1852,
+  "tags": [
+   "people",
+   "standing"
+  ]
+ },
+ "man_a_walking": {
+  "file": "people.ifc",
+  "guid": "0TIXw0qjj6Ah8pHR3Uhy$W",
+  "name": "Man (shirt), walking",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.629,
+   1.029,
+   1.78
+  ],
+  "triangles": 1852,
+  "tags": [
+   "people",
+   "walking"
+  ]
+ },
+ "man_a_walking_2": {
+  "file": "people.ifc",
+  "guid": "3tLXfOCDb18wReX3iaJ1jv",
+  "name": "Man (shirt), walking",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.624,
+   1.068,
+   1.78
+  ],
+  "triangles": 1852,
+  "tags": [
+   "people",
+   "walking"
+  ]
+ },
+ "man_a_sitting": {
+  "file": "people.ifc",
+  "guid": "0_ZTjOvbnF3eihrm0o9AN1",
+  "name": "Man (shirt), sitting",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.489,
+   0.552,
+   1.317
+  ],
+  "triangles": 1852,
+  "tags": [
+   "people",
+   "sitting"
+  ]
+ },
+ "man_b_standing": {
+  "file": "people.ifc",
+  "guid": "1ML8geGsD97RmNkE3_0WUR",
+  "name": "Man (red shirt), standing",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.53,
+   0.304,
+   1.8
+  ],
+  "triangles": 1854,
+  "tags": [
+   "people",
+   "standing"
+  ]
+ },
+ "man_b_walking": {
+  "file": "people.ifc",
+  "guid": "3BsNc2GvL65fOohDtieZte",
+  "name": "Man (red shirt), walking",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.634,
+   1.037,
+   1.8
+  ],
+  "triangles": 1854,
+  "tags": [
+   "people",
+   "walking"
+  ]
+ },
+ "man_b_walking_2": {
+  "file": "people.ifc",
+  "guid": "0QNG$czqv31RyqSoIU__PX",
+  "name": "Man (red shirt), walking",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.63,
+   1.079,
+   1.8
+  ],
+  "triangles": 1854,
+  "tags": [
+   "people",
+   "walking"
+  ]
+ },
+ "man_b_sitting": {
+  "file": "people.ifc",
+  "guid": "05R2p_qWP5iwdDFbnA9Tnh",
+  "name": "Man (red shirt), sitting",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.495,
+   0.558,
+   1.332
+  ],
+  "triangles": 1854,
+  "tags": [
+   "people",
+   "sitting"
+  ]
+ },
+ "man_sleeves_standing": {
+  "file": "people.ifc",
+  "guid": "2cqwyk6lDDDQih21$qJHAA",
+  "name": "Man (green sweater), standing",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.519,
+   0.329,
+   1.76
+  ],
+  "triangles": 1970,
+  "tags": [
+   "people",
+   "standing"
+  ]
+ },
+ "man_sleeves_walking": {
+  "file": "people.ifc",
+  "guid": "3nxcLn4mT3uhMIeO3kyp2e",
+  "name": "Man (green sweater), walking",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.622,
+   1.017,
+   1.76
+  ],
+  "triangles": 1970,
+  "tags": [
+   "people",
+   "walking"
+  ]
+ },
+ "man_sleeves_walking_2": {
+  "file": "people.ifc",
+  "guid": "0rE1bnUk5AxBqbZcP49AkG",
+  "name": "Man (green sweater), walking",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.617,
+   1.056,
+   1.76
+  ],
+  "triangles": 1970,
+  "tags": [
+   "people",
+   "walking"
+  ]
+ },
+ "man_sleeves_sitting": {
+  "file": "people.ifc",
+  "guid": "0NRGMbPHzDhezn92zj8EZr",
+  "name": "Man (green sweater), sitting",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.484,
+   0.568,
+   1.302
+  ],
+  "triangles": 1970,
+  "tags": [
+   "people",
+   "sitting"
+  ]
+ },
+ "man_suit_standing": {
+  "file": "people.ifc",
+  "guid": "0HzAtB_512FPut9yZ81WGY",
+  "name": "Man (dark suit), standing",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.535,
+   0.347,
+   1.82
+  ],
+  "triangles": 2058,
+  "tags": [
+   "people",
+   "standing"
+  ]
+ },
+ "man_suit_walking": {
+  "file": "people.ifc",
+  "guid": "3YfWxiG6r4h8R67dsYH5JW",
+  "name": "Man (dark suit), walking",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.643,
+   1.052,
+   1.82
+  ],
+  "triangles": 2058,
+  "tags": [
+   "people",
+   "walking"
+  ]
+ },
+ "man_suit_walking_2": {
+  "file": "people.ifc",
+  "guid": "1QVPaOp1rB4xnPTzV0FO_$",
+  "name": "Man (dark suit), walking",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.638,
+   1.092,
+   1.82
+  ],
+  "triangles": 2058,
+  "tags": [
+   "people",
+   "walking"
+  ]
+ },
+ "man_suit_sitting": {
+  "file": "people.ifc",
+  "guid": "2Y5rN$Ud96TRpPTiyaq4Si",
+  "name": "Man (dark suit), sitting",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.5,
+   0.595,
+   1.347
+  ],
+  "triangles": 2058,
+  "tags": [
+   "people",
+   "sitting"
+  ]
+ },
+ "woman_a_standing": {
+  "file": "people.ifc",
+  "guid": "153z1YVHnBVOdqh6p8AovT",
+  "name": "Woman (jacket), standing",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.506,
+   0.292,
+   1.66
+  ],
+  "triangles": 2004,
+  "tags": [
+   "people",
+   "standing"
+  ]
+ },
+ "woman_a_walking": {
+  "file": "people.ifc",
+  "guid": "1oLpoVvvXFYOYoS$JXehAS",
+  "name": "Woman (jacket), walking",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.57,
+   1.009,
+   1.66
+  ],
+  "triangles": 2004,
+  "tags": [
+   "people",
+   "walking"
+  ]
+ },
+ "woman_a_walking_2": {
+  "file": "people.ifc",
+  "guid": "2cuYh_d4nChx9fOYH8izuv",
+  "name": "Woman (jacket), walking",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.567,
+   1.049,
+   1.66
+  ],
+  "triangles": 2004,
+  "tags": [
+   "people",
+   "walking"
+  ]
+ },
+ "woman_a_sitting": {
+  "file": "people.ifc",
+  "guid": "2t_uoF5mL3le_v8eNFb7nO",
+  "name": "Woman (jacket), sitting",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.482,
+   0.537,
+   1.228
+  ],
+  "triangles": 2004,
+  "tags": [
+   "people",
+   "sitting"
+  ]
+ },
+ "woman_casual_standing": {
+  "file": "people.ifc",
+  "guid": "1jroMimjj9FQxWlAdXfhLo",
+  "name": "Woman (casual), standing",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.497,
+   0.289,
+   1.64
+  ],
+  "triangles": 2776,
+  "tags": [
+   "people",
+   "standing"
+  ]
+ },
+ "woman_casual_walking": {
+  "file": "people.ifc",
+  "guid": "3LMcVl2TPD0hMX02YWpGnH",
+  "name": "Woman (casual), walking",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.542,
+   0.996,
+   1.64
+  ],
+  "triangles": 2776,
+  "tags": [
+   "people",
+   "walking"
+  ]
+ },
+ "woman_casual_walking_2": {
+  "file": "people.ifc",
+  "guid": "3Se5SfGfP9xQBs9g2bxC7Y",
+  "name": "Woman (casual), walking",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.54,
+   1.035,
+   1.64
+  ],
+  "triangles": 2776,
+  "tags": [
+   "people",
+   "walking"
+  ]
+ },
+ "woman_casual_sitting": {
+  "file": "people.ifc",
+  "guid": "2qjzr4cWj6iAFOsPRmnd4l",
+  "name": "Woman (casual), sitting",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.475,
+   0.531,
+   1.214
+  ],
+  "triangles": 2776,
+  "tags": [
+   "people",
+   "sitting"
+  ]
+ },
+ "woman_dress_standing": {
+  "file": "people.ifc",
+  "guid": "12HuaM$950wB6A28tsMoWT",
+  "name": "Woman (dress), standing",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.497,
+   0.424,
+   1.65
+  ],
+  "triangles": 1786,
+  "tags": [
+   "people",
+   "standing"
+  ]
+ },
+ "woman_dress_walking": {
+  "file": "people.ifc",
+  "guid": "0xIZLjfqH35OCWDn1FWD8Z",
+  "name": "Woman (dress), walking",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.542,
+   0.996,
+   1.65
+  ],
+  "triangles": 1786,
+  "tags": [
+   "people",
+   "walking"
+  ]
+ },
+ "woman_dress_walking_2": {
+  "file": "people.ifc",
+  "guid": "1hdUDhlxT3u8$vb9rJzH5t",
+  "name": "Woman (dress), walking",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.54,
+   1.035,
+   1.65
+  ],
+  "triangles": 1786,
+  "tags": [
+   "people",
+   "walking"
+  ]
+ },
+ "woman_dress_sitting": {
+  "file": "people.ifc",
+  "guid": "1Xft4XyoHFnhl04OuMN6aF",
+  "name": "Woman (dress), sitting",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.473,
+   0.574,
+   1.221
+  ],
+  "triangles": 1786,
+  "tags": [
+   "people",
+   "sitting"
+  ]
+ },
+ "woman_tank_standing": {
+  "file": "people.ifc",
+  "guid": "3Td0LqaO96E9B6BL4yjNG4",
+  "name": "Woman (tank top), standing",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.488,
+   0.282,
+   1.62
+  ],
+  "triangles": 1983,
+  "tags": [
+   "people",
+   "standing"
+  ]
+ },
+ "woman_tank_walking": {
+  "file": "people.ifc",
+  "guid": "136oc9$Ev1RAICBFIcSVm1",
+  "name": "Woman (tank top), walking",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.532,
+   0.978,
+   1.62
+  ],
+  "triangles": 1983,
+  "tags": [
+   "people",
+   "walking"
+  ]
+ },
+ "woman_tank_walking_2": {
+  "file": "people.ifc",
+  "guid": "2ISxeNmOb3eOiCX3EjQnNx",
+  "name": "Woman (tank top), walking",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.53,
+   1.016,
+   1.62
+  ],
+  "triangles": 1983,
+  "tags": [
+   "people",
+   "walking"
+  ]
+ },
+ "woman_tank_sitting": {
+  "file": "people.ifc",
+  "guid": "0qBYzArnD7KQu9hsvaZLgx",
+  "name": "Woman (tank top), sitting",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.465,
+   0.52,
+   1.199
+  ],
+  "triangles": 1983,
+  "tags": [
+   "people",
+   "sitting"
+  ]
+ },
+ "casual_standing": {
+  "file": "people.ifc",
+  "guid": "2zoicLsmP9zfWRd9y6jS5p",
+  "name": "Young man (red cap), standing",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.58,
+   0.618,
+   1.75
+  ],
+  "triangles": 5776,
+  "tags": [
+   "people",
+   "standing"
+  ]
+ },
+ "casual_walking": {
+  "file": "people.ifc",
+  "guid": "3Lg0RUQHnF19wtTEB92NBw",
+  "name": "Young man (red cap), walking",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.496,
+   0.437,
+   1.75
+  ],
+  "triangles": 5776,
+  "tags": [
+   "people",
+   "walking"
+  ]
+ },
+ "casual_waving": {
+  "file": "people.ifc",
+  "guid": "3dvJhYwZbB6OLwvx5B3FHM",
+  "name": "Young man (red cap), waving",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.587,
+   0.595,
+   1.75
+  ],
+  "triangles": 5776,
+  "tags": [
+   "people",
+   "waving"
+  ]
+ },
+ "hoodie_standing": {
+  "file": "people.ifc",
+  "guid": "3R3L4QGP17gfDO24pWJDWh",
+  "name": "Teenager (hoodie), standing",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.535,
+   0.561,
+   1.6
+  ],
+  "triangles": 6206,
+  "tags": [
+   "people",
+   "standing"
+  ]
+ },
+ "hoodie_walking": {
+  "file": "people.ifc",
+  "guid": "0eLCFpWaj2fASRH$szyukP",
+  "name": "Teenager (hoodie), walking",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.467,
+   0.362,
+   1.6
+  ],
+  "triangles": 6206,
+  "tags": [
+   "people",
+   "walking"
+  ]
+ },
+ "hoodie_waving": {
+  "file": "people.ifc",
+  "guid": "2n7NkpSl9Bm8OdE02blQRR",
+  "name": "Teenager (hoodie), waving",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.548,
+   0.544,
+   1.6
+  ],
+  "triangles": 6206,
+  "tags": [
+   "people",
+   "waving"
+  ]
+ },
+ "woman_anim_a_standing": {
+  "file": "people.ifc",
+  "guid": "1YgGHZKXj9yw8TVs7oZoL5",
+  "name": "Woman (green dress), standing",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.492,
+   0.546,
+   1.66
+  ],
+  "triangles": 6108,
+  "tags": [
+   "people",
+   "standing"
+  ]
+ },
+ "woman_anim_a_walking": {
+  "file": "people.ifc",
+  "guid": "2IQzAIUe9EfxCkhnJZyqHU",
+  "name": "Woman (green dress), walking",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.412,
+   0.42,
+   1.66
+  ],
+  "triangles": 6108,
+  "tags": [
+   "people",
+   "walking"
+  ]
+ },
+ "woman_anim_a_waving": {
+  "file": "people.ifc",
+  "guid": "1e_h361ur149kdsu8krT5y",
+  "name": "Woman (green dress), waving",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.531,
+   0.524,
+   1.66
+  ],
+  "triangles": 6108,
+  "tags": [
+   "people",
+   "waving"
+  ]
+ },
+ "child_casual": {
+  "file": "people.ifc",
+  "guid": "2W4L2DP4L3ax78ySCRXvF$",
+  "name": "Child (red cap)",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.345,
+   0.709,
+   1.25
+  ],
+  "triangles": 5776,
+  "tags": [
+   "people",
+   "child"
+  ]
+ },
+ "child_hoodie": {
+  "file": "people.ifc",
+  "guid": "0LPrA6Cw19zPzK0LaYzsz1",
+  "name": "Child (hoodie)",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.382,
+   0.404,
+   1.15
+  ],
+  "triangles": 6206,
+  "tags": [
+   "people",
+   "child"
+  ]
+ },
+ "woman_red_standing": {
+  "file": "people.ifc",
+  "guid": "0QOYqhyUX3U9b5vaXJgWcI",
+  "name": "Woman (red top), standing",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.515,
+   0.337,
+   1.64
+  ],
+  "triangles": 1908,
+  "tags": [
+   "people",
+   "standing"
+  ]
+ },
+ "woman_red_walking": {
+  "file": "people.ifc",
+  "guid": "32Q8fsMu15hAeALYIKifNq",
+  "name": "Woman (red top), walking",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.598,
+   0.941,
+   1.64
+  ],
+  "triangles": 1908,
+  "tags": [
+   "people",
+   "walking"
+  ]
+ },
+ "woman_red_sitting": {
+  "file": "people.ifc",
+  "guid": "1C4Y3yd41CpeybdW6wCVLx",
+  "name": "Woman (red top), sitting",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.578,
+   0.433,
+   1.21
+  ],
+  "triangles": 1908,
+  "tags": [
+   "people",
+   "sitting"
+  ]
+ },
+ "worker_standing": {
+  "file": "people.ifc",
+  "guid": "1Ulr$9Lg5Ad8vx7tI6lpaH",
+  "name": "Worker (high-vis)",
+  "kind": "person",
+  "category": "people",
+  "size": [
+   0.587,
+   0.62,
+   1.78
+  ],
+  "triangles": 5240,
+  "tags": [
+   "people",
+   "worker"
+  ]
+ },
+ "bedDouble": {
+  "file": "furniture.ifc",
+  "guid": "23PHZuQYXFWhWCnrQH4DNN",
+  "name": "Double bed",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   1.785,
+   2.1,
+   0.7
+  ],
+  "triangles": 264,
+  "tags": [
+   "interior"
+  ]
+ },
+ "bedSingle": {
+  "file": "furniture.ifc",
+  "guid": "1ymueDEADBRe7GcZmINyT8",
+  "name": "Single bed",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   1.015,
+   2.0,
+   0.667
+  ],
+  "triangles": 214,
+  "tags": [
+   "interior"
+  ]
+ },
+ "bedBunk": {
+  "file": "furniture.ifc",
+  "guid": "06xwmKIO19mOVbUD6QzmTh",
+  "name": "Bunk bed",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   1.043,
+   2.0,
+   1.553
+  ],
+  "triangles": 580,
+  "tags": [
+   "interior"
+  ]
+ },
+ "bookcaseOpen": {
+  "file": "furniture.ifc",
+  "guid": "1M4AFfJ5L6dRZAf8Serx2v",
+  "name": "Open bookcase",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   0.909,
+   0.568,
+   2.0
+  ],
+  "triangles": 320,
+  "tags": [
+   "interior"
+  ]
+ },
+ "bookcaseClosedWide": {
+  "file": "furniture.ifc",
+  "guid": "3$pPZiF6n5A8yYYjeacYoL",
+  "name": "Wide cabinet",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   2.025,
+   0.633,
+   2.0
+  ],
+  "triangles": 372,
+  "tags": [
+   "interior"
+  ]
+ },
+ "chair": {
+  "file": "furniture.ifc",
+  "guid": "0imH__I817ceqx4kJonebY",
+  "name": "Wooden chair",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   0.383,
+   0.383,
+   0.9
+  ],
+  "triangles": 170,
+  "tags": [
+   "interior"
+  ]
+ },
+ "chairCushion": {
+  "file": "furniture.ifc",
+  "guid": "32G7miC6H4rQfzqfX07Fmf",
+  "name": "Cushioned chair",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   0.391,
+   0.391,
+   0.9
+  ],
+  "triangles": 198,
+  "tags": [
+   "interior"
+  ]
+ },
+ "chairDesk": {
+  "file": "furniture.ifc",
+  "guid": "2HsgtLGG1BKROFhGlMIpWi",
+  "name": "Desk chair",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   0.551,
+   0.517,
+   1.0
+  ],
+  "triangles": 588,
+  "tags": [
+   "interior"
+  ]
+ },
+ "chairModernCushion": {
+  "file": "furniture.ifc",
+  "guid": "217wh8RVP9R8U4bOopCmzt",
+  "name": "Modern chair",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   0.37,
+   0.37,
+   0.85
+  ],
+  "triangles": 92,
+  "tags": [
+   "interior"
+  ]
+ },
+ "desk": {
+  "file": "furniture.ifc",
+  "guid": "10VicS4Jv968lAO7h5BG$S",
+  "name": "Desk",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   1.4,
+   0.748,
+   0.733
+  ],
+  "triangles": 198,
+  "tags": [
+   "interior"
+  ]
+ },
+ "kitchenBar": {
+  "file": "furniture.ifc",
+  "guid": "2QxdNZ58D2kh1LXPh4sqmN",
+  "name": "Kitchen island",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   1.8,
+   0.879,
+   1.758
+  ],
+  "triangles": 76,
+  "tags": [
+   "interior"
+  ]
+ },
+ "kitchenCabinet": {
+  "file": "furniture.ifc",
+  "guid": "1Ew7OBiizAH9Z7xYK7Eiag",
+  "name": "Kitchen base unit",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   0.573,
+   0.6,
+   0.6
+  ],
+  "triangles": 114,
+  "tags": [
+   "interior"
+  ]
+ },
+ "kitchenFridgeLarge": {
+  "file": "furniture.ifc",
+  "guid": "1Vznn2x3rFxvAddLL1rWih",
+  "name": "Fridge",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   1.074,
+   0.838,
+   1.9
+  ],
+  "triangles": 436,
+  "tags": [
+   "interior"
+  ]
+ },
+ "kitchenSink": {
+  "file": "furniture.ifc",
+  "guid": "1hb9IFEPz2BR1TtR$lCa2J",
+  "name": "Kitchen sink unit",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   0.764,
+   0.8,
+   0.871
+  ],
+  "triangles": 318,
+  "tags": [
+   "interior"
+  ]
+ },
+ "kitchenStove": {
+  "file": "furniture.ifc",
+  "guid": "2EeXDSOg12SQtXYYAsxDVD",
+  "name": "Cooker",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   0.573,
+   0.6,
+   0.6
+  ],
+  "triangles": 830,
+  "tags": [
+   "interior"
+  ]
+ },
+ "lampRoundFloor": {
+  "file": "furniture.ifc",
+  "guid": "1$Mkreo_LDeO9UtDUAcBJy",
+  "name": "Floor lamp",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   0.283,
+   0.327,
+   1.6
+  ],
+  "triangles": 76,
+  "tags": [
+   "interior"
+  ]
+ },
+ "loungeChair": {
+  "file": "furniture.ifc",
+  "guid": "3dIOHbouH4px_ACMSbmNA3",
+  "name": "Armchair",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   0.905,
+   0.758,
+   0.85
+  ],
+  "triangles": 128,
+  "tags": [
+   "interior"
+  ]
+ },
+ "loungeDesignChair": {
+  "file": "furniture.ifc",
+  "guid": "3j8o4HlknCTfAaCo7chGVV",
+  "name": "Lounge chair",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   1.459,
+   0.82,
+   0.8
+  ],
+  "triangles": 116,
+  "tags": [
+   "interior"
+  ]
+ },
+ "loungeDesignSofa": {
+  "file": "furniture.ifc",
+  "guid": "1TirP70xbBNuQwpQCpWyk8",
+  "name": "Design sofa",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   2.0,
+   0.732,
+   0.714
+  ],
+  "triangles": 116,
+  "tags": [
+   "interior"
+  ]
+ },
+ "loungeSofa": {
+  "file": "furniture.ifc",
+  "guid": "3zKkWmsffEERhcwqv3Q_vA",
+  "name": "Sofa",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   2.1,
+   0.879,
+   0.986
+  ],
+  "triangles": 128,
+  "tags": [
+   "interior"
+  ]
+ },
+ "loungeSofaCorner": {
+  "file": "furniture.ifc",
+  "guid": "01YwnGMQj2cQmVTJ8lXED1",
+  "name": "Corner sofa",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   2.6,
+   2.6,
+   1.22
+  ],
+  "triangles": 190,
+  "tags": [
+   "interior"
+  ]
+ },
+ "loungeSofaLong": {
+  "file": "furniture.ifc",
+  "guid": "1Z_5tra6L3KeXx5CNL_c9B",
+  "name": "Long sofa",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   2.6,
+   2.176,
+   1.22
+  ],
+  "triangles": 186,
+  "tags": [
+   "interior"
+  ]
+ },
+ "rugRectangle": {
+  "file": "furniture.ifc",
+  "guid": "2HxmiWlVHBIeQiZ$wR_YC3",
+  "name": "Rug",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   2.4,
+   1.406,
+   0.015
+  ],
+  "triangles": 28,
+  "tags": [
+   "interior"
+  ]
+ },
+ "rugRound": {
+  "file": "furniture.ifc",
+  "guid": "2kYSgEjJz0JuYN4OFuMehe",
+  "name": "Round rug",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   2.0,
+   2.0,
+   0.022
+  ],
+  "triangles": 188,
+  "tags": [
+   "interior"
+  ]
+ },
+ "sideTable": {
+  "file": "furniture.ifc",
+  "guid": "3etn7kWsLCyR201jEi$$yv",
+  "name": "Side table",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   0.765,
+   0.315,
+   0.55
+  ],
+  "triangles": 118,
+  "tags": [
+   "interior"
+  ]
+ },
+ "stoolBar": {
+  "file": "furniture.ifc",
+  "guid": "2L21AB_fz51wnAndHY0JFM",
+  "name": "Bar stool",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   0.458,
+   0.396,
+   0.75
+  ],
+  "triangles": 176,
+  "tags": [
+   "interior"
+  ]
+ },
+ "table": {
+  "file": "furniture.ifc",
+  "guid": "2Gd6BfzkD1aOXQDf1jF1dF",
+  "name": "Dining table",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   1.8,
+   0.957,
+   0.699
+  ],
+  "triangles": 120,
+  "tags": [
+   "interior"
+  ]
+ },
+ "tableCoffee": {
+  "file": "furniture.ifc",
+  "guid": "1aHbMad3H5pB44qjCvyx0p",
+  "name": "Coffee table",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   1.1,
+   0.666,
+   0.383
+  ],
+  "triangles": 124,
+  "tags": [
+   "interior"
+  ]
+ },
+ "tableRound": {
+  "file": "furniture.ifc",
+  "guid": "2rfslq1LL7YQccCb3dmPVX",
+  "name": "Round table",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   0.953,
+   1.1,
+   0.504
+  ],
+  "triangles": 80,
+  "tags": [
+   "interior"
+  ]
+ },
+ "tableCross": {
+  "file": "furniture.ifc",
+  "guid": "2Ev9rLpzjA$B_b3AyMds8V",
+  "name": "Long table",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   2.2,
+   1.155,
+   0.897
+  ],
+  "triangles": 178,
+  "tags": [
+   "interior"
+  ]
+ },
+ "televisionModern": {
+  "file": "furniture.ifc",
+  "guid": "2UUz8ne6LACfzk$65d_N6i",
+  "name": "Television",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   1.2,
+   0.225,
+   0.797
+  ],
+  "triangles": 72,
+  "tags": [
+   "interior"
+  ]
+ },
+ "toilet": {
+  "file": "furniture.ifc",
+  "guid": "1dRUj7$On9Bviv2q2C8sYJ",
+  "name": "WC",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   0.554,
+   0.846,
+   0.8
+  ],
+  "triangles": 230,
+  "tags": [
+   "interior"
+  ]
+ },
+ "bathroomSink": {
+  "file": "furniture.ifc",
+  "guid": "2EdtH_pkv9owQUxkLcbE0M",
+  "name": "Washbasin",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   0.546,
+   0.466,
+   0.9
+  ],
+  "triangles": 316,
+  "tags": [
+   "interior"
+  ]
+ },
+ "shower": {
+  "file": "furniture.ifc",
+  "guid": "2yZhqjRQf6iwMyXp6R0bi2",
+  "name": "Shower",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   1.078,
+   1.117,
+   2.1
+  ],
+  "triangles": 810,
+  "tags": [
+   "interior"
+  ]
+ },
+ "bathtub": {
+  "file": "furniture.ifc",
+  "guid": "1nGb$lqnbD9OUAvwpLwRmB",
+  "name": "Bathtub",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   1.7,
+   0.8,
+   0.6
+  ],
+  "triangles": 602,
+  "tags": [
+   "interior"
+  ]
+ },
+ "washer": {
+  "file": "furniture.ifc",
+  "guid": "29tnc5_4XDMO518cZKOw0k",
+  "name": "Washing machine",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   0.705,
+   0.705,
+   0.85
+  ],
+  "triangles": 720,
+  "tags": [
+   "interior"
+  ]
+ },
+ "computerScreen": {
+  "file": "furniture.ifc",
+  "guid": "2w_n$Jn1fDVwf6zZF_7KrR",
+  "name": "Computer screen",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   0.6,
+   0.159,
+   0.45
+  ],
+  "triangles": 72,
+  "tags": [
+   "interior"
+  ]
+ },
+ "books": {
+  "file": "furniture.ifc",
+  "guid": "13pIvi_HH0qgBdDHuLWTDF",
+  "name": "Books",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   0.4,
+   0.251,
+   0.276
+  ],
+  "triangles": 62,
+  "tags": [
+   "interior"
+  ]
+ },
+ "cabinetTelevision": {
+  "file": "furniture.ifc",
+  "guid": "0tbf6mhBf70w5BJroKnZMY",
+  "name": "TV cabinet",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   1.6,
+   0.5,
+   0.62
+  ],
+  "triangles": 154,
+  "tags": [
+   "interior"
+  ]
+ },
+ "trashcan": {
+  "file": "furniture.ifc",
+  "guid": "3XEb2u66X7ZRavz4KMhVbT",
+  "name": "Bin",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   0.291,
+   0.328,
+   0.6
+  ],
+  "triangles": 68,
+  "tags": [
+   "interior"
+  ]
+ },
+ "display_fruit": {
+  "file": "furniture.ifc",
+  "guid": "1yetBfyIXEl9tpBOz_0I87",
+  "name": "Fruit display",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   1.4,
+   1.4,
+   1.204
+  ],
+  "triangles": 650,
+  "tags": [
+   "market"
+  ]
+ },
+ "display_bread": {
+  "file": "furniture.ifc",
+  "guid": "2iE1KolJDEM8SIMOF6YODp",
+  "name": "Bread display",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   1.4,
+   1.2,
+   1.0
+  ],
+  "triangles": 362,
+  "tags": [
+   "market"
+  ]
+ },
+ "shelf_boxes": {
+  "file": "furniture.ifc",
+  "guid": "1Dcp6WlZH6twwA5oGeie2k",
+  "name": "Shop shelf",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   1.694,
+   1.482,
+   1.8
+  ],
+  "triangles": 436,
+  "tags": [
+   "market"
+  ]
+ },
+ "cash_register": {
+  "file": "furniture.ifc",
+  "guid": "1YpYZaMpfCc9JCu1FwZ0UJ",
+  "name": "Cash desk",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   1.5,
+   1.5,
+   1.05
+  ],
+  "triangles": 203,
+  "tags": [
+   "market"
+  ]
+ },
+ "freezer": {
+  "file": "furniture.ifc",
+  "guid": "3aPoSMz8n8tvTmflbrEpS4",
+  "name": "Chiller",
+  "kind": "furniture",
+  "category": "furniture",
+  "size": [
+   1.6,
+   1.2,
+   0.7
+  ],
+  "triangles": 180,
+  "tags": [
+   "market"
+  ]
+ },
+ "street_lamp_01": {
+  "file": "street.ifc",
+  "guid": "2DGlms7VD05A7mtGHcCzVl",
+  "name": "Street lamp (classic)",
+  "kind": "street",
+  "category": "street",
+  "size": [
+   0.705,
+   0.416,
+   3.983
+  ],
+  "triangles": 2637,
+  "tags": [
+   "street"
+  ]
+ },
+ "street_lamp_02": {
+  "file": "street.ifc",
+  "guid": "0zzJgg9ZHDEgaH3GTnGHUZ",
+  "name": "Street lamp (double)",
+  "kind": "street",
+  "category": "street",
+  "size": [
+   1.058,
+   2.211,
+   4.441
+  ],
+  "triangles": 2286,
+  "tags": [
+   "street"
+  ]
+ },
+ "painted_wooden_bench": {
+  "file": "street.ifc",
+  "guid": "0J8oQYWlTA5fspsfB7S5bt",
+  "name": "Wooden bench",
+  "kind": "street",
+  "category": "street",
+  "size": [
+   1.9,
+   0.81,
+   1.45
+  ],
+  "triangles": 630,
+  "tags": [
+   "street"
+  ]
+ },
+ "outdoor_table_chair_set_01": {
+  "file": "street.ifc",
+  "guid": "0501uXXJHB_90KtSE7hJT2",
+  "name": "Caf\u00e9 table and chairs",
+  "kind": "street",
+  "category": "street",
+  "size": [
+   0.69,
+   1.6,
+   0.804
+  ],
+  "triangles": 1619,
+  "tags": [
+   "street"
+  ]
+ },
+ "steel_frame_shelves_01": {
+  "file": "street.ifc",
+  "guid": "0uuEXOwh90qPaPXCmM_hC_",
+  "name": "Steel shelving",
+  "kind": "street",
+  "category": "street",
+  "size": [
+   1.026,
+   0.473,
+   2.002
+  ],
+  "triangles": 1549,
+  "tags": [
+   "street"
+  ]
+ },
+ "wooden_bookshelf_worn": {
+  "file": "street.ifc",
+  "guid": "2hvR900xH8$A090JIaeadN",
+  "name": "Library bookshelf",
+  "kind": "street",
+  "category": "street",
+  "size": [
+   1.398,
+   0.589,
+   2.1
+  ],
+  "triangles": 1404,
+  "tags": [
+   "street"
+  ]
+ },
+ "detail_parasol_a": {
+  "file": "street.ifc",
+  "guid": "0chxAPQxH2d88_BadGyC33",
+  "name": "Parasol",
+  "kind": "street",
+  "category": "street",
+  "size": [
+   2.001,
+   2.311,
+   2.6
+  ],
+  "triangles": 96,
+  "tags": [
+   "market",
+   "beach"
+  ]
+ },
+ "detail_parasol_b": {
+  "file": "street.ifc",
+  "guid": "0A95ZhLgP9pR8X6i9UTW7u",
+  "name": "Parasol, square",
+  "kind": "street",
+  "category": "street",
+  "size": [
+   2.001,
+   2.311,
+   2.6
+  ],
+  "triangles": 120,
+  "tags": [
+   "market",
+   "beach"
+  ]
+ },
+ "park_bench": {
+  "file": "street.ifc",
+  "guid": "1pFLGDGAnBSfeM7TTExQYu",
+  "name": "Park bench",
+  "kind": "street",
+  "category": "street",
+  "size": [
+   1.9,
+   0.95,
+   2.232
+  ],
+  "triangles": 170,
+  "tags": [
+   "street",
+   "park"
+  ]
+ },
+ "park_benchcushion": {
+  "file": "street.ifc",
+  "guid": "3Q5CBJLDP85fEgr2It82bD",
+  "name": "Bench with cushion",
+  "kind": "street",
+  "category": "street",
+  "size": [
+   1.9,
+   0.95,
+   2.185
+  ],
+  "triangles": 196,
+  "tags": [
+   "street",
+   "park"
+  ]
+ },
+ "sedan": {
+  "file": "vehicles.ifc",
+  "guid": "3Dnw0COkT7Ye7QMwuuDttx",
+  "name": "Car (sedan)",
+  "kind": "vehicle",
+  "category": "vehicles",
+  "size": [
+   2.706,
+   4.6,
+   2.345
+  ],
+  "triangles": 1510,
+  "tags": [
+   "street"
+  ]
+ },
+ "suv": {
+  "file": "vehicles.ifc",
+  "guid": "2XViEwwq5E2Qza48EiHUWS",
+  "name": "Car (SUV)",
+  "kind": "vehicle",
+  "category": "vehicles",
+  "size": [
+   2.611,
+   4.7,
+   2.263
+  ],
+  "triangles": 1513,
+  "tags": [
+   "street"
+  ]
+ },
+ "taxi": {
+  "file": "vehicles.ifc",
+  "guid": "0l9GWhi796ERX2CdWuqPch",
+  "name": "Taxi",
+  "kind": "vehicle",
+  "category": "vehicles",
+  "size": [
+   2.509,
+   4.6,
+   2.509
+  ],
+  "triangles": 1517,
+  "tags": [
+   "street"
+  ]
+ },
+ "van": {
+  "file": "vehicles.ifc",
+  "guid": "36RB7xVLDDleXu_YdY4SG5",
+  "name": "Van",
+  "kind": "vehicle",
+  "category": "vehicles",
+  "size": [
+   2.727,
+   5.0,
+   2.455
+  ],
+  "triangles": 1517,
+  "tags": [
+   "street"
+  ]
+ },
+ "delivery": {
+  "file": "vehicles.ifc",
+  "guid": "2DGXAqk_n6nQePakYKIL93",
+  "name": "Delivery truck",
+  "kind": "vehicle",
+  "category": "vehicles",
+  "size": [
+   3.0,
+   6.5,
+   3.3
+  ],
+  "triangles": 1508,
+  "tags": [
+   "street"
+  ]
+ },
+ "hatchback_sports": {
+  "file": "vehicles.ifc",
+  "guid": "0grcJDTAP38fEYdcpRRv9W",
+  "name": "Car (hatchback)",
+  "kind": "vehicle",
+  "category": "vehicles",
+  "size": [
+   1.87,
+   4.1,
+   1.582
+  ],
+  "triangles": 1521,
+  "tags": [
+   "street"
+  ]
+ },
+ "suv_luxury": {
+  "file": "vehicles.ifc",
+  "guid": "0MiKdI3Er1Dx5ryrHPK2qB",
+  "name": "Car (estate)",
+  "kind": "vehicle",
+  "category": "vehicles",
+  "size": [
+   2.579,
+   4.9,
+   2.235
+  ],
+  "triangles": 1510,
+  "tags": [
+   "street"
+  ]
+ },
+ "truck": {
+  "file": "vehicles.ifc",
+  "guid": "0id9DFTMn5GxAbx5kIod0L",
+  "name": "Lorry",
+  "kind": "vehicle",
+  "category": "vehicles",
+  "size": [
+   4.068,
+   8.0,
+   3.525
+  ],
+  "triangles": 1514,
+  "tags": [
+   "street"
+  ]
+ },
+ "garbage_truck": {
+  "file": "vehicles.ifc",
+  "guid": "26zcGSlwb9U8y1umO$nIuG",
+  "name": "Refuse truck",
+  "kind": "vehicle",
+  "category": "vehicles",
+  "size": [
+   3.942,
+   8.377,
+   3.942
+  ],
+  "triangles": 1491,
+  "tags": [
+   "street"
+  ]
+ },
+ "boat_sail_a": {
+  "file": "vehicles.ifc",
+  "guid": "0DVHBb1gj0vxHmtGV$48uR",
+  "name": "Sailing boat",
+  "kind": "boat",
+  "category": "vehicles",
+  "size": [
+   3.788,
+   8.0,
+   10.057
+  ],
+  "triangles": 386,
+  "tags": [
+   "water"
+  ]
+ },
+ "boat_sail_b": {
+  "file": "vehicles.ifc",
+  "guid": "3MQkRcsjHFj8QyRlhiSEVX",
+  "name": "Sailing boat, small",
+  "kind": "boat",
+  "category": "vehicles",
+  "size": [
+   2.631,
+   6.0,
+   6.606
+  ],
+  "triangles": 426,
+  "tags": [
+   "water"
+  ]
+ },
+ "boat_fishing_small": {
+  "file": "vehicles.ifc",
+  "guid": "0L5gmPpOn9GvXlgOZ5Daxu",
+  "name": "Fishing boat",
+  "kind": "boat",
+  "category": "vehicles",
+  "size": [
+   4.151,
+   9.0,
+   6.047
+  ],
+  "triangles": 237,
+  "tags": [
+   "water"
+  ]
+ },
+ "boat_row_small": {
+  "file": "vehicles.ifc",
+  "guid": "0P_LCjjOP35vglh0n$_hmW",
+  "name": "Rowing boat",
+  "kind": "boat",
+  "category": "vehicles",
+  "size": [
+   3.5,
+   3.021,
+   1.079
+  ],
+  "triangles": 168,
+  "tags": [
+   "water"
+  ]
+ },
+ "boat_row_large": {
+  "file": "vehicles.ifc",
+  "guid": "3zCMEMjbzBkh$x1r0a35WE",
+  "name": "Launch",
+  "kind": "boat",
+  "category": "vehicles",
+  "size": [
+   5.782,
+   6.0,
+   1.783
+  ],
+  "triangles": 174,
+  "tags": [
+   "water"
+  ]
+ },
+ "boat_tug_a": {
+  "file": "vehicles.ifc",
+  "guid": "0yQArPKFj32e4wsCVW_PKD",
+  "name": "Tug",
+  "kind": "boat",
+  "category": "vehicles",
+  "size": [
+   11.317,
+   22.0,
+   14.183
+  ],
+  "triangles": 471,
+  "tags": [
+   "water"
+  ]
+ },
+ "ship_cargo_a": {
+  "file": "vehicles.ifc",
+  "guid": "1Db6_W8IP5QxqB37u9551V",
+  "name": "Container ship",
+  "kind": "boat",
+  "category": "vehicles",
+  "size": [
+   59.415,
+   160.0,
+   51.272
+  ],
+  "triangles": 1060,
+  "tags": [
+   "water"
+  ]
+ },
+ "ship_cargo_b": {
+  "file": "vehicles.ifc",
+  "guid": "0yDsKxAT56y8mphrWsZONf",
+  "name": "Cargo ship",
+  "kind": "boat",
+  "category": "vehicles",
+  "size": [
+   44.561,
+   120.0,
+   37.547
+  ],
+  "triangles": 850,
+  "tags": [
+   "water"
+  ]
+ },
+ "cargo_container_a": {
+  "file": "vehicles.ifc",
+  "guid": "2N0hplfJb3dQcNFB03cSoD",
+  "name": "Container 40 ft",
+  "kind": "boat",
+  "category": "vehicles",
+  "size": [
+   6.1,
+   12.2,
+   4.88
+  ],
+  "triangles": 160,
+  "tags": [
+   "water"
+  ]
+ },
+ "cargo_container_b": {
+  "file": "vehicles.ifc",
+  "guid": "0HuOUVbjTBtvB4$BtCFdBy",
+  "name": "Container 20 ft",
+  "kind": "boat",
+  "category": "vehicles",
+  "size": [
+   3.05,
+   6.1,
+   2.44
+  ],
+  "triangles": 160,
+  "tags": [
+   "water"
+  ]
+ },
+ "cargo_pile_a": {
+  "file": "vehicles.ifc",
+  "guid": "2THXnCD1fEow4p3wBxSPpk",
+  "name": "Container stack",
+  "kind": "boat",
+  "category": "vehicles",
+  "size": [
+   11.535,
+   12.5,
+   5.45
+  ],
+  "triangles": 176,
+  "tags": [
+   "water"
+  ]
+ },
+ "buoy": {
+  "file": "vehicles.ifc",
+  "guid": "2f3k9Ibp57pu$Syn1ikrop",
+  "name": "Buoy",
+  "kind": "boat",
+  "category": "vehicles",
+  "size": [
+   1.5,
+   1.5,
+   2.98
+  ],
+  "triangles": 118,
+  "tags": [
+   "water"
+  ]
+ },
+ "train_locomotive_passenger_a": {
+  "file": "vehicles.ifc",
+  "guid": "0L4ThbjAv2EOF6lq_k9qtD",
+  "name": "Passenger locomotive",
+  "kind": "vehicle",
+  "category": "vehicles",
+  "size": [
+   8.264,
+   18.0,
+   11.417
+  ],
+  "triangles": 1308,
+  "tags": [
+   "rail"
+  ]
+ },
+ "train_electric_city_a": {
+  "file": "vehicles.ifc",
+  "guid": "2IH7$FEvHDZx0NBDkKeFBq",
+  "name": "Commuter train car",
+  "kind": "vehicle",
+  "category": "vehicles",
+  "size": [
+   10.083,
+   22.0,
+   15.426
+  ],
+  "triangles": 1130,
+  "tags": [
+   "rail"
+  ]
+ },
+ "train_electric_city_b": {
+  "file": "vehicles.ifc",
+  "guid": "3hq_CBGXT3i97mvBEaHg62",
+  "name": "Commuter train car, end",
+  "kind": "vehicle",
+  "category": "vehicles",
+  "size": [
+   10.593,
+   22.0,
+   18.082
+  ],
+  "triangles": 1500,
+  "tags": [
+   "rail"
+  ]
+ },
+ "train_tram_modern": {
+  "file": "vehicles.ifc",
+  "guid": "0CREO97$j9HQPBfjPfviRN",
+  "name": "Tram",
+  "kind": "vehicle",
+  "category": "vehicles",
+  "size": [
+   12.592,
+   30.0,
+   25.693
+  ],
+  "triangles": 1498,
+  "tags": [
+   "rail"
+  ]
+ },
+ "train_tram_classic": {
+  "file": "vehicles.ifc",
+  "guid": "1BVm8EcRD9KxacOH3g6ZGs",
+  "name": "Heritage tram",
+  "kind": "vehicle",
+  "category": "vehicles",
+  "size": [
+   5.742,
+   12.0,
+   11.571
+  ],
+  "triangles": 1495,
+  "tags": [
+   "rail"
+  ]
+ },
+ "train_carriage_box": {
+  "file": "vehicles.ifc",
+  "guid": "2qCXCHSpT3IOcmNAQPBz1Z",
+  "name": "Freight wagon",
+  "kind": "vehicle",
+  "category": "vehicles",
+  "size": [
+   6.222,
+   14.0,
+   6.729
+  ],
+  "triangles": 1076,
+  "tags": [
+   "rail"
+  ]
+ }
+}

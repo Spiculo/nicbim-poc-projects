@@ -1,0 +1,3367 @@
+{
+ "trees": [
+  {
+   "id": "plane_tree_1",
+   "name": "Plane tree 1 (plátano)",
+   "source": "nature_set_b",
+   "nodes": [
+    "NormalTree_1"
+   ],
+   "kind": "tree",
+   "symbol": "tree",
+   "height": 12.5,
+   "budget": 1800,
+   "recolour": {
+    "foliage": "#6E8C4C",
+    "trunk": "#6B5847"
+   },
+   "tags": [
+    "street",
+    "park"
+   ]
+  },
+  {
+   "id": "plane_tree_2",
+   "name": "Plane tree 2 (plátano)",
+   "source": "nature_set_b",
+   "nodes": [
+    "NormalTree_3"
+   ],
+   "kind": "tree",
+   "symbol": "tree",
+   "height": 11.0,
+   "budget": 1800,
+   "recolour": {
+    "foliage": "#6E8C4C",
+    "trunk": "#6B5847"
+   },
+   "tags": [
+    "street",
+    "park"
+   ]
+  },
+  {
+   "id": "plane_tree_3",
+   "name": "Plane tree 3 (plátano)",
+   "source": "nature_set_b",
+   "nodes": [
+    "NormalTree_5"
+   ],
+   "kind": "tree",
+   "symbol": "tree",
+   "height": 13.5,
+   "budget": 1800,
+   "recolour": {
+    "foliage": "#6E8C4C",
+    "trunk": "#6B5847"
+   },
+   "tags": [
+    "street",
+    "park"
+   ]
+  },
+  {
+   "id": "jacaranda_1",
+   "name": "Jacaranda 1 (jacarandá, in flower)",
+   "source": "nature_set_b",
+   "nodes": [
+    "NormalTree_2"
+   ],
+   "kind": "tree",
+   "symbol": "tree",
+   "height": 9.0,
+   "budget": 1800,
+   "recolour": {
+    "foliage": "#9A86C6",
+    "trunk": "#5E4E45"
+   },
+   "tags": [
+    "street",
+    "plaza"
+   ]
+  },
+  {
+   "id": "jacaranda_2",
+   "name": "Jacaranda 2 (jacarandá, in flower)",
+   "source": "nature_set_b",
+   "nodes": [
+    "NormalTree_4"
+   ],
+   "kind": "tree",
+   "symbol": "tree",
+   "height": 8.0,
+   "budget": 1800,
+   "recolour": {
+    "foliage": "#9A86C6",
+    "trunk": "#5E4E45"
+   },
+   "tags": [
+    "street",
+    "plaza"
+   ]
+  },
+  {
+   "id": "ceibo_1",
+   "name": "Ceibo 1 (in flower)",
+   "source": "nature_set_e",
+   "nodes": [
+    "MapleTree_1"
+   ],
+   "kind": "tree",
+   "symbol": "tree",
+   "height": 6.5,
+   "budget": 1800,
+   "recolour": {
+    "foliage": "#B9493B",
+    "trunk": "#5E4A3E"
+   },
+   "tags": [
+    "park",
+    "coast"
+   ]
+  },
+  {
+   "id": "ceibo_2",
+   "name": "Ceibo 2 (in flower)",
+   "source": "nature_set_e",
+   "nodes": [
+    "MapleTree_4"
+   ],
+   "kind": "tree",
+   "symbol": "tree",
+   "height": 6.0,
+   "budget": 1800,
+   "recolour": {
+    "foliage": "#B9493B",
+    "trunk": "#5E4A3E"
+   },
+   "tags": [
+    "park",
+    "coast"
+   ]
+  },
+  {
+   "id": "ash_1",
+   "name": "Ash 1 (fresno)",
+   "source": "nature_set_h",
+   "nodes": [
+    "BirchTree_1"
+   ],
+   "kind": "tree",
+   "symbol": "tree",
+   "height": 10.0,
+   "budget": 1800,
+   "recolour": {
+    "foliage": "#7E9A55"
+   },
+   "tags": [
+    "street",
+    "park"
+   ]
+  },
+  {
+   "id": "ash_2",
+   "name": "Ash 2 (fresno)",
+   "source": "nature_set_h",
+   "nodes": [
+    "BirchTree_3"
+   ],
+   "kind": "tree",
+   "symbol": "tree",
+   "height": 9.0,
+   "budget": 1800,
+   "recolour": {
+    "foliage": "#7E9A55"
+   },
+   "tags": [
+    "street",
+    "park"
+   ]
+  },
+  {
+   "id": "ash_3",
+   "name": "Ash 3 (fresno)",
+   "source": "nature_set_h",
+   "nodes": [
+    "BirchTree_4"
+   ],
+   "kind": "tree",
+   "symbol": "tree",
+   "height": 11.0,
+   "budget": 1800,
+   "recolour": {
+    "foliage": "#7E9A55"
+   },
+   "tags": [
+    "street",
+    "park"
+   ]
+  },
+  {
+   "id": "palm_1",
+   "name": "Canary palm 1 (palmera fénix)",
+   "source": "nature_set_j",
+   "nodes": [
+    "PalmTree_1"
+   ],
+   "kind": "tree",
+   "symbol": "palm",
+   "height": 13.0,
+   "budget": 1500,
+   "recolour": {
+    "foliage": "#6C8A46",
+    "trunk": "#7A6550"
+   },
+   "tags": [
+    "plaza",
+    "coast"
+   ]
+  },
+  {
+   "id": "palm_2",
+   "name": "Canary palm 2 (palmera fénix)",
+   "source": "nature_set_j",
+   "nodes": [
+    "PalmTree_3"
+   ],
+   "kind": "tree",
+   "symbol": "palm",
+   "height": 11.0,
+   "budget": 1500,
+   "recolour": {
+    "foliage": "#6C8A46",
+    "trunk": "#7A6550"
+   },
+   "tags": [
+    "plaza",
+    "coast"
+   ]
+  },
+  {
+   "id": "palm_tall",
+   "name": "Tall palm (washingtonia)",
+   "source": "kn_tree_palmDetailedTall",
+   "kind": "tree",
+   "symbol": "palm",
+   "height": 16.0,
+   "budget": 1200,
+   "recolour": {
+    "foliage": "#6C8A46",
+    "trunk": "#7A6550",
+    "map": [
+     [
+      "#f2bd9e",
+      "#7A6550"
+     ]
+    ]
+   },
+   "tags": [
+    "plaza",
+    "coast"
+   ]
+  },
+  {
+   "id": "pine_1",
+   "name": "Maritime pine 1 (pino marítimo)",
+   "source": "nature_set_k",
+   "nodes": [
+    "PineTree_1"
+   ],
+   "kind": "tree",
+   "symbol": "tree",
+   "height": 13.0,
+   "budget": 1800,
+   "recolour": {
+    "foliage": "#4C6A43",
+    "trunk": "#5A4636"
+   },
+   "tags": [
+    "coast",
+    "park"
+   ]
+  },
+  {
+   "id": "pine_2",
+   "name": "Maritime pine 2 (pino marítimo)",
+   "source": "nature_set_k",
+   "nodes": [
+    "PineTree_3"
+   ],
+   "kind": "tree",
+   "symbol": "tree",
+   "height": 11.0,
+   "budget": 1800,
+   "recolour": {
+    "foliage": "#4C6A43",
+    "trunk": "#5A4636"
+   },
+   "tags": [
+    "coast",
+    "park"
+   ]
+  },
+  {
+   "id": "pine_3",
+   "name": "Maritime pine 3 (pino marítimo)",
+   "source": "nature_set_k",
+   "nodes": [
+    "PineTree_5"
+   ],
+   "kind": "tree",
+   "symbol": "tree",
+   "height": 12.0,
+   "budget": 1800,
+   "recolour": {
+    "foliage": "#4C6A43",
+    "trunk": "#5A4636"
+   },
+   "tags": [
+    "coast",
+    "park"
+   ]
+  },
+  {
+   "id": "poplar",
+   "name": "Lombardy poplar (álamo)",
+   "source": "kn_tree_tall",
+   "kind": "tree",
+   "symbol": "tree",
+   "height": 14.0,
+   "budget": 800,
+   "recolour": {
+    "foliage": "#5F7D47",
+    "trunk": "#6B5847",
+    "map": [
+     [
+      "#f2bd9e",
+      "#7A6550"
+     ]
+    ]
+   },
+   "tags": [
+    "park",
+    "windbreak"
+   ]
+  },
+  {
+   "id": "young_tree",
+   "name": "Young street tree",
+   "source": "kn_tree_default",
+   "kind": "tree",
+   "symbol": "tree",
+   "height": 5.5,
+   "budget": 600,
+   "recolour": {
+    "foliage": "#7A9652",
+    "trunk": "#6B5847",
+    "map": [
+     [
+      "#f2bd9e",
+      "#7A6550"
+     ]
+    ]
+   },
+   "tags": [
+    "street"
+   ]
+  }
+ ],
+ "plants": [
+  {
+   "id": "bush_round",
+   "name": "Bush round",
+   "source": "nature_set_f",
+   "nodes": [
+    "Bush"
+   ],
+   "kind": "plant",
+   "symbol": "tree",
+   "height": 1.4,
+   "budget": 900,
+   "recolour": {
+    "foliage": "#6A8748"
+   },
+   "tags": [
+    "garden"
+   ]
+  },
+  {
+   "id": "bush_flowers",
+   "name": "Bush flowers",
+   "source": "nature_set_f",
+   "nodes": [
+    "Bush_Flowers"
+   ],
+   "kind": "plant",
+   "symbol": "tree",
+   "height": 1.3,
+   "budget": 900,
+   "recolour": {
+    "foliage": "#6A8748"
+   },
+   "tags": [
+    "garden"
+   ]
+  },
+  {
+   "id": "bush_large",
+   "name": "Large shrub",
+   "source": "kn_plant_bushLarge",
+   "kind": "plant",
+   "symbol": "tree",
+   "height": 1.8,
+   "budget": 500,
+   "recolour": {
+    "foliage": "#5E7B44",
+    "map": [
+     [
+      "#f2bd9e",
+      "#7A6550"
+     ]
+    ]
+   },
+   "tags": [
+    "garden"
+   ]
+  },
+  {
+   "id": "reeds",
+   "name": "Reeds (junco)",
+   "source": "kn_grass_large",
+   "kind": "plant",
+   "symbol": "tree",
+   "height": 1.6,
+   "budget": 300,
+   "recolour": {
+    "foliage": "#8E9A5A",
+    "map": [
+     [
+      "#f2bd9e",
+      "#7A6550"
+     ]
+    ]
+   },
+   "tags": [
+    "wetland"
+   ]
+  },
+  {
+   "id": "grass_tuft",
+   "name": "Grass tuft",
+   "source": "nature_set_i",
+   "kind": "plant",
+   "symbol": "tree",
+   "height": 0.6,
+   "budget": 400,
+   "recolour": {
+    "foliage": "#7F9650"
+   },
+   "tags": [
+    "garden",
+    "dune"
+   ]
+  },
+  {
+   "id": "flowers_2",
+   "name": "Flowers 2",
+   "source": "nature_set_g",
+   "nodes": [
+    "Flower_4_Clump"
+   ],
+   "kind": "plant",
+   "symbol": "tree",
+   "height": 0.7,
+   "budget": 500,
+   "tags": [
+    "garden"
+   ]
+  },
+  {
+   "id": "potted_plant",
+   "name": "Potted plant",
+   "source": "ph_potted_plant_01",
+   "kind": "plant",
+   "symbol": "tree",
+   "height": 1.1,
+   "budget": 900,
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "rock_1",
+   "name": "Rock 1",
+   "source": "nature_set_d",
+   "nodes": [
+    "Rock_1"
+   ],
+   "kind": "rock",
+   "symbol": "outline",
+   "size": 1.8,
+   "budget": 400,
+   "recolour": {
+    "tint": "#8F887D"
+   },
+   "tags": [
+    "coast"
+   ],
+   "colours": 4
+  },
+  {
+   "id": "rock_2",
+   "name": "Rock 2",
+   "source": "nature_set_d",
+   "nodes": [
+    "Rock_3"
+   ],
+   "kind": "rock",
+   "symbol": "outline",
+   "size": 1.8,
+   "budget": 400,
+   "recolour": {
+    "tint": "#8F887D"
+   },
+   "tags": [
+    "coast"
+   ],
+   "colours": 4
+  }
+ ],
+ "people": [
+  {
+   "id": "man_a_standing",
+   "name": "Man (shirt), standing",
+   "source": "person_man_a",
+   "animation": "Idle",
+   "phase": 0.3,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.78,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "standing"
+   ]
+  },
+  {
+   "id": "man_a_walking",
+   "name": "Man (shirt), walking",
+   "source": "person_man_a",
+   "animation": "Walk",
+   "phase": 0.25,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.78,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "walking"
+   ]
+  },
+  {
+   "id": "man_a_walking_2",
+   "name": "Man (shirt), walking",
+   "source": "person_man_a",
+   "animation": "Walk",
+   "phase": 0.75,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.78,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "walking"
+   ]
+  },
+  {
+   "id": "man_a_sitting",
+   "name": "Man (shirt), sitting",
+   "source": "person_man_a",
+   "animation": "Sitting",
+   "phase": 0.5,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.3172,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "sitting"
+   ]
+  },
+  {
+   "id": "man_b_standing",
+   "name": "Man (red shirt), standing",
+   "source": "person_man_b",
+   "animation": "Idle",
+   "phase": 0.3,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.8,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "standing"
+   ]
+  },
+  {
+   "id": "man_b_walking",
+   "name": "Man (red shirt), walking",
+   "source": "person_man_b",
+   "animation": "Walk",
+   "phase": 0.25,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.8,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "walking"
+   ]
+  },
+  {
+   "id": "man_b_walking_2",
+   "name": "Man (red shirt), walking",
+   "source": "person_man_b",
+   "animation": "Walk",
+   "phase": 0.75,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.8,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "walking"
+   ]
+  },
+  {
+   "id": "man_b_sitting",
+   "name": "Man (red shirt), sitting",
+   "source": "person_man_b",
+   "animation": "Sitting",
+   "phase": 0.5,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.332,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "sitting"
+   ]
+  },
+  {
+   "id": "man_sleeves_standing",
+   "name": "Man (green sweater), standing",
+   "source": "person_man_sleeves",
+   "animation": "Idle",
+   "phase": 0.3,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.76,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "standing"
+   ]
+  },
+  {
+   "id": "man_sleeves_walking",
+   "name": "Man (green sweater), walking",
+   "source": "person_man_sleeves",
+   "animation": "Walk",
+   "phase": 0.25,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.76,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "walking"
+   ]
+  },
+  {
+   "id": "man_sleeves_walking_2",
+   "name": "Man (green sweater), walking",
+   "source": "person_man_sleeves",
+   "animation": "Walk",
+   "phase": 0.75,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.76,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "walking"
+   ]
+  },
+  {
+   "id": "man_sleeves_sitting",
+   "name": "Man (green sweater), sitting",
+   "source": "person_man_sleeves",
+   "animation": "Sitting",
+   "phase": 0.5,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.3024,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "sitting"
+   ]
+  },
+  {
+   "id": "man_suit_standing",
+   "name": "Man (dark suit), standing",
+   "source": "person_man_suit",
+   "animation": "Idle",
+   "phase": 0.3,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.82,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "standing"
+   ]
+  },
+  {
+   "id": "man_suit_walking",
+   "name": "Man (dark suit), walking",
+   "source": "person_man_suit",
+   "animation": "Walk",
+   "phase": 0.25,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.82,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "walking"
+   ]
+  },
+  {
+   "id": "man_suit_walking_2",
+   "name": "Man (dark suit), walking",
+   "source": "person_man_suit",
+   "animation": "Walk",
+   "phase": 0.75,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.82,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "walking"
+   ]
+  },
+  {
+   "id": "man_suit_sitting",
+   "name": "Man (dark suit), sitting",
+   "source": "person_man_suit",
+   "animation": "Sitting",
+   "phase": 0.5,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.3468,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "sitting"
+   ]
+  },
+  {
+   "id": "woman_a_standing",
+   "name": "Woman (jacket), standing",
+   "source": "person_woman_a",
+   "animation": "Idle",
+   "phase": 0.3,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.66,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "standing"
+   ]
+  },
+  {
+   "id": "woman_a_walking",
+   "name": "Woman (jacket), walking",
+   "source": "person_woman_a",
+   "animation": "Walk",
+   "phase": 0.25,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.66,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "walking"
+   ]
+  },
+  {
+   "id": "woman_a_walking_2",
+   "name": "Woman (jacket), walking",
+   "source": "person_woman_a",
+   "animation": "Walk",
+   "phase": 0.75,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.66,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "walking"
+   ]
+  },
+  {
+   "id": "woman_a_sitting",
+   "name": "Woman (jacket), sitting",
+   "source": "person_woman_a",
+   "animation": "Sitting",
+   "phase": 0.5,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.2284,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "sitting"
+   ]
+  },
+  {
+   "id": "woman_casual_standing",
+   "name": "Woman (casual), standing",
+   "source": "person_woman_casual",
+   "animation": "Idle",
+   "phase": 0.3,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.64,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "standing"
+   ]
+  },
+  {
+   "id": "woman_casual_walking",
+   "name": "Woman (casual), walking",
+   "source": "person_woman_casual",
+   "animation": "Walk",
+   "phase": 0.25,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.64,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "walking"
+   ]
+  },
+  {
+   "id": "woman_casual_walking_2",
+   "name": "Woman (casual), walking",
+   "source": "person_woman_casual",
+   "animation": "Walk",
+   "phase": 0.75,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.64,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "walking"
+   ]
+  },
+  {
+   "id": "woman_casual_sitting",
+   "name": "Woman (casual), sitting",
+   "source": "person_woman_casual",
+   "animation": "Sitting",
+   "phase": 0.5,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.2136,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "sitting"
+   ]
+  },
+  {
+   "id": "woman_dress_standing",
+   "name": "Woman (dress), standing",
+   "source": "person_woman_dress",
+   "animation": "Idle",
+   "phase": 0.3,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.65,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "standing"
+   ]
+  },
+  {
+   "id": "woman_dress_walking",
+   "name": "Woman (dress), walking",
+   "source": "person_woman_dress",
+   "animation": "Walk",
+   "phase": 0.25,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.65,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "walking"
+   ]
+  },
+  {
+   "id": "woman_dress_walking_2",
+   "name": "Woman (dress), walking",
+   "source": "person_woman_dress",
+   "animation": "Walk",
+   "phase": 0.75,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.65,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "walking"
+   ]
+  },
+  {
+   "id": "woman_dress_sitting",
+   "name": "Woman (dress), sitting",
+   "source": "person_woman_dress",
+   "animation": "Sitting",
+   "phase": 0.5,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.2209999999999999,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "sitting"
+   ]
+  },
+  {
+   "id": "woman_tank_standing",
+   "name": "Woman (tank top), standing",
+   "source": "person_woman_tank",
+   "animation": "Idle",
+   "phase": 0.3,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.62,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "standing"
+   ]
+  },
+  {
+   "id": "woman_tank_walking",
+   "name": "Woman (tank top), walking",
+   "source": "person_woman_tank",
+   "animation": "Walk",
+   "phase": 0.25,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.62,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "walking"
+   ]
+  },
+  {
+   "id": "woman_tank_walking_2",
+   "name": "Woman (tank top), walking",
+   "source": "person_woman_tank",
+   "animation": "Walk",
+   "phase": 0.75,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.62,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "walking"
+   ]
+  },
+  {
+   "id": "woman_tank_sitting",
+   "name": "Woman (tank top), sitting",
+   "source": "person_woman_tank",
+   "animation": "Sitting",
+   "phase": 0.5,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.1988,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "sitting"
+   ]
+  },
+  {
+   "id": "casual_standing",
+   "name": "Young man (red cap), standing",
+   "source": "person_casual",
+   "animation": "Idle",
+   "phase": 0.3,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.75,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "standing"
+   ]
+  },
+  {
+   "id": "casual_walking",
+   "name": "Young man (red cap), walking",
+   "source": "person_casual",
+   "animation": "Walk",
+   "phase": 0.3,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.75,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "walking"
+   ]
+  },
+  {
+   "id": "casual_waving",
+   "name": "Young man (red cap), waving",
+   "source": "person_casual",
+   "animation": "Wave",
+   "phase": 0.4,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.75,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "waving"
+   ]
+  },
+  {
+   "id": "hoodie_standing",
+   "name": "Teenager (hoodie), standing",
+   "source": "person_hoodie",
+   "animation": "Idle",
+   "phase": 0.3,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.6,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "standing"
+   ]
+  },
+  {
+   "id": "hoodie_walking",
+   "name": "Teenager (hoodie), walking",
+   "source": "person_hoodie",
+   "animation": "Walk",
+   "phase": 0.3,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.6,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "walking"
+   ]
+  },
+  {
+   "id": "hoodie_waving",
+   "name": "Teenager (hoodie), waving",
+   "source": "person_hoodie",
+   "animation": "Wave",
+   "phase": 0.4,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.6,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "waving"
+   ]
+  },
+  {
+   "id": "woman_anim_a_standing",
+   "name": "Woman (green dress), standing",
+   "source": "person_woman_anim_a",
+   "animation": "Idle",
+   "phase": 0.3,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.66,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "standing"
+   ]
+  },
+  {
+   "id": "woman_anim_a_walking",
+   "name": "Woman (green dress), walking",
+   "source": "person_woman_anim_a",
+   "animation": "Walk",
+   "phase": 0.3,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.66,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "walking"
+   ]
+  },
+  {
+   "id": "woman_anim_a_waving",
+   "name": "Woman (green dress), waving",
+   "source": "person_woman_anim_a",
+   "animation": "Wave",
+   "phase": 0.4,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.66,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "waving"
+   ]
+  },
+  {
+   "id": "child_casual",
+   "name": "Child (red cap)",
+   "source": "person_casual",
+   "animation": "Walk",
+   "phase": 0.6,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.25,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "child"
+   ]
+  },
+  {
+   "id": "child_hoodie",
+   "name": "Child (hoodie)",
+   "source": "person_hoodie",
+   "animation": "Idle",
+   "phase": 0.2,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.15,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "child"
+   ]
+  },
+  {
+   "id": "woman_red_standing",
+   "name": "Woman (red top), standing",
+   "source": "person_woman_anim_b",
+   "animation": "Idle",
+   "phase": 0.3,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.64,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "standing"
+   ]
+  },
+  {
+   "id": "woman_red_walking",
+   "name": "Woman (red top), walking",
+   "source": "person_woman_anim_b",
+   "animation": "Walking",
+   "phase": 0.3,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.64,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "walking"
+   ]
+  },
+  {
+   "id": "woman_red_sitting",
+   "name": "Woman (red top), sitting",
+   "source": "person_woman_anim_b",
+   "animation": "Sitting",
+   "phase": 0.5,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.21,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "sitting"
+   ]
+  },
+  {
+   "id": "worker_standing",
+   "name": "Worker (high-vis)",
+   "source": "person_worker",
+   "animation": "Idle",
+   "phase": 0.3,
+   "kind": "person",
+   "symbol": "outline",
+   "height": 1.78,
+   "budget": 9000,
+   "tags": [
+    "people",
+    "worker"
+   ]
+  }
+ ],
+ "furniture": [
+  {
+   "id": "bedDouble",
+   "name": "Double bed",
+   "source": "kf_bedDouble",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 2.1,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "bedSingle",
+   "name": "Single bed",
+   "source": "kf_bedSingle",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 2.0,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "bedBunk",
+   "name": "Bunk bed",
+   "source": "kf_bedBunk",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 2.0,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "bookcaseOpen",
+   "name": "Open bookcase",
+   "source": "kf_bookcaseOpen",
+   "kind": "furniture",
+   "symbol": "outline",
+   "height": 2.0,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "bookcaseClosedWide",
+   "name": "Wide cabinet",
+   "source": "kf_bookcaseClosedWide",
+   "kind": "furniture",
+   "symbol": "outline",
+   "height": 2.0,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "chair",
+   "name": "Wooden chair",
+   "source": "kf_chair",
+   "kind": "furniture",
+   "symbol": "outline",
+   "height": 0.9,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "chairCushion",
+   "name": "Cushioned chair",
+   "source": "kf_chairCushion",
+   "kind": "furniture",
+   "symbol": "outline",
+   "height": 0.9,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "chairDesk",
+   "name": "Desk chair",
+   "source": "kf_chairDesk",
+   "kind": "furniture",
+   "symbol": "outline",
+   "height": 1.0,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "chairModernCushion",
+   "name": "Modern chair",
+   "source": "kf_chairModernCushion",
+   "kind": "furniture",
+   "symbol": "outline",
+   "height": 0.85,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "desk",
+   "name": "Desk",
+   "source": "kf_desk",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 1.4,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "kitchenBar",
+   "name": "Kitchen island",
+   "source": "kf_kitchenBar",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 1.8,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "kitchenCabinet",
+   "name": "Kitchen base unit",
+   "source": "kf_kitchenCabinet",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 0.6,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "kitchenFridgeLarge",
+   "name": "Fridge",
+   "source": "kf_kitchenFridgeLarge",
+   "kind": "furniture",
+   "symbol": "outline",
+   "height": 1.9,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "kitchenSink",
+   "name": "Kitchen sink unit",
+   "source": "kf_kitchenSink",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 0.8,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "kitchenStove",
+   "name": "Cooker",
+   "source": "kf_kitchenStove",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 0.6,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "lampRoundFloor",
+   "name": "Floor lamp",
+   "source": "kf_lampRoundFloor",
+   "kind": "furniture",
+   "symbol": "outline",
+   "height": 1.6,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "loungeChair",
+   "name": "Armchair",
+   "source": "kf_loungeChair",
+   "kind": "furniture",
+   "symbol": "outline",
+   "height": 0.85,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "loungeDesignChair",
+   "name": "Lounge chair",
+   "source": "kf_loungeDesignChair",
+   "kind": "furniture",
+   "symbol": "outline",
+   "height": 0.8,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "loungeDesignSofa",
+   "name": "Design sofa",
+   "source": "kf_loungeDesignSofa",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 2.0,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "loungeSofa",
+   "name": "Sofa",
+   "source": "kf_loungeSofa",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 2.1,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "loungeSofaCorner",
+   "name": "Corner sofa",
+   "source": "kf_loungeSofaCorner",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 2.6,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "loungeSofaLong",
+   "name": "Long sofa",
+   "source": "kf_loungeSofaLong",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 2.6,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "rugRectangle",
+   "name": "Rug",
+   "source": "kf_rugRectangle",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 2.4,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "rugRound",
+   "name": "Round rug",
+   "source": "kf_rugRound",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 2.0,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "sideTable",
+   "name": "Side table",
+   "source": "kf_sideTable",
+   "kind": "furniture",
+   "symbol": "outline",
+   "height": 0.55,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "stoolBar",
+   "name": "Bar stool",
+   "source": "kf_stoolBar",
+   "kind": "furniture",
+   "symbol": "outline",
+   "height": 0.75,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "table",
+   "name": "Dining table",
+   "source": "kf_table",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 1.8,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "tableCoffee",
+   "name": "Coffee table",
+   "source": "kf_tableCoffee",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 1.1,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "tableRound",
+   "name": "Round table",
+   "source": "kf_tableRound",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 1.1,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "tableCross",
+   "name": "Long table",
+   "source": "kf_tableCross",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 2.2,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "televisionModern",
+   "name": "Television",
+   "source": "kf_televisionModern",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 1.2,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "toilet",
+   "name": "WC",
+   "source": "kf_toilet",
+   "kind": "furniture",
+   "symbol": "outline",
+   "height": 0.8,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "bathroomSink",
+   "name": "Washbasin",
+   "source": "kf_bathroomSink",
+   "kind": "furniture",
+   "symbol": "outline",
+   "height": 0.9,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "shower",
+   "name": "Shower",
+   "source": "kf_shower",
+   "kind": "furniture",
+   "symbol": "outline",
+   "height": 2.1,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "bathtub",
+   "name": "Bathtub",
+   "source": "kf_bathtub",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 1.7,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "washer",
+   "name": "Washing machine",
+   "source": "kf_washer",
+   "kind": "furniture",
+   "symbol": "outline",
+   "height": 0.85,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "computerScreen",
+   "name": "Computer screen",
+   "source": "kf_computerScreen",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 0.6,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "books",
+   "name": "Books",
+   "source": "kf_books",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 0.4,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "cabinetTelevision",
+   "name": "TV cabinet",
+   "source": "kf_cabinetTelevision",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 1.6,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "trashcan",
+   "name": "Bin",
+   "source": "kf_trashcan",
+   "kind": "furniture",
+   "symbol": "outline",
+   "height": 0.6,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#C9A57D"
+     ],
+     [
+      "#f8a39e",
+      "#8C9AA6"
+     ],
+     [
+      "#f7ffff",
+      "#ECE9E3"
+     ],
+     [
+      "#bed1d6",
+      "#B4BBBF"
+     ],
+     [
+      "#5e78ee",
+      "#5E7287"
+     ],
+     [
+      "#5c78ee",
+      "#5E7287"
+     ]
+    ]
+   },
+   "tags": [
+    "interior"
+   ]
+  },
+  {
+   "id": "display_fruit",
+   "name": "Fruit display",
+   "source": "mk_display-fruit",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 1.4,
+   "budget": 900,
+   "tags": [
+    "market"
+   ]
+  },
+  {
+   "id": "display_bread",
+   "name": "Bread display",
+   "source": "mk_display-bread",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 1.4,
+   "budget": 900,
+   "tags": [
+    "market"
+   ]
+  },
+  {
+   "id": "shelf_boxes",
+   "name": "Shop shelf",
+   "source": "mk_shelf-boxes",
+   "kind": "furniture",
+   "symbol": "outline",
+   "height": 1.8,
+   "budget": 900,
+   "tags": [
+    "market"
+   ]
+  },
+  {
+   "id": "cash_register",
+   "name": "Cash desk",
+   "source": "mk_cash-register",
+   "kind": "furniture",
+   "symbol": "outline",
+   "height": 1.05,
+   "budget": 900,
+   "tags": [
+    "market"
+   ]
+  },
+  {
+   "id": "freezer",
+   "name": "Chiller",
+   "source": "mk_freezer",
+   "kind": "furniture",
+   "symbol": "outline",
+   "size": 1.6,
+   "budget": 900,
+   "tags": [
+    "market"
+   ]
+  }
+ ],
+ "street": [
+  {
+   "id": "street_lamp_01",
+   "name": "Street lamp (classic)",
+   "source": "ph_street_lamp_01",
+   "kind": "street",
+   "symbol": "outline",
+   "height": 4.2,
+   "budget": 1500,
+   "tags": [
+    "street"
+   ]
+  },
+  {
+   "id": "street_lamp_02",
+   "name": "Street lamp (double)",
+   "source": "ph_street_lamp_02",
+   "kind": "street",
+   "symbol": "outline",
+   "height": 4.6,
+   "budget": 1500,
+   "tags": [
+    "street"
+   ]
+  },
+  {
+   "id": "painted_wooden_bench",
+   "name": "Wooden bench",
+   "source": "ph_painted_wooden_bench",
+   "kind": "street",
+   "symbol": "outline",
+   "size": 1.9,
+   "budget": 1200,
+   "tags": [
+    "street"
+   ]
+  },
+  {
+   "id": "outdoor_table_chair_set_01",
+   "name": "Café table and chairs",
+   "source": "ph_outdoor_table_chair_set_01",
+   "kind": "street",
+   "symbol": "outline",
+   "size": 1.6,
+   "budget": 1200,
+   "tags": [
+    "street"
+   ]
+  },
+  {
+   "id": "steel_frame_shelves_01",
+   "name": "Steel shelving",
+   "source": "ph_steel_frame_shelves_01",
+   "kind": "street",
+   "symbol": "outline",
+   "height": 2.0,
+   "budget": 1200,
+   "tags": [
+    "street"
+   ]
+  },
+  {
+   "id": "wooden_bookshelf_worn",
+   "name": "Library bookshelf",
+   "source": "ph_wooden_bookshelf_worn",
+   "kind": "street",
+   "symbol": "outline",
+   "height": 2.1,
+   "budget": 1200,
+   "tags": [
+    "street"
+   ]
+  },
+  {
+   "id": "detail_parasol_a",
+   "name": "Parasol",
+   "source": "cc_detail-parasol-a",
+   "kind": "street",
+   "symbol": "outline",
+   "height": 2.6,
+   "budget": 600,
+   "tags": [
+    "market",
+    "beach"
+   ]
+  },
+  {
+   "id": "detail_parasol_b",
+   "name": "Parasol, square",
+   "source": "cc_detail-parasol-b",
+   "kind": "street",
+   "symbol": "outline",
+   "height": 2.6,
+   "budget": 600,
+   "tags": [
+    "market",
+    "beach"
+   ]
+  },
+  {
+   "id": "park_bench",
+   "name": "Park bench",
+   "source": "kf_bench",
+   "kind": "street",
+   "symbol": "outline",
+   "size": 1.9,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#9C7A57"
+     ]
+    ]
+   },
+   "tags": [
+    "street",
+    "park"
+   ]
+  },
+  {
+   "id": "park_benchcushion",
+   "name": "Bench with cushion",
+   "source": "kf_benchCushion",
+   "kind": "street",
+   "symbol": "outline",
+   "size": 1.9,
+   "budget": 900,
+   "recolour": {
+    "map": [
+     [
+      "#f2cba8",
+      "#9C7A57"
+     ]
+    ]
+   },
+   "tags": [
+    "street",
+    "park"
+   ]
+  }
+ ],
+ "vehicles": [
+  {
+   "id": "sedan",
+   "name": "Car (sedan)",
+   "source": "car_sedan",
+   "kind": "vehicle",
+   "symbol": "outline",
+   "size": 4.6,
+   "budget": 1500,
+   "tags": [
+    "street"
+   ]
+  },
+  {
+   "id": "suv",
+   "name": "Car (SUV)",
+   "source": "car_suv",
+   "kind": "vehicle",
+   "symbol": "outline",
+   "size": 4.7,
+   "budget": 1500,
+   "tags": [
+    "street"
+   ]
+  },
+  {
+   "id": "taxi",
+   "name": "Taxi",
+   "source": "car_taxi",
+   "kind": "vehicle",
+   "symbol": "outline",
+   "size": 4.6,
+   "budget": 1500,
+   "tags": [
+    "street"
+   ]
+  },
+  {
+   "id": "van",
+   "name": "Van",
+   "source": "car_van",
+   "kind": "vehicle",
+   "symbol": "outline",
+   "size": 5.0,
+   "budget": 1500,
+   "tags": [
+    "street"
+   ]
+  },
+  {
+   "id": "delivery",
+   "name": "Delivery truck",
+   "source": "car_delivery",
+   "kind": "vehicle",
+   "symbol": "outline",
+   "size": 6.5,
+   "budget": 1500,
+   "tags": [
+    "street"
+   ]
+  },
+  {
+   "id": "hatchback_sports",
+   "name": "Car (hatchback)",
+   "source": "car_hatchback-sports",
+   "kind": "vehicle",
+   "symbol": "outline",
+   "size": 4.1,
+   "budget": 1500,
+   "tags": [
+    "street"
+   ]
+  },
+  {
+   "id": "suv_luxury",
+   "name": "Car (estate)",
+   "source": "car_suv-luxury",
+   "kind": "vehicle",
+   "symbol": "outline",
+   "size": 4.9,
+   "budget": 1500,
+   "tags": [
+    "street"
+   ]
+  },
+  {
+   "id": "truck",
+   "name": "Lorry",
+   "source": "car_truck",
+   "kind": "vehicle",
+   "symbol": "outline",
+   "size": 8.0,
+   "budget": 1500,
+   "tags": [
+    "street"
+   ]
+  },
+  {
+   "id": "garbage_truck",
+   "name": "Refuse truck",
+   "source": "car_garbage-truck",
+   "kind": "vehicle",
+   "symbol": "outline",
+   "size": 8.5,
+   "budget": 1500,
+   "tags": [
+    "street"
+   ]
+  },
+  {
+   "id": "boat_sail_a",
+   "name": "Sailing boat",
+   "source": "wc_boat-sail-a",
+   "kind": "boat",
+   "symbol": "outline",
+   "size": 8.0,
+   "budget": 1500,
+   "tags": [
+    "water"
+   ]
+  },
+  {
+   "id": "boat_sail_b",
+   "name": "Sailing boat, small",
+   "source": "wc_boat-sail-b",
+   "kind": "boat",
+   "symbol": "outline",
+   "size": 6.0,
+   "budget": 1500,
+   "tags": [
+    "water"
+   ]
+  },
+  {
+   "id": "boat_fishing_small",
+   "name": "Fishing boat",
+   "source": "wc_boat-fishing-small",
+   "kind": "boat",
+   "symbol": "outline",
+   "size": 9.0,
+   "budget": 1500,
+   "tags": [
+    "water"
+   ]
+  },
+  {
+   "id": "boat_row_small",
+   "name": "Rowing boat",
+   "source": "wc_boat-row-small",
+   "kind": "boat",
+   "symbol": "outline",
+   "size": 3.5,
+   "budget": 1500,
+   "tags": [
+    "water"
+   ]
+  },
+  {
+   "id": "boat_row_large",
+   "name": "Launch",
+   "source": "wc_boat-row-large",
+   "kind": "boat",
+   "symbol": "outline",
+   "size": 6.0,
+   "budget": 1500,
+   "tags": [
+    "water"
+   ]
+  },
+  {
+   "id": "boat_tug_a",
+   "name": "Tug",
+   "source": "wc_boat-tug-a",
+   "kind": "boat",
+   "symbol": "outline",
+   "size": 22.0,
+   "budget": 1500,
+   "tags": [
+    "water"
+   ]
+  },
+  {
+   "id": "ship_cargo_a",
+   "name": "Container ship",
+   "source": "wc_ship-cargo-a",
+   "kind": "boat",
+   "symbol": "outline",
+   "size": 160.0,
+   "budget": 1500,
+   "tags": [
+    "water"
+   ]
+  },
+  {
+   "id": "ship_cargo_b",
+   "name": "Cargo ship",
+   "source": "wc_ship-cargo-b",
+   "kind": "boat",
+   "symbol": "outline",
+   "size": 120.0,
+   "budget": 1500,
+   "tags": [
+    "water"
+   ]
+  },
+  {
+   "id": "cargo_container_a",
+   "name": "Container 40 ft",
+   "source": "wc_cargo-container-a",
+   "kind": "boat",
+   "symbol": "outline",
+   "size": 12.2,
+   "budget": 1500,
+   "tags": [
+    "water"
+   ]
+  },
+  {
+   "id": "cargo_container_b",
+   "name": "Container 20 ft",
+   "source": "wc_cargo-container-b",
+   "kind": "boat",
+   "symbol": "outline",
+   "size": 6.1,
+   "budget": 1500,
+   "tags": [
+    "water"
+   ]
+  },
+  {
+   "id": "cargo_pile_a",
+   "name": "Container stack",
+   "source": "wc_cargo-pile-a",
+   "kind": "boat",
+   "symbol": "outline",
+   "size": 12.5,
+   "budget": 1500,
+   "tags": [
+    "water"
+   ]
+  },
+  {
+   "id": "buoy",
+   "name": "Buoy",
+   "source": "wc_buoy",
+   "kind": "boat",
+   "symbol": "outline",
+   "size": 1.5,
+   "budget": 1500,
+   "tags": [
+    "water"
+   ]
+  },
+  {
+   "id": "train_locomotive_passenger_a",
+   "name": "Passenger locomotive",
+   "source": "tr_train-locomotive-passenger-a",
+   "kind": "vehicle",
+   "symbol": "outline",
+   "size": 18.0,
+   "budget": 1500,
+   "tags": [
+    "rail"
+   ]
+  },
+  {
+   "id": "train_electric_city_a",
+   "name": "Commuter train car",
+   "source": "tr_train-electric-city-a",
+   "kind": "vehicle",
+   "symbol": "outline",
+   "size": 22.0,
+   "budget": 1500,
+   "tags": [
+    "rail"
+   ]
+  },
+  {
+   "id": "train_electric_city_b",
+   "name": "Commuter train car, end",
+   "source": "tr_train-electric-city-b",
+   "kind": "vehicle",
+   "symbol": "outline",
+   "size": 22.0,
+   "budget": 1500,
+   "tags": [
+    "rail"
+   ]
+  },
+  {
+   "id": "train_tram_modern",
+   "name": "Tram",
+   "source": "tr_train-tram-modern",
+   "kind": "vehicle",
+   "symbol": "outline",
+   "size": 30.0,
+   "budget": 1500,
+   "tags": [
+    "rail"
+   ]
+  },
+  {
+   "id": "train_tram_classic",
+   "name": "Heritage tram",
+   "source": "tr_train-tram-classic",
+   "kind": "vehicle",
+   "symbol": "outline",
+   "size": 12.0,
+   "budget": 1500,
+   "tags": [
+    "rail"
+   ]
+  },
+  {
+   "id": "train_carriage_box",
+   "name": "Freight wagon",
+   "source": "tr_train-carriage-box",
+   "kind": "vehicle",
+   "symbol": "outline",
+   "size": 14.0,
+   "budget": 1500,
+   "tags": [
+    "rail"
+   ]
+  }
+ ]
+}
