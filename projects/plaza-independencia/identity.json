@@ -1,0 +1,62 @@
+{
+  "name": "Civic calm",
+  "style": "Symmetric, quiet, stone and shade. Classical order with modern lightness.",
+  "colors": {"dark": "#5E5A55", "light": "#EFEAE2", "accent1": "#3F6B4A", "accent2": "#C9A66B"},
+  "fonts": {
+    "roles": {"body": "Source Sans 3", "heading": "Cormorant Garamond"},
+    "files": {"Source Sans 3": ["Regular", "Bold"], "Cormorant Garamond": ["Bold"]}
+  },
+  "booklet_fonts": ["Source Sans 3", "Cormorant Garamond"],
+  "pens": {
+    "name": "Civic print",
+    "base": "Presentation",
+    "roles": {
+      "10": ["#5E5A55", 0.5], "11": ["#7D7870", 0.18], "12": ["#E3DED4", 0.18],
+      "13": ["#3F6B4A", 0.7], "14": ["#6E8C76", 0.18], "15": ["#D6E2D6", 0.18],
+      "17": ["#7D7870", 0.18], "18": ["#8C8578", 0.13], "22": ["#3F6B4A", 0.13],
+      "23": ["#3A3835", 0.18], "24": ["#C9A66B", 0.13], "25": ["#7D7870", 0.18],
+      "26": ["#3F6B4A", 0.35]
+    }
+  },
+  "purpose": {"name": "Civic presentation", "visibility": "Everything", "renovation": "Everything"},
+  "sun": {"mode": "time", "latitude": -34.907, "longitude": -56.2, "date": "2027-02-10", "time": "17:30", "utc_offset": -3.0},
+  "materials": {
+    "surfaces": [
+      {"name": "Granite paving", "colour": "#C9C3B8", "transparency": 0.0, "shine": 0.15, "reflectance": "MATT"},
+      {"name": "Paper stone", "colour": "#EFEAE2", "transparency": 0.0, "shine": 0.1, "reflectance": "MATT"},
+      {"name": "Palm green", "colour": "#3F6B4A", "transparency": 0.0, "shine": 0.05, "reflectance": "MATT"},
+      {"name": "Salvo ochre", "colour": "#C9A66B", "transparency": 0.0, "shine": 0.1, "reflectance": "MATT"},
+      {"name": "Monument stone", "colour": "#D8D2C6", "transparency": 0.0, "shine": 0.1, "reflectance": "MATT"},
+      {"name": "Cool water", "colour": "#7FA8B8", "transparency": 0.2, "shine": 0.8, "reflectance": "GLASS"},
+      {"name": "Foliage", "colour": "#6B8F63", "transparency": 0.0, "shine": 0.05, "reflectance": "MATT"},
+      {"name": "Context", "colour": "#DDD8CE", "transparency": 0.0, "shine": 0.0, "reflectance": "MATT"},
+      {"name": "Asphalt", "colour": "#6B6E72", "transparency": 0.0, "shine": 0.05, "reflectance": "MATT"},
+      {"name": "People", "colour": "#B5563C", "transparency": 0.0, "shine": 0.1, "reflectance": "MATT"}
+    ],
+    "materials": [
+      {"name": "Granite", "category": "Stone", "surface": "Granite paving", "pattern": "Concrete"},
+      {"name": "Paper stone", "category": "Stone", "surface": "Paper stone", "pattern": "Diagonal"},
+      {"name": "Palm timber", "category": "Wood", "surface": "Palm green", "pattern": "Solid"},
+      {"name": "Ochre steel", "category": "Metal", "surface": "Salvo ochre", "pattern": "Solid"},
+      {"name": "Monument concrete", "category": "Concrete", "surface": "Monument stone", "pattern": "Concrete"},
+      {"name": "Water", "category": "Other", "surface": "Cool water", "pattern": "Empty"},
+      {"name": "Context massing", "category": "Other", "surface": "Context", "pattern": "Empty"},
+      {"name": "Road", "category": "Finish", "surface": "Asphalt", "pattern": "Empty"}
+    ],
+    "composites": [
+      {"name": "Paving 50", "type": "IfcSlabType", "layers": [{"material": "Granite", "thickness": 0.05, "core": true}]},
+      {"name": "Promenade 120", "type": "IfcSlabType", "layers": [{"material": "Paper stone", "thickness": 0.12, "core": true}]},
+      {"name": "Water 150", "type": "IfcSlabType", "layers": [{"material": "Water", "thickness": 0.15, "core": true}]},
+      {"name": "Deck 120", "type": "IfcSlabType", "layers": [{"material": "Palm timber", "thickness": 0.12, "core": true}]},
+      {"name": "Road 100", "type": "IfcSlabType", "layers": [{"material": "Road", "thickness": 0.1, "core": true}]},
+      {"name": "Monument 250", "type": "IfcSlabType", "layers": [{"material": "Monument concrete", "thickness": 2.5, "core": true}]},
+      {"name": "Block 22m", "type": "IfcSlabType", "layers": [{"material": "Context massing", "thickness": 22.0, "core": true}]},
+      {"name": "Block 28m", "type": "IfcSlabType", "layers": [{"material": "Context massing", "thickness": 28.0, "core": true}]},
+      {"name": "Pergola column 200", "type": "IfcWallType", "layers": [{"material": "Palm timber", "thickness": 0.2, "core": true}]},
+      {"name": "Pergola louver 80", "type": "IfcWallType", "layers": [{"material": "Palm timber", "thickness": 0.08, "core": true}]},
+      {"name": "Ochre blade 120", "type": "IfcWallType", "layers": [{"material": "Ochre steel", "thickness": 0.12, "core": true}]},
+      {"name": "Bench 500", "type": "IfcWallType", "layers": [{"material": "Granite", "thickness": 0.5, "core": true}]}
+    ]
+  },
+  "room_colors": {"Plaza": "#EFEAE2", "Promenade": "#E8ECD2", "Water garden": "#D6E8EC", "Monument": "#E3DED4"}
+}
