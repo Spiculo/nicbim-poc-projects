@@ -1,1 +1,1 @@
-{"a":{"GlobalId":"3i$W6gUI9B3Pmwcc7o8Qvt","RelatedObjects":[{"@o":"11Ux3nXEH2UwkUoDBbYdJ5"}],"RelatingMaterial":{"a":{"DirectionSense":"POSITIVE","ForLayerSet":{"@a":"3eA0nEZ856BfbhwS5lURb$/RelatingMaterial"},"LayerSetDirection":"AXIS3","OffsetFromReferenceLine":0.0},"t":"IfcMaterialLayerSetUsage"}},"t":"IfcRelAssociatesMaterial"}
+{"a":{"GlobalId":"3i$W6gUI9B3Pmwcc7o8Qvt","RelatedObjects":[{"@o":"11Ux3nXEH2UwkUoDBbYdJ5"}],"RelatingMaterial":{"@n":"6f2630911b944156d64e254414e3f855"}},"t":"IfcRelAssociatesMaterial"}
