@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3eA0nEZ856BfbhwS5lURb$","RelatedObjects":[{"@o":"3RhyysGLj8kR3iJClFO5BV"}],"RelatingMaterial":{"a":{"LayerSetName":"Podium paving 150","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":150.0,"Material":{"@n":"eedb71b4a0a992963bc6a9ea1a23ff0c"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
