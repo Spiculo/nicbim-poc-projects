@@ -6520,7 +6520,14 @@
  "selection_sets": {},
  "sheet_files": [],
  "sheet_paper": "A1",
- "sheet_purposes": {},
+ "sheet_purposes": {
+  "A000": "Pool presentation",
+  "A101": "Pool presentation",
+  "A102": "Pool presentation",
+  "A201": "Pool presentation",
+  "A301": "Pool presentation",
+  "A901": "Pool presentation"
+ },
  "sheet_sets": {},
  "sketch_solver": "libslvs",
  "stair_arrow": "top",
