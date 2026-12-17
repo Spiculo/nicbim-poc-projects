@@ -6503,7 +6503,12 @@
  "sea_level": 0.0,
  "selection_criteria": {},
  "selection_sets": {},
- "sheet_files": [],
+ "sheet_files": [
+  "1ea806b1490ab4bdc67227374db14815530a4187.png",
+  "60404bc75d7401f234ab53e099c583ca90048816.png",
+  "86e097c0e67706ccf878a9c1e1e9ffaec1d28dca.png",
+  "a5bb88ea968bd64b2974b201efe3827459d9f7f9.png"
+ ],
  "sheet_paper": "A1",
  "sheet_purposes": {
   "A000": "Civic presentation",
