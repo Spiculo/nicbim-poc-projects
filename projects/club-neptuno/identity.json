@@ -1,0 +1,93 @@
+{
+  "name": "Pool",
+  "colors": {"dark": "#16355C", "light": "#F4F2EC", "accent1": "#25A9B8", "accent2": "#F2B23E"},
+  "fonts": {
+    "roles": {"body": "Archivo", "heading": "Archivo Expanded"},
+    "files": {"Archivo": ["Regular", "Bold"], "Archivo Expanded": ["Bold"]}
+  },
+  "booklet_fonts": ["Archivo", "Archivo Expanded"],
+  "pens": {
+    "name": "Pool print",
+    "base": "Presentation",
+    "roles": {
+      "10": ["#16355C", 0.5], "11": ["#4E6280", 0.18], "12": ["#DCE3EC", 0.18],
+      "13": ["#16355C", 0.7], "14": ["#4E6280", 0.18], "15": ["#C3CEDB", 0.18],
+      "16": ["#1D8794", 0.25], "17": ["#4E6280", 0.18], "18": ["#8C9AAD", 0.13],
+      "22": ["#25A9B8", 0.13], "23": ["#16355C", 0.18], "24": ["#C98F12", 0.13],
+      "25": ["#4E6280", 0.18], "26": ["#25A9B8", 0.35]
+    }
+  },
+  "purpose": {"name": "Pool presentation", "visibility": "Everything", "renovation": "Planned"},
+  "extra_purposes": [
+    {"name": "Pool renovation", "pen_set": "Permit", "visibility": "Architectural", "renovation": "Everything"}
+  ],
+  "sun": {"mode": "time", "latitude": -34.9068, "longitude": -56.2147, "date": "2027-01-20", "time": "10:30", "utc_offset": -3.0},
+  "materials": {
+    "surfaces": [
+      {"name": "Tile white", "colour": "#F3F1EA", "transparency": 0.0, "shine": 0.35, "reflectance": "MATT"},
+      {"name": "Neptune blue", "colour": "#16355C", "transparency": 0.0, "shine": 0.2, "reflectance": "MATT"},
+      {"name": "Pool water", "colour": "#3DB7C4", "transparency": 0.0, "shine": 0.3, "reflectance": "MATT"},
+      {"name": "Pool tile", "colour": "#9FD8DE", "transparency": 0.0, "shine": 0.3, "reflectance": "MATT"},
+      {"name": "Sun yellow", "colour": "#F2B23E", "transparency": 0.0, "shine": 0.2, "reflectance": "MATT"},
+      {"name": "Old render", "colour": "#E6DFD2", "transparency": 0.0, "shine": 0.05, "reflectance": "MATT"},
+      {"name": "Exposed concrete", "colour": "#B9B4AA", "transparency": 0.0, "shine": 0.05, "reflectance": "MATT"},
+      {"name": "Clear glass", "colour": "#A9CFD6", "transparency": 0.6, "shine": 0.9, "reflectance": "GLASS"},
+      {"name": "Street paving", "colour": "#D9D2C4", "transparency": 0.0, "shine": 0.05, "reflectance": "MATT"},
+      {"name": "Square paving", "colour": "#E4DCCB", "transparency": 0.0, "shine": 0.05, "reflectance": "MATT"},
+      {"name": "Asphalt", "colour": "#7F8285", "transparency": 0.0, "shine": 0.05, "reflectance": "MATT"},
+      {"name": "Timber deck", "colour": "#BF946A", "transparency": 0.0, "shine": 0.1, "reflectance": "MATT"},
+      {"name": "Oak", "colour": "#C9A57D", "transparency": 0.0, "shine": 0.15, "reflectance": "MATT"},
+      {"name": "Context", "colour": "#E9E5DD", "transparency": 0.0, "shine": 0.0, "reflectance": "MATT"},
+      {"name": "Ground", "colour": "#D3CBBB", "transparency": 0.0, "shine": 0.0, "reflectance": "MATT"},
+      {"name": "Grass", "colour": "#9BAE74", "transparency": 0.0, "shine": 0.0, "reflectance": "MATT"},
+      {"name": "Planting", "colour": "#7E9A5C", "transparency": 0.0, "shine": 0.0, "reflectance": "MATT"},
+      {"name": "Sand", "colour": "#E6D7B6", "transparency": 0.0, "shine": 0.0, "reflectance": "MATT"},
+      {"name": "Ballast", "colour": "#958F86", "transparency": 0.0, "shine": 0.0, "reflectance": "MATT"},
+      {"name": "Bay", "colour": "#6C8F9B", "transparency": 0.0, "shine": 0.6, "reflectance": "GLASS"},
+      {"name": "Court", "colour": "#D98C5F", "transparency": 0.0, "shine": 0.2, "reflectance": "MATT"},
+      {"name": "Rubber floor", "colour": "#5C6A7E", "transparency": 0.0, "shine": 0.1, "reflectance": "MATT"}
+    ],
+    "materials": [
+      {"name": "Old masonry", "category": "Masonry", "surface": "Old render", "pattern": "Brick"},
+      {"name": "Concrete", "category": "Concrete", "surface": "Exposed concrete", "pattern": "Concrete"},
+      {"name": "White tile cladding", "category": "Finish", "surface": "Tile white", "pattern": "Solid"},
+      {"name": "Blue tile cladding", "category": "Finish", "surface": "Neptune blue", "pattern": "Solid"},
+      {"name": "Pool tiles", "category": "Finish", "surface": "Pool tile", "pattern": "Solid"},
+      {"name": "Ceramic fin", "category": "Finish", "surface": "Tile white", "pattern": "Solid"},
+      {"name": "Water", "category": "Other", "surface": "Pool water", "pattern": "Empty"},
+      {"name": "Glazing", "category": "Glass", "surface": "Clear glass", "pattern": "Empty"},
+      {"name": "Deck", "category": "Wood", "surface": "Timber deck", "pattern": "Diagonal"},
+      {"name": "Oak boards", "category": "Wood", "surface": "Oak", "pattern": "Diagonal"},
+      {"name": "Yellow steel", "category": "Metal", "surface": "Sun yellow", "pattern": "Solid"},
+      {"name": "Soil and planting", "category": "Other", "surface": "Planting", "pattern": "Empty"},
+      {"name": "Sports floor", "category": "Finish", "surface": "Court", "pattern": "Solid"},
+      {"name": "Gym floor", "category": "Finish", "surface": "Rubber floor", "pattern": "Solid"}
+    ],
+    "composites": [
+      {"name": "Existing wall 400", "type": "IfcWallType", "layers": [{"material": "Old masonry", "thickness": 0.4, "core": true}]},
+      {"name": "Partition 150", "type": "IfcWallType", "layers": [{"material": "White tile cladding", "thickness": 0.15, "core": true}]},
+      {"name": "Blue partition 150", "type": "IfcWallType", "layers": [{"material": "Blue tile cladding", "thickness": 0.15, "core": true}]},
+      {"name": "Glass wall 60", "type": "IfcWallType", "layers": [{"material": "Glazing", "thickness": 0.06, "core": true}]},
+      {"name": "Fin 150", "type": "IfcWallType", "layers": [{"material": "Ceramic fin", "thickness": 0.15, "core": true}]},
+      {"name": "Pool tank 300", "type": "IfcWallType", "layers": [{"material": "Pool tiles", "thickness": 0.3, "core": true}]},
+      {"name": "Parapet 200", "type": "IfcWallType", "layers": [{"material": "White tile cladding", "thickness": 0.2, "core": true}]},
+      {"name": "Planter wall 250", "type": "IfcWallType", "layers": [{"material": "Concrete", "thickness": 0.25, "core": true}]},
+      {"name": "Slab 300", "type": "IfcSlabType", "layers": [{"material": "Concrete", "thickness": 0.3, "core": true}]},
+      {"name": "Canopy 250", "type": "IfcSlabType", "layers": [{"material": "Yellow steel", "thickness": 0.25, "core": true}]},
+      {"name": "Water 100", "type": "IfcSlabType", "layers": [{"material": "Water", "thickness": 0.1, "core": true}]},
+      {"name": "Pool floor 200", "type": "IfcSlabType", "layers": [{"material": "Pool tiles", "thickness": 0.2, "core": true}]},
+      {"name": "Deck 80", "type": "IfcSlabType", "layers": [{"material": "Deck", "thickness": 0.08, "core": true}]},
+      {"name": "Court 50", "type": "IfcSlabType", "layers": [{"material": "Sports floor", "thickness": 0.05, "core": true}]},
+      {"name": "Gym 40", "type": "IfcSlabType", "layers": [{"material": "Gym floor", "thickness": 0.04, "core": true}]},
+      {"name": "Planting 600", "type": "IfcSlabType", "layers": [{"material": "Soil and planting", "thickness": 0.6, "core": true}]},
+      {"name": "Bench 450", "type": "IfcSlabType", "layers": [{"material": "Oak boards", "thickness": 0.45, "core": true}]},
+      {"name": "Step 400", "type": "IfcSlabType", "layers": [{"material": "Concrete", "thickness": 0.4, "core": true}]}
+    ]
+  },
+  "room_colors": {
+    "Pool hall": "#CDEFF2", "Learner pool": "#CDEFF2", "Lobby": "#E7E2F1", "Café": "#F6D5C8", "Changing rooms": "#CFE8E2",
+    "Plant": "#D9D9D9", "Day centre": "#F2E3C6", "Gym": "#EEF3C8", "Sports hall": "#EEF3C8", "Gallery": "#E7E2F1",
+    "Studio": "#EEF3C8", "Library": "#F5DCE3", "Home": "#F2E3C6", "Roof garden": "#E8ECD2", "Stair": "#ECECEC",
+    "First aid": "#CFE8E2", "Club room": "#F5DCE3"
+  }
+}
