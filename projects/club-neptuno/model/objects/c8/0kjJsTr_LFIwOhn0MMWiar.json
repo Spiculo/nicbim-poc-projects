@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"0kjJsTr_LFIwOhn0MMWiar","RelatedObjects":[{"@o":"2bt6J7xcH9FPi2hWotmV_h"}],"RelatingMaterial":{"a":{"LayerSetName":"Gym 40","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":40.0,"Material":{"@n":"386bf98f8628b8fdb55ac3a75221a437"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

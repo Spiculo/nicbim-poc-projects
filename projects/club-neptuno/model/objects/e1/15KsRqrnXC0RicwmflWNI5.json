@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"15KsRqrnXC0RicwmflWNI5","RelatedObjects":[{"@o":"3sVU9whQ92vgomFJayFd4q"}],"RelatingMaterial":{"a":{"LayerSetName":"Fin 150","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":150.0,"Material":{"@n":"b72152b53e5bf5b46ee6aec1e1385506"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

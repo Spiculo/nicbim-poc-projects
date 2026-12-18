@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3JL8ssg$f65PjBKwT9fH6K","RelatedObjects":[{"@o":"3VjmhuUSz17gE29EfEcf5h"}],"RelatingMaterial":{"a":{"LayerSetName":"Existing wall 400","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":400.0,"Material":{"@n":"e3ae2257747493a2db1dfd8c73c36cba"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

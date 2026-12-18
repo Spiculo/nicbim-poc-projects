@@ -1,0 +1,6589 @@
+{
+ "agent_changes": "direct",
+ "agent_scripts": false,
+ "angle_decimals": 2,
+ "area_unit": "m²",
+ "check_clearance": 0.05,
+ "check_ignore_joined": true,
+ "check_partial_duplicates": false,
+ "check_tolerance": 0.002,
+ "clash_sets": {},
+ "construction_grid": {
+  "angle": 0.0,
+  "origin": [
+   0.0,
+   0.0
+  ],
+  "spacing": 1.0,
+  "subdivisions": 4
+ },
+ "construction_phases": [],
+ "content_packs": {},
+ "cost_rates": {},
+ "current_pen": 23,
+ "drafting_blocks": {},
+ "drainage_settings": {},
+ "drawing_scale": 100,
+ "electrical_settings": {},
+ "element_styles": {},
+ "energy_settings": {
+  "air_changes": 0.5,
+  "floor_u": 0.25,
+  "glazing_transmittance": 0.7,
+  "heating_degree_days": 2200.0,
+  "lighting_power_density": 8.0,
+  "occupancy_hours": 2500.0,
+  "roof_u": 0.2,
+  "wall_u": 0.25,
+  "window_u": 1.4
+ },
+ "favourites": {},
+ "fill_patterns": {},
+ "fire_settings": {},
+ "font_files": [
+  "f83db6b12448c508c719fa144d227b120a69f498.ttf",
+  "a68256a188c3bdacc98a67a3510ebdbcf35695ed.ttf",
+  "49f75a1ee207ad83c7ac44c7cc4fb0aee5b3aa05.ttf"
+ ],
+ "fonts": {
+  "body": "Archivo",
+  "heading": "Archivo Expanded"
+ },
+ "guide_lines": [],
+ "hidden_layers": [],
+ "hvac_settings": {},
+ "ids_files": {},
+ "ifc_status_default": "existing",
+ "imported_walls": "rebuild",
+ "key_schedules": {},
+ "keynotes": {},
+ "layer_combinations": {},
+ "layers_in_3d": true,
+ "legend_mode": "auto",
+ "length_decimals": 2,
+ "length_unit": "m",
+ "level_reference": "project",
+ "line_types": {},
+ "locked_layers": [],
+ "member_material_scope": "element",
+ "mep_families": {},
+ "mep_settings": {},
+ "model_view_options": {},
+ "north_arrow_style": "circle",
+ "object_last_used": {},
+ "orphan_tags": "delete",
+ "override_sets": {},
+ "pen_sets": {
+  "Demo": {
+   "pens": {
+    "1": {
+     "color": "#000000",
+     "weight": 0.13
+    },
+    "10": {
+     "color": "#8a1010",
+     "name": "Walls cut",
+     "weight": 0.5
+    },
+    "100": {
+     "color": "#3ac25c",
+     "weight": 0.18
+    },
+    "101": {
+     "color": "#3ac28f",
+     "weight": 0.18
+    },
+    "102": {
+     "color": "#3ac2c2",
+     "weight": 0.18
+    },
+    "103": {
+     "color": "#3a8fc2",
+     "weight": 0.18
+    },
+    "104": {
+     "color": "#3a5cc2",
+     "weight": 0.18
+    },
+    "105": {
+     "color": "#4b3ac2",
+     "weight": 0.18
+    },
+    "106": {
+     "color": "#7e3ac2",
+     "weight": 0.18
+    },
+    "107": {
+     "color": "#b13ac2",
+     "weight": 0.18
+    },
+    "108": {
+     "color": "#c23aa0",
+     "weight": 0.18
+    },
+    "109": {
+     "color": "#c23a6d",
+     "weight": 0.18
+    },
+    "11": {
+     "color": "#c03030",
+     "name": "Walls projection",
+     "weight": 0.18
+    },
+    "110": {
+     "color": "#b23636",
+     "weight": 0.18
+    },
+    "111": {
+     "color": "#b26436",
+     "weight": 0.18
+    },
+    "112": {
+     "color": "#b29336",
+     "weight": 0.18
+    },
+    "113": {
+     "color": "#a3b236",
+     "weight": 0.18
+    },
+    "114": {
+     "color": "#74b236",
+     "weight": 0.18
+    },
+    "115": {
+     "color": "#45b236",
+     "weight": 0.18
+    },
+    "116": {
+     "color": "#36b255",
+     "weight": 0.18
+    },
+    "117": {
+     "color": "#36b284",
+     "weight": 0.18
+    },
+    "118": {
+     "color": "#36b2b2",
+     "weight": 0.18
+    },
+    "119": {
+     "color": "#3684b2",
+     "weight": 0.18
+    },
+    "12": {
+     "color": "#d09090",
+     "name": "Walls fill",
+     "weight": 0.18
+    },
+    "120": {
+     "color": "#3655b2",
+     "weight": 0.18
+    },
+    "121": {
+     "color": "#4536b2",
+     "weight": 0.18
+    },
+    "122": {
+     "color": "#7436b2",
+     "weight": 0.18
+    },
+    "123": {
+     "color": "#a336b2",
+     "weight": 0.18
+    },
+    "124": {
+     "color": "#b23693",
+     "weight": 0.18
+    },
+    "125": {
+     "color": "#b23664",
+     "weight": 0.18
+    },
+    "126": {
+     "color": "#a33131",
+     "weight": 0.18
+    },
+    "127": {
+     "color": "#a35c31",
+     "weight": 0.18
+    },
+    "128": {
+     "color": "#a38731",
+     "weight": 0.18
+    },
+    "129": {
+     "color": "#95a331",
+     "weight": 0.18
+    },
+    "13": {
+     "color": "#1030a0",
+     "name": "Structure cut",
+     "weight": 0.5
+    },
+    "130": {
+     "color": "#6aa331",
+     "weight": 0.18
+    },
+    "131": {
+     "color": "#3fa331",
+     "weight": 0.18
+    },
+    "132": {
+     "color": "#31a34e",
+     "weight": 0.18
+    },
+    "133": {
+     "color": "#31a378",
+     "weight": 0.18
+    },
+    "134": {
+     "color": "#31a3a3",
+     "weight": 0.18
+    },
+    "135": {
+     "color": "#3178a3",
+     "weight": 0.18
+    },
+    "136": {
+     "color": "#314ea3",
+     "weight": 0.18
+    },
+    "137": {
+     "color": "#3f31a3",
+     "weight": 0.18
+    },
+    "138": {
+     "color": "#6a31a3",
+     "weight": 0.18
+    },
+    "139": {
+     "color": "#9531a3",
+     "weight": 0.18
+    },
+    "14": {
+     "color": "#3060d0",
+     "name": "Structure projection",
+     "weight": 0.18
+    },
+    "140": {
+     "color": "#a33187",
+     "weight": 0.18
+    },
+    "141": {
+     "color": "#a3315c",
+     "weight": 0.18
+    },
+    "142": {
+     "color": "#942c2c",
+     "weight": 0.18
+    },
+    "143": {
+     "color": "#94532c",
+     "weight": 0.18
+    },
+    "144": {
+     "color": "#947a2c",
+     "weight": 0.18
+    },
+    "145": {
+     "color": "#87942c",
+     "weight": 0.18
+    },
+    "146": {
+     "color": "#60942c",
+     "weight": 0.18
+    },
+    "147": {
+     "color": "#39942c",
+     "weight": 0.18
+    },
+    "148": {
+     "color": "#2c9446",
+     "weight": 0.18
+    },
+    "149": {
+     "color": "#2c946d",
+     "weight": 0.18
+    },
+    "15": {
+     "color": "#90a0d0",
+     "name": "Structure fill",
+     "weight": 0.18
+    },
+    "150": {
+     "color": "#2c9494",
+     "weight": 0.18
+    },
+    "151": {
+     "color": "#2c6d94",
+     "weight": 0.18
+    },
+    "152": {
+     "color": "#2c4694",
+     "weight": 0.18
+    },
+    "153": {
+     "color": "#392c94",
+     "weight": 0.18
+    },
+    "154": {
+     "color": "#602c94",
+     "weight": 0.18
+    },
+    "155": {
+     "color": "#872c94",
+     "weight": 0.18
+    },
+    "156": {
+     "color": "#942c7a",
+     "weight": 0.18
+    },
+    "157": {
+     "color": "#942c53",
+     "weight": 0.18
+    },
+    "158": {
+     "color": "#852828",
+     "weight": 0.18
+    },
+    "159": {
+     "color": "#854b28",
+     "weight": 0.18
+    },
+    "16": {
+     "color": "#108030",
+     "name": "Doors and windows",
+     "weight": 0.25
+    },
+    "160": {
+     "color": "#856d28",
+     "weight": 0.18
+    },
+    "161": {
+     "color": "#798528",
+     "weight": 0.18
+    },
+    "162": {
+     "color": "#568528",
+     "weight": 0.18
+    },
+    "163": {
+     "color": "#338528",
+     "weight": 0.18
+    },
+    "164": {
+     "color": "#28853f",
+     "weight": 0.18
+    },
+    "165": {
+     "color": "#288562",
+     "weight": 0.18
+    },
+    "166": {
+     "color": "#288585",
+     "weight": 0.18
+    },
+    "167": {
+     "color": "#286285",
+     "weight": 0.18
+    },
+    "168": {
+     "color": "#283f85",
+     "weight": 0.18
+    },
+    "169": {
+     "color": "#332885",
+     "weight": 0.18
+    },
+    "17": {
+     "color": "#7020a0",
+     "name": "Stairs and railings",
+     "weight": 0.25
+    },
+    "170": {
+     "color": "#562885",
+     "weight": 0.18
+    },
+    "171": {
+     "color": "#792885",
+     "weight": 0.18
+    },
+    "172": {
+     "color": "#85286d",
+     "weight": 0.18
+    },
+    "173": {
+     "color": "#85284b",
+     "weight": 0.18
+    },
+    "174": {
+     "color": "#752323",
+     "weight": 0.18
+    },
+    "175": {
+     "color": "#754223",
+     "weight": 0.18
+    },
+    "176": {
+     "color": "#756123",
+     "weight": 0.18
+    },
+    "177": {
+     "color": "#6b7523",
+     "weight": 0.18
+    },
+    "178": {
+     "color": "#4c7523",
+     "weight": 0.18
+    },
+    "179": {
+     "color": "#2d7523",
+     "weight": 0.18
+    },
+    "18": {
+     "color": "#808000",
+     "name": "Furniture",
+     "weight": 0.18
+    },
+    "180": {
+     "color": "#237538",
+     "weight": 0.18
+    },
+    "181": {
+     "color": "#237557",
+     "weight": 0.18
+    },
+    "182": {
+     "color": "#237575",
+     "weight": 0.18
+    },
+    "183": {
+     "color": "#235775",
+     "weight": 0.18
+    },
+    "184": {
+     "color": "#233875",
+     "weight": 0.18
+    },
+    "185": {
+     "color": "#2d2375",
+     "weight": 0.18
+    },
+    "186": {
+     "color": "#4c2375",
+     "weight": 0.18
+    },
+    "187": {
+     "color": "#6b2375",
+     "weight": 0.18
+    },
+    "188": {
+     "color": "#752361",
+     "weight": 0.18
+    },
+    "189": {
+     "color": "#752342",
+     "weight": 0.18
+    },
+    "19": {
+     "color": "#00a0b0",
+     "name": "Plumbing",
+     "weight": 0.25
+    },
+    "190": {
+     "color": "#661f1f",
+     "weight": 0.18
+    },
+    "191": {
+     "color": "#66391f",
+     "weight": 0.18
+    },
+    "192": {
+     "color": "#66541f",
+     "weight": 0.18
+    },
+    "193": {
+     "color": "#5d661f",
+     "weight": 0.18
+    },
+    "194": {
+     "color": "#42661f",
+     "weight": 0.18
+    },
+    "195": {
+     "color": "#28661f",
+     "weight": 0.18
+    },
+    "196": {
+     "color": "#1f6630",
+     "weight": 0.18
+    },
+    "197": {
+     "color": "#1f664b",
+     "weight": 0.18
+    },
+    "198": {
+     "color": "#1f6666",
+     "weight": 0.18
+    },
+    "199": {
+     "color": "#1f4b66",
+     "weight": 0.18
+    },
+    "2": {
+     "color": "#000000",
+     "weight": 0.18
+    },
+    "20": {
+     "color": "#e07000",
+     "name": "HVAC",
+     "weight": 0.25
+    },
+    "200": {
+     "color": "#1f3066",
+     "weight": 0.18
+    },
+    "201": {
+     "color": "#281f66",
+     "weight": 0.18
+    },
+    "202": {
+     "color": "#421f66",
+     "weight": 0.18
+    },
+    "203": {
+     "color": "#5d1f66",
+     "weight": 0.18
+    },
+    "204": {
+     "color": "#661f54",
+     "weight": 0.18
+    },
+    "205": {
+     "color": "#661f39",
+     "weight": 0.18
+    },
+    "206": {
+     "color": "#571a1a",
+     "weight": 0.18
+    },
+    "207": {
+     "color": "#57311a",
+     "weight": 0.18
+    },
+    "208": {
+     "color": "#57481a",
+     "weight": 0.18
+    },
+    "209": {
+     "color": "#4f571a",
+     "weight": 0.18
+    },
+    "21": {
+     "color": "#c000a0",
+     "name": "Electrical",
+     "weight": 0.25
+    },
+    "210": {
+     "color": "#38571a",
+     "weight": 0.18
+    },
+    "211": {
+     "color": "#22571a",
+     "weight": 0.18
+    },
+    "212": {
+     "color": "#1a5729",
+     "weight": 0.18
+    },
+    "213": {
+     "color": "#1a5740",
+     "weight": 0.18
+    },
+    "214": {
+     "color": "#1a5757",
+     "weight": 0.18
+    },
+    "215": {
+     "color": "#1a4057",
+     "weight": 0.18
+    },
+    "216": {
+     "color": "#1a2957",
+     "weight": 0.18
+    },
+    "217": {
+     "color": "#221a57",
+     "weight": 0.18
+    },
+    "218": {
+     "color": "#381a57",
+     "weight": 0.18
+    },
+    "219": {
+     "color": "#4f1a57",
+     "weight": 0.18
+    },
+    "22": {
+     "color": "#20a040",
+     "name": "Rooms",
+     "weight": 0.13
+    },
+    "220": {
+     "color": "#571a48",
+     "weight": 0.18
+    },
+    "221": {
+     "color": "#571a31",
+     "weight": 0.18
+    },
+    "222": {
+     "color": "#471515",
+     "weight": 0.18
+    },
+    "223": {
+     "color": "#472815",
+     "weight": 0.18
+    },
+    "224": {
+     "color": "#473b15",
+     "weight": 0.18
+    },
+    "225": {
+     "color": "#414715",
+     "weight": 0.18
+    },
+    "226": {
+     "color": "#2e4715",
+     "weight": 0.18
+    },
+    "227": {
+     "color": "#1c4715",
+     "weight": 0.18
+    },
+    "228": {
+     "color": "#154722",
+     "weight": 0.18
+    },
+    "229": {
+     "color": "#154735",
+     "weight": 0.18
+    },
+    "23": {
+     "color": "#000000",
+     "name": "Annotations",
+     "weight": 0.18
+    },
+    "230": {
+     "color": "#154747",
+     "weight": 0.18
+    },
+    "231": {
+     "color": "#153547",
+     "weight": 0.18
+    },
+    "232": {
+     "color": "#152247",
+     "weight": 0.18
+    },
+    "233": {
+     "color": "#1c1547",
+     "weight": 0.18
+    },
+    "234": {
+     "color": "#2e1547",
+     "weight": 0.18
+    },
+    "235": {
+     "color": "#411547",
+     "weight": 0.18
+    },
+    "236": {
+     "color": "#47153b",
+     "weight": 0.18
+    },
+    "237": {
+     "color": "#471528",
+     "weight": 0.18
+    },
+    "238": {
+     "color": "#381111",
+     "weight": 0.18
+    },
+    "239": {
+     "color": "#382011",
+     "weight": 0.18
+    },
+    "24": {
+     "color": "#d02020",
+     "name": "Grids",
+     "weight": 0.13
+    },
+    "240": {
+     "color": "#382e11",
+     "weight": 0.18
+    },
+    "241": {
+     "color": "#333811",
+     "weight": 0.18
+    },
+    "242": {
+     "color": "#243811",
+     "weight": 0.18
+    },
+    "243": {
+     "color": "#163811",
+     "weight": 0.18
+    },
+    "244": {
+     "color": "#11381b",
+     "weight": 0.18
+    },
+    "245": {
+     "color": "#113829",
+     "weight": 0.18
+    },
+    "246": {
+     "color": "#113838",
+     "weight": 0.18
+    },
+    "247": {
+     "color": "#112938",
+     "weight": 0.18
+    },
+    "248": {
+     "color": "#111b38",
+     "weight": 0.18
+    },
+    "249": {
+     "color": "#161138",
+     "weight": 0.18
+    },
+    "25": {
+     "color": "#606060",
+     "name": "Other",
+     "weight": 0.18
+    },
+    "250": {
+     "color": "#241138",
+     "weight": 0.18
+    },
+    "251": {
+     "color": "#331138",
+     "weight": 0.18
+    },
+    "252": {
+     "color": "#38112e",
+     "weight": 0.18
+    },
+    "253": {
+     "color": "#381120",
+     "weight": 0.18
+    },
+    "254": {
+     "color": "#290c0c",
+     "weight": 0.18
+    },
+    "255": {
+     "color": "#29170c",
+     "weight": 0.18
+    },
+    "26": {
+     "color": "#e02020",
+     "name": "Highlight",
+     "weight": 0.5
+    },
+    "27": {
+     "color": "#2050e0",
+     "name": "Highlight 2",
+     "weight": 0.5
+    },
+    "28": {
+     "color": "#f08010",
+     "name": "Highlight 3",
+     "weight": 0.5
+    },
+    "29": {
+     "color": "#808080",
+     "weight": 0.18
+    },
+    "3": {
+     "color": "#000000",
+     "weight": 0.25
+    },
+    "30": {
+     "color": "#ff4d4d",
+     "weight": 0.18
+    },
+    "31": {
+     "color": "#808080",
+     "name": "Existing",
+     "weight": 0.18
+    },
+    "32": {
+     "color": "#c09000",
+     "name": "Demolition",
+     "weight": 0.25
+    },
+    "33": {
+     "color": "#f8e8a0",
+     "name": "Demolition fill",
+     "weight": 0.18
+    },
+    "34": {
+     "color": "#00a0c0",
+     "name": "Temporary",
+     "weight": 0.25
+    },
+    "35": {
+     "color": "#c8f0f8",
+     "name": "Temporary fill",
+     "weight": 0.18
+    },
+    "36": {
+     "color": "#c020a0",
+     "name": "Auxiliary",
+     "weight": 0.25
+    },
+    "37": {
+     "color": "#f8c8f0",
+     "name": "Auxiliary fill",
+     "weight": 0.18
+    },
+    "38": {
+     "color": "#000000",
+     "name": "New",
+     "weight": 0.5
+    },
+    "39": {
+     "color": "#606060",
+     "name": "New fill",
+     "weight": 0.18
+    },
+    "4": {
+     "color": "#000000",
+     "weight": 0.35
+    },
+    "40": {
+     "color": "#4d79ff",
+     "weight": 0.18
+    },
+    "41": {
+     "color": "#634dff",
+     "weight": 0.18
+    },
+    "42": {
+     "color": "#a64dff",
+     "weight": 0.18
+    },
+    "43": {
+     "color": "#e94dff",
+     "weight": 0.18
+    },
+    "44": {
+     "color": "#ff4dd2",
+     "weight": 0.18
+    },
+    "45": {
+     "color": "#ff4d8f",
+     "weight": 0.18
+    },
+    "46": {
+     "color": "#f04848",
+     "weight": 0.18
+    },
+    "47": {
+     "color": "#f08748",
+     "weight": 0.18
+    },
+    "48": {
+     "color": "#f0c648",
+     "weight": 0.18
+    },
+    "49": {
+     "color": "#dbf048",
+     "weight": 0.18
+    },
+    "5": {
+     "color": "#000000",
+     "weight": 0.5
+    },
+    "50": {
+     "color": "#9cf048",
+     "weight": 0.18
+    },
+    "51": {
+     "color": "#5df048",
+     "weight": 0.18
+    },
+    "52": {
+     "color": "#48f072",
+     "weight": 0.18
+    },
+    "53": {
+     "color": "#48f0b1",
+     "weight": 0.18
+    },
+    "54": {
+     "color": "#48f0f0",
+     "weight": 0.18
+    },
+    "55": {
+     "color": "#48b1f0",
+     "weight": 0.18
+    },
+    "56": {
+     "color": "#4872f0",
+     "weight": 0.18
+    },
+    "57": {
+     "color": "#5d48f0",
+     "weight": 0.18
+    },
+    "58": {
+     "color": "#9c48f0",
+     "weight": 0.18
+    },
+    "59": {
+     "color": "#db48f0",
+     "weight": 0.18
+    },
+    "6": {
+     "color": "#000000",
+     "weight": 0.7
+    },
+    "60": {
+     "color": "#f048c6",
+     "weight": 0.18
+    },
+    "61": {
+     "color": "#f04887",
+     "weight": 0.18
+    },
+    "62": {
+     "color": "#e04343",
+     "weight": 0.18
+    },
+    "63": {
+     "color": "#e07e43",
+     "weight": 0.18
+    },
+    "64": {
+     "color": "#e0b943",
+     "weight": 0.18
+    },
+    "65": {
+     "color": "#cde043",
+     "weight": 0.18
+    },
+    "66": {
+     "color": "#92e043",
+     "weight": 0.18
+    },
+    "67": {
+     "color": "#57e043",
+     "weight": 0.18
+    },
+    "68": {
+     "color": "#43e06b",
+     "weight": 0.18
+    },
+    "69": {
+     "color": "#43e0a5",
+     "weight": 0.18
+    },
+    "7": {
+     "color": "#000000",
+     "weight": 1.0
+    },
+    "70": {
+     "color": "#43e0e0",
+     "weight": 0.18
+    },
+    "71": {
+     "color": "#43a5e0",
+     "weight": 0.18
+    },
+    "72": {
+     "color": "#436be0",
+     "weight": 0.18
+    },
+    "73": {
+     "color": "#5743e0",
+     "weight": 0.18
+    },
+    "74": {
+     "color": "#9243e0",
+     "weight": 0.18
+    },
+    "75": {
+     "color": "#cd43e0",
+     "weight": 0.18
+    },
+    "76": {
+     "color": "#e043b9",
+     "weight": 0.18
+    },
+    "77": {
+     "color": "#e0437e",
+     "weight": 0.18
+    },
+    "78": {
+     "color": "#d13f3f",
+     "weight": 0.18
+    },
+    "79": {
+     "color": "#d1763f",
+     "weight": 0.18
+    },
+    "8": {
+     "color": "#808080",
+     "weight": 0.18
+    },
+    "80": {
+     "color": "#d1ad3f",
+     "weight": 0.18
+    },
+    "81": {
+     "color": "#bfd13f",
+     "weight": 0.18
+    },
+    "82": {
+     "color": "#88d13f",
+     "weight": 0.18
+    },
+    "83": {
+     "color": "#51d13f",
+     "weight": 0.18
+    },
+    "84": {
+     "color": "#3fd163",
+     "weight": 0.18
+    },
+    "85": {
+     "color": "#3fd19a",
+     "weight": 0.18
+    },
+    "86": {
+     "color": "#3fd1d1",
+     "weight": 0.18
+    },
+    "87": {
+     "color": "#3f9ad1",
+     "weight": 0.18
+    },
+    "88": {
+     "color": "#3f63d1",
+     "weight": 0.18
+    },
+    "89": {
+     "color": "#513fd1",
+     "weight": 0.18
+    },
+    "9": {
+     "color": "#808080",
+     "weight": 0.18
+    },
+    "90": {
+     "color": "#883fd1",
+     "weight": 0.18
+    },
+    "91": {
+     "color": "#bf3fd1",
+     "weight": 0.18
+    },
+    "92": {
+     "color": "#d13fad",
+     "weight": 0.18
+    },
+    "93": {
+     "color": "#d13f76",
+     "weight": 0.18
+    },
+    "94": {
+     "color": "#c23a3a",
+     "weight": 0.18
+    },
+    "95": {
+     "color": "#c26d3a",
+     "weight": 0.18
+    },
+    "96": {
+     "color": "#c2a03a",
+     "weight": 0.18
+    },
+    "97": {
+     "color": "#b1c23a",
+     "weight": 0.18
+    },
+    "98": {
+     "color": "#7ec23a",
+     "weight": 0.18
+    },
+    "99": {
+     "color": "#4bc23a",
+     "weight": 0.18
+    }
+   }
+  },
+  "Highlight": {
+   "pens": {
+    "1": {
+     "color": "#000000",
+     "weight": 0.13
+    },
+    "10": {
+     "color": "#909090",
+     "name": "Walls cut",
+     "weight": 0.25
+    },
+    "100": {
+     "color": "#3ac25c",
+     "weight": 0.18
+    },
+    "101": {
+     "color": "#3ac28f",
+     "weight": 0.18
+    },
+    "102": {
+     "color": "#3ac2c2",
+     "weight": 0.18
+    },
+    "103": {
+     "color": "#3a8fc2",
+     "weight": 0.18
+    },
+    "104": {
+     "color": "#3a5cc2",
+     "weight": 0.18
+    },
+    "105": {
+     "color": "#4b3ac2",
+     "weight": 0.18
+    },
+    "106": {
+     "color": "#7e3ac2",
+     "weight": 0.18
+    },
+    "107": {
+     "color": "#b13ac2",
+     "weight": 0.18
+    },
+    "108": {
+     "color": "#c23aa0",
+     "weight": 0.18
+    },
+    "109": {
+     "color": "#c23a6d",
+     "weight": 0.18
+    },
+    "11": {
+     "color": "#c0c0c0",
+     "name": "Walls projection",
+     "weight": 0.13
+    },
+    "110": {
+     "color": "#b23636",
+     "weight": 0.18
+    },
+    "111": {
+     "color": "#b26436",
+     "weight": 0.18
+    },
+    "112": {
+     "color": "#b29336",
+     "weight": 0.18
+    },
+    "113": {
+     "color": "#a3b236",
+     "weight": 0.18
+    },
+    "114": {
+     "color": "#74b236",
+     "weight": 0.18
+    },
+    "115": {
+     "color": "#45b236",
+     "weight": 0.18
+    },
+    "116": {
+     "color": "#36b255",
+     "weight": 0.18
+    },
+    "117": {
+     "color": "#36b284",
+     "weight": 0.18
+    },
+    "118": {
+     "color": "#36b2b2",
+     "weight": 0.18
+    },
+    "119": {
+     "color": "#3684b2",
+     "weight": 0.18
+    },
+    "12": {
+     "color": "#d8d8d8",
+     "name": "Walls fill",
+     "weight": 0.13
+    },
+    "120": {
+     "color": "#3655b2",
+     "weight": 0.18
+    },
+    "121": {
+     "color": "#4536b2",
+     "weight": 0.18
+    },
+    "122": {
+     "color": "#7436b2",
+     "weight": 0.18
+    },
+    "123": {
+     "color": "#a336b2",
+     "weight": 0.18
+    },
+    "124": {
+     "color": "#b23693",
+     "weight": 0.18
+    },
+    "125": {
+     "color": "#b23664",
+     "weight": 0.18
+    },
+    "126": {
+     "color": "#a33131",
+     "weight": 0.18
+    },
+    "127": {
+     "color": "#a35c31",
+     "weight": 0.18
+    },
+    "128": {
+     "color": "#a38731",
+     "weight": 0.18
+    },
+    "129": {
+     "color": "#95a331",
+     "weight": 0.18
+    },
+    "13": {
+     "color": "#909090",
+     "name": "Structure cut",
+     "weight": 0.25
+    },
+    "130": {
+     "color": "#6aa331",
+     "weight": 0.18
+    },
+    "131": {
+     "color": "#3fa331",
+     "weight": 0.18
+    },
+    "132": {
+     "color": "#31a34e",
+     "weight": 0.18
+    },
+    "133": {
+     "color": "#31a378",
+     "weight": 0.18
+    },
+    "134": {
+     "color": "#31a3a3",
+     "weight": 0.18
+    },
+    "135": {
+     "color": "#3178a3",
+     "weight": 0.18
+    },
+    "136": {
+     "color": "#314ea3",
+     "weight": 0.18
+    },
+    "137": {
+     "color": "#3f31a3",
+     "weight": 0.18
+    },
+    "138": {
+     "color": "#6a31a3",
+     "weight": 0.18
+    },
+    "139": {
+     "color": "#9531a3",
+     "weight": 0.18
+    },
+    "14": {
+     "color": "#c0c0c0",
+     "name": "Structure projection",
+     "weight": 0.13
+    },
+    "140": {
+     "color": "#a33187",
+     "weight": 0.18
+    },
+    "141": {
+     "color": "#a3315c",
+     "weight": 0.18
+    },
+    "142": {
+     "color": "#942c2c",
+     "weight": 0.18
+    },
+    "143": {
+     "color": "#94532c",
+     "weight": 0.18
+    },
+    "144": {
+     "color": "#947a2c",
+     "weight": 0.18
+    },
+    "145": {
+     "color": "#87942c",
+     "weight": 0.18
+    },
+    "146": {
+     "color": "#60942c",
+     "weight": 0.18
+    },
+    "147": {
+     "color": "#39942c",
+     "weight": 0.18
+    },
+    "148": {
+     "color": "#2c9446",
+     "weight": 0.18
+    },
+    "149": {
+     "color": "#2c946d",
+     "weight": 0.18
+    },
+    "15": {
+     "color": "#d8d8d8",
+     "name": "Structure fill",
+     "weight": 0.13
+    },
+    "150": {
+     "color": "#2c9494",
+     "weight": 0.18
+    },
+    "151": {
+     "color": "#2c6d94",
+     "weight": 0.18
+    },
+    "152": {
+     "color": "#2c4694",
+     "weight": 0.18
+    },
+    "153": {
+     "color": "#392c94",
+     "weight": 0.18
+    },
+    "154": {
+     "color": "#602c94",
+     "weight": 0.18
+    },
+    "155": {
+     "color": "#872c94",
+     "weight": 0.18
+    },
+    "156": {
+     "color": "#942c7a",
+     "weight": 0.18
+    },
+    "157": {
+     "color": "#942c53",
+     "weight": 0.18
+    },
+    "158": {
+     "color": "#852828",
+     "weight": 0.18
+    },
+    "159": {
+     "color": "#854b28",
+     "weight": 0.18
+    },
+    "16": {
+     "color": "#c0c0c0",
+     "name": "Doors and windows",
+     "weight": 0.13
+    },
+    "160": {
+     "color": "#856d28",
+     "weight": 0.18
+    },
+    "161": {
+     "color": "#798528",
+     "weight": 0.18
+    },
+    "162": {
+     "color": "#568528",
+     "weight": 0.18
+    },
+    "163": {
+     "color": "#338528",
+     "weight": 0.18
+    },
+    "164": {
+     "color": "#28853f",
+     "weight": 0.18
+    },
+    "165": {
+     "color": "#288562",
+     "weight": 0.18
+    },
+    "166": {
+     "color": "#288585",
+     "weight": 0.18
+    },
+    "167": {
+     "color": "#286285",
+     "weight": 0.18
+    },
+    "168": {
+     "color": "#283f85",
+     "weight": 0.18
+    },
+    "169": {
+     "color": "#332885",
+     "weight": 0.18
+    },
+    "17": {
+     "color": "#c0c0c0",
+     "name": "Stairs and railings",
+     "weight": 0.13
+    },
+    "170": {
+     "color": "#562885",
+     "weight": 0.18
+    },
+    "171": {
+     "color": "#792885",
+     "weight": 0.18
+    },
+    "172": {
+     "color": "#85286d",
+     "weight": 0.18
+    },
+    "173": {
+     "color": "#85284b",
+     "weight": 0.18
+    },
+    "174": {
+     "color": "#752323",
+     "weight": 0.18
+    },
+    "175": {
+     "color": "#754223",
+     "weight": 0.18
+    },
+    "176": {
+     "color": "#756123",
+     "weight": 0.18
+    },
+    "177": {
+     "color": "#6b7523",
+     "weight": 0.18
+    },
+    "178": {
+     "color": "#4c7523",
+     "weight": 0.18
+    },
+    "179": {
+     "color": "#2d7523",
+     "weight": 0.18
+    },
+    "18": {
+     "color": "#c0c0c0",
+     "name": "Furniture",
+     "weight": 0.13
+    },
+    "180": {
+     "color": "#237538",
+     "weight": 0.18
+    },
+    "181": {
+     "color": "#237557",
+     "weight": 0.18
+    },
+    "182": {
+     "color": "#237575",
+     "weight": 0.18
+    },
+    "183": {
+     "color": "#235775",
+     "weight": 0.18
+    },
+    "184": {
+     "color": "#233875",
+     "weight": 0.18
+    },
+    "185": {
+     "color": "#2d2375",
+     "weight": 0.18
+    },
+    "186": {
+     "color": "#4c2375",
+     "weight": 0.18
+    },
+    "187": {
+     "color": "#6b2375",
+     "weight": 0.18
+    },
+    "188": {
+     "color": "#752361",
+     "weight": 0.18
+    },
+    "189": {
+     "color": "#752342",
+     "weight": 0.18
+    },
+    "19": {
+     "color": "#c0c0c0",
+     "name": "Plumbing",
+     "weight": 0.13
+    },
+    "190": {
+     "color": "#661f1f",
+     "weight": 0.18
+    },
+    "191": {
+     "color": "#66391f",
+     "weight": 0.18
+    },
+    "192": {
+     "color": "#66541f",
+     "weight": 0.18
+    },
+    "193": {
+     "color": "#5d661f",
+     "weight": 0.18
+    },
+    "194": {
+     "color": "#42661f",
+     "weight": 0.18
+    },
+    "195": {
+     "color": "#28661f",
+     "weight": 0.18
+    },
+    "196": {
+     "color": "#1f6630",
+     "weight": 0.18
+    },
+    "197": {
+     "color": "#1f664b",
+     "weight": 0.18
+    },
+    "198": {
+     "color": "#1f6666",
+     "weight": 0.18
+    },
+    "199": {
+     "color": "#1f4b66",
+     "weight": 0.18
+    },
+    "2": {
+     "color": "#000000",
+     "weight": 0.18
+    },
+    "20": {
+     "color": "#c0c0c0",
+     "name": "HVAC",
+     "weight": 0.13
+    },
+    "200": {
+     "color": "#1f3066",
+     "weight": 0.18
+    },
+    "201": {
+     "color": "#281f66",
+     "weight": 0.18
+    },
+    "202": {
+     "color": "#421f66",
+     "weight": 0.18
+    },
+    "203": {
+     "color": "#5d1f66",
+     "weight": 0.18
+    },
+    "204": {
+     "color": "#661f54",
+     "weight": 0.18
+    },
+    "205": {
+     "color": "#661f39",
+     "weight": 0.18
+    },
+    "206": {
+     "color": "#571a1a",
+     "weight": 0.18
+    },
+    "207": {
+     "color": "#57311a",
+     "weight": 0.18
+    },
+    "208": {
+     "color": "#57481a",
+     "weight": 0.18
+    },
+    "209": {
+     "color": "#4f571a",
+     "weight": 0.18
+    },
+    "21": {
+     "color": "#c0c0c0",
+     "name": "Electrical",
+     "weight": 0.13
+    },
+    "210": {
+     "color": "#38571a",
+     "weight": 0.18
+    },
+    "211": {
+     "color": "#22571a",
+     "weight": 0.18
+    },
+    "212": {
+     "color": "#1a5729",
+     "weight": 0.18
+    },
+    "213": {
+     "color": "#1a5740",
+     "weight": 0.18
+    },
+    "214": {
+     "color": "#1a5757",
+     "weight": 0.18
+    },
+    "215": {
+     "color": "#1a4057",
+     "weight": 0.18
+    },
+    "216": {
+     "color": "#1a2957",
+     "weight": 0.18
+    },
+    "217": {
+     "color": "#221a57",
+     "weight": 0.18
+    },
+    "218": {
+     "color": "#381a57",
+     "weight": 0.18
+    },
+    "219": {
+     "color": "#4f1a57",
+     "weight": 0.18
+    },
+    "22": {
+     "color": "#c0c0c0",
+     "name": "Rooms",
+     "weight": 0.13
+    },
+    "220": {
+     "color": "#571a48",
+     "weight": 0.18
+    },
+    "221": {
+     "color": "#571a31",
+     "weight": 0.18
+    },
+    "222": {
+     "color": "#471515",
+     "weight": 0.18
+    },
+    "223": {
+     "color": "#472815",
+     "weight": 0.18
+    },
+    "224": {
+     "color": "#473b15",
+     "weight": 0.18
+    },
+    "225": {
+     "color": "#414715",
+     "weight": 0.18
+    },
+    "226": {
+     "color": "#2e4715",
+     "weight": 0.18
+    },
+    "227": {
+     "color": "#1c4715",
+     "weight": 0.18
+    },
+    "228": {
+     "color": "#154722",
+     "weight": 0.18
+    },
+    "229": {
+     "color": "#154735",
+     "weight": 0.18
+    },
+    "23": {
+     "color": "#808080",
+     "name": "Annotations",
+     "weight": 0.18
+    },
+    "230": {
+     "color": "#154747",
+     "weight": 0.18
+    },
+    "231": {
+     "color": "#153547",
+     "weight": 0.18
+    },
+    "232": {
+     "color": "#152247",
+     "weight": 0.18
+    },
+    "233": {
+     "color": "#1c1547",
+     "weight": 0.18
+    },
+    "234": {
+     "color": "#2e1547",
+     "weight": 0.18
+    },
+    "235": {
+     "color": "#411547",
+     "weight": 0.18
+    },
+    "236": {
+     "color": "#47153b",
+     "weight": 0.18
+    },
+    "237": {
+     "color": "#471528",
+     "weight": 0.18
+    },
+    "238": {
+     "color": "#381111",
+     "weight": 0.18
+    },
+    "239": {
+     "color": "#382011",
+     "weight": 0.18
+    },
+    "24": {
+     "color": "#c0c0c0",
+     "name": "Grids",
+     "weight": 0.13
+    },
+    "240": {
+     "color": "#382e11",
+     "weight": 0.18
+    },
+    "241": {
+     "color": "#333811",
+     "weight": 0.18
+    },
+    "242": {
+     "color": "#243811",
+     "weight": 0.18
+    },
+    "243": {
+     "color": "#163811",
+     "weight": 0.18
+    },
+    "244": {
+     "color": "#11381b",
+     "weight": 0.18
+    },
+    "245": {
+     "color": "#113829",
+     "weight": 0.18
+    },
+    "246": {
+     "color": "#113838",
+     "weight": 0.18
+    },
+    "247": {
+     "color": "#112938",
+     "weight": 0.18
+    },
+    "248": {
+     "color": "#111b38",
+     "weight": 0.18
+    },
+    "249": {
+     "color": "#161138",
+     "weight": 0.18
+    },
+    "25": {
+     "color": "#c0c0c0",
+     "name": "Other",
+     "weight": 0.13
+    },
+    "250": {
+     "color": "#241138",
+     "weight": 0.18
+    },
+    "251": {
+     "color": "#331138",
+     "weight": 0.18
+    },
+    "252": {
+     "color": "#38112e",
+     "weight": 0.18
+    },
+    "253": {
+     "color": "#381120",
+     "weight": 0.18
+    },
+    "254": {
+     "color": "#290c0c",
+     "weight": 0.18
+    },
+    "255": {
+     "color": "#29170c",
+     "weight": 0.18
+    },
+    "26": {
+     "color": "#e02020",
+     "name": "Highlight",
+     "weight": 0.5
+    },
+    "27": {
+     "color": "#2050e0",
+     "name": "Highlight 2",
+     "weight": 0.5
+    },
+    "28": {
+     "color": "#f08010",
+     "name": "Highlight 3",
+     "weight": 0.5
+    },
+    "29": {
+     "color": "#808080",
+     "weight": 0.18
+    },
+    "3": {
+     "color": "#000000",
+     "weight": 0.25
+    },
+    "30": {
+     "color": "#ff4d4d",
+     "weight": 0.18
+    },
+    "31": {
+     "color": "#808080",
+     "name": "Existing",
+     "weight": 0.18
+    },
+    "32": {
+     "color": "#c09000",
+     "name": "Demolition",
+     "weight": 0.25
+    },
+    "33": {
+     "color": "#f8e8a0",
+     "name": "Demolition fill",
+     "weight": 0.18
+    },
+    "34": {
+     "color": "#00a0c0",
+     "name": "Temporary",
+     "weight": 0.25
+    },
+    "35": {
+     "color": "#c8f0f8",
+     "name": "Temporary fill",
+     "weight": 0.18
+    },
+    "36": {
+     "color": "#c020a0",
+     "name": "Auxiliary",
+     "weight": 0.25
+    },
+    "37": {
+     "color": "#f8c8f0",
+     "name": "Auxiliary fill",
+     "weight": 0.18
+    },
+    "38": {
+     "color": "#000000",
+     "name": "New",
+     "weight": 0.5
+    },
+    "39": {
+     "color": "#606060",
+     "name": "New fill",
+     "weight": 0.18
+    },
+    "4": {
+     "color": "#000000",
+     "weight": 0.35
+    },
+    "40": {
+     "color": "#4d79ff",
+     "weight": 0.18
+    },
+    "41": {
+     "color": "#634dff",
+     "weight": 0.18
+    },
+    "42": {
+     "color": "#a64dff",
+     "weight": 0.18
+    },
+    "43": {
+     "color": "#e94dff",
+     "weight": 0.18
+    },
+    "44": {
+     "color": "#ff4dd2",
+     "weight": 0.18
+    },
+    "45": {
+     "color": "#ff4d8f",
+     "weight": 0.18
+    },
+    "46": {
+     "color": "#f04848",
+     "weight": 0.18
+    },
+    "47": {
+     "color": "#f08748",
+     "weight": 0.18
+    },
+    "48": {
+     "color": "#f0c648",
+     "weight": 0.18
+    },
+    "49": {
+     "color": "#dbf048",
+     "weight": 0.18
+    },
+    "5": {
+     "color": "#000000",
+     "weight": 0.5
+    },
+    "50": {
+     "color": "#9cf048",
+     "weight": 0.18
+    },
+    "51": {
+     "color": "#5df048",
+     "weight": 0.18
+    },
+    "52": {
+     "color": "#48f072",
+     "weight": 0.18
+    },
+    "53": {
+     "color": "#48f0b1",
+     "weight": 0.18
+    },
+    "54": {
+     "color": "#48f0f0",
+     "weight": 0.18
+    },
+    "55": {
+     "color": "#48b1f0",
+     "weight": 0.18
+    },
+    "56": {
+     "color": "#4872f0",
+     "weight": 0.18
+    },
+    "57": {
+     "color": "#5d48f0",
+     "weight": 0.18
+    },
+    "58": {
+     "color": "#9c48f0",
+     "weight": 0.18
+    },
+    "59": {
+     "color": "#db48f0",
+     "weight": 0.18
+    },
+    "6": {
+     "color": "#000000",
+     "weight": 0.7
+    },
+    "60": {
+     "color": "#f048c6",
+     "weight": 0.18
+    },
+    "61": {
+     "color": "#f04887",
+     "weight": 0.18
+    },
+    "62": {
+     "color": "#e04343",
+     "weight": 0.18
+    },
+    "63": {
+     "color": "#e07e43",
+     "weight": 0.18
+    },
+    "64": {
+     "color": "#e0b943",
+     "weight": 0.18
+    },
+    "65": {
+     "color": "#cde043",
+     "weight": 0.18
+    },
+    "66": {
+     "color": "#92e043",
+     "weight": 0.18
+    },
+    "67": {
+     "color": "#57e043",
+     "weight": 0.18
+    },
+    "68": {
+     "color": "#43e06b",
+     "weight": 0.18
+    },
+    "69": {
+     "color": "#43e0a5",
+     "weight": 0.18
+    },
+    "7": {
+     "color": "#000000",
+     "weight": 1.0
+    },
+    "70": {
+     "color": "#43e0e0",
+     "weight": 0.18
+    },
+    "71": {
+     "color": "#43a5e0",
+     "weight": 0.18
+    },
+    "72": {
+     "color": "#436be0",
+     "weight": 0.18
+    },
+    "73": {
+     "color": "#5743e0",
+     "weight": 0.18
+    },
+    "74": {
+     "color": "#9243e0",
+     "weight": 0.18
+    },
+    "75": {
+     "color": "#cd43e0",
+     "weight": 0.18
+    },
+    "76": {
+     "color": "#e043b9",
+     "weight": 0.18
+    },
+    "77": {
+     "color": "#e0437e",
+     "weight": 0.18
+    },
+    "78": {
+     "color": "#d13f3f",
+     "weight": 0.18
+    },
+    "79": {
+     "color": "#d1763f",
+     "weight": 0.18
+    },
+    "8": {
+     "color": "#808080",
+     "weight": 0.18
+    },
+    "80": {
+     "color": "#d1ad3f",
+     "weight": 0.18
+    },
+    "81": {
+     "color": "#bfd13f",
+     "weight": 0.18
+    },
+    "82": {
+     "color": "#88d13f",
+     "weight": 0.18
+    },
+    "83": {
+     "color": "#51d13f",
+     "weight": 0.18
+    },
+    "84": {
+     "color": "#3fd163",
+     "weight": 0.18
+    },
+    "85": {
+     "color": "#3fd19a",
+     "weight": 0.18
+    },
+    "86": {
+     "color": "#3fd1d1",
+     "weight": 0.18
+    },
+    "87": {
+     "color": "#3f9ad1",
+     "weight": 0.18
+    },
+    "88": {
+     "color": "#3f63d1",
+     "weight": 0.18
+    },
+    "89": {
+     "color": "#513fd1",
+     "weight": 0.18
+    },
+    "9": {
+     "color": "#808080",
+     "weight": 0.18
+    },
+    "90": {
+     "color": "#883fd1",
+     "weight": 0.18
+    },
+    "91": {
+     "color": "#bf3fd1",
+     "weight": 0.18
+    },
+    "92": {
+     "color": "#d13fad",
+     "weight": 0.18
+    },
+    "93": {
+     "color": "#d13f76",
+     "weight": 0.18
+    },
+    "94": {
+     "color": "#c23a3a",
+     "weight": 0.18
+    },
+    "95": {
+     "color": "#c26d3a",
+     "weight": 0.18
+    },
+    "96": {
+     "color": "#c2a03a",
+     "weight": 0.18
+    },
+    "97": {
+     "color": "#b1c23a",
+     "weight": 0.18
+    },
+    "98": {
+     "color": "#7ec23a",
+     "weight": 0.18
+    },
+    "99": {
+     "color": "#4bc23a",
+     "weight": 0.18
+    }
+   }
+  },
+  "Permit": {
+   "pens": {
+    "1": {
+     "color": "#000000",
+     "weight": 0.13
+    },
+    "10": {
+     "color": "#000000",
+     "name": "Walls cut",
+     "weight": 0.5
+    },
+    "100": {
+     "color": "#3ac25c",
+     "weight": 0.18
+    },
+    "101": {
+     "color": "#3ac28f",
+     "weight": 0.18
+    },
+    "102": {
+     "color": "#3ac2c2",
+     "weight": 0.18
+    },
+    "103": {
+     "color": "#3a8fc2",
+     "weight": 0.18
+    },
+    "104": {
+     "color": "#3a5cc2",
+     "weight": 0.18
+    },
+    "105": {
+     "color": "#4b3ac2",
+     "weight": 0.18
+    },
+    "106": {
+     "color": "#7e3ac2",
+     "weight": 0.18
+    },
+    "107": {
+     "color": "#b13ac2",
+     "weight": 0.18
+    },
+    "108": {
+     "color": "#c23aa0",
+     "weight": 0.18
+    },
+    "109": {
+     "color": "#c23a6d",
+     "weight": 0.18
+    },
+    "11": {
+     "color": "#000000",
+     "name": "Walls projection",
+     "weight": 0.18
+    },
+    "110": {
+     "color": "#b23636",
+     "weight": 0.18
+    },
+    "111": {
+     "color": "#b26436",
+     "weight": 0.18
+    },
+    "112": {
+     "color": "#b29336",
+     "weight": 0.18
+    },
+    "113": {
+     "color": "#a3b236",
+     "weight": 0.18
+    },
+    "114": {
+     "color": "#74b236",
+     "weight": 0.18
+    },
+    "115": {
+     "color": "#45b236",
+     "weight": 0.18
+    },
+    "116": {
+     "color": "#36b255",
+     "weight": 0.18
+    },
+    "117": {
+     "color": "#36b284",
+     "weight": 0.18
+    },
+    "118": {
+     "color": "#36b2b2",
+     "weight": 0.18
+    },
+    "119": {
+     "color": "#3684b2",
+     "weight": 0.18
+    },
+    "12": {
+     "color": "#404040",
+     "name": "Walls fill",
+     "weight": 0.18
+    },
+    "120": {
+     "color": "#3655b2",
+     "weight": 0.18
+    },
+    "121": {
+     "color": "#4536b2",
+     "weight": 0.18
+    },
+    "122": {
+     "color": "#7436b2",
+     "weight": 0.18
+    },
+    "123": {
+     "color": "#a336b2",
+     "weight": 0.18
+    },
+    "124": {
+     "color": "#b23693",
+     "weight": 0.18
+    },
+    "125": {
+     "color": "#b23664",
+     "weight": 0.18
+    },
+    "126": {
+     "color": "#a33131",
+     "weight": 0.18
+    },
+    "127": {
+     "color": "#a35c31",
+     "weight": 0.18
+    },
+    "128": {
+     "color": "#a38731",
+     "weight": 0.18
+    },
+    "129": {
+     "color": "#95a331",
+     "weight": 0.18
+    },
+    "13": {
+     "color": "#000000",
+     "name": "Structure cut",
+     "weight": 0.5
+    },
+    "130": {
+     "color": "#6aa331",
+     "weight": 0.18
+    },
+    "131": {
+     "color": "#3fa331",
+     "weight": 0.18
+    },
+    "132": {
+     "color": "#31a34e",
+     "weight": 0.18
+    },
+    "133": {
+     "color": "#31a378",
+     "weight": 0.18
+    },
+    "134": {
+     "color": "#31a3a3",
+     "weight": 0.18
+    },
+    "135": {
+     "color": "#3178a3",
+     "weight": 0.18
+    },
+    "136": {
+     "color": "#314ea3",
+     "weight": 0.18
+    },
+    "137": {
+     "color": "#3f31a3",
+     "weight": 0.18
+    },
+    "138": {
+     "color": "#6a31a3",
+     "weight": 0.18
+    },
+    "139": {
+     "color": "#9531a3",
+     "weight": 0.18
+    },
+    "14": {
+     "color": "#000000",
+     "name": "Structure projection",
+     "weight": 0.18
+    },
+    "140": {
+     "color": "#a33187",
+     "weight": 0.18
+    },
+    "141": {
+     "color": "#a3315c",
+     "weight": 0.18
+    },
+    "142": {
+     "color": "#942c2c",
+     "weight": 0.18
+    },
+    "143": {
+     "color": "#94532c",
+     "weight": 0.18
+    },
+    "144": {
+     "color": "#947a2c",
+     "weight": 0.18
+    },
+    "145": {
+     "color": "#87942c",
+     "weight": 0.18
+    },
+    "146": {
+     "color": "#60942c",
+     "weight": 0.18
+    },
+    "147": {
+     "color": "#39942c",
+     "weight": 0.18
+    },
+    "148": {
+     "color": "#2c9446",
+     "weight": 0.18
+    },
+    "149": {
+     "color": "#2c946d",
+     "weight": 0.18
+    },
+    "15": {
+     "color": "#404040",
+     "name": "Structure fill",
+     "weight": 0.18
+    },
+    "150": {
+     "color": "#2c9494",
+     "weight": 0.18
+    },
+    "151": {
+     "color": "#2c6d94",
+     "weight": 0.18
+    },
+    "152": {
+     "color": "#2c4694",
+     "weight": 0.18
+    },
+    "153": {
+     "color": "#392c94",
+     "weight": 0.18
+    },
+    "154": {
+     "color": "#602c94",
+     "weight": 0.18
+    },
+    "155": {
+     "color": "#872c94",
+     "weight": 0.18
+    },
+    "156": {
+     "color": "#942c7a",
+     "weight": 0.18
+    },
+    "157": {
+     "color": "#942c53",
+     "weight": 0.18
+    },
+    "158": {
+     "color": "#852828",
+     "weight": 0.18
+    },
+    "159": {
+     "color": "#854b28",
+     "weight": 0.18
+    },
+    "16": {
+     "color": "#000000",
+     "name": "Doors and windows",
+     "weight": 0.25
+    },
+    "160": {
+     "color": "#856d28",
+     "weight": 0.18
+    },
+    "161": {
+     "color": "#798528",
+     "weight": 0.18
+    },
+    "162": {
+     "color": "#568528",
+     "weight": 0.18
+    },
+    "163": {
+     "color": "#338528",
+     "weight": 0.18
+    },
+    "164": {
+     "color": "#28853f",
+     "weight": 0.18
+    },
+    "165": {
+     "color": "#288562",
+     "weight": 0.18
+    },
+    "166": {
+     "color": "#288585",
+     "weight": 0.18
+    },
+    "167": {
+     "color": "#286285",
+     "weight": 0.18
+    },
+    "168": {
+     "color": "#283f85",
+     "weight": 0.18
+    },
+    "169": {
+     "color": "#332885",
+     "weight": 0.18
+    },
+    "17": {
+     "color": "#000000",
+     "name": "Stairs and railings",
+     "weight": 0.18
+    },
+    "170": {
+     "color": "#562885",
+     "weight": 0.18
+    },
+    "171": {
+     "color": "#792885",
+     "weight": 0.18
+    },
+    "172": {
+     "color": "#85286d",
+     "weight": 0.18
+    },
+    "173": {
+     "color": "#85284b",
+     "weight": 0.18
+    },
+    "174": {
+     "color": "#752323",
+     "weight": 0.18
+    },
+    "175": {
+     "color": "#754223",
+     "weight": 0.18
+    },
+    "176": {
+     "color": "#756123",
+     "weight": 0.18
+    },
+    "177": {
+     "color": "#6b7523",
+     "weight": 0.18
+    },
+    "178": {
+     "color": "#4c7523",
+     "weight": 0.18
+    },
+    "179": {
+     "color": "#2d7523",
+     "weight": 0.18
+    },
+    "18": {
+     "color": "#000000",
+     "name": "Furniture",
+     "weight": 0.13
+    },
+    "180": {
+     "color": "#237538",
+     "weight": 0.18
+    },
+    "181": {
+     "color": "#237557",
+     "weight": 0.18
+    },
+    "182": {
+     "color": "#237575",
+     "weight": 0.18
+    },
+    "183": {
+     "color": "#235775",
+     "weight": 0.18
+    },
+    "184": {
+     "color": "#233875",
+     "weight": 0.18
+    },
+    "185": {
+     "color": "#2d2375",
+     "weight": 0.18
+    },
+    "186": {
+     "color": "#4c2375",
+     "weight": 0.18
+    },
+    "187": {
+     "color": "#6b2375",
+     "weight": 0.18
+    },
+    "188": {
+     "color": "#752361",
+     "weight": 0.18
+    },
+    "189": {
+     "color": "#752342",
+     "weight": 0.18
+    },
+    "19": {
+     "color": "#000000",
+     "name": "Plumbing",
+     "weight": 0.18
+    },
+    "190": {
+     "color": "#661f1f",
+     "weight": 0.18
+    },
+    "191": {
+     "color": "#66391f",
+     "weight": 0.18
+    },
+    "192": {
+     "color": "#66541f",
+     "weight": 0.18
+    },
+    "193": {
+     "color": "#5d661f",
+     "weight": 0.18
+    },
+    "194": {
+     "color": "#42661f",
+     "weight": 0.18
+    },
+    "195": {
+     "color": "#28661f",
+     "weight": 0.18
+    },
+    "196": {
+     "color": "#1f6630",
+     "weight": 0.18
+    },
+    "197": {
+     "color": "#1f664b",
+     "weight": 0.18
+    },
+    "198": {
+     "color": "#1f6666",
+     "weight": 0.18
+    },
+    "199": {
+     "color": "#1f4b66",
+     "weight": 0.18
+    },
+    "2": {
+     "color": "#000000",
+     "weight": 0.18
+    },
+    "20": {
+     "color": "#000000",
+     "name": "HVAC",
+     "weight": 0.18
+    },
+    "200": {
+     "color": "#1f3066",
+     "weight": 0.18
+    },
+    "201": {
+     "color": "#281f66",
+     "weight": 0.18
+    },
+    "202": {
+     "color": "#421f66",
+     "weight": 0.18
+    },
+    "203": {
+     "color": "#5d1f66",
+     "weight": 0.18
+    },
+    "204": {
+     "color": "#661f54",
+     "weight": 0.18
+    },
+    "205": {
+     "color": "#661f39",
+     "weight": 0.18
+    },
+    "206": {
+     "color": "#571a1a",
+     "weight": 0.18
+    },
+    "207": {
+     "color": "#57311a",
+     "weight": 0.18
+    },
+    "208": {
+     "color": "#57481a",
+     "weight": 0.18
+    },
+    "209": {
+     "color": "#4f571a",
+     "weight": 0.18
+    },
+    "21": {
+     "color": "#000000",
+     "name": "Electrical",
+     "weight": 0.18
+    },
+    "210": {
+     "color": "#38571a",
+     "weight": 0.18
+    },
+    "211": {
+     "color": "#22571a",
+     "weight": 0.18
+    },
+    "212": {
+     "color": "#1a5729",
+     "weight": 0.18
+    },
+    "213": {
+     "color": "#1a5740",
+     "weight": 0.18
+    },
+    "214": {
+     "color": "#1a5757",
+     "weight": 0.18
+    },
+    "215": {
+     "color": "#1a4057",
+     "weight": 0.18
+    },
+    "216": {
+     "color": "#1a2957",
+     "weight": 0.18
+    },
+    "217": {
+     "color": "#221a57",
+     "weight": 0.18
+    },
+    "218": {
+     "color": "#381a57",
+     "weight": 0.18
+    },
+    "219": {
+     "color": "#4f1a57",
+     "weight": 0.18
+    },
+    "22": {
+     "color": "#000000",
+     "name": "Rooms",
+     "weight": 0.13
+    },
+    "220": {
+     "color": "#571a48",
+     "weight": 0.18
+    },
+    "221": {
+     "color": "#571a31",
+     "weight": 0.18
+    },
+    "222": {
+     "color": "#471515",
+     "weight": 0.18
+    },
+    "223": {
+     "color": "#472815",
+     "weight": 0.18
+    },
+    "224": {
+     "color": "#473b15",
+     "weight": 0.18
+    },
+    "225": {
+     "color": "#414715",
+     "weight": 0.18
+    },
+    "226": {
+     "color": "#2e4715",
+     "weight": 0.18
+    },
+    "227": {
+     "color": "#1c4715",
+     "weight": 0.18
+    },
+    "228": {
+     "color": "#154722",
+     "weight": 0.18
+    },
+    "229": {
+     "color": "#154735",
+     "weight": 0.18
+    },
+    "23": {
+     "color": "#000000",
+     "name": "Annotations",
+     "weight": 0.18
+    },
+    "230": {
+     "color": "#154747",
+     "weight": 0.18
+    },
+    "231": {
+     "color": "#153547",
+     "weight": 0.18
+    },
+    "232": {
+     "color": "#152247",
+     "weight": 0.18
+    },
+    "233": {
+     "color": "#1c1547",
+     "weight": 0.18
+    },
+    "234": {
+     "color": "#2e1547",
+     "weight": 0.18
+    },
+    "235": {
+     "color": "#411547",
+     "weight": 0.18
+    },
+    "236": {
+     "color": "#47153b",
+     "weight": 0.18
+    },
+    "237": {
+     "color": "#471528",
+     "weight": 0.18
+    },
+    "238": {
+     "color": "#381111",
+     "weight": 0.18
+    },
+    "239": {
+     "color": "#382011",
+     "weight": 0.18
+    },
+    "24": {
+     "color": "#000000",
+     "name": "Grids",
+     "weight": 0.13
+    },
+    "240": {
+     "color": "#382e11",
+     "weight": 0.18
+    },
+    "241": {
+     "color": "#333811",
+     "weight": 0.18
+    },
+    "242": {
+     "color": "#243811",
+     "weight": 0.18
+    },
+    "243": {
+     "color": "#163811",
+     "weight": 0.18
+    },
+    "244": {
+     "color": "#11381b",
+     "weight": 0.18
+    },
+    "245": {
+     "color": "#113829",
+     "weight": 0.18
+    },
+    "246": {
+     "color": "#113838",
+     "weight": 0.18
+    },
+    "247": {
+     "color": "#112938",
+     "weight": 0.18
+    },
+    "248": {
+     "color": "#111b38",
+     "weight": 0.18
+    },
+    "249": {
+     "color": "#161138",
+     "weight": 0.18
+    },
+    "25": {
+     "color": "#000000",
+     "name": "Other",
+     "weight": 0.18
+    },
+    "250": {
+     "color": "#241138",
+     "weight": 0.18
+    },
+    "251": {
+     "color": "#331138",
+     "weight": 0.18
+    },
+    "252": {
+     "color": "#38112e",
+     "weight": 0.18
+    },
+    "253": {
+     "color": "#381120",
+     "weight": 0.18
+    },
+    "254": {
+     "color": "#290c0c",
+     "weight": 0.18
+    },
+    "255": {
+     "color": "#29170c",
+     "weight": 0.18
+    },
+    "26": {
+     "color": "#e02020",
+     "name": "Highlight",
+     "weight": 0.5
+    },
+    "27": {
+     "color": "#2050e0",
+     "name": "Highlight 2",
+     "weight": 0.5
+    },
+    "28": {
+     "color": "#f08010",
+     "name": "Highlight 3",
+     "weight": 0.5
+    },
+    "29": {
+     "color": "#808080",
+     "weight": 0.18
+    },
+    "3": {
+     "color": "#000000",
+     "weight": 0.25
+    },
+    "30": {
+     "color": "#ff4d4d",
+     "weight": 0.18
+    },
+    "31": {
+     "color": "#808080",
+     "name": "Existing",
+     "weight": 0.18
+    },
+    "32": {
+     "color": "#000000",
+     "name": "Demolition",
+     "weight": 0.25
+    },
+    "33": {
+     "color": "#ffffff",
+     "name": "Demolition fill",
+     "weight": 0.18
+    },
+    "34": {
+     "color": "#000000",
+     "name": "Temporary",
+     "weight": 0.25
+    },
+    "35": {
+     "color": "#ffffff",
+     "name": "Temporary fill",
+     "weight": 0.18
+    },
+    "36": {
+     "color": "#000000",
+     "name": "Auxiliary",
+     "weight": 0.25
+    },
+    "37": {
+     "color": "#ffffff",
+     "name": "Auxiliary fill",
+     "weight": 0.18
+    },
+    "38": {
+     "color": "#000000",
+     "name": "New",
+     "weight": 0.5
+    },
+    "39": {
+     "color": "#404040",
+     "name": "New fill",
+     "weight": 0.18
+    },
+    "4": {
+     "color": "#000000",
+     "weight": 0.35
+    },
+    "40": {
+     "color": "#4d79ff",
+     "weight": 0.18
+    },
+    "41": {
+     "color": "#634dff",
+     "weight": 0.18
+    },
+    "42": {
+     "color": "#a64dff",
+     "weight": 0.18
+    },
+    "43": {
+     "color": "#e94dff",
+     "weight": 0.18
+    },
+    "44": {
+     "color": "#ff4dd2",
+     "weight": 0.18
+    },
+    "45": {
+     "color": "#ff4d8f",
+     "weight": 0.18
+    },
+    "46": {
+     "color": "#f04848",
+     "weight": 0.18
+    },
+    "47": {
+     "color": "#f08748",
+     "weight": 0.18
+    },
+    "48": {
+     "color": "#f0c648",
+     "weight": 0.18
+    },
+    "49": {
+     "color": "#dbf048",
+     "weight": 0.18
+    },
+    "5": {
+     "color": "#000000",
+     "weight": 0.5
+    },
+    "50": {
+     "color": "#9cf048",
+     "weight": 0.18
+    },
+    "51": {
+     "color": "#5df048",
+     "weight": 0.18
+    },
+    "52": {
+     "color": "#48f072",
+     "weight": 0.18
+    },
+    "53": {
+     "color": "#48f0b1",
+     "weight": 0.18
+    },
+    "54": {
+     "color": "#48f0f0",
+     "weight": 0.18
+    },
+    "55": {
+     "color": "#48b1f0",
+     "weight": 0.18
+    },
+    "56": {
+     "color": "#4872f0",
+     "weight": 0.18
+    },
+    "57": {
+     "color": "#5d48f0",
+     "weight": 0.18
+    },
+    "58": {
+     "color": "#9c48f0",
+     "weight": 0.18
+    },
+    "59": {
+     "color": "#db48f0",
+     "weight": 0.18
+    },
+    "6": {
+     "color": "#000000",
+     "weight": 0.7
+    },
+    "60": {
+     "color": "#f048c6",
+     "weight": 0.18
+    },
+    "61": {
+     "color": "#f04887",
+     "weight": 0.18
+    },
+    "62": {
+     "color": "#e04343",
+     "weight": 0.18
+    },
+    "63": {
+     "color": "#e07e43",
+     "weight": 0.18
+    },
+    "64": {
+     "color": "#e0b943",
+     "weight": 0.18
+    },
+    "65": {
+     "color": "#cde043",
+     "weight": 0.18
+    },
+    "66": {
+     "color": "#92e043",
+     "weight": 0.18
+    },
+    "67": {
+     "color": "#57e043",
+     "weight": 0.18
+    },
+    "68": {
+     "color": "#43e06b",
+     "weight": 0.18
+    },
+    "69": {
+     "color": "#43e0a5",
+     "weight": 0.18
+    },
+    "7": {
+     "color": "#000000",
+     "weight": 1.0
+    },
+    "70": {
+     "color": "#43e0e0",
+     "weight": 0.18
+    },
+    "71": {
+     "color": "#43a5e0",
+     "weight": 0.18
+    },
+    "72": {
+     "color": "#436be0",
+     "weight": 0.18
+    },
+    "73": {
+     "color": "#5743e0",
+     "weight": 0.18
+    },
+    "74": {
+     "color": "#9243e0",
+     "weight": 0.18
+    },
+    "75": {
+     "color": "#cd43e0",
+     "weight": 0.18
+    },
+    "76": {
+     "color": "#e043b9",
+     "weight": 0.18
+    },
+    "77": {
+     "color": "#e0437e",
+     "weight": 0.18
+    },
+    "78": {
+     "color": "#d13f3f",
+     "weight": 0.18
+    },
+    "79": {
+     "color": "#d1763f",
+     "weight": 0.18
+    },
+    "8": {
+     "color": "#808080",
+     "weight": 0.18
+    },
+    "80": {
+     "color": "#d1ad3f",
+     "weight": 0.18
+    },
+    "81": {
+     "color": "#bfd13f",
+     "weight": 0.18
+    },
+    "82": {
+     "color": "#88d13f",
+     "weight": 0.18
+    },
+    "83": {
+     "color": "#51d13f",
+     "weight": 0.18
+    },
+    "84": {
+     "color": "#3fd163",
+     "weight": 0.18
+    },
+    "85": {
+     "color": "#3fd19a",
+     "weight": 0.18
+    },
+    "86": {
+     "color": "#3fd1d1",
+     "weight": 0.18
+    },
+    "87": {
+     "color": "#3f9ad1",
+     "weight": 0.18
+    },
+    "88": {
+     "color": "#3f63d1",
+     "weight": 0.18
+    },
+    "89": {
+     "color": "#513fd1",
+     "weight": 0.18
+    },
+    "9": {
+     "color": "#808080",
+     "weight": 0.18
+    },
+    "90": {
+     "color": "#883fd1",
+     "weight": 0.18
+    },
+    "91": {
+     "color": "#bf3fd1",
+     "weight": 0.18
+    },
+    "92": {
+     "color": "#d13fad",
+     "weight": 0.18
+    },
+    "93": {
+     "color": "#d13f76",
+     "weight": 0.18
+    },
+    "94": {
+     "color": "#c23a3a",
+     "weight": 0.18
+    },
+    "95": {
+     "color": "#c26d3a",
+     "weight": 0.18
+    },
+    "96": {
+     "color": "#c2a03a",
+     "weight": 0.18
+    },
+    "97": {
+     "color": "#b1c23a",
+     "weight": 0.18
+    },
+    "98": {
+     "color": "#7ec23a",
+     "weight": 0.18
+    },
+    "99": {
+     "color": "#4bc23a",
+     "weight": 0.18
+    }
+   }
+  },
+  "Pool print": {
+   "pens": {
+    "1": {
+     "color": "#000000",
+     "weight": 0.13
+    },
+    "10": {
+     "color": "#16355C",
+     "name": "Walls cut",
+     "weight": 0.5
+    },
+    "100": {
+     "color": "#3ac25c",
+     "weight": 0.18
+    },
+    "101": {
+     "color": "#3ac28f",
+     "weight": 0.18
+    },
+    "102": {
+     "color": "#3ac2c2",
+     "weight": 0.18
+    },
+    "103": {
+     "color": "#3a8fc2",
+     "weight": 0.18
+    },
+    "104": {
+     "color": "#3a5cc2",
+     "weight": 0.18
+    },
+    "105": {
+     "color": "#4b3ac2",
+     "weight": 0.18
+    },
+    "106": {
+     "color": "#7e3ac2",
+     "weight": 0.18
+    },
+    "107": {
+     "color": "#b13ac2",
+     "weight": 0.18
+    },
+    "108": {
+     "color": "#c23aa0",
+     "weight": 0.18
+    },
+    "109": {
+     "color": "#c23a6d",
+     "weight": 0.18
+    },
+    "11": {
+     "color": "#4E6280",
+     "name": "Walls projection",
+     "weight": 0.18
+    },
+    "110": {
+     "color": "#b23636",
+     "weight": 0.18
+    },
+    "111": {
+     "color": "#b26436",
+     "weight": 0.18
+    },
+    "112": {
+     "color": "#b29336",
+     "weight": 0.18
+    },
+    "113": {
+     "color": "#a3b236",
+     "weight": 0.18
+    },
+    "114": {
+     "color": "#74b236",
+     "weight": 0.18
+    },
+    "115": {
+     "color": "#45b236",
+     "weight": 0.18
+    },
+    "116": {
+     "color": "#36b255",
+     "weight": 0.18
+    },
+    "117": {
+     "color": "#36b284",
+     "weight": 0.18
+    },
+    "118": {
+     "color": "#36b2b2",
+     "weight": 0.18
+    },
+    "119": {
+     "color": "#3684b2",
+     "weight": 0.18
+    },
+    "12": {
+     "color": "#DCE3EC",
+     "name": "Walls fill",
+     "weight": 0.18
+    },
+    "120": {
+     "color": "#3655b2",
+     "weight": 0.18
+    },
+    "121": {
+     "color": "#4536b2",
+     "weight": 0.18
+    },
+    "122": {
+     "color": "#7436b2",
+     "weight": 0.18
+    },
+    "123": {
+     "color": "#a336b2",
+     "weight": 0.18
+    },
+    "124": {
+     "color": "#b23693",
+     "weight": 0.18
+    },
+    "125": {
+     "color": "#b23664",
+     "weight": 0.18
+    },
+    "126": {
+     "color": "#a33131",
+     "weight": 0.18
+    },
+    "127": {
+     "color": "#a35c31",
+     "weight": 0.18
+    },
+    "128": {
+     "color": "#a38731",
+     "weight": 0.18
+    },
+    "129": {
+     "color": "#95a331",
+     "weight": 0.18
+    },
+    "13": {
+     "color": "#16355C",
+     "name": "Structure cut",
+     "weight": 0.7
+    },
+    "130": {
+     "color": "#6aa331",
+     "weight": 0.18
+    },
+    "131": {
+     "color": "#3fa331",
+     "weight": 0.18
+    },
+    "132": {
+     "color": "#31a34e",
+     "weight": 0.18
+    },
+    "133": {
+     "color": "#31a378",
+     "weight": 0.18
+    },
+    "134": {
+     "color": "#31a3a3",
+     "weight": 0.18
+    },
+    "135": {
+     "color": "#3178a3",
+     "weight": 0.18
+    },
+    "136": {
+     "color": "#314ea3",
+     "weight": 0.18
+    },
+    "137": {
+     "color": "#3f31a3",
+     "weight": 0.18
+    },
+    "138": {
+     "color": "#6a31a3",
+     "weight": 0.18
+    },
+    "139": {
+     "color": "#9531a3",
+     "weight": 0.18
+    },
+    "14": {
+     "color": "#4E6280",
+     "name": "Structure projection",
+     "weight": 0.18
+    },
+    "140": {
+     "color": "#a33187",
+     "weight": 0.18
+    },
+    "141": {
+     "color": "#a3315c",
+     "weight": 0.18
+    },
+    "142": {
+     "color": "#942c2c",
+     "weight": 0.18
+    },
+    "143": {
+     "color": "#94532c",
+     "weight": 0.18
+    },
+    "144": {
+     "color": "#947a2c",
+     "weight": 0.18
+    },
+    "145": {
+     "color": "#87942c",
+     "weight": 0.18
+    },
+    "146": {
+     "color": "#60942c",
+     "weight": 0.18
+    },
+    "147": {
+     "color": "#39942c",
+     "weight": 0.18
+    },
+    "148": {
+     "color": "#2c9446",
+     "weight": 0.18
+    },
+    "149": {
+     "color": "#2c946d",
+     "weight": 0.18
+    },
+    "15": {
+     "color": "#C3CEDB",
+     "name": "Structure fill",
+     "weight": 0.18
+    },
+    "150": {
+     "color": "#2c9494",
+     "weight": 0.18
+    },
+    "151": {
+     "color": "#2c6d94",
+     "weight": 0.18
+    },
+    "152": {
+     "color": "#2c4694",
+     "weight": 0.18
+    },
+    "153": {
+     "color": "#392c94",
+     "weight": 0.18
+    },
+    "154": {
+     "color": "#602c94",
+     "weight": 0.18
+    },
+    "155": {
+     "color": "#872c94",
+     "weight": 0.18
+    },
+    "156": {
+     "color": "#942c7a",
+     "weight": 0.18
+    },
+    "157": {
+     "color": "#942c53",
+     "weight": 0.18
+    },
+    "158": {
+     "color": "#852828",
+     "weight": 0.18
+    },
+    "159": {
+     "color": "#854b28",
+     "weight": 0.18
+    },
+    "16": {
+     "color": "#1D8794",
+     "name": "Doors and windows",
+     "weight": 0.25
+    },
+    "160": {
+     "color": "#856d28",
+     "weight": 0.18
+    },
+    "161": {
+     "color": "#798528",
+     "weight": 0.18
+    },
+    "162": {
+     "color": "#568528",
+     "weight": 0.18
+    },
+    "163": {
+     "color": "#338528",
+     "weight": 0.18
+    },
+    "164": {
+     "color": "#28853f",
+     "weight": 0.18
+    },
+    "165": {
+     "color": "#288562",
+     "weight": 0.18
+    },
+    "166": {
+     "color": "#288585",
+     "weight": 0.18
+    },
+    "167": {
+     "color": "#286285",
+     "weight": 0.18
+    },
+    "168": {
+     "color": "#283f85",
+     "weight": 0.18
+    },
+    "169": {
+     "color": "#332885",
+     "weight": 0.18
+    },
+    "17": {
+     "color": "#4E6280",
+     "name": "Stairs and railings",
+     "weight": 0.18
+    },
+    "170": {
+     "color": "#562885",
+     "weight": 0.18
+    },
+    "171": {
+     "color": "#792885",
+     "weight": 0.18
+    },
+    "172": {
+     "color": "#85286d",
+     "weight": 0.18
+    },
+    "173": {
+     "color": "#85284b",
+     "weight": 0.18
+    },
+    "174": {
+     "color": "#752323",
+     "weight": 0.18
+    },
+    "175": {
+     "color": "#754223",
+     "weight": 0.18
+    },
+    "176": {
+     "color": "#756123",
+     "weight": 0.18
+    },
+    "177": {
+     "color": "#6b7523",
+     "weight": 0.18
+    },
+    "178": {
+     "color": "#4c7523",
+     "weight": 0.18
+    },
+    "179": {
+     "color": "#2d7523",
+     "weight": 0.18
+    },
+    "18": {
+     "color": "#8C9AAD",
+     "name": "Furniture",
+     "weight": 0.13
+    },
+    "180": {
+     "color": "#237538",
+     "weight": 0.18
+    },
+    "181": {
+     "color": "#237557",
+     "weight": 0.18
+    },
+    "182": {
+     "color": "#237575",
+     "weight": 0.18
+    },
+    "183": {
+     "color": "#235775",
+     "weight": 0.18
+    },
+    "184": {
+     "color": "#233875",
+     "weight": 0.18
+    },
+    "185": {
+     "color": "#2d2375",
+     "weight": 0.18
+    },
+    "186": {
+     "color": "#4c2375",
+     "weight": 0.18
+    },
+    "187": {
+     "color": "#6b2375",
+     "weight": 0.18
+    },
+    "188": {
+     "color": "#752361",
+     "weight": 0.18
+    },
+    "189": {
+     "color": "#752342",
+     "weight": 0.18
+    },
+    "19": {
+     "color": "#888888",
+     "name": "Plumbing",
+     "weight": 0.13
+    },
+    "190": {
+     "color": "#661f1f",
+     "weight": 0.18
+    },
+    "191": {
+     "color": "#66391f",
+     "weight": 0.18
+    },
+    "192": {
+     "color": "#66541f",
+     "weight": 0.18
+    },
+    "193": {
+     "color": "#5d661f",
+     "weight": 0.18
+    },
+    "194": {
+     "color": "#42661f",
+     "weight": 0.18
+    },
+    "195": {
+     "color": "#28661f",
+     "weight": 0.18
+    },
+    "196": {
+     "color": "#1f6630",
+     "weight": 0.18
+    },
+    "197": {
+     "color": "#1f664b",
+     "weight": 0.18
+    },
+    "198": {
+     "color": "#1f6666",
+     "weight": 0.18
+    },
+    "199": {
+     "color": "#1f4b66",
+     "weight": 0.18
+    },
+    "2": {
+     "color": "#000000",
+     "weight": 0.18
+    },
+    "20": {
+     "color": "#888888",
+     "name": "HVAC",
+     "weight": 0.13
+    },
+    "200": {
+     "color": "#1f3066",
+     "weight": 0.18
+    },
+    "201": {
+     "color": "#281f66",
+     "weight": 0.18
+    },
+    "202": {
+     "color": "#421f66",
+     "weight": 0.18
+    },
+    "203": {
+     "color": "#5d1f66",
+     "weight": 0.18
+    },
+    "204": {
+     "color": "#661f54",
+     "weight": 0.18
+    },
+    "205": {
+     "color": "#661f39",
+     "weight": 0.18
+    },
+    "206": {
+     "color": "#571a1a",
+     "weight": 0.18
+    },
+    "207": {
+     "color": "#57311a",
+     "weight": 0.18
+    },
+    "208": {
+     "color": "#57481a",
+     "weight": 0.18
+    },
+    "209": {
+     "color": "#4f571a",
+     "weight": 0.18
+    },
+    "21": {
+     "color": "#888888",
+     "name": "Electrical",
+     "weight": 0.13
+    },
+    "210": {
+     "color": "#38571a",
+     "weight": 0.18
+    },
+    "211": {
+     "color": "#22571a",
+     "weight": 0.18
+    },
+    "212": {
+     "color": "#1a5729",
+     "weight": 0.18
+    },
+    "213": {
+     "color": "#1a5740",
+     "weight": 0.18
+    },
+    "214": {
+     "color": "#1a5757",
+     "weight": 0.18
+    },
+    "215": {
+     "color": "#1a4057",
+     "weight": 0.18
+    },
+    "216": {
+     "color": "#1a2957",
+     "weight": 0.18
+    },
+    "217": {
+     "color": "#221a57",
+     "weight": 0.18
+    },
+    "218": {
+     "color": "#381a57",
+     "weight": 0.18
+    },
+    "219": {
+     "color": "#4f1a57",
+     "weight": 0.18
+    },
+    "22": {
+     "color": "#25A9B8",
+     "name": "Rooms",
+     "weight": 0.13
+    },
+    "220": {
+     "color": "#571a48",
+     "weight": 0.18
+    },
+    "221": {
+     "color": "#571a31",
+     "weight": 0.18
+    },
+    "222": {
+     "color": "#471515",
+     "weight": 0.18
+    },
+    "223": {
+     "color": "#472815",
+     "weight": 0.18
+    },
+    "224": {
+     "color": "#473b15",
+     "weight": 0.18
+    },
+    "225": {
+     "color": "#414715",
+     "weight": 0.18
+    },
+    "226": {
+     "color": "#2e4715",
+     "weight": 0.18
+    },
+    "227": {
+     "color": "#1c4715",
+     "weight": 0.18
+    },
+    "228": {
+     "color": "#154722",
+     "weight": 0.18
+    },
+    "229": {
+     "color": "#154735",
+     "weight": 0.18
+    },
+    "23": {
+     "color": "#16355C",
+     "name": "Annotations",
+     "weight": 0.18
+    },
+    "230": {
+     "color": "#154747",
+     "weight": 0.18
+    },
+    "231": {
+     "color": "#153547",
+     "weight": 0.18
+    },
+    "232": {
+     "color": "#152247",
+     "weight": 0.18
+    },
+    "233": {
+     "color": "#1c1547",
+     "weight": 0.18
+    },
+    "234": {
+     "color": "#2e1547",
+     "weight": 0.18
+    },
+    "235": {
+     "color": "#411547",
+     "weight": 0.18
+    },
+    "236": {
+     "color": "#47153b",
+     "weight": 0.18
+    },
+    "237": {
+     "color": "#471528",
+     "weight": 0.18
+    },
+    "238": {
+     "color": "#381111",
+     "weight": 0.18
+    },
+    "239": {
+     "color": "#382011",
+     "weight": 0.18
+    },
+    "24": {
+     "color": "#C98F12",
+     "name": "Grids",
+     "weight": 0.13
+    },
+    "240": {
+     "color": "#382e11",
+     "weight": 0.18
+    },
+    "241": {
+     "color": "#333811",
+     "weight": 0.18
+    },
+    "242": {
+     "color": "#243811",
+     "weight": 0.18
+    },
+    "243": {
+     "color": "#163811",
+     "weight": 0.18
+    },
+    "244": {
+     "color": "#11381b",
+     "weight": 0.18
+    },
+    "245": {
+     "color": "#113829",
+     "weight": 0.18
+    },
+    "246": {
+     "color": "#113838",
+     "weight": 0.18
+    },
+    "247": {
+     "color": "#112938",
+     "weight": 0.18
+    },
+    "248": {
+     "color": "#111b38",
+     "weight": 0.18
+    },
+    "249": {
+     "color": "#161138",
+     "weight": 0.18
+    },
+    "25": {
+     "color": "#4E6280",
+     "name": "Other",
+     "weight": 0.18
+    },
+    "250": {
+     "color": "#241138",
+     "weight": 0.18
+    },
+    "251": {
+     "color": "#331138",
+     "weight": 0.18
+    },
+    "252": {
+     "color": "#38112e",
+     "weight": 0.18
+    },
+    "253": {
+     "color": "#381120",
+     "weight": 0.18
+    },
+    "254": {
+     "color": "#290c0c",
+     "weight": 0.18
+    },
+    "255": {
+     "color": "#29170c",
+     "weight": 0.18
+    },
+    "26": {
+     "color": "#25A9B8",
+     "name": "Highlight",
+     "weight": 0.35
+    },
+    "27": {
+     "color": "#2050e0",
+     "name": "Highlight 2",
+     "weight": 0.5
+    },
+    "28": {
+     "color": "#f08010",
+     "name": "Highlight 3",
+     "weight": 0.5
+    },
+    "29": {
+     "color": "#808080",
+     "weight": 0.18
+    },
+    "3": {
+     "color": "#000000",
+     "weight": 0.25
+    },
+    "30": {
+     "color": "#ff4d4d",
+     "weight": 0.18
+    },
+    "31": {
+     "color": "#808080",
+     "name": "Existing",
+     "weight": 0.18
+    },
+    "32": {
+     "color": "#c09000",
+     "name": "Demolition",
+     "weight": 0.25
+    },
+    "33": {
+     "color": "#f8e8a0",
+     "name": "Demolition fill",
+     "weight": 0.18
+    },
+    "34": {
+     "color": "#00a0c0",
+     "name": "Temporary",
+     "weight": 0.25
+    },
+    "35": {
+     "color": "#c8f0f8",
+     "name": "Temporary fill",
+     "weight": 0.18
+    },
+    "36": {
+     "color": "#c020a0",
+     "name": "Auxiliary",
+     "weight": 0.25
+    },
+    "37": {
+     "color": "#f8c8f0",
+     "name": "Auxiliary fill",
+     "weight": 0.18
+    },
+    "38": {
+     "color": "#000000",
+     "name": "New",
+     "weight": 0.5
+    },
+    "39": {
+     "color": "#606060",
+     "name": "New fill",
+     "weight": 0.18
+    },
+    "4": {
+     "color": "#000000",
+     "weight": 0.35
+    },
+    "40": {
+     "color": "#4d79ff",
+     "weight": 0.18
+    },
+    "41": {
+     "color": "#634dff",
+     "weight": 0.18
+    },
+    "42": {
+     "color": "#a64dff",
+     "weight": 0.18
+    },
+    "43": {
+     "color": "#e94dff",
+     "weight": 0.18
+    },
+    "44": {
+     "color": "#ff4dd2",
+     "weight": 0.18
+    },
+    "45": {
+     "color": "#ff4d8f",
+     "weight": 0.18
+    },
+    "46": {
+     "color": "#f04848",
+     "weight": 0.18
+    },
+    "47": {
+     "color": "#f08748",
+     "weight": 0.18
+    },
+    "48": {
+     "color": "#f0c648",
+     "weight": 0.18
+    },
+    "49": {
+     "color": "#dbf048",
+     "weight": 0.18
+    },
+    "5": {
+     "color": "#000000",
+     "weight": 0.5
+    },
+    "50": {
+     "color": "#9cf048",
+     "weight": 0.18
+    },
+    "51": {
+     "color": "#5df048",
+     "weight": 0.18
+    },
+    "52": {
+     "color": "#48f072",
+     "weight": 0.18
+    },
+    "53": {
+     "color": "#48f0b1",
+     "weight": 0.18
+    },
+    "54": {
+     "color": "#48f0f0",
+     "weight": 0.18
+    },
+    "55": {
+     "color": "#48b1f0",
+     "weight": 0.18
+    },
+    "56": {
+     "color": "#4872f0",
+     "weight": 0.18
+    },
+    "57": {
+     "color": "#5d48f0",
+     "weight": 0.18
+    },
+    "58": {
+     "color": "#9c48f0",
+     "weight": 0.18
+    },
+    "59": {
+     "color": "#db48f0",
+     "weight": 0.18
+    },
+    "6": {
+     "color": "#000000",
+     "weight": 0.7
+    },
+    "60": {
+     "color": "#f048c6",
+     "weight": 0.18
+    },
+    "61": {
+     "color": "#f04887",
+     "weight": 0.18
+    },
+    "62": {
+     "color": "#e04343",
+     "weight": 0.18
+    },
+    "63": {
+     "color": "#e07e43",
+     "weight": 0.18
+    },
+    "64": {
+     "color": "#e0b943",
+     "weight": 0.18
+    },
+    "65": {
+     "color": "#cde043",
+     "weight": 0.18
+    },
+    "66": {
+     "color": "#92e043",
+     "weight": 0.18
+    },
+    "67": {
+     "color": "#57e043",
+     "weight": 0.18
+    },
+    "68": {
+     "color": "#43e06b",
+     "weight": 0.18
+    },
+    "69": {
+     "color": "#43e0a5",
+     "weight": 0.18
+    },
+    "7": {
+     "color": "#000000",
+     "weight": 1.0
+    },
+    "70": {
+     "color": "#43e0e0",
+     "weight": 0.18
+    },
+    "71": {
+     "color": "#43a5e0",
+     "weight": 0.18
+    },
+    "72": {
+     "color": "#436be0",
+     "weight": 0.18
+    },
+    "73": {
+     "color": "#5743e0",
+     "weight": 0.18
+    },
+    "74": {
+     "color": "#9243e0",
+     "weight": 0.18
+    },
+    "75": {
+     "color": "#cd43e0",
+     "weight": 0.18
+    },
+    "76": {
+     "color": "#e043b9",
+     "weight": 0.18
+    },
+    "77": {
+     "color": "#e0437e",
+     "weight": 0.18
+    },
+    "78": {
+     "color": "#d13f3f",
+     "weight": 0.18
+    },
+    "79": {
+     "color": "#d1763f",
+     "weight": 0.18
+    },
+    "8": {
+     "color": "#808080",
+     "weight": 0.18
+    },
+    "80": {
+     "color": "#d1ad3f",
+     "weight": 0.18
+    },
+    "81": {
+     "color": "#bfd13f",
+     "weight": 0.18
+    },
+    "82": {
+     "color": "#88d13f",
+     "weight": 0.18
+    },
+    "83": {
+     "color": "#51d13f",
+     "weight": 0.18
+    },
+    "84": {
+     "color": "#3fd163",
+     "weight": 0.18
+    },
+    "85": {
+     "color": "#3fd19a",
+     "weight": 0.18
+    },
+    "86": {
+     "color": "#3fd1d1",
+     "weight": 0.18
+    },
+    "87": {
+     "color": "#3f9ad1",
+     "weight": 0.18
+    },
+    "88": {
+     "color": "#3f63d1",
+     "weight": 0.18
+    },
+    "89": {
+     "color": "#513fd1",
+     "weight": 0.18
+    },
+    "9": {
+     "color": "#808080",
+     "weight": 0.18
+    },
+    "90": {
+     "color": "#883fd1",
+     "weight": 0.18
+    },
+    "91": {
+     "color": "#bf3fd1",
+     "weight": 0.18
+    },
+    "92": {
+     "color": "#d13fad",
+     "weight": 0.18
+    },
+    "93": {
+     "color": "#d13f76",
+     "weight": 0.18
+    },
+    "94": {
+     "color": "#c23a3a",
+     "weight": 0.18
+    },
+    "95": {
+     "color": "#c26d3a",
+     "weight": 0.18
+    },
+    "96": {
+     "color": "#c2a03a",
+     "weight": 0.18
+    },
+    "97": {
+     "color": "#b1c23a",
+     "weight": 0.18
+    },
+    "98": {
+     "color": "#7ec23a",
+     "weight": 0.18
+    },
+    "99": {
+     "color": "#4bc23a",
+     "weight": 0.18
+    }
+   }
+  },
+  "Presentation": {
+   "pens": {
+    "1": {
+     "color": "#000000",
+     "weight": 0.13
+    },
+    "10": {
+     "color": "#000000",
+     "name": "Walls cut",
+     "weight": 0.5
+    },
+    "100": {
+     "color": "#3ac25c",
+     "weight": 0.18
+    },
+    "101": {
+     "color": "#3ac28f",
+     "weight": 0.18
+    },
+    "102": {
+     "color": "#3ac2c2",
+     "weight": 0.18
+    },
+    "103": {
+     "color": "#3a8fc2",
+     "weight": 0.18
+    },
+    "104": {
+     "color": "#3a5cc2",
+     "weight": 0.18
+    },
+    "105": {
+     "color": "#4b3ac2",
+     "weight": 0.18
+    },
+    "106": {
+     "color": "#7e3ac2",
+     "weight": 0.18
+    },
+    "107": {
+     "color": "#b13ac2",
+     "weight": 0.18
+    },
+    "108": {
+     "color": "#c23aa0",
+     "weight": 0.18
+    },
+    "109": {
+     "color": "#c23a6d",
+     "weight": 0.18
+    },
+    "11": {
+     "color": "#555555",
+     "name": "Walls projection",
+     "weight": 0.18
+    },
+    "110": {
+     "color": "#b23636",
+     "weight": 0.18
+    },
+    "111": {
+     "color": "#b26436",
+     "weight": 0.18
+    },
+    "112": {
+     "color": "#b29336",
+     "weight": 0.18
+    },
+    "113": {
+     "color": "#a3b236",
+     "weight": 0.18
+    },
+    "114": {
+     "color": "#74b236",
+     "weight": 0.18
+    },
+    "115": {
+     "color": "#45b236",
+     "weight": 0.18
+    },
+    "116": {
+     "color": "#36b255",
+     "weight": 0.18
+    },
+    "117": {
+     "color": "#36b284",
+     "weight": 0.18
+    },
+    "118": {
+     "color": "#36b2b2",
+     "weight": 0.18
+    },
+    "119": {
+     "color": "#3684b2",
+     "weight": 0.18
+    },
+    "12": {
+     "color": "#808080",
+     "name": "Walls fill",
+     "weight": 0.18
+    },
+    "120": {
+     "color": "#3655b2",
+     "weight": 0.18
+    },
+    "121": {
+     "color": "#4536b2",
+     "weight": 0.18
+    },
+    "122": {
+     "color": "#7436b2",
+     "weight": 0.18
+    },
+    "123": {
+     "color": "#a336b2",
+     "weight": 0.18
+    },
+    "124": {
+     "color": "#b23693",
+     "weight": 0.18
+    },
+    "125": {
+     "color": "#b23664",
+     "weight": 0.18
+    },
+    "126": {
+     "color": "#a33131",
+     "weight": 0.18
+    },
+    "127": {
+     "color": "#a35c31",
+     "weight": 0.18
+    },
+    "128": {
+     "color": "#a38731",
+     "weight": 0.18
+    },
+    "129": {
+     "color": "#95a331",
+     "weight": 0.18
+    },
+    "13": {
+     "color": "#000000",
+     "name": "Structure cut",
+     "weight": 0.5
+    },
+    "130": {
+     "color": "#6aa331",
+     "weight": 0.18
+    },
+    "131": {
+     "color": "#3fa331",
+     "weight": 0.18
+    },
+    "132": {
+     "color": "#31a34e",
+     "weight": 0.18
+    },
+    "133": {
+     "color": "#31a378",
+     "weight": 0.18
+    },
+    "134": {
+     "color": "#31a3a3",
+     "weight": 0.18
+    },
+    "135": {
+     "color": "#3178a3",
+     "weight": 0.18
+    },
+    "136": {
+     "color": "#314ea3",
+     "weight": 0.18
+    },
+    "137": {
+     "color": "#3f31a3",
+     "weight": 0.18
+    },
+    "138": {
+     "color": "#6a31a3",
+     "weight": 0.18
+    },
+    "139": {
+     "color": "#9531a3",
+     "weight": 0.18
+    },
+    "14": {
+     "color": "#555555",
+     "name": "Structure projection",
+     "weight": 0.18
+    },
+    "140": {
+     "color": "#a33187",
+     "weight": 0.18
+    },
+    "141": {
+     "color": "#a3315c",
+     "weight": 0.18
+    },
+    "142": {
+     "color": "#942c2c",
+     "weight": 0.18
+    },
+    "143": {
+     "color": "#94532c",
+     "weight": 0.18
+    },
+    "144": {
+     "color": "#947a2c",
+     "weight": 0.18
+    },
+    "145": {
+     "color": "#87942c",
+     "weight": 0.18
+    },
+    "146": {
+     "color": "#60942c",
+     "weight": 0.18
+    },
+    "147": {
+     "color": "#39942c",
+     "weight": 0.18
+    },
+    "148": {
+     "color": "#2c9446",
+     "weight": 0.18
+    },
+    "149": {
+     "color": "#2c946d",
+     "weight": 0.18
+    },
+    "15": {
+     "color": "#808080",
+     "name": "Structure fill",
+     "weight": 0.18
+    },
+    "150": {
+     "color": "#2c9494",
+     "weight": 0.18
+    },
+    "151": {
+     "color": "#2c6d94",
+     "weight": 0.18
+    },
+    "152": {
+     "color": "#2c4694",
+     "weight": 0.18
+    },
+    "153": {
+     "color": "#392c94",
+     "weight": 0.18
+    },
+    "154": {
+     "color": "#602c94",
+     "weight": 0.18
+    },
+    "155": {
+     "color": "#872c94",
+     "weight": 0.18
+    },
+    "156": {
+     "color": "#942c7a",
+     "weight": 0.18
+    },
+    "157": {
+     "color": "#942c53",
+     "weight": 0.18
+    },
+    "158": {
+     "color": "#852828",
+     "weight": 0.18
+    },
+    "159": {
+     "color": "#854b28",
+     "weight": 0.18
+    },
+    "16": {
+     "color": "#555555",
+     "name": "Doors and windows",
+     "weight": 0.18
+    },
+    "160": {
+     "color": "#856d28",
+     "weight": 0.18
+    },
+    "161": {
+     "color": "#798528",
+     "weight": 0.18
+    },
+    "162": {
+     "color": "#568528",
+     "weight": 0.18
+    },
+    "163": {
+     "color": "#338528",
+     "weight": 0.18
+    },
+    "164": {
+     "color": "#28853f",
+     "weight": 0.18
+    },
+    "165": {
+     "color": "#288562",
+     "weight": 0.18
+    },
+    "166": {
+     "color": "#288585",
+     "weight": 0.18
+    },
+    "167": {
+     "color": "#286285",
+     "weight": 0.18
+    },
+    "168": {
+     "color": "#283f85",
+     "weight": 0.18
+    },
+    "169": {
+     "color": "#332885",
+     "weight": 0.18
+    },
+    "17": {
+     "color": "#555555",
+     "name": "Stairs and railings",
+     "weight": 0.18
+    },
+    "170": {
+     "color": "#562885",
+     "weight": 0.18
+    },
+    "171": {
+     "color": "#792885",
+     "weight": 0.18
+    },
+    "172": {
+     "color": "#85286d",
+     "weight": 0.18
+    },
+    "173": {
+     "color": "#85284b",
+     "weight": 0.18
+    },
+    "174": {
+     "color": "#752323",
+     "weight": 0.18
+    },
+    "175": {
+     "color": "#754223",
+     "weight": 0.18
+    },
+    "176": {
+     "color": "#756123",
+     "weight": 0.18
+    },
+    "177": {
+     "color": "#6b7523",
+     "weight": 0.18
+    },
+    "178": {
+     "color": "#4c7523",
+     "weight": 0.18
+    },
+    "179": {
+     "color": "#2d7523",
+     "weight": 0.18
+    },
+    "18": {
+     "color": "#999999",
+     "name": "Furniture",
+     "weight": 0.13
+    },
+    "180": {
+     "color": "#237538",
+     "weight": 0.18
+    },
+    "181": {
+     "color": "#237557",
+     "weight": 0.18
+    },
+    "182": {
+     "color": "#237575",
+     "weight": 0.18
+    },
+    "183": {
+     "color": "#235775",
+     "weight": 0.18
+    },
+    "184": {
+     "color": "#233875",
+     "weight": 0.18
+    },
+    "185": {
+     "color": "#2d2375",
+     "weight": 0.18
+    },
+    "186": {
+     "color": "#4c2375",
+     "weight": 0.18
+    },
+    "187": {
+     "color": "#6b2375",
+     "weight": 0.18
+    },
+    "188": {
+     "color": "#752361",
+     "weight": 0.18
+    },
+    "189": {
+     "color": "#752342",
+     "weight": 0.18
+    },
+    "19": {
+     "color": "#888888",
+     "name": "Plumbing",
+     "weight": 0.13
+    },
+    "190": {
+     "color": "#661f1f",
+     "weight": 0.18
+    },
+    "191": {
+     "color": "#66391f",
+     "weight": 0.18
+    },
+    "192": {
+     "color": "#66541f",
+     "weight": 0.18
+    },
+    "193": {
+     "color": "#5d661f",
+     "weight": 0.18
+    },
+    "194": {
+     "color": "#42661f",
+     "weight": 0.18
+    },
+    "195": {
+     "color": "#28661f",
+     "weight": 0.18
+    },
+    "196": {
+     "color": "#1f6630",
+     "weight": 0.18
+    },
+    "197": {
+     "color": "#1f664b",
+     "weight": 0.18
+    },
+    "198": {
+     "color": "#1f6666",
+     "weight": 0.18
+    },
+    "199": {
+     "color": "#1f4b66",
+     "weight": 0.18
+    },
+    "2": {
+     "color": "#000000",
+     "weight": 0.18
+    },
+    "20": {
+     "color": "#888888",
+     "name": "HVAC",
+     "weight": 0.13
+    },
+    "200": {
+     "color": "#1f3066",
+     "weight": 0.18
+    },
+    "201": {
+     "color": "#281f66",
+     "weight": 0.18
+    },
+    "202": {
+     "color": "#421f66",
+     "weight": 0.18
+    },
+    "203": {
+     "color": "#5d1f66",
+     "weight": 0.18
+    },
+    "204": {
+     "color": "#661f54",
+     "weight": 0.18
+    },
+    "205": {
+     "color": "#661f39",
+     "weight": 0.18
+    },
+    "206": {
+     "color": "#571a1a",
+     "weight": 0.18
+    },
+    "207": {
+     "color": "#57311a",
+     "weight": 0.18
+    },
+    "208": {
+     "color": "#57481a",
+     "weight": 0.18
+    },
+    "209": {
+     "color": "#4f571a",
+     "weight": 0.18
+    },
+    "21": {
+     "color": "#888888",
+     "name": "Electrical",
+     "weight": 0.13
+    },
+    "210": {
+     "color": "#38571a",
+     "weight": 0.18
+    },
+    "211": {
+     "color": "#22571a",
+     "weight": 0.18
+    },
+    "212": {
+     "color": "#1a5729",
+     "weight": 0.18
+    },
+    "213": {
+     "color": "#1a5740",
+     "weight": 0.18
+    },
+    "214": {
+     "color": "#1a5757",
+     "weight": 0.18
+    },
+    "215": {
+     "color": "#1a4057",
+     "weight": 0.18
+    },
+    "216": {
+     "color": "#1a2957",
+     "weight": 0.18
+    },
+    "217": {
+     "color": "#221a57",
+     "weight": 0.18
+    },
+    "218": {
+     "color": "#381a57",
+     "weight": 0.18
+    },
+    "219": {
+     "color": "#4f1a57",
+     "weight": 0.18
+    },
+    "22": {
+     "color": "#888888",
+     "name": "Rooms",
+     "weight": 0.13
+    },
+    "220": {
+     "color": "#571a48",
+     "weight": 0.18
+    },
+    "221": {
+     "color": "#571a31",
+     "weight": 0.18
+    },
+    "222": {
+     "color": "#471515",
+     "weight": 0.18
+    },
+    "223": {
+     "color": "#472815",
+     "weight": 0.18
+    },
+    "224": {
+     "color": "#473b15",
+     "weight": 0.18
+    },
+    "225": {
+     "color": "#414715",
+     "weight": 0.18
+    },
+    "226": {
+     "color": "#2e4715",
+     "weight": 0.18
+    },
+    "227": {
+     "color": "#1c4715",
+     "weight": 0.18
+    },
+    "228": {
+     "color": "#154722",
+     "weight": 0.18
+    },
+    "229": {
+     "color": "#154735",
+     "weight": 0.18
+    },
+    "23": {
+     "color": "#000000",
+     "name": "Annotations",
+     "weight": 0.18
+    },
+    "230": {
+     "color": "#154747",
+     "weight": 0.18
+    },
+    "231": {
+     "color": "#153547",
+     "weight": 0.18
+    },
+    "232": {
+     "color": "#152247",
+     "weight": 0.18
+    },
+    "233": {
+     "color": "#1c1547",
+     "weight": 0.18
+    },
+    "234": {
+     "color": "#2e1547",
+     "weight": 0.18
+    },
+    "235": {
+     "color": "#411547",
+     "weight": 0.18
+    },
+    "236": {
+     "color": "#47153b",
+     "weight": 0.18
+    },
+    "237": {
+     "color": "#471528",
+     "weight": 0.18
+    },
+    "238": {
+     "color": "#381111",
+     "weight": 0.18
+    },
+    "239": {
+     "color": "#382011",
+     "weight": 0.18
+    },
+    "24": {
+     "color": "#888888",
+     "name": "Grids",
+     "weight": 0.13
+    },
+    "240": {
+     "color": "#382e11",
+     "weight": 0.18
+    },
+    "241": {
+     "color": "#333811",
+     "weight": 0.18
+    },
+    "242": {
+     "color": "#243811",
+     "weight": 0.18
+    },
+    "243": {
+     "color": "#163811",
+     "weight": 0.18
+    },
+    "244": {
+     "color": "#11381b",
+     "weight": 0.18
+    },
+    "245": {
+     "color": "#113829",
+     "weight": 0.18
+    },
+    "246": {
+     "color": "#113838",
+     "weight": 0.18
+    },
+    "247": {
+     "color": "#112938",
+     "weight": 0.18
+    },
+    "248": {
+     "color": "#111b38",
+     "weight": 0.18
+    },
+    "249": {
+     "color": "#161138",
+     "weight": 0.18
+    },
+    "25": {
+     "color": "#555555",
+     "name": "Other",
+     "weight": 0.18
+    },
+    "250": {
+     "color": "#241138",
+     "weight": 0.18
+    },
+    "251": {
+     "color": "#331138",
+     "weight": 0.18
+    },
+    "252": {
+     "color": "#38112e",
+     "weight": 0.18
+    },
+    "253": {
+     "color": "#381120",
+     "weight": 0.18
+    },
+    "254": {
+     "color": "#290c0c",
+     "weight": 0.18
+    },
+    "255": {
+     "color": "#29170c",
+     "weight": 0.18
+    },
+    "26": {
+     "color": "#e02020",
+     "name": "Highlight",
+     "weight": 0.5
+    },
+    "27": {
+     "color": "#2050e0",
+     "name": "Highlight 2",
+     "weight": 0.5
+    },
+    "28": {
+     "color": "#f08010",
+     "name": "Highlight 3",
+     "weight": 0.5
+    },
+    "29": {
+     "color": "#808080",
+     "weight": 0.18
+    },
+    "3": {
+     "color": "#000000",
+     "weight": 0.25
+    },
+    "30": {
+     "color": "#ff4d4d",
+     "weight": 0.18
+    },
+    "31": {
+     "color": "#808080",
+     "name": "Existing",
+     "weight": 0.18
+    },
+    "32": {
+     "color": "#c09000",
+     "name": "Demolition",
+     "weight": 0.25
+    },
+    "33": {
+     "color": "#f8e8a0",
+     "name": "Demolition fill",
+     "weight": 0.18
+    },
+    "34": {
+     "color": "#00a0c0",
+     "name": "Temporary",
+     "weight": 0.25
+    },
+    "35": {
+     "color": "#c8f0f8",
+     "name": "Temporary fill",
+     "weight": 0.18
+    },
+    "36": {
+     "color": "#c020a0",
+     "name": "Auxiliary",
+     "weight": 0.25
+    },
+    "37": {
+     "color": "#f8c8f0",
+     "name": "Auxiliary fill",
+     "weight": 0.18
+    },
+    "38": {
+     "color": "#000000",
+     "name": "New",
+     "weight": 0.5
+    },
+    "39": {
+     "color": "#606060",
+     "name": "New fill",
+     "weight": 0.18
+    },
+    "4": {
+     "color": "#000000",
+     "weight": 0.35
+    },
+    "40": {
+     "color": "#4d79ff",
+     "weight": 0.18
+    },
+    "41": {
+     "color": "#634dff",
+     "weight": 0.18
+    },
+    "42": {
+     "color": "#a64dff",
+     "weight": 0.18
+    },
+    "43": {
+     "color": "#e94dff",
+     "weight": 0.18
+    },
+    "44": {
+     "color": "#ff4dd2",
+     "weight": 0.18
+    },
+    "45": {
+     "color": "#ff4d8f",
+     "weight": 0.18
+    },
+    "46": {
+     "color": "#f04848",
+     "weight": 0.18
+    },
+    "47": {
+     "color": "#f08748",
+     "weight": 0.18
+    },
+    "48": {
+     "color": "#f0c648",
+     "weight": 0.18
+    },
+    "49": {
+     "color": "#dbf048",
+     "weight": 0.18
+    },
+    "5": {
+     "color": "#000000",
+     "weight": 0.5
+    },
+    "50": {
+     "color": "#9cf048",
+     "weight": 0.18
+    },
+    "51": {
+     "color": "#5df048",
+     "weight": 0.18
+    },
+    "52": {
+     "color": "#48f072",
+     "weight": 0.18
+    },
+    "53": {
+     "color": "#48f0b1",
+     "weight": 0.18
+    },
+    "54": {
+     "color": "#48f0f0",
+     "weight": 0.18
+    },
+    "55": {
+     "color": "#48b1f0",
+     "weight": 0.18
+    },
+    "56": {
+     "color": "#4872f0",
+     "weight": 0.18
+    },
+    "57": {
+     "color": "#5d48f0",
+     "weight": 0.18
+    },
+    "58": {
+     "color": "#9c48f0",
+     "weight": 0.18
+    },
+    "59": {
+     "color": "#db48f0",
+     "weight": 0.18
+    },
+    "6": {
+     "color": "#000000",
+     "weight": 0.7
+    },
+    "60": {
+     "color": "#f048c6",
+     "weight": 0.18
+    },
+    "61": {
+     "color": "#f04887",
+     "weight": 0.18
+    },
+    "62": {
+     "color": "#e04343",
+     "weight": 0.18
+    },
+    "63": {
+     "color": "#e07e43",
+     "weight": 0.18
+    },
+    "64": {
+     "color": "#e0b943",
+     "weight": 0.18
+    },
+    "65": {
+     "color": "#cde043",
+     "weight": 0.18
+    },
+    "66": {
+     "color": "#92e043",
+     "weight": 0.18
+    },
+    "67": {
+     "color": "#57e043",
+     "weight": 0.18
+    },
+    "68": {
+     "color": "#43e06b",
+     "weight": 0.18
+    },
+    "69": {
+     "color": "#43e0a5",
+     "weight": 0.18
+    },
+    "7": {
+     "color": "#000000",
+     "weight": 1.0
+    },
+    "70": {
+     "color": "#43e0e0",
+     "weight": 0.18
+    },
+    "71": {
+     "color": "#43a5e0",
+     "weight": 0.18
+    },
+    "72": {
+     "color": "#436be0",
+     "weight": 0.18
+    },
+    "73": {
+     "color": "#5743e0",
+     "weight": 0.18
+    },
+    "74": {
+     "color": "#9243e0",
+     "weight": 0.18
+    },
+    "75": {
+     "color": "#cd43e0",
+     "weight": 0.18
+    },
+    "76": {
+     "color": "#e043b9",
+     "weight": 0.18
+    },
+    "77": {
+     "color": "#e0437e",
+     "weight": 0.18
+    },
+    "78": {
+     "color": "#d13f3f",
+     "weight": 0.18
+    },
+    "79": {
+     "color": "#d1763f",
+     "weight": 0.18
+    },
+    "8": {
+     "color": "#808080",
+     "weight": 0.18
+    },
+    "80": {
+     "color": "#d1ad3f",
+     "weight": 0.18
+    },
+    "81": {
+     "color": "#bfd13f",
+     "weight": 0.18
+    },
+    "82": {
+     "color": "#88d13f",
+     "weight": 0.18
+    },
+    "83": {
+     "color": "#51d13f",
+     "weight": 0.18
+    },
+    "84": {
+     "color": "#3fd163",
+     "weight": 0.18
+    },
+    "85": {
+     "color": "#3fd19a",
+     "weight": 0.18
+    },
+    "86": {
+     "color": "#3fd1d1",
+     "weight": 0.18
+    },
+    "87": {
+     "color": "#3f9ad1",
+     "weight": 0.18
+    },
+    "88": {
+     "color": "#3f63d1",
+     "weight": 0.18
+    },
+    "89": {
+     "color": "#513fd1",
+     "weight": 0.18
+    },
+    "9": {
+     "color": "#808080",
+     "weight": 0.18
+    },
+    "90": {
+     "color": "#883fd1",
+     "weight": 0.18
+    },
+    "91": {
+     "color": "#bf3fd1",
+     "weight": 0.18
+    },
+    "92": {
+     "color": "#d13fad",
+     "weight": 0.18
+    },
+    "93": {
+     "color": "#d13f76",
+     "weight": 0.18
+    },
+    "94": {
+     "color": "#c23a3a",
+     "weight": 0.18
+    },
+    "95": {
+     "color": "#c26d3a",
+     "weight": 0.18
+    },
+    "96": {
+     "color": "#c2a03a",
+     "weight": 0.18
+    },
+    "97": {
+     "color": "#b1c23a",
+     "weight": 0.18
+    },
+    "98": {
+     "color": "#7ec23a",
+     "weight": 0.18
+    },
+    "99": {
+     "color": "#4bc23a",
+     "weight": 0.18
+    }
+   }
+  },
+  "Working": {
+   "pens": {
+    "1": {
+     "color": "#000000",
+     "weight": 0.13
+    },
+    "10": {
+     "color": "#5a3a22",
+     "name": "Walls cut",
+     "weight": 0.5
+    },
+    "100": {
+     "color": "#3ac25c",
+     "weight": 0.18
+    },
+    "101": {
+     "color": "#3ac28f",
+     "weight": 0.18
+    },
+    "102": {
+     "color": "#3ac2c2",
+     "weight": 0.18
+    },
+    "103": {
+     "color": "#3a8fc2",
+     "weight": 0.18
+    },
+    "104": {
+     "color": "#3a5cc2",
+     "weight": 0.18
+    },
+    "105": {
+     "color": "#4b3ac2",
+     "weight": 0.18
+    },
+    "106": {
+     "color": "#7e3ac2",
+     "weight": 0.18
+    },
+    "107": {
+     "color": "#b13ac2",
+     "weight": 0.18
+    },
+    "108": {
+     "color": "#c23aa0",
+     "weight": 0.18
+    },
+    "109": {
+     "color": "#c23a6d",
+     "weight": 0.18
+    },
+    "11": {
+     "color": "#8a6a4a",
+     "name": "Walls projection",
+     "weight": 0.18
+    },
+    "110": {
+     "color": "#b23636",
+     "weight": 0.18
+    },
+    "111": {
+     "color": "#b26436",
+     "weight": 0.18
+    },
+    "112": {
+     "color": "#b29336",
+     "weight": 0.18
+    },
+    "113": {
+     "color": "#a3b236",
+     "weight": 0.18
+    },
+    "114": {
+     "color": "#74b236",
+     "weight": 0.18
+    },
+    "115": {
+     "color": "#45b236",
+     "weight": 0.18
+    },
+    "116": {
+     "color": "#36b255",
+     "weight": 0.18
+    },
+    "117": {
+     "color": "#36b284",
+     "weight": 0.18
+    },
+    "118": {
+     "color": "#36b2b2",
+     "weight": 0.18
+    },
+    "119": {
+     "color": "#3684b2",
+     "weight": 0.18
+    },
+    "12": {
+     "color": "#b8a898",
+     "name": "Walls fill",
+     "weight": 0.18
+    },
+    "120": {
+     "color": "#3655b2",
+     "weight": 0.18
+    },
+    "121": {
+     "color": "#4536b2",
+     "weight": 0.18
+    },
+    "122": {
+     "color": "#7436b2",
+     "weight": 0.18
+    },
+    "123": {
+     "color": "#a336b2",
+     "weight": 0.18
+    },
+    "124": {
+     "color": "#b23693",
+     "weight": 0.18
+    },
+    "125": {
+     "color": "#b23664",
+     "weight": 0.18
+    },
+    "126": {
+     "color": "#a33131",
+     "weight": 0.18
+    },
+    "127": {
+     "color": "#a35c31",
+     "weight": 0.18
+    },
+    "128": {
+     "color": "#a38731",
+     "weight": 0.18
+    },
+    "129": {
+     "color": "#95a331",
+     "weight": 0.18
+    },
+    "13": {
+     "color": "#1f3f7a",
+     "name": "Structure cut",
+     "weight": 0.5
+    },
+    "130": {
+     "color": "#6aa331",
+     "weight": 0.18
+    },
+    "131": {
+     "color": "#3fa331",
+     "weight": 0.18
+    },
+    "132": {
+     "color": "#31a34e",
+     "weight": 0.18
+    },
+    "133": {
+     "color": "#31a378",
+     "weight": 0.18
+    },
+    "134": {
+     "color": "#31a3a3",
+     "weight": 0.18
+    },
+    "135": {
+     "color": "#3178a3",
+     "weight": 0.18
+    },
+    "136": {
+     "color": "#314ea3",
+     "weight": 0.18
+    },
+    "137": {
+     "color": "#3f31a3",
+     "weight": 0.18
+    },
+    "138": {
+     "color": "#6a31a3",
+     "weight": 0.18
+    },
+    "139": {
+     "color": "#9531a3",
+     "weight": 0.18
+    },
+    "14": {
+     "color": "#4a6aa8",
+     "name": "Structure projection",
+     "weight": 0.18
+    },
+    "140": {
+     "color": "#a33187",
+     "weight": 0.18
+    },
+    "141": {
+     "color": "#a3315c",
+     "weight": 0.18
+    },
+    "142": {
+     "color": "#942c2c",
+     "weight": 0.18
+    },
+    "143": {
+     "color": "#94532c",
+     "weight": 0.18
+    },
+    "144": {
+     "color": "#947a2c",
+     "weight": 0.18
+    },
+    "145": {
+     "color": "#87942c",
+     "weight": 0.18
+    },
+    "146": {
+     "color": "#60942c",
+     "weight": 0.18
+    },
+    "147": {
+     "color": "#39942c",
+     "weight": 0.18
+    },
+    "148": {
+     "color": "#2c9446",
+     "weight": 0.18
+    },
+    "149": {
+     "color": "#2c946d",
+     "weight": 0.18
+    },
+    "15": {
+     "color": "#9aa8c0",
+     "name": "Structure fill",
+     "weight": 0.18
+    },
+    "150": {
+     "color": "#2c9494",
+     "weight": 0.18
+    },
+    "151": {
+     "color": "#2c6d94",
+     "weight": 0.18
+    },
+    "152": {
+     "color": "#2c4694",
+     "weight": 0.18
+    },
+    "153": {
+     "color": "#392c94",
+     "weight": 0.18
+    },
+    "154": {
+     "color": "#602c94",
+     "weight": 0.18
+    },
+    "155": {
+     "color": "#872c94",
+     "weight": 0.18
+    },
+    "156": {
+     "color": "#942c7a",
+     "weight": 0.18
+    },
+    "157": {
+     "color": "#942c53",
+     "weight": 0.18
+    },
+    "158": {
+     "color": "#852828",
+     "weight": 0.18
+    },
+    "159": {
+     "color": "#854b28",
+     "weight": 0.18
+    },
+    "16": {
+     "color": "#2e6b3a",
+     "name": "Doors and windows",
+     "weight": 0.25
+    },
+    "160": {
+     "color": "#856d28",
+     "weight": 0.18
+    },
+    "161": {
+     "color": "#798528",
+     "weight": 0.18
+    },
+    "162": {
+     "color": "#568528",
+     "weight": 0.18
+    },
+    "163": {
+     "color": "#338528",
+     "weight": 0.18
+    },
+    "164": {
+     "color": "#28853f",
+     "weight": 0.18
+    },
+    "165": {
+     "color": "#288562",
+     "weight": 0.18
+    },
+    "166": {
+     "color": "#288585",
+     "weight": 0.18
+    },
+    "167": {
+     "color": "#286285",
+     "weight": 0.18
+    },
+    "168": {
+     "color": "#283f85",
+     "weight": 0.18
+    },
+    "169": {
+     "color": "#332885",
+     "weight": 0.18
+    },
+    "17": {
+     "color": "#6a3a8a",
+     "name": "Stairs and railings",
+     "weight": 0.18
+    },
+    "170": {
+     "color": "#562885",
+     "weight": 0.18
+    },
+    "171": {
+     "color": "#792885",
+     "weight": 0.18
+    },
+    "172": {
+     "color": "#85286d",
+     "weight": 0.18
+    },
+    "173": {
+     "color": "#85284b",
+     "weight": 0.18
+    },
+    "174": {
+     "color": "#752323",
+     "weight": 0.18
+    },
+    "175": {
+     "color": "#754223",
+     "weight": 0.18
+    },
+    "176": {
+     "color": "#756123",
+     "weight": 0.18
+    },
+    "177": {
+     "color": "#6b7523",
+     "weight": 0.18
+    },
+    "178": {
+     "color": "#4c7523",
+     "weight": 0.18
+    },
+    "179": {
+     "color": "#2d7523",
+     "weight": 0.18
+    },
+    "18": {
+     "color": "#7a7a2a",
+     "name": "Furniture",
+     "weight": 0.13
+    },
+    "180": {
+     "color": "#237538",
+     "weight": 0.18
+    },
+    "181": {
+     "color": "#237557",
+     "weight": 0.18
+    },
+    "182": {
+     "color": "#237575",
+     "weight": 0.18
+    },
+    "183": {
+     "color": "#235775",
+     "weight": 0.18
+    },
+    "184": {
+     "color": "#233875",
+     "weight": 0.18
+    },
+    "185": {
+     "color": "#2d2375",
+     "weight": 0.18
+    },
+    "186": {
+     "color": "#4c2375",
+     "weight": 0.18
+    },
+    "187": {
+     "color": "#6b2375",
+     "weight": 0.18
+    },
+    "188": {
+     "color": "#752361",
+     "weight": 0.18
+    },
+    "189": {
+     "color": "#752342",
+     "weight": 0.18
+    },
+    "19": {
+     "color": "#1a9aaa",
+     "name": "Plumbing",
+     "weight": 0.18
+    },
+    "190": {
+     "color": "#661f1f",
+     "weight": 0.18
+    },
+    "191": {
+     "color": "#66391f",
+     "weight": 0.18
+    },
+    "192": {
+     "color": "#66541f",
+     "weight": 0.18
+    },
+    "193": {
+     "color": "#5d661f",
+     "weight": 0.18
+    },
+    "194": {
+     "color": "#42661f",
+     "weight": 0.18
+    },
+    "195": {
+     "color": "#28661f",
+     "weight": 0.18
+    },
+    "196": {
+     "color": "#1f6630",
+     "weight": 0.18
+    },
+    "197": {
+     "color": "#1f664b",
+     "weight": 0.18
+    },
+    "198": {
+     "color": "#1f6666",
+     "weight": 0.18
+    },
+    "199": {
+     "color": "#1f4b66",
+     "weight": 0.18
+    },
+    "2": {
+     "color": "#000000",
+     "weight": 0.18
+    },
+    "20": {
+     "color": "#d07a1a",
+     "name": "HVAC",
+     "weight": 0.18
+    },
+    "200": {
+     "color": "#1f3066",
+     "weight": 0.18
+    },
+    "201": {
+     "color": "#281f66",
+     "weight": 0.18
+    },
+    "202": {
+     "color": "#421f66",
+     "weight": 0.18
+    },
+    "203": {
+     "color": "#5d1f66",
+     "weight": 0.18
+    },
+    "204": {
+     "color": "#661f54",
+     "weight": 0.18
+    },
+    "205": {
+     "color": "#661f39",
+     "weight": 0.18
+    },
+    "206": {
+     "color": "#571a1a",
+     "weight": 0.18
+    },
+    "207": {
+     "color": "#57311a",
+     "weight": 0.18
+    },
+    "208": {
+     "color": "#57481a",
+     "weight": 0.18
+    },
+    "209": {
+     "color": "#4f571a",
+     "weight": 0.18
+    },
+    "21": {
+     "color": "#b02a9a",
+     "name": "Electrical",
+     "weight": 0.18
+    },
+    "210": {
+     "color": "#38571a",
+     "weight": 0.18
+    },
+    "211": {
+     "color": "#22571a",
+     "weight": 0.18
+    },
+    "212": {
+     "color": "#1a5729",
+     "weight": 0.18
+    },
+    "213": {
+     "color": "#1a5740",
+     "weight": 0.18
+    },
+    "214": {
+     "color": "#1a5757",
+     "weight": 0.18
+    },
+    "215": {
+     "color": "#1a4057",
+     "weight": 0.18
+    },
+    "216": {
+     "color": "#1a2957",
+     "weight": 0.18
+    },
+    "217": {
+     "color": "#221a57",
+     "weight": 0.18
+    },
+    "218": {
+     "color": "#381a57",
+     "weight": 0.18
+    },
+    "219": {
+     "color": "#4f1a57",
+     "weight": 0.18
+    },
+    "22": {
+     "color": "#3a9a5a",
+     "name": "Rooms",
+     "weight": 0.13
+    },
+    "220": {
+     "color": "#571a48",
+     "weight": 0.18
+    },
+    "221": {
+     "color": "#571a31",
+     "weight": 0.18
+    },
+    "222": {
+     "color": "#471515",
+     "weight": 0.18
+    },
+    "223": {
+     "color": "#472815",
+     "weight": 0.18
+    },
+    "224": {
+     "color": "#473b15",
+     "weight": 0.18
+    },
+    "225": {
+     "color": "#414715",
+     "weight": 0.18
+    },
+    "226": {
+     "color": "#2e4715",
+     "weight": 0.18
+    },
+    "227": {
+     "color": "#1c4715",
+     "weight": 0.18
+    },
+    "228": {
+     "color": "#154722",
+     "weight": 0.18
+    },
+    "229": {
+     "color": "#154735",
+     "weight": 0.18
+    },
+    "23": {
+     "color": "#000000",
+     "name": "Annotations",
+     "weight": 0.18
+    },
+    "230": {
+     "color": "#154747",
+     "weight": 0.18
+    },
+    "231": {
+     "color": "#153547",
+     "weight": 0.18
+    },
+    "232": {
+     "color": "#152247",
+     "weight": 0.18
+    },
+    "233": {
+     "color": "#1c1547",
+     "weight": 0.18
+    },
+    "234": {
+     "color": "#2e1547",
+     "weight": 0.18
+    },
+    "235": {
+     "color": "#411547",
+     "weight": 0.18
+    },
+    "236": {
+     "color": "#47153b",
+     "weight": 0.18
+    },
+    "237": {
+     "color": "#471528",
+     "weight": 0.18
+    },
+    "238": {
+     "color": "#381111",
+     "weight": 0.18
+    },
+    "239": {
+     "color": "#382011",
+     "weight": 0.18
+    },
+    "24": {
+     "color": "#c03030",
+     "name": "Grids",
+     "weight": 0.13
+    },
+    "240": {
+     "color": "#382e11",
+     "weight": 0.18
+    },
+    "241": {
+     "color": "#333811",
+     "weight": 0.18
+    },
+    "242": {
+     "color": "#243811",
+     "weight": 0.18
+    },
+    "243": {
+     "color": "#163811",
+     "weight": 0.18
+    },
+    "244": {
+     "color": "#11381b",
+     "weight": 0.18
+    },
+    "245": {
+     "color": "#113829",
+     "weight": 0.18
+    },
+    "246": {
+     "color": "#113838",
+     "weight": 0.18
+    },
+    "247": {
+     "color": "#112938",
+     "weight": 0.18
+    },
+    "248": {
+     "color": "#111b38",
+     "weight": 0.18
+    },
+    "249": {
+     "color": "#161138",
+     "weight": 0.18
+    },
+    "25": {
+     "color": "#707070",
+     "name": "Other",
+     "weight": 0.18
+    },
+    "250": {
+     "color": "#241138",
+     "weight": 0.18
+    },
+    "251": {
+     "color": "#331138",
+     "weight": 0.18
+    },
+    "252": {
+     "color": "#38112e",
+     "weight": 0.18
+    },
+    "253": {
+     "color": "#381120",
+     "weight": 0.18
+    },
+    "254": {
+     "color": "#290c0c",
+     "weight": 0.18
+    },
+    "255": {
+     "color": "#29170c",
+     "weight": 0.18
+    },
+    "26": {
+     "color": "#e02020",
+     "name": "Highlight",
+     "weight": 0.5
+    },
+    "27": {
+     "color": "#2050e0",
+     "name": "Highlight 2",
+     "weight": 0.5
+    },
+    "28": {
+     "color": "#f08010",
+     "name": "Highlight 3",
+     "weight": 0.5
+    },
+    "29": {
+     "color": "#808080",
+     "weight": 0.18
+    },
+    "3": {
+     "color": "#000000",
+     "weight": 0.25
+    },
+    "30": {
+     "color": "#ff4d4d",
+     "weight": 0.18
+    },
+    "31": {
+     "color": "#808080",
+     "name": "Existing",
+     "weight": 0.18
+    },
+    "32": {
+     "color": "#c09000",
+     "name": "Demolition",
+     "weight": 0.25
+    },
+    "33": {
+     "color": "#f8e8a0",
+     "name": "Demolition fill",
+     "weight": 0.18
+    },
+    "34": {
+     "color": "#00a0c0",
+     "name": "Temporary",
+     "weight": 0.25
+    },
+    "35": {
+     "color": "#c8f0f8",
+     "name": "Temporary fill",
+     "weight": 0.18
+    },
+    "36": {
+     "color": "#c020a0",
+     "name": "Auxiliary",
+     "weight": 0.25
+    },
+    "37": {
+     "color": "#f8c8f0",
+     "name": "Auxiliary fill",
+     "weight": 0.18
+    },
+    "38": {
+     "color": "#000000",
+     "name": "New",
+     "weight": 0.5
+    },
+    "39": {
+     "color": "#606060",
+     "name": "New fill",
+     "weight": 0.18
+    },
+    "4": {
+     "color": "#000000",
+     "weight": 0.35
+    },
+    "40": {
+     "color": "#4d79ff",
+     "weight": 0.18
+    },
+    "41": {
+     "color": "#634dff",
+     "weight": 0.18
+    },
+    "42": {
+     "color": "#a64dff",
+     "weight": 0.18
+    },
+    "43": {
+     "color": "#e94dff",
+     "weight": 0.18
+    },
+    "44": {
+     "color": "#ff4dd2",
+     "weight": 0.18
+    },
+    "45": {
+     "color": "#ff4d8f",
+     "weight": 0.18
+    },
+    "46": {
+     "color": "#f04848",
+     "weight": 0.18
+    },
+    "47": {
+     "color": "#f08748",
+     "weight": 0.18
+    },
+    "48": {
+     "color": "#f0c648",
+     "weight": 0.18
+    },
+    "49": {
+     "color": "#dbf048",
+     "weight": 0.18
+    },
+    "5": {
+     "color": "#000000",
+     "weight": 0.5
+    },
+    "50": {
+     "color": "#9cf048",
+     "weight": 0.18
+    },
+    "51": {
+     "color": "#5df048",
+     "weight": 0.18
+    },
+    "52": {
+     "color": "#48f072",
+     "weight": 0.18
+    },
+    "53": {
+     "color": "#48f0b1",
+     "weight": 0.18
+    },
+    "54": {
+     "color": "#48f0f0",
+     "weight": 0.18
+    },
+    "55": {
+     "color": "#48b1f0",
+     "weight": 0.18
+    },
+    "56": {
+     "color": "#4872f0",
+     "weight": 0.18
+    },
+    "57": {
+     "color": "#5d48f0",
+     "weight": 0.18
+    },
+    "58": {
+     "color": "#9c48f0",
+     "weight": 0.18
+    },
+    "59": {
+     "color": "#db48f0",
+     "weight": 0.18
+    },
+    "6": {
+     "color": "#000000",
+     "weight": 0.7
+    },
+    "60": {
+     "color": "#f048c6",
+     "weight": 0.18
+    },
+    "61": {
+     "color": "#f04887",
+     "weight": 0.18
+    },
+    "62": {
+     "color": "#e04343",
+     "weight": 0.18
+    },
+    "63": {
+     "color": "#e07e43",
+     "weight": 0.18
+    },
+    "64": {
+     "color": "#e0b943",
+     "weight": 0.18
+    },
+    "65": {
+     "color": "#cde043",
+     "weight": 0.18
+    },
+    "66": {
+     "color": "#92e043",
+     "weight": 0.18
+    },
+    "67": {
+     "color": "#57e043",
+     "weight": 0.18
+    },
+    "68": {
+     "color": "#43e06b",
+     "weight": 0.18
+    },
+    "69": {
+     "color": "#43e0a5",
+     "weight": 0.18
+    },
+    "7": {
+     "color": "#000000",
+     "weight": 1.0
+    },
+    "70": {
+     "color": "#43e0e0",
+     "weight": 0.18
+    },
+    "71": {
+     "color": "#43a5e0",
+     "weight": 0.18
+    },
+    "72": {
+     "color": "#436be0",
+     "weight": 0.18
+    },
+    "73": {
+     "color": "#5743e0",
+     "weight": 0.18
+    },
+    "74": {
+     "color": "#9243e0",
+     "weight": 0.18
+    },
+    "75": {
+     "color": "#cd43e0",
+     "weight": 0.18
+    },
+    "76": {
+     "color": "#e043b9",
+     "weight": 0.18
+    },
+    "77": {
+     "color": "#e0437e",
+     "weight": 0.18
+    },
+    "78": {
+     "color": "#d13f3f",
+     "weight": 0.18
+    },
+    "79": {
+     "color": "#d1763f",
+     "weight": 0.18
+    },
+    "8": {
+     "color": "#808080",
+     "weight": 0.18
+    },
+    "80": {
+     "color": "#d1ad3f",
+     "weight": 0.18
+    },
+    "81": {
+     "color": "#bfd13f",
+     "weight": 0.18
+    },
+    "82": {
+     "color": "#88d13f",
+     "weight": 0.18
+    },
+    "83": {
+     "color": "#51d13f",
+     "weight": 0.18
+    },
+    "84": {
+     "color": "#3fd163",
+     "weight": 0.18
+    },
+    "85": {
+     "color": "#3fd19a",
+     "weight": 0.18
+    },
+    "86": {
+     "color": "#3fd1d1",
+     "weight": 0.18
+    },
+    "87": {
+     "color": "#3f9ad1",
+     "weight": 0.18
+    },
+    "88": {
+     "color": "#3f63d1",
+     "weight": 0.18
+    },
+    "89": {
+     "color": "#513fd1",
+     "weight": 0.18
+    },
+    "9": {
+     "color": "#808080",
+     "weight": 0.18
+    },
+    "90": {
+     "color": "#883fd1",
+     "weight": 0.18
+    },
+    "91": {
+     "color": "#bf3fd1",
+     "weight": 0.18
+    },
+    "92": {
+     "color": "#d13fad",
+     "weight": 0.18
+    },
+    "93": {
+     "color": "#d13f76",
+     "weight": 0.18
+    },
+    "94": {
+     "color": "#c23a3a",
+     "weight": 0.18
+    },
+    "95": {
+     "color": "#c26d3a",
+     "weight": 0.18
+    },
+    "96": {
+     "color": "#c2a03a",
+     "weight": 0.18
+    },
+    "97": {
+     "color": "#b1c23a",
+     "weight": 0.18
+    },
+    "98": {
+     "color": "#7ec23a",
+     "weight": 0.18
+    },
+    "99": {
+     "color": "#4bc23a",
+     "weight": 0.18
+    }
+   }
+  }
+ },
+ "phase_view": {
+  "filter": "all",
+  "phase": "New Construction"
+ },
+ "phases": [
+  "Existing",
+  "New Construction"
+ ],
+ "plan_cut_height": 1.2,
+ "plan_cut_levels": {},
+ "plan_symbols": true,
+ "plumbing_settings": {},
+ "precommit_checks": [],
+ "purpose": "Pool presentation",
+ "purposes": {
+  "Demo": {
+   "layers": null,
+   "overrides": "External walls",
+   "pen_set": "Demo",
+   "renovation": "Everything",
+   "visibility": "Everything"
+  },
+  "Demolition": {
+   "layers": null,
+   "overrides": "None",
+   "pen_set": "Permit",
+   "renovation": "Demolition plan",
+   "visibility": "Architectural"
+  },
+  "Existing": {
+   "layers": null,
+   "overrides": "None",
+   "pen_set": "Permit",
+   "renovation": "Existing plan",
+   "visibility": "Architectural"
+  },
+  "Highlight": {
+   "layers": null,
+   "overrides": "Fire rating",
+   "pen_set": "Highlight",
+   "renovation": "Everything",
+   "visibility": "Everything"
+  },
+  "New construction": {
+   "layers": null,
+   "overrides": "None",
+   "pen_set": "Permit",
+   "renovation": "New plan",
+   "visibility": "Architectural"
+  },
+  "Permit": {
+   "layers": null,
+   "overrides": "None",
+   "pen_set": "Permit",
+   "renovation": "Everything",
+   "visibility": "Architectural"
+  },
+  "Pool presentation": {
+   "layers": null,
+   "overrides": "None",
+   "pen_set": "Pool print",
+   "renovation": "Planned",
+   "visibility": "Everything"
+  },
+  "Pool renovation": {
+   "layers": null,
+   "overrides": "None",
+   "pen_set": "Permit",
+   "renovation": "Everything",
+   "visibility": "Architectural"
+  },
+  "Presentation": {
+   "layers": null,
+   "overrides": "None",
+   "pen_set": "Presentation",
+   "renovation": "Everything",
+   "visibility": "No furniture"
+  },
+  "Structural results": {
+   "layers": null,
+   "overrides": "Structural results",
+   "pen_set": "Working",
+   "renovation": "Everything",
+   "visibility": "Everything"
+  },
+  "Working": {
+   "layers": null,
+   "overrides": "None",
+   "pen_set": "Working",
+   "renovation": "Everything",
+   "visibility": "Everything"
+  }
+ },
+ "radius_decimals": 2,
+ "render_lod": "full",
+ "render_lod_skip": [],
+ "renovation_filters": {},
+ "renovation_preset": "Uruguay",
+ "renovation_styles": {},
+ "revisions": [],
+ "room_colors": {
+  "default": "",
+  "entries": {
+   "Café": "#F6D5C8",
+   "Changing rooms": "#CFE8E2",
+   "Club room": "#F5DCE3",
+   "Day centre": "#F2E3C6",
+   "First aid": "#CFE8E2",
+   "Gallery": "#E7E2F1",
+   "Gym": "#EEF3C8",
+   "Home": "#F2E3C6",
+   "Learner pool": "#CDEFF2",
+   "Library": "#F5DCE3",
+   "Lobby": "#E7E2F1",
+   "Plant": "#D9D9D9",
+   "Pool hall": "#CDEFF2",
+   "Roof garden": "#E8ECD2",
+   "Sports hall": "#EEF3C8",
+   "Stair": "#ECECEC",
+   "Studio": "#EEF3C8"
+  },
+  "field": "name"
+ },
+ "scale_bar_style": "bar",
+ "scales": [
+  1000,
+  500,
+  200,
+  100,
+  50,
+  20
+ ],
+ "schedules": {},
+ "scope_boxes": {},
+ "sea_level": 0.0,
+ "selection_criteria": {},
+ "selection_sets": {},
+ "sheet_files": [
+  "874a4e84ba6340e7561cda45ef57816dc1e2d94c.png"
+ ],
+ "sheet_paper": "A1",
+ "sheet_purposes": {
+  "A-100": "Pool presentation",
+  "A-101": "Pool presentation",
+  "A-102": "Pool presentation",
+  "A-103": "Pool presentation",
+  "A-201": "Pool presentation",
+  "A-301": "Pool presentation",
+  "A-401": "Pool renovation",
+  "A-501": "Pool presentation"
+ },
+ "sheet_sets": {},
+ "sketch_solver": "libslvs",
+ "stair_arrow": "top",
+ "stair_riser": 0.175,
+ "stair_riser_numbers": false,
+ "stair_rules": {},
+ "stair_tread": 0.28,
+ "stair_tread_mode": "fixed",
+ "status_for_new": "new",
+ "structure_settings": {},
+ "sun": {
+  "date": "2027-01-20",
+  "latitude": -34.9068,
+  "longitude": -56.2147,
+  "mode": "time",
+  "time": "10:30",
+  "utc_offset": -3.0
+ },
+ "tag_styles": {},
+ "texture_files": [
+  "06388246678deb49a3db8425623c4be2d46e5b54.png",
+  "175e2768d3dda7eed0b3641e5e0460410a520e76.png",
+  "bc8704b1643f1aec92c4bb161a1f3585564590b7.png",
+  "c5fb30cfcbd8057096a537987ca153da520ea97d.png",
+  "ce17562a878669db372c19249aa169c5a81bc255.png"
+ ],
+ "title_block_templates": {},
+ "underlays": [],
+ "user_origin": [
+  0.0,
+  0.0
+ ],
+ "view_depth": 0.5,
+ "view_depth_levels": {},
+ "view_filters": {},
+ "visibility_sets": {},
+ "visual_scripts": {},
+ "walkthroughs": {},
+ "wall_profiles": {},
+ "wall_reference_line": "Outside face",
+ "work_plane": {
+  "angle": 0.0,
+  "bearing": 0.0,
+  "enabled": false,
+  "tilt": 0.0,
+  "z": 0.0
+ },
+ "work_planes": {}
+}

@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3QK65RXm96ne9q__JnzRnT","RelatedObjects":[{"@o":"3PPCrgVD55TgMPW1YGnV1A"}],"RelatingMaterial":{"a":{"LayerSetName":"Sea 1500","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":1500.0,"Material":{"@n":"4efee49073abae0cf59e4ab144b8114e"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

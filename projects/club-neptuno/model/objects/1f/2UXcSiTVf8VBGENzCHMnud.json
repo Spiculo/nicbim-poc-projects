@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2UXcSiTVf8VBGENzCHMnud","RelatedObjects":[{"@o":"2VBDbcfzL96RsvbkjxSY3J"}],"RelatingMaterial":{"a":{"LayerSetName":"Water 100","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":100.0,"Material":{"@n":"a0e0f3da1d1bb340409786c07f9c520e"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
