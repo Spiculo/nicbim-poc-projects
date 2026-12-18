@@ -15,6 +15,7 @@ import math
 import os
 import pathlib
 import subprocess
+import time
 import sys
 
 from kimbim import app_bridge as B
@@ -65,6 +66,9 @@ def rotate(points, angle, cx=0.0, cy=0.0):
 
 # ---------------------------------------------------------------- the project
 
+DRAWING_TIMEOUT = 240  # seconds per drawing; a drawing that needs more is too heavy to keep
+
+
 class Studio:
     """One NicBim project folder (outside the monorepo, decision P13) driven through the agent tools."""
 
@@ -89,6 +93,9 @@ class Studio:
                 raise ToolError(done.stderr or done.stdout)
         self.session = Session.open(str(self.folder), client=CLIENT)
         self._load_entourage()
+        task = (self.t("task.status") or {}).get("task") or {}
+        if task.get("status") == "open":  # left open by a run that failed: its changes are not kept
+            self.t("task.abandon")
         if S.current().get("agent_changes") != "direct":  # the architect's setting, set by the script's owner
             S.set_project_settings(json.dumps({"agent_changes": "direct"}))
             self.session.save()
@@ -148,19 +155,29 @@ class Studio:
 
     @contextlib.contextmanager
     def option(self, name: str, base: str = "main"):
-        """Work in a design option (a NicBim branch) made from `base`'s latest version; back to `base` after."""
-        state = self.t("versions.options")
-        names = [o if isinstance(o, str) else o.get("name") for o in state.get("options", [])]
+        """Work in a design option (a NicBim branch) made from `base`'s latest version; back to `base` after.
+        Options are made with the versioning functions, not the write tools, so no task opens for them."""
+        state = json.loads(V.options())
         if state.get("current") != base:
-            self.t("versions.switch_option", name=base)
-        if name in names:
-            self.t("versions.switch_option", name=name)
+            self._switch(base)
+        if name in state.get("options", []):
+            self._switch(name)
         else:
-            self.t("versions.create_option", name=name)
+            r = json.loads(V.create_option(name))
+            if not r.get("ok"):
+                raise ToolError(f"create option {name}: {r.get('error')}")
         try:
             yield self
-        finally:
-            self.t("versions.switch_option", name=base)
+        except BaseException:
+            V.discard_changes()  # what a failed milestone left behind; the error is the one to report
+            self._switch(base)
+            raise
+        self._switch(base)
+
+    def _switch(self, name: str) -> None:
+        r = json.loads(V.switch_option(name))
+        if not r.get("ok", True) or r.get("error"):
+            raise ToolError(f"switch to {name}: {r.get('error')}")
 
     def tag(self, name: str, message: str = "") -> None:
         """A NicBim milestone (a git tag) on the current version."""
@@ -317,6 +334,24 @@ class Studio:
         if elements:
             self.t("elements.set_status", elements=elements, status=status)
 
+    def find(self, **query):
+        """GlobalIds of the elements a find object matches (all pages)."""
+        out, cursor = [], ""
+        while True:
+            args = {"elements": query, "limit": 1000}
+            if cursor:
+                args["cursor"] = cursor
+            try:
+                r = self.t("elements.find", **args)
+            except ToolError as ex:
+                if "not_found" in str(ex) or "nothing" in str(ex).lower():
+                    return out
+                raise
+            out += [e["guid"] for e in r.get("items", [])]
+            cursor = r.get("next_cursor") or ""
+            if not cursor:
+                return out
+
     def room(self, level, at, name):
         return self.t("create.room", level=level, at=list(at), name=name)
 
@@ -438,6 +473,37 @@ class Studio:
         new = [n for n in self.drawings() if n not in before]
         return new[0] if new else name
 
+    def hide_in(self, drawings, guids):
+        for name in drawings:
+            if guids:
+                self.t("drawings.hide", drawing=name, elements=list(guids))
+
+    def crop_world(self, drawing, corners, margin=8.0, annotations=True):
+        """Crop a drawing to the box round world points [x, y, z] (metres), plus a margin in paper mm."""
+        from kimbim import drawgen as G
+        from kimbim import drawings as DR
+
+        guid = self.drawings()[drawing]["guid"]
+        self.t("drawings.set_view", drawing=drawing, crop=[0, 0, 0, 0])
+        DR.set_drawing_timeout(DRAWING_TIMEOUT)
+        for attempt in range(3):  # the drawing worker can stop on a heavy drawing; a new one usually succeeds
+            t0 = time.time()
+            raw = DR.raw_drawing(guid)
+            print(f"[{self.slug}] {drawing}: {'ok' if raw.get('ok') else raw.get('error')} in {time.time() - t0:.0f} s",
+                  flush=True)
+            if raw.get("ok"):
+                break
+        to_paper = G.paper_mapping(raw["svg"]) if raw.get("ok") else None
+        if to_paper is None:
+            raise ToolError(f"no paper mapping for {drawing}")
+        pts = [to_paper(*c) for c in corners]
+        xs, ys = [p[0] for p in pts], [p[1] for p in pts]
+        crop = [min(xs) - margin, min(ys) - margin, max(xs) + margin, max(ys) + margin]
+        self.t("drawings.set_view", drawing=drawing, crop=crop)
+        if annotations:
+            self.t("drawings.annotation_crop", drawing=drawing, crop=crop)
+        return crop
+
     def sheet(self, number, title, paper="A3", purpose=None, background=None):
         sheets = {s["number"]: s for s in self.t("sheets.list")["sheets"]}
         if number not in sheets:
@@ -449,7 +515,11 @@ class Studio:
         return number
 
     def put(self, sheet, drawing, at, scale):
-        self.t("sheets.place_drawing", sheet=sheet, drawing=drawing, at=list(at), scale=scale)
+        placed = {v["drawing"] for sh in self.t("sheets.list")["sheets"] if sh["number"] == sheet for v in sh["views"]}
+        if self.drawings()[drawing]["guid"] in placed:
+            self.t("sheets.set_drawing", sheet=sheet, drawing=drawing, at=list(at), scale=scale)
+        else:
+            self.t("sheets.place_drawing", sheet=sheet, drawing=drawing, at=list(at), scale=scale)
 
     def title_block(self, sheet, **fields):
         self.t("sheets.set_title_block", sheet=sheet, fields=fields)

@@ -2,6 +2,9 @@
 
     pixi run python -I tools/geo/map.py SITE_JSON OUT_SVG [STYLE_JSON]
 
+to_png() prints a map to PNG through a headless Chromium browser, with the label font from standards/fonts,
+for places that take pictures only (a sheet's picture).
+
 STYLE_JSON keys (all optional): paper, land, water, green, beach, street, street_edge, building, building_edge,
 highlight (colour for the project's own buildings), highlight_ids (OSM ids), highlight_outline ([[x, y]...]
 local metres), rail, label_font, label_colour, size_mm ([w, h]), extent ([x0, y0, x1, y1] local metres),
@@ -11,8 +14,11 @@ from __future__ import annotations
 
 import json
 import math
+import os
 import pathlib
+import subprocess
 import sys
+import tempfile
 
 from shapely.geometry import LineString, Polygon, box, shape
 from shapely.ops import unary_union
@@ -130,6 +136,42 @@ def render(site: dict, style: dict) -> str:
                f'fill="{st["label_colour"]}" fill-opacity="0.7">© OpenStreetMap contributors</text>')
     out.append("</svg>")
     return "\n".join(out)
+
+
+FONTS = pathlib.Path(__file__).resolve().parents[2] / "standards" / "fonts"
+BROWSERS = [os.environ.get("BROWSER", ""), "/Applications/Brave Browser.app/Contents/MacOS/Brave Browser",
+            "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+            "/Applications/Chromium.app/Contents/MacOS/Chromium"]
+
+
+def to_png(svg: str, out, dpi: int = 200, font: str = "") -> pathlib.Path:
+    """The map SVG as a PNG at `dpi`, its labels in `font` (a family in standards/fonts)."""
+    import re
+
+    m = re.search(r'width="([\d.]+)mm" height="([\d.]+)mm"', svg)
+    w_mm, h_mm = float(m.group(1)), float(m.group(2))
+    px = (round(w_mm / 25.4 * dpi), round(h_mm / 25.4 * dpi))
+    faces = ""
+    if font:
+        for style, weight in (("Regular", 400), ("Bold", 700)):
+            path = FONTS / font / f"{font.replace(' ', '')}-{style}.ttf"
+            if path.exists():
+                faces += f'@font-face {{ font-family: "{font}"; font-weight: {weight}; src: url("{path.as_uri()}"); }}'
+    body = re.sub(r'width="[\d.]+mm" height="[\d.]+mm"', f'width="{px[0]}" height="{px[1]}"', svg, count=1)
+    page = (f"<!doctype html><html><head><meta charset='utf-8'><style>{faces} html,body{{margin:0}} "
+            f"svg{{display:block}}</style></head><body>{body}</body></html>")
+    browser = next((b for b in BROWSERS if b and pathlib.Path(b).exists()), None)
+    if browser is None:
+        raise RuntimeError("no Chromium browser found: set BROWSER")
+    out = pathlib.Path(out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory() as tmp:
+        source = pathlib.Path(tmp) / "map.html"
+        source.write_text(page, encoding="utf-8")
+        subprocess.run([browser, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--allow-file-access-from-files",
+                        f"--window-size={px[0]},{px[1]}", f"--screenshot={out.resolve()}", "--virtual-time-budget=5000",
+                        source.as_uri()], check=True, capture_output=True)
+    return out
 
 
 if __name__ == "__main__":
