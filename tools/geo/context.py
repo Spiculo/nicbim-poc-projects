@@ -11,7 +11,9 @@ Reads site/site.json and site/context.json (the project's choices) and writes si
 
 context.json keys: radius (context extent), terrain_radius, exclude_buildings (OSM ids the project replaces),
 exclude_areas (polygons where no context is drawn: the project's own site), zero (metres above sea level for
-the project zero, or "auto"), flatten ([[polygon, z above sea]] areas levelled before anything is draped),
+the project zero, or "auto"), flatten (graded areas, applied before anything is draped: [polygon, z, blend]
+where z is metres above sea, or a plane [z0, gx, gy] giving z0 + gx * x + gy * y, and blend is the distance in
+metres over which the grade meets the surrounding ground, default 25; the first area that holds a point wins),
 trees (street tree spacing, 0 for none), tree_mix, cars (parked cars per 100 m of street), people (count).
 """
 from __future__ import annotations
@@ -52,7 +54,8 @@ class Ground:
         pad = np.pad(z, 1, mode="edge")
         z = sum(k[a, b] * pad[a:a + n, b:b + n] for a in range(3) for b in range(3))
         self.xs, self.z, self.step = xs, z, float(dem["step"])
-        self.flatten = [(Polygon(p).buffer(0), float(h)) for p, h in flatten]
+        self.flatten = [(Polygon(f[0]).buffer(0), f[1] if isinstance(f[1], list) else [float(f[1]), 0.0, 0.0],
+                         float(f[2]) if len(f) > 2 else 25.0) for f in flatten]
         self.land = land
 
     def raw(self, x, y):
@@ -67,12 +70,13 @@ class Ground:
     def at(self, x, y):
         h = self.raw(x, y)
         p = Point(x, y)
-        for poly, level in self.flatten:
+        for poly, (z0, gx, gy), blend in self.flatten:
+            level = z0 + gx * x + gy * y
             d = poly.distance(p)
             if d == 0:
                 return level
-            if d < 25:  # blend into the surrounding ground over 25 m
-                t = d / 25
+            if d < blend:  # blend into the surrounding ground
+                t = d / blend
                 h = level * (1 - t) + h * t
         return h
 
@@ -147,12 +151,23 @@ def main(folder: pathlib.Path) -> None:
     for x in np.arange(-TR, TR + 1e-6, step):
         for y in np.arange(-TR, TR + 1e-6, step):
             pts.append([round(float(x), 2), round(float(y), 2), round(float(ground.at(x, y) - zero), 2)])
+    fine = cfg.get("grade_step", 4.0)  # graded areas get a finer grid, so the terrain follows the grade
+    for poly, _, blend in ground.flatten:
+        area = poly.buffer(blend)
+        x0, y0, x1, y1 = area.bounds
+        for x in np.arange(math.floor(x0 / fine) * fine, x1, fine):
+            for y in np.arange(math.floor(y0 / fine) * fine, y1, fine):
+                if abs(x) <= TR and abs(y) <= TR and area.contains(Point(x, y)) and (x % step or y % step):
+                    pts.append([round(float(x), 2), round(float(y), 2), round(float(ground.at(x, y) - zero), 2)])
+    gs = fine if ground.flatten else ground.step  # the grid for the build scripts: graded areas included
+    gx = np.arange(-TR, TR + gs, gs)
+    grid = [[round(float(ground.at(x, y) - zero), 3) for x in gx] for y in gx]
     water = frame.difference(land) if land is not None else Polygon()
     (out / "terrain.json").write_text(json.dumps({
         "points": pts, "zero": zero, "radius": TR,
         "water": [list(map(list, p.exterior.coords)) for p in getattr(water, "geoms", [water]) if not p.is_empty
                   and p.area > 100],
-        "grid": {"xs": ground.xs.tolist(), "z": (ground.z - zero).tolist(), "step": ground.step}}))
+        "grid": {"xs": gx.tolist(), "z": grid, "step": gs}}))
 
     # buildings
     b_obj = Obj()
