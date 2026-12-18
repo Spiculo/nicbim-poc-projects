@@ -1,1 +1,1 @@
-{"a":{"GlobalId":"1haPUlXXj3bgZ0MiDFauCl","HasProperties":[{"@n":"c432477d032e88cc08c3984f8a7a8f1d"},{"a":{"Name":"Points","NominalValue":{"@t":"IfcLabel","v":"[[1.956,-34.844],[21.291,-26.649],[1.779,19.386],[-17.556,11.191]]"}},"t":"IfcPropertySingleValue"}],"Name":"KIMBIM_Slab"},"t":"IfcPropertySet"}
+{"a":{"GlobalId":"1haPUlXXj3bgZ0MiDFauCl","HasProperties":[{"@n":"4dd2936da0a8f445d886d0bebd97f548"},{"@n":"c432477d032e88cc08c3984f8a7a8f1d"}],"Name":"KIMBIM_Slab"},"t":"IfcPropertySet"}
