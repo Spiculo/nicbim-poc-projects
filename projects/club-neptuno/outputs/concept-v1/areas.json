@@ -1,0 +1,228 @@
+{
+ "Ground": {
+  "ok": true,
+  "gross": 26673.851,
+  "rentable": 4357.116,
+  "rooms": [
+   {
+    "guid": "0Gx2UvjMD6pf_etQ8Xkv2d",
+    "number": "201",
+    "name": "Pool hall",
+    "area": 2484.539
+   },
+   {
+    "guid": "3PkwiqzLHDMusziOFBpZgc",
+    "number": "202",
+    "name": "Café",
+    "area": 285.718
+   },
+   {
+    "guid": "3_UF$iNcvBWAc0TqQS8Gqo",
+    "number": "203",
+    "name": "Lobby",
+    "area": 302.652
+   },
+   {
+    "guid": "16gLcGoNnA_BGbdl74IQfP",
+    "number": "204",
+    "name": "Changing rooms",
+    "area": 216.845
+   },
+   {
+    "guid": "1W6GtaVOb4dQiwKjwa5aS2",
+    "number": "205",
+    "name": "Changing rooms",
+    "area": 196.019
+   },
+   {
+    "guid": "1liDALjK57SxP1cBI28VQr",
+    "number": "206",
+    "name": "Changing rooms",
+    "area": 175.557
+   },
+   {
+    "guid": "10MxTEyU55d9FTLB173TJN",
+    "number": "207",
+    "name": "Learner pool",
+    "area": 431.065
+   },
+   {
+    "guid": "1ynokFEZTCYvq8J6IW5U4E",
+    "number": "208",
+    "name": "First aid",
+    "area": 105.003
+   },
+   {
+    "guid": "0f7HpNXj99xv5ms_KPKUsE",
+    "number": "209",
+    "name": "Day centre",
+    "area": 159.717
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 1": {
+  "ok": true,
+  "gross": 4513.066,
+  "rentable": 0,
+  "rooms": [],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 2": {
+  "ok": true,
+  "gross": 4513.066,
+  "rentable": 1643.746,
+  "rooms": [
+   {
+    "guid": "1J9Z11Z1T3cBPJR2eAo2ZC",
+    "number": "401",
+    "name": "Sports hall",
+    "area": 1643.746
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 3": {
+  "ok": true,
+  "gross": 4332.105,
+  "rentable": 585.891,
+  "rooms": [
+   {
+    "guid": "3HX5dDTHHCPgRkg7qDEeAB",
+    "number": "501",
+    "name": "Studio",
+    "area": 169.876
+   },
+   {
+    "guid": "3t2NwuT5H2AfBCnUhZw94C",
+    "number": "502",
+    "name": "Studio",
+    "area": 160.68
+   },
+   {
+    "guid": "3Ky4mok89C$9bKkARVO6mO",
+    "number": "503",
+    "name": "Library",
+    "area": 255.334
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 4": {
+  "ok": true,
+  "gross": 4418.482,
+  "rentable": 1610.799,
+  "rooms": [
+   {
+    "guid": "0DQ8d4q7X37v1f7GwNogoa",
+    "number": "601",
+    "name": "Home",
+    "area": 65.677
+   },
+   {
+    "guid": "085qVy01PCigEwbWYxP1_7",
+    "number": "602",
+    "name": "Home",
+    "area": 77.376
+   },
+   {
+    "guid": "2InIxDUVjDABNT3MMwcPJD",
+    "number": "603",
+    "name": "Home",
+    "area": 80.669
+   },
+   {
+    "guid": "3gpW8YVQ1FrQeBjK0N$uaL",
+    "number": "604",
+    "name": "Home",
+    "area": 83.982
+   },
+   {
+    "guid": "0utpKrBKf8VOCP3LwulYOi",
+    "number": "605",
+    "name": "Home",
+    "area": 87.278
+   },
+   {
+    "guid": "1i22tr74L4N81jCB5znt_1",
+    "number": "606",
+    "name": "Home",
+    "area": 90.573
+   },
+   {
+    "guid": "1OD$JuDy50N80_oZLVznuM",
+    "number": "607",
+    "name": "Home",
+    "area": 93.879
+   },
+   {
+    "guid": "1aTjYTrzfFtuLwJ9oHyXKo",
+    "number": "608",
+    "name": "Home",
+    "area": 97.179
+   },
+   {
+    "guid": "0nR7GE7g5DBBg_UMwTmpp0",
+    "number": "609",
+    "name": "Home",
+    "area": 78.245
+   },
+   {
+    "guid": "0V9Wm2Neb9jf_xzT_y_et_",
+    "number": "610",
+    "name": "Home",
+    "area": 126.727
+   },
+   {
+    "guid": "3kLviKD6r40A2Bup7eHk0d",
+    "number": "611",
+    "name": "Home",
+    "area": 126.727
+   },
+   {
+    "guid": "2aNIg8ib5CewnFkVbseBEz",
+    "number": "612",
+    "name": "Home",
+    "area": 126.723
+   },
+   {
+    "guid": "0wGyRDQY1Ayx9zMFypVTvD",
+    "number": "613",
+    "name": "Home",
+    "area": 126.722
+   },
+   {
+    "guid": "3g4NfmgsDByBlQmAwjDEBf",
+    "number": "614",
+    "name": "Home",
+    "area": 108.22
+   },
+   {
+    "guid": "1UtPX4Q0n9Ogx$NSLwG_1f",
+    "number": "615",
+    "name": "Home",
+    "area": 107.201
+   },
+   {
+    "guid": "3RZJS_TTXFG8AoTCokCFjx",
+    "number": "616",
+    "name": "Stair",
+    "area": 133.623
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Roof": {
+  "ok": true,
+  "gross": 4332.111,
+  "rentable": 0,
+  "rooms": [],
+  "boundaries": [],
+  "schemes": {}
+ }
+}
