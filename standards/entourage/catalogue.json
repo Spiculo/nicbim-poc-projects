@@ -1,7 +1,7 @@
 {
  "plane_tree_1": {
   "file": "trees.ifc",
-  "guid": "3DqKPSktn1awkVCQxTZFMm",
+  "guid": "3pvlyhr4jJZgVXZkEPcUAJ",
   "name": "Plane tree 1 (pl\u00e1tano)",
   "kind": "tree",
   "category": "trees",
@@ -18,7 +18,7 @@
  },
  "plane_tree_2": {
   "file": "trees.ifc",
-  "guid": "2gTPG6fhD1wPduzk65EYtK",
+  "guid": "08EJa6Y8fSBOo0arbMUBav",
   "name": "Plane tree 2 (pl\u00e1tano)",
   "kind": "tree",
   "category": "trees",
@@ -35,7 +35,7 @@
  },
  "plane_tree_3": {
   "file": "trees.ifc",
-  "guid": "19TfIPq9rEyhv8AP6nLGaP",
+  "guid": "3h01ZM_9rIyBVQaSYHiTxg",
   "name": "Plane tree 3 (pl\u00e1tano)",
   "kind": "tree",
   "category": "trees",
@@ -52,7 +52,7 @@
  },
  "jacaranda_1": {
   "file": "trees.ifc",
-  "guid": "2yatw1Clf2fAmTsWGyozWX",
+  "guid": "2ZViEVDrvRhgWO7U0a1eJO",
   "name": "Jacaranda 1 (jacarand\u00e1, in flower)",
   "kind": "tree",
   "category": "trees",
@@ -69,7 +69,7 @@
  },
  "jacaranda_2": {
   "file": "trees.ifc",
-  "guid": "266q0d80HBYw6iAWnSZPgw",
+  "guid": "34qGDsJt9PFAMi42YG_2Pw",
   "name": "Jacaranda 2 (jacarand\u00e1, in flower)",
   "kind": "tree",
   "category": "trees",
@@ -86,7 +86,7 @@
  },
  "ceibo_1": {
   "file": "trees.ifc",
-  "guid": "3JtyQ5Nyf2vflgTUxSgVQD",
+  "guid": "0T4o4D6jTJQvuTPPiDN$9b",
   "name": "Ceibo 1 (in flower)",
   "kind": "tree",
   "category": "trees",
@@ -103,7 +103,7 @@
  },
  "ceibo_2": {
   "file": "trees.ifc",
-  "guid": "1G5$LeA$17zAhqfaV79WiS",
+  "guid": "0yCA8627PNyfK9OvmNBFO$",
   "name": "Ceibo 2 (in flower)",
   "kind": "tree",
   "category": "trees",
@@ -120,7 +120,7 @@
  },
  "ash_1": {
   "file": "trees.ifc",
-  "guid": "3QigTqgtLDjAZ8G0Cs5wSx",
+  "guid": "0oqyedLZnRF84EpowS4682",
   "name": "Ash 1 (fresno)",
   "kind": "tree",
   "category": "trees",
@@ -137,7 +137,7 @@
  },
  "ash_2": {
   "file": "trees.ifc",
-  "guid": "0sWzm3HxfCvPZyounqXMRa",
+  "guid": "3M65mST2zMWw_2QAmanjpT",
   "name": "Ash 2 (fresno)",
   "kind": "tree",
   "category": "trees",
@@ -154,7 +154,7 @@
  },
  "ash_3": {
   "file": "trees.ifc",
-  "guid": "2GRueGDE9DvhJbqL8QWaCo",
+  "guid": "05vLzfT$HRzeejVi2tN0k8",
   "name": "Ash 3 (fresno)",
   "kind": "tree",
   "category": "trees",
@@ -171,7 +171,7 @@
  },
  "palm_1": {
   "file": "trees.ifc",
-  "guid": "3KAmkOzybCURAi941EUcT2",
+  "guid": "34T2x$_l1UXuaK_YIgckQV",
   "name": "Canary palm 1 (palmera f\u00e9nix)",
   "kind": "tree",
   "category": "trees",
@@ -188,7 +188,7 @@
  },
  "palm_2": {
   "file": "trees.ifc",
-  "guid": "331z0lihH2cxquuluqy$BX",
+  "guid": "0VQlxBNdDNHO_Oeq0YDU0u",
   "name": "Canary palm 2 (palmera f\u00e9nix)",
   "kind": "tree",
   "category": "trees",
@@ -205,7 +205,7 @@
  },
  "palm_tall": {
   "file": "trees.ifc",
-  "guid": "0NWM8CMqD4exOby1mgvThF",
+  "guid": "0EFgF0ud5HzOLr1khTlW9c",
   "name": "Tall palm (washingtonia)",
   "kind": "tree",
   "category": "trees",
@@ -222,7 +222,7 @@
  },
  "pine_1": {
   "file": "trees.ifc",
-  "guid": "0j$iaVmDDD3QRTryZe5ptM",
+  "guid": "1uo_B_n1TRnALWmPclq9zd",
   "name": "Maritime pine 1 (pino mar\u00edtimo)",
   "kind": "tree",
   "category": "trees",
@@ -239,7 +239,7 @@
  },
  "pine_2": {
   "file": "trees.ifc",
-  "guid": "1g6HVJyQXDbPB7c7F88Vl4",
+  "guid": "0ns6ZgGaHU38mNGJELHmb4",
   "name": "Maritime pine 2 (pino mar\u00edtimo)",
   "kind": "tree",
   "category": "trees",
@@ -256,7 +256,7 @@
  },
  "pine_3": {
   "file": "trees.ifc",
-  "guid": "3uQ_OE5wjF59pw2lqvIftA",
+  "guid": "3Y6zWur05LS93MDmq1bQEr",
   "name": "Maritime pine 3 (pino mar\u00edtimo)",
   "kind": "tree",
   "category": "trees",
@@ -273,7 +273,7 @@
  },
  "poplar": {
   "file": "trees.ifc",
-  "guid": "2qrsrZQkD429qK0H5PcWPy",
+  "guid": "3xrmB9xGXHMBMxwSKIzj7e",
   "name": "Lombardy poplar (\u00e1lamo)",
   "kind": "tree",
   "category": "trees",
@@ -290,7 +290,7 @@
  },
  "young_tree": {
   "file": "trees.ifc",
-  "guid": "0UpYCv7jz4eRMYncwH7xSI",
+  "guid": "1V7LMWj75KY8cJzBU4vCMb",
   "name": "Young street tree",
   "kind": "tree",
   "category": "trees",
@@ -306,7 +306,7 @@
  },
  "bush_round": {
   "file": "plants.ifc",
-  "guid": "2B9NSD9qz7oQZivZ96bc8l",
+  "guid": "1HRyp60X9Pe9N2L1HjLXYL",
   "name": "Bush round",
   "kind": "plant",
   "category": "plants",
@@ -322,7 +322,7 @@
  },
  "bush_flowers": {
   "file": "plants.ifc",
-  "guid": "0RyJ8UJmv3peKQa4ED0_04",
+  "guid": "28cY1YBLHIF9qm1$Xk3RoT",
   "name": "Bush flowers",
   "kind": "plant",
   "category": "plants",
@@ -338,7 +338,7 @@
  },
  "bush_large": {
   "file": "plants.ifc",
-  "guid": "07VkiazyP4XxKfQqvFvzb9",
+  "guid": "0OKU84l29SQOLYlPoA$YZa",
   "name": "Large shrub",
   "kind": "plant",
   "category": "plants",
@@ -354,7 +354,7 @@
  },
  "reeds": {
   "file": "plants.ifc",
-  "guid": "2ivk2M4Gv16u9Hmo0s6ab7",
+  "guid": "0CNjUb5QPVU9BET6RNio0z",
   "name": "Reeds (junco)",
   "kind": "plant",
   "category": "plants",
@@ -370,7 +370,7 @@
  },
  "grass_tuft": {
   "file": "plants.ifc",
-  "guid": "2xZ8FZkYrEL91fLVZieqTU",
+  "guid": "0eRK2XuNXORf0k6bZRmViD",
   "name": "Grass tuft",
   "kind": "plant",
   "category": "plants",
@@ -387,7 +387,7 @@
  },
  "flowers_2": {
   "file": "plants.ifc",
-  "guid": "04yTafXSX68gC$6qRWwG3x",
+  "guid": "2kFU$6WDbJ78qvQcoDLJO8",
   "name": "Flowers 2",
   "kind": "plant",
   "category": "plants",
@@ -403,7 +403,7 @@
  },
  "potted_plant": {
   "file": "plants.ifc",
-  "guid": "22gnwvmiTEdh7qBL6bjw8p",
+  "guid": "16cEi9DtTRrBodLJ8IbSaw",
   "name": "Potted plant",
   "kind": "plant",
   "category": "plants",
@@ -419,7 +419,7 @@
  },
  "rock_1": {
   "file": "plants.ifc",
-  "guid": "0bwHnlZufBpeLfavHym4jT",
+  "guid": "3JKg7r9F5MvPC7zLfjD$bk",
   "name": "Rock 1",
   "kind": "rock",
   "category": "plants",
@@ -435,7 +435,7 @@
  },
  "rock_2": {
   "file": "plants.ifc",
-  "guid": "1HOrLJ4wv8LO$5wDbFg2bh",
+  "guid": "0lbrrY9W5Oce2mLVSHyMTN",
   "name": "Rock 2",
   "kind": "rock",
   "category": "plants",
@@ -451,7 +451,7 @@
  },
  "man_a_standing": {
   "file": "people.ifc",
-  "guid": "2dI_faCwb2PgS1h3ajBj7T",
+  "guid": "04D4IE6g9TM9QRli3fgh2H",
   "name": "Man (shirt), standing",
   "kind": "person",
   "category": "people",
@@ -468,7 +468,7 @@
  },
  "man_a_walking": {
   "file": "people.ifc",
-  "guid": "0TIXw0qjj6Ah8pHR3Uhy$W",
+  "guid": "0r00KnO6LQdBduQkMhNHGx",
   "name": "Man (shirt), walking",
   "kind": "person",
   "category": "people",
@@ -485,7 +485,7 @@
  },
  "man_a_walking_2": {
   "file": "people.ifc",
-  "guid": "3tLXfOCDb18wReX3iaJ1jv",
+  "guid": "3hL1siRvrN6PV_dsdD8DHS",
   "name": "Man (shirt), walking",
   "kind": "person",
   "category": "people",
@@ -502,7 +502,7 @@
  },
  "man_a_sitting": {
   "file": "people.ifc",
-  "guid": "0_ZTjOvbnF3eihrm0o9AN1",
+  "guid": "3$AAS5CY1OwfGxVECaVE$N",
   "name": "Man (shirt), sitting",
   "kind": "person",
   "category": "people",
@@ -519,7 +519,7 @@
  },
  "man_b_standing": {
   "file": "people.ifc",
-  "guid": "1ML8geGsD97RmNkE3_0WUR",
+  "guid": "3RO0KyWKTN6ey6ah6QwRYy",
   "name": "Man (red shirt), standing",
   "kind": "person",
   "category": "people",
@@ -536,7 +536,7 @@
  },
  "man_b_walking": {
   "file": "people.ifc",
-  "guid": "3BsNc2GvL65fOohDtieZte",
+  "guid": "3RmrhXAojL_fYsGoXQpRHL",
   "name": "Man (red shirt), walking",
   "kind": "person",
   "category": "people",
@@ -553,7 +553,7 @@
  },
  "man_b_walking_2": {
   "file": "people.ifc",
-  "guid": "0QNG$czqv31RyqSoIU__PX",
+  "guid": "12pBZLRGTVVfp24eQorLZg",
   "name": "Man (red shirt), walking",
   "kind": "person",
   "category": "people",
@@ -570,7 +570,7 @@
  },
  "man_b_sitting": {
   "file": "people.ifc",
-  "guid": "05R2p_qWP5iwdDFbnA9Tnh",
+  "guid": "3YaZVCIGfJRQRCTBThzgsr",
   "name": "Man (red shirt), sitting",
   "kind": "person",
   "category": "people",
@@ -587,7 +587,7 @@
  },
  "man_sleeves_standing": {
   "file": "people.ifc",
-  "guid": "2cqwyk6lDDDQih21$qJHAA",
+  "guid": "3bjdcJJSnRYeopsoRo4Vrk",
   "name": "Man (green sweater), standing",
   "kind": "person",
   "category": "people",
@@ -604,7 +604,7 @@
  },
  "man_sleeves_walking": {
   "file": "people.ifc",
-  "guid": "3nxcLn4mT3uhMIeO3kyp2e",
+  "guid": "1lUh76zRzIcgGxo_MIEMYQ",
   "name": "Man (green sweater), walking",
   "kind": "person",
   "category": "people",
@@ -621,7 +621,7 @@
  },
  "man_sleeves_walking_2": {
   "file": "people.ifc",
-  "guid": "0rE1bnUk5AxBqbZcP49AkG",
+  "guid": "2tLOraXvnLjOfjSoFg9Y_l",
   "name": "Man (green sweater), walking",
   "kind": "person",
   "category": "people",
@@ -638,7 +638,7 @@
  },
  "man_sleeves_sitting": {
   "file": "people.ifc",
-  "guid": "0NRGMbPHzDhezn92zj8EZr",
+  "guid": "3jRv_08$vU$8pbs3wB$g2P",
   "name": "Man (green sweater), sitting",
   "kind": "person",
   "category": "people",
@@ -655,7 +655,7 @@
  },
  "man_suit_standing": {
   "file": "people.ifc",
-  "guid": "0HzAtB_512FPut9yZ81WGY",
+  "guid": "0d768Cgl9QLh2oY3Q4x01N",
   "name": "Man (dark suit), standing",
   "kind": "person",
   "category": "people",
@@ -672,7 +672,7 @@
  },
  "man_suit_walking": {
   "file": "people.ifc",
-  "guid": "3YfWxiG6r4h8R67dsYH5JW",
+  "guid": "3WTnMXrWXU2vbN0JKVJfGc",
   "name": "Man (dark suit), walking",
   "kind": "person",
   "category": "people",
@@ -689,7 +689,7 @@
  },
  "man_suit_walking_2": {
   "file": "people.ifc",
-  "guid": "1QVPaOp1rB4xnPTzV0FO_$",
+  "guid": "1_Vcort9zHQR44i24mOEzT",
   "name": "Man (dark suit), walking",
   "kind": "person",
   "category": "people",
@@ -706,7 +706,7 @@
  },
  "man_suit_sitting": {
   "file": "people.ifc",
-  "guid": "2Y5rN$Ud96TRpPTiyaq4Si",
+  "guid": "1GK2TFRgTQvx4fSGRQTicN",
   "name": "Man (dark suit), sitting",
   "kind": "person",
   "category": "people",
@@ -723,7 +723,7 @@
  },
  "woman_a_standing": {
   "file": "people.ifc",
-  "guid": "153z1YVHnBVOdqh6p8AovT",
+  "guid": "2i0koEdjzK7QsEj70GGEgK",
   "name": "Woman (jacket), standing",
   "kind": "person",
   "category": "people",
@@ -740,7 +740,7 @@
  },
  "woman_a_walking": {
   "file": "people.ifc",
-  "guid": "1oLpoVvvXFYOYoS$JXehAS",
+  "guid": "25ApqaV4TRpQqMoUV8k0zH",
   "name": "Woman (jacket), walking",
   "kind": "person",
   "category": "people",
@@ -757,7 +757,7 @@
  },
  "woman_a_walking_2": {
   "file": "people.ifc",
-  "guid": "2cuYh_d4nChx9fOYH8izuv",
+  "guid": "3U_nKnpxTNFQDiMrGTZRPd",
   "name": "Woman (jacket), walking",
   "kind": "person",
   "category": "people",
@@ -774,7 +774,7 @@
  },
  "woman_a_sitting": {
   "file": "people.ifc",
-  "guid": "2t_uoF5mL3le_v8eNFb7nO",
+  "guid": "3r397LG2zLqRj3669Ki9Vl",
   "name": "Woman (jacket), sitting",
   "kind": "person",
   "category": "people",
@@ -791,7 +791,7 @@
  },
  "woman_casual_standing": {
   "file": "people.ifc",
-  "guid": "1jroMimjj9FQxWlAdXfhLo",
+  "guid": "1TZjWjb2fK98f$hOt1tYkT",
   "name": "Woman (casual), standing",
   "kind": "person",
   "category": "people",
@@ -808,7 +808,7 @@
  },
  "woman_casual_walking": {
   "file": "people.ifc",
-  "guid": "3LMcVl2TPD0hMX02YWpGnH",
+  "guid": "3yrLxQDpDN2PC08W8vqIMf",
   "name": "Woman (casual), walking",
   "kind": "person",
   "category": "people",
@@ -825,7 +825,7 @@
  },
  "woman_casual_walking_2": {
   "file": "people.ifc",
-  "guid": "3Se5SfGfP9xQBs9g2bxC7Y",
+  "guid": "3cwFBEstHIog4JYrp7hQWJ",
   "name": "Woman (casual), walking",
   "kind": "person",
   "category": "people",
@@ -842,7 +842,7 @@
  },
  "woman_casual_sitting": {
   "file": "people.ifc",
-  "guid": "2qjzr4cWj6iAFOsPRmnd4l",
+  "guid": "00aJ4R5wDHA817ZBzYy$XU",
   "name": "Woman (casual), sitting",
   "kind": "person",
   "category": "people",
@@ -859,7 +859,7 @@
  },
  "woman_dress_standing": {
   "file": "people.ifc",
-  "guid": "12HuaM$950wB6A28tsMoWT",
+  "guid": "1VADn2HvnSjer8H9uLBjRJ",
   "name": "Woman (dress), standing",
   "kind": "person",
   "category": "people",
@@ -876,7 +876,7 @@
  },
  "woman_dress_walking": {
   "file": "people.ifc",
-  "guid": "0xIZLjfqH35OCWDn1FWD8Z",
+  "guid": "0qkNYJ$yvTuwtr0UJt20Uq",
   "name": "Woman (dress), walking",
   "kind": "person",
   "category": "people",
@@ -893,7 +893,7 @@
  },
  "woman_dress_walking_2": {
   "file": "people.ifc",
-  "guid": "1hdUDhlxT3u8$vb9rJzH5t",
+  "guid": "1zeG9n_zbJQ9O728okxawx",
   "name": "Woman (dress), walking",
   "kind": "person",
   "category": "people",
@@ -910,7 +910,7 @@
  },
  "woman_dress_sitting": {
   "file": "people.ifc",
-  "guid": "1Xft4XyoHFnhl04OuMN6aF",
+  "guid": "2zox9Cp8DMRRKh6KM5RqlE",
   "name": "Woman (dress), sitting",
   "kind": "person",
   "category": "people",
@@ -927,7 +927,7 @@
  },
  "woman_tank_standing": {
   "file": "people.ifc",
-  "guid": "3Td0LqaO96E9B6BL4yjNG4",
+  "guid": "11wT6Ay09NuOiacqTeHnU_",
   "name": "Woman (tank top), standing",
   "kind": "person",
   "category": "people",
@@ -944,7 +944,7 @@
  },
  "woman_tank_walking": {
   "file": "people.ifc",
-  "guid": "136oc9$Ev1RAICBFIcSVm1",
+  "guid": "3WFes8MK5LlOab1kI_d0Q6",
   "name": "Woman (tank top), walking",
   "kind": "person",
   "category": "people",
@@ -961,7 +961,7 @@
  },
  "woman_tank_walking_2": {
   "file": "people.ifc",
-  "guid": "2ISxeNmOb3eOiCX3EjQnNx",
+  "guid": "20dYvNTuTI2OdaOYvAy5uM",
   "name": "Woman (tank top), walking",
   "kind": "person",
   "category": "people",
@@ -978,7 +978,7 @@
  },
  "woman_tank_sitting": {
   "file": "people.ifc",
-  "guid": "0qBYzArnD7KQu9hsvaZLgx",
+  "guid": "3pS0kZJoDGnf7FDceSEPyG",
   "name": "Woman (tank top), sitting",
   "kind": "person",
   "category": "people",
@@ -995,7 +995,7 @@
  },
  "casual_standing": {
   "file": "people.ifc",
-  "guid": "2zoicLsmP9zfWRd9y6jS5p",
+  "guid": "0YRf9rW6XRW91NTPk1bJ8a",
   "name": "Young man (red cap), standing",
   "kind": "person",
   "category": "people",
@@ -1012,7 +1012,7 @@
  },
  "casual_walking": {
   "file": "people.ifc",
-  "guid": "3Lg0RUQHnF19wtTEB92NBw",
+  "guid": "22Su8AqgzU2PMJDSqZurVU",
   "name": "Young man (red cap), walking",
   "kind": "person",
   "category": "people",
@@ -1029,7 +1029,7 @@
  },
  "casual_waving": {
   "file": "people.ifc",
-  "guid": "3dvJhYwZbB6OLwvx5B3FHM",
+  "guid": "3DI9K3dvbHRfIKv40AcR42",
   "name": "Young man (red cap), waving",
   "kind": "person",
   "category": "people",
@@ -1046,7 +1046,7 @@
  },
  "hoodie_standing": {
   "file": "people.ifc",
-  "guid": "3R3L4QGP17gfDO24pWJDWh",
+  "guid": "36m3o2WTbKCf6Cf19MhS_g",
   "name": "Teenager (hoodie), standing",
   "kind": "person",
   "category": "people",
@@ -1063,7 +1063,7 @@
  },
  "hoodie_walking": {
   "file": "people.ifc",
-  "guid": "0eLCFpWaj2fASRH$szyukP",
+  "guid": "1ct2h6hQ5PrPTrniPIVI2V",
   "name": "Teenager (hoodie), walking",
   "kind": "person",
   "category": "people",
@@ -1080,7 +1080,7 @@
  },
  "hoodie_waving": {
   "file": "people.ifc",
-  "guid": "2n7NkpSl9Bm8OdE02blQRR",
+  "guid": "1Us$74VC5QKvWRrFty6_fh",
   "name": "Teenager (hoodie), waving",
   "kind": "person",
   "category": "people",
@@ -1097,7 +1097,7 @@
  },
  "woman_anim_a_standing": {
   "file": "people.ifc",
-  "guid": "1YgGHZKXj9yw8TVs7oZoL5",
+  "guid": "09nU97QvXViQisB__4VVs2",
   "name": "Woman (green dress), standing",
   "kind": "person",
   "category": "people",
@@ -1114,7 +1114,7 @@
  },
  "woman_anim_a_walking": {
   "file": "people.ifc",
-  "guid": "2IQzAIUe9EfxCkhnJZyqHU",
+  "guid": "2m_BF8LOnRqub8HgTAFy3x",
   "name": "Woman (green dress), walking",
   "kind": "person",
   "category": "people",
@@ -1131,7 +1131,7 @@
  },
  "woman_anim_a_waving": {
   "file": "people.ifc",
-  "guid": "1e_h361ur149kdsu8krT5y",
+  "guid": "2UMty61q9MDx1mbUyj$yCI",
   "name": "Woman (green dress), waving",
   "kind": "person",
   "category": "people",
@@ -1148,7 +1148,7 @@
  },
  "child_casual": {
   "file": "people.ifc",
-  "guid": "2W4L2DP4L3ax78ySCRXvF$",
+  "guid": "2w6KNU87fJO8YmHCCvUA8j",
   "name": "Child (red cap)",
   "kind": "person",
   "category": "people",
@@ -1165,7 +1165,7 @@
  },
  "child_hoodie": {
   "file": "people.ifc",
-  "guid": "0LPrA6Cw19zPzK0LaYzsz1",
+  "guid": "0jl60yX6vQchTnrpBoTppX",
   "name": "Child (hoodie)",
   "kind": "person",
   "category": "people",
@@ -1182,7 +1182,7 @@
  },
  "woman_red_standing": {
   "file": "people.ifc",
-  "guid": "0QOYqhyUX3U9b5vaXJgWcI",
+  "guid": "01x_C4JWHMtfelkzaNEjJ9",
   "name": "Woman (red top), standing",
   "kind": "person",
   "category": "people",
@@ -1199,7 +1199,7 @@
  },
  "woman_red_walking": {
   "file": "people.ifc",
-  "guid": "32Q8fsMu15hAeALYIKifNq",
+  "guid": "2Sd51P38DHK9AU28tXo_be",
   "name": "Woman (red top), walking",
   "kind": "person",
   "category": "people",
@@ -1216,7 +1216,7 @@
  },
  "woman_red_sitting": {
   "file": "people.ifc",
-  "guid": "1C4Y3yd41CpeybdW6wCVLx",
+  "guid": "36aDRtQMjNq8D1KscHRQQG",
   "name": "Woman (red top), sitting",
   "kind": "person",
   "category": "people",
@@ -1233,7 +1233,7 @@
  },
  "worker_standing": {
   "file": "people.ifc",
-  "guid": "1Ulr$9Lg5Ad8vx7tI6lpaH",
+  "guid": "0lWkHdhzrPzfoMW7i7boJ4",
   "name": "Worker (high-vis)",
   "kind": "person",
   "category": "people",
@@ -1250,7 +1250,7 @@
  },
  "bedDouble": {
   "file": "furniture.ifc",
-  "guid": "23PHZuQYXFWhWCnrQH4DNN",
+  "guid": "0LmxZ64QPHTBT8pJ4mLwEu",
   "name": "Double bed",
   "kind": "furniture",
   "category": "furniture",
@@ -1266,7 +1266,7 @@
  },
  "bedSingle": {
   "file": "furniture.ifc",
-  "guid": "1ymueDEADBRe7GcZmINyT8",
+  "guid": "1$jtAvCkzTegWANsuDKmQJ",
   "name": "Single bed",
   "kind": "furniture",
   "category": "furniture",
@@ -1282,7 +1282,7 @@
  },
  "bedBunk": {
   "file": "furniture.ifc",
-  "guid": "06xwmKIO19mOVbUD6QzmTh",
+  "guid": "2myMm69i5H5e8YODnRdE21",
   "name": "Bunk bed",
   "kind": "furniture",
   "category": "furniture",
@@ -1298,7 +1298,7 @@
  },
  "bookcaseOpen": {
   "file": "furniture.ifc",
-  "guid": "1M4AFfJ5L6dRZAf8Serx2v",
+  "guid": "14xc0QrQDNsAjHumwIFKeG",
   "name": "Open bookcase",
   "kind": "furniture",
   "category": "furniture",
@@ -1314,7 +1314,7 @@
  },
  "bookcaseClosedWide": {
   "file": "furniture.ifc",
-  "guid": "3$pPZiF6n5A8yYYjeacYoL",
+  "guid": "2z5EswH3rI1AHNITFZ$uLj",
   "name": "Wide cabinet",
   "kind": "furniture",
   "category": "furniture",
@@ -1330,7 +1330,7 @@
  },
  "chair": {
   "file": "furniture.ifc",
-  "guid": "0imH__I817ceqx4kJonebY",
+  "guid": "2_zrq$$b1K2PG0y58$FjRq",
   "name": "Wooden chair",
   "kind": "furniture",
   "category": "furniture",
@@ -1346,7 +1346,7 @@
  },
  "chairCushion": {
   "file": "furniture.ifc",
-  "guid": "32G7miC6H4rQfzqfX07Fmf",
+  "guid": "2ij6QfD11VhxfyUp8VdK__",
   "name": "Cushioned chair",
   "kind": "furniture",
   "category": "furniture",
@@ -1362,7 +1362,7 @@
  },
  "chairDesk": {
   "file": "furniture.ifc",
-  "guid": "2HsgtLGG1BKROFhGlMIpWi",
+  "guid": "13CUx1iDnJPAa7DeDo6$Iu",
   "name": "Desk chair",
   "kind": "furniture",
   "category": "furniture",
@@ -1378,7 +1378,7 @@
  },
  "chairModernCushion": {
   "file": "furniture.ifc",
-  "guid": "217wh8RVP9R8U4bOopCmzt",
+  "guid": "0T_frx7hTQ0wGTRqwomB8$",
   "name": "Modern chair",
   "kind": "furniture",
   "category": "furniture",
@@ -1394,7 +1394,7 @@
  },
  "desk": {
   "file": "furniture.ifc",
-  "guid": "10VicS4Jv968lAO7h5BG$S",
+  "guid": "0EVANf5XLMg9oWHwCql1kU",
   "name": "Desk",
   "kind": "furniture",
   "category": "furniture",
@@ -1410,7 +1410,7 @@
  },
  "kitchenBar": {
   "file": "furniture.ifc",
-  "guid": "2QxdNZ58D2kh1LXPh4sqmN",
+  "guid": "366H_CMQzV7ef6gR0W4Cwl",
   "name": "Kitchen island",
   "kind": "furniture",
   "category": "furniture",
@@ -1426,7 +1426,7 @@
  },
  "kitchenCabinet": {
   "file": "furniture.ifc",
-  "guid": "1Ew7OBiizAH9Z7xYK7Eiag",
+  "guid": "34P_$Gu_fIIxShr_Q6GQi9",
   "name": "Kitchen base unit",
   "kind": "furniture",
   "category": "furniture",
@@ -1442,7 +1442,7 @@
  },
  "kitchenFridgeLarge": {
   "file": "furniture.ifc",
-  "guid": "1Vznn2x3rFxvAddLL1rWih",
+  "guid": "2tpOx7e8bUwQE6JWqJs7qD",
   "name": "Fridge",
   "kind": "furniture",
   "category": "furniture",
@@ -1458,7 +1458,7 @@
  },
  "kitchenSink": {
   "file": "furniture.ifc",
-  "guid": "1hb9IFEPz2BR1TtR$lCa2J",
+  "guid": "3vtFoK8PjNrurhc04REuUn",
   "name": "Kitchen sink unit",
   "kind": "furniture",
   "category": "furniture",
@@ -1474,7 +1474,7 @@
  },
  "kitchenStove": {
   "file": "furniture.ifc",
-  "guid": "2EeXDSOg12SQtXYYAsxDVD",
+  "guid": "31CWPE4z5SPerMKWyNrHgO",
   "name": "Cooker",
   "kind": "furniture",
   "category": "furniture",
@@ -1490,7 +1490,7 @@
  },
  "lampRoundFloor": {
   "file": "furniture.ifc",
-  "guid": "1$Mkreo_LDeO9UtDUAcBJy",
+  "guid": "0Zjb7jhzDTZemNkAxcrMZi",
   "name": "Floor lamp",
   "kind": "furniture",
   "category": "furniture",
@@ -1506,7 +1506,7 @@
  },
  "loungeChair": {
   "file": "furniture.ifc",
-  "guid": "3dIOHbouH4px_ACMSbmNA3",
+  "guid": "0sJEnIKvnMyeeyZgj03E53",
   "name": "Armchair",
   "kind": "furniture",
   "category": "furniture",
@@ -1522,7 +1522,7 @@
  },
  "loungeDesignChair": {
   "file": "furniture.ifc",
-  "guid": "3j8o4HlknCTfAaCo7chGVV",
+  "guid": "15TEQpsbDUZO3giMDb_Xy7",
   "name": "Lounge chair",
   "kind": "furniture",
   "category": "furniture",
@@ -1538,7 +1538,7 @@
  },
  "loungeDesignSofa": {
   "file": "furniture.ifc",
-  "guid": "1TirP70xbBNuQwpQCpWyk8",
+  "guid": "1uKSOlLZPNzheBwusX5FR_",
   "name": "Design sofa",
   "kind": "furniture",
   "category": "furniture",
@@ -1554,7 +1554,7 @@
  },
  "loungeSofa": {
   "file": "furniture.ifc",
-  "guid": "3zKkWmsffEERhcwqv3Q_vA",
+  "guid": "1kA7G9NZ1LOQ3IDQ72cYW1",
   "name": "Sofa",
   "kind": "furniture",
   "category": "furniture",
@@ -1570,7 +1570,7 @@
  },
  "loungeSofaCorner": {
   "file": "furniture.ifc",
-  "guid": "01YwnGMQj2cQmVTJ8lXED1",
+  "guid": "1s0DaRxPXJvu14KY0oC_mT",
   "name": "Corner sofa",
   "kind": "furniture",
   "category": "furniture",
@@ -1586,7 +1586,7 @@
  },
  "loungeSofaLong": {
   "file": "furniture.ifc",
-  "guid": "1Z_5tra6L3KeXx5CNL_c9B",
+  "guid": "2wZATaTvTUegxXt1uKCqIl",
   "name": "Long sofa",
   "kind": "furniture",
   "category": "furniture",
@@ -1602,7 +1602,7 @@
  },
  "rugRectangle": {
   "file": "furniture.ifc",
-  "guid": "2HxmiWlVHBIeQiZ$wR_YC3",
+  "guid": "3TfHYxdQnHlPxW1hsm$Wms",
   "name": "Rug",
   "kind": "furniture",
   "category": "furniture",
@@ -1618,7 +1618,7 @@
  },
  "rugRound": {
   "file": "furniture.ifc",
-  "guid": "2kYSgEjJz0JuYN4OFuMehe",
+  "guid": "2zAbFKq8HSqhU842TIdpPy",
   "name": "Round rug",
   "kind": "furniture",
   "category": "furniture",
@@ -1634,7 +1634,7 @@
  },
  "sideTable": {
   "file": "furniture.ifc",
-  "guid": "3etn7kWsLCyR201jEi$$yv",
+  "guid": "26qa2ks7rMDgCZLa_zJssR",
   "name": "Side table",
   "kind": "furniture",
   "category": "furniture",
@@ -1650,7 +1650,7 @@
  },
  "stoolBar": {
   "file": "furniture.ifc",
-  "guid": "2L21AB_fz51wnAndHY0JFM",
+  "guid": "0n9vCBm4LNvwjHGxnbJhoO",
   "name": "Bar stool",
   "kind": "furniture",
   "category": "furniture",
@@ -1666,7 +1666,7 @@
  },
  "table": {
   "file": "furniture.ifc",
-  "guid": "2Gd6BfzkD1aOXQDf1jF1dF",
+  "guid": "2p8OayO2zVbBURM_9J0u9W",
   "name": "Dining table",
   "kind": "furniture",
   "category": "furniture",
@@ -1682,7 +1682,7 @@
  },
  "tableCoffee": {
   "file": "furniture.ifc",
-  "guid": "1aHbMad3H5pB44qjCvyx0p",
+  "guid": "37deqUcc5VRujNL3OiAiks",
   "name": "Coffee table",
   "kind": "furniture",
   "category": "furniture",
@@ -1698,7 +1698,7 @@
  },
  "tableRound": {
   "file": "furniture.ifc",
-  "guid": "2rfslq1LL7YQccCb3dmPVX",
+  "guid": "0xMh0oT4PGvQUgzwl0bn1Q",
   "name": "Round table",
   "kind": "furniture",
   "category": "furniture",
@@ -1714,7 +1714,7 @@
  },
  "tableCross": {
   "file": "furniture.ifc",
-  "guid": "2Ev9rLpzjA$B_b3AyMds8V",
+  "guid": "2oUyAYaU9V8RvNXz9T1EAx",
   "name": "Long table",
   "kind": "furniture",
   "category": "furniture",
@@ -1730,7 +1730,7 @@
  },
  "televisionModern": {
   "file": "furniture.ifc",
-  "guid": "2UUz8ne6LACfzk$65d_N6i",
+  "guid": "0Jmj5uqWrGffLRHHQm67fi",
   "name": "Television",
   "kind": "furniture",
   "category": "furniture",
@@ -1746,7 +1746,7 @@
  },
  "toilet": {
   "file": "furniture.ifc",
-  "guid": "1dRUj7$On9Bviv2q2C8sYJ",
+  "guid": "1FrK4io_XPNhvC96Xxhoog",
   "name": "WC",
   "kind": "furniture",
   "category": "furniture",
@@ -1762,7 +1762,7 @@
  },
  "bathroomSink": {
   "file": "furniture.ifc",
-  "guid": "2EdtH_pkv9owQUxkLcbE0M",
+  "guid": "17L7U71orSs9_XWLTEm7tL",
   "name": "Washbasin",
   "kind": "furniture",
   "category": "furniture",
@@ -1778,7 +1778,7 @@
  },
  "shower": {
   "file": "furniture.ifc",
-  "guid": "2yZhqjRQf6iwMyXp6R0bi2",
+  "guid": "0BCLU4lszQtggmkBRfhYaT",
   "name": "Shower",
   "kind": "furniture",
   "category": "furniture",
@@ -1794,7 +1794,7 @@
  },
  "bathtub": {
   "file": "furniture.ifc",
-  "guid": "1nGb$lqnbD9OUAvwpLwRmB",
+  "guid": "1HT2YDlyzNLwSahR$hlhF3",
   "name": "Bathtub",
   "kind": "furniture",
   "category": "furniture",
@@ -1810,7 +1810,7 @@
  },
  "washer": {
   "file": "furniture.ifc",
-  "guid": "29tnc5_4XDMO518cZKOw0k",
+  "guid": "2Jk6MuzYfQ8fBJQw$adlCI",
   "name": "Washing machine",
   "kind": "furniture",
   "category": "furniture",
@@ -1826,7 +1826,7 @@
  },
  "computerScreen": {
   "file": "furniture.ifc",
-  "guid": "2w_n$Jn1fDVwf6zZF_7KrR",
+  "guid": "148wBzkLbMO9yhhGkZYGGS",
   "name": "Computer screen",
   "kind": "furniture",
   "category": "furniture",
@@ -1842,7 +1842,7 @@
  },
  "books": {
   "file": "furniture.ifc",
-  "guid": "13pIvi_HH0qgBdDHuLWTDF",
+  "guid": "337BXHMvPMPeLVQnQFspmF",
   "name": "Books",
   "kind": "furniture",
   "category": "furniture",
@@ -1858,7 +1858,7 @@
  },
  "cabinetTelevision": {
   "file": "furniture.ifc",
-  "guid": "0tbf6mhBf70w5BJroKnZMY",
+  "guid": "2ryyNsHQbUYPEB7Wn6ZDYC",
   "name": "TV cabinet",
   "kind": "furniture",
   "category": "furniture",
@@ -1874,7 +1874,7 @@
  },
  "trashcan": {
   "file": "furniture.ifc",
-  "guid": "3XEb2u66X7ZRavz4KMhVbT",
+  "guid": "2833BwD0zQvQAxecNvqn37",
   "name": "Bin",
   "kind": "furniture",
   "category": "furniture",
@@ -1890,7 +1890,7 @@
  },
  "display_fruit": {
   "file": "furniture.ifc",
-  "guid": "1yetBfyIXEl9tpBOz_0I87",
+  "guid": "1G9K$InCnPCx$9RzCP59AK",
   "name": "Fruit display",
   "kind": "furniture",
   "category": "furniture",
@@ -1906,7 +1906,7 @@
  },
  "display_bread": {
   "file": "furniture.ifc",
-  "guid": "2iE1KolJDEM8SIMOF6YODp",
+  "guid": "0aokB_9TLP3xYqdmz1YaA3",
   "name": "Bread display",
   "kind": "furniture",
   "category": "furniture",
@@ -1922,7 +1922,7 @@
  },
  "shelf_boxes": {
   "file": "furniture.ifc",
-  "guid": "1Dcp6WlZH6twwA5oGeie2k",
+  "guid": "100$Oil2bVWRKtpOZxuZK$",
   "name": "Shop shelf",
   "kind": "furniture",
   "category": "furniture",
@@ -1938,7 +1938,7 @@
  },
  "cash_register": {
   "file": "furniture.ifc",
-  "guid": "1YpYZaMpfCc9JCu1FwZ0UJ",
+  "guid": "1sgIHI2RTVIuhGQFLGouoW",
   "name": "Cash desk",
   "kind": "furniture",
   "category": "furniture",
@@ -1954,7 +1954,7 @@
  },
  "freezer": {
   "file": "furniture.ifc",
-  "guid": "3aPoSMz8n8tvTmflbrEpS4",
+  "guid": "3vVmS4A0LQaAG01EfLoIYK",
   "name": "Chiller",
   "kind": "furniture",
   "category": "furniture",
@@ -1970,7 +1970,7 @@
  },
  "street_lamp_01": {
   "file": "street.ifc",
-  "guid": "2DGlms7VD05A7mtGHcCzVl",
+  "guid": "1RWrD_0wXKEgQadlx$GWVe",
   "name": "Street lamp (classic)",
   "kind": "street",
   "category": "street",
@@ -1986,7 +1986,7 @@
  },
  "street_lamp_02": {
   "file": "street.ifc",
-  "guid": "0zzJgg9ZHDEgaH3GTnGHUZ",
+  "guid": "2TaIM3Ds1JzxClcj42qlI0",
   "name": "Street lamp (double)",
   "kind": "street",
   "category": "street",
@@ -2002,14 +2002,14 @@
  },
  "painted_wooden_bench": {
   "file": "street.ifc",
-  "guid": "0J8oQYWlTA5fspsfB7S5bt",
+  "guid": "0Q97uAEM9PSxQgFJhsv0mb",
   "name": "Wooden bench",
   "kind": "street",
   "category": "street",
   "size": [
-   1.9,
-   0.81,
-   1.45
+   1.179,
+   0.503,
+   0.9
   ],
   "triangles": 630,
   "tags": [
@@ -2018,7 +2018,7 @@
  },
  "outdoor_table_chair_set_01": {
   "file": "street.ifc",
-  "guid": "0501uXXJHB_90KtSE7hJT2",
+  "guid": "23sl80fubQ4QABRnDM1bdC",
   "name": "Caf\u00e9 table and chairs",
   "kind": "street",
   "category": "street",
@@ -2034,7 +2034,7 @@
  },
  "steel_frame_shelves_01": {
   "file": "street.ifc",
-  "guid": "0uuEXOwh90qPaPXCmM_hC_",
+  "guid": "3Ccrjyk9bORwCJ3ufEIRkV",
   "name": "Steel shelving",
   "kind": "street",
   "category": "street",
@@ -2050,7 +2050,7 @@
  },
  "wooden_bookshelf_worn": {
   "file": "street.ifc",
-  "guid": "2hvR900xH8$A090JIaeadN",
+  "guid": "17aER2YzTSbhm_TtLrqS3h",
   "name": "Library bookshelf",
   "kind": "street",
   "category": "street",
@@ -2066,7 +2066,7 @@
  },
  "detail_parasol_a": {
   "file": "street.ifc",
-  "guid": "0chxAPQxH2d88_BadGyC33",
+  "guid": "3M2NI_dirVWf_8DFks_l$v",
   "name": "Parasol",
   "kind": "street",
   "category": "street",
@@ -2083,7 +2083,7 @@
  },
  "detail_parasol_b": {
   "file": "street.ifc",
-  "guid": "0A95ZhLgP9pR8X6i9UTW7u",
+  "guid": "3SMRzGbBnMTAin1Se2m9IJ",
   "name": "Parasol, square",
   "kind": "street",
   "category": "street",
@@ -2100,14 +2100,14 @@
  },
  "park_bench": {
   "file": "street.ifc",
-  "guid": "1pFLGDGAnBSfeM7TTExQYu",
-  "name": "Park bench",
+  "guid": "0T3QyDEirQUvauchdiaqeZ",
+  "name": "Garden seat",
   "kind": "street",
   "category": "street",
   "size": [
-   1.9,
-   0.95,
-   2.232
+   0.766,
+   0.383,
+   0.9
   ],
   "triangles": 170,
   "tags": [
@@ -2117,14 +2117,14 @@
  },
  "park_benchcushion": {
   "file": "street.ifc",
-  "guid": "3Q5CBJLDP85fEgr2It82bD",
-  "name": "Bench with cushion",
+  "guid": "2UPK0R5xzPKxcjrV5og6rb",
+  "name": "Garden seat with cushion",
   "kind": "street",
   "category": "street",
   "size": [
-   1.9,
-   0.95,
-   2.185
+   0.783,
+   0.391,
+   0.9
   ],
   "triangles": 196,
   "tags": [
@@ -2134,7 +2134,7 @@
  },
  "sedan": {
   "file": "vehicles.ifc",
-  "guid": "3Dnw0COkT7Ye7QMwuuDttx",
+  "guid": "106fw5VkTSZv3y71e8GSn4",
   "name": "Car (sedan)",
   "kind": "vehicle",
   "category": "vehicles",
@@ -2150,7 +2150,7 @@
  },
  "suv": {
   "file": "vehicles.ifc",
-  "guid": "2XViEwwq5E2Qza48EiHUWS",
+  "guid": "2hLBteo9nJk9MkaCaTEBMo",
   "name": "Car (SUV)",
   "kind": "vehicle",
   "category": "vehicles",
@@ -2166,7 +2166,7 @@
  },
  "taxi": {
   "file": "vehicles.ifc",
-  "guid": "0l9GWhi796ERX2CdWuqPch",
+  "guid": "3egppS1$DMkRx0yx7qjyF2",
   "name": "Taxi",
   "kind": "vehicle",
   "category": "vehicles",
@@ -2182,7 +2182,7 @@
  },
  "van": {
   "file": "vehicles.ifc",
-  "guid": "36RB7xVLDDleXu_YdY4SG5",
+  "guid": "0jRo859RjLFglRiFo6CFJg",
   "name": "Van",
   "kind": "vehicle",
   "category": "vehicles",
@@ -2198,7 +2198,7 @@
  },
  "delivery": {
   "file": "vehicles.ifc",
-  "guid": "2DGXAqk_n6nQePakYKIL93",
+  "guid": "1n8Lrim$jPLextC0dRnZMS",
   "name": "Delivery truck",
   "kind": "vehicle",
   "category": "vehicles",
@@ -2214,7 +2214,7 @@
  },
  "hatchback_sports": {
   "file": "vehicles.ifc",
-  "guid": "0grcJDTAP38fEYdcpRRv9W",
+  "guid": "3R2OmbiXnJ2vZTuKGxEXgQ",
   "name": "Car (hatchback)",
   "kind": "vehicle",
   "category": "vehicles",
@@ -2230,7 +2230,7 @@
  },
  "suv_luxury": {
   "file": "vehicles.ifc",
-  "guid": "0MiKdI3Er1Dx5ryrHPK2qB",
+  "guid": "05kO8qdpbMdekn_lhq43ZC",
   "name": "Car (estate)",
   "kind": "vehicle",
   "category": "vehicles",
@@ -2246,7 +2246,7 @@
  },
  "truck": {
   "file": "vehicles.ifc",
-  "guid": "0id9DFTMn5GxAbx5kIod0L",
+  "guid": "1z2mTlHRzLCBrVo5f3zqCe",
   "name": "Lorry",
   "kind": "vehicle",
   "category": "vehicles",
@@ -2262,7 +2262,7 @@
  },
  "garbage_truck": {
   "file": "vehicles.ifc",
-  "guid": "26zcGSlwb9U8y1umO$nIuG",
+  "guid": "0vuz8aJ8vG59J5yUj5W2LV",
   "name": "Refuse truck",
   "kind": "vehicle",
   "category": "vehicles",
@@ -2278,7 +2278,7 @@
  },
  "boat_sail_a": {
   "file": "vehicles.ifc",
-  "guid": "0DVHBb1gj0vxHmtGV$48uR",
+  "guid": "0IZP3ieQ9UCOEQkxBg0lBq",
   "name": "Sailing boat",
   "kind": "boat",
   "category": "vehicles",
@@ -2294,7 +2294,7 @@
  },
  "boat_sail_b": {
   "file": "vehicles.ifc",
-  "guid": "3MQkRcsjHFj8QyRlhiSEVX",
+  "guid": "2Za7wd6L9RFQRUYnTkcZXf",
   "name": "Sailing boat, small",
   "kind": "boat",
   "category": "vehicles",
@@ -2310,7 +2310,7 @@
  },
  "boat_fishing_small": {
   "file": "vehicles.ifc",
-  "guid": "0L5gmPpOn9GvXlgOZ5Daxu",
+  "guid": "0R2R6yp9bO6Az3gugjMvJ2",
   "name": "Fishing boat",
   "kind": "boat",
   "category": "vehicles",
@@ -2326,7 +2326,7 @@
  },
  "boat_row_small": {
   "file": "vehicles.ifc",
-  "guid": "0P_LCjjOP35vglh0n$_hmW",
+  "guid": "2vtCL83kjNpO57b2ZzafV5",
   "name": "Rowing boat",
   "kind": "boat",
   "category": "vehicles",
@@ -2342,7 +2342,7 @@
  },
  "boat_row_large": {
   "file": "vehicles.ifc",
-  "guid": "3zCMEMjbzBkh$x1r0a35WE",
+  "guid": "2vwKcf1_vPl8XeI17zvLmx",
   "name": "Launch",
   "kind": "boat",
   "category": "vehicles",
@@ -2358,7 +2358,7 @@
  },
  "boat_tug_a": {
   "file": "vehicles.ifc",
-  "guid": "0yQArPKFj32e4wsCVW_PKD",
+  "guid": "1UZsFm$HDNJgs9BIfz_bta",
   "name": "Tug",
   "kind": "boat",
   "category": "vehicles",
@@ -2374,7 +2374,7 @@
  },
  "ship_cargo_a": {
   "file": "vehicles.ifc",
-  "guid": "1Db6_W8IP5QxqB37u9551V",
+  "guid": "3wcgTqlx5MTx2JsxgoqTFt",
   "name": "Container ship",
   "kind": "boat",
   "category": "vehicles",
@@ -2390,7 +2390,7 @@
  },
  "ship_cargo_b": {
   "file": "vehicles.ifc",
-  "guid": "0yDsKxAT56y8mphrWsZONf",
+  "guid": "3YCDQ2UsbR5vlFysXIlRLC",
   "name": "Cargo ship",
   "kind": "boat",
   "category": "vehicles",
@@ -2406,7 +2406,7 @@
  },
  "cargo_container_a": {
   "file": "vehicles.ifc",
-  "guid": "2N0hplfJb3dQcNFB03cSoD",
+  "guid": "0lmZa9r0nTYuwaMv9n2NOX",
   "name": "Container 40 ft",
   "kind": "boat",
   "category": "vehicles",
@@ -2422,7 +2422,7 @@
  },
  "cargo_container_b": {
   "file": "vehicles.ifc",
-  "guid": "0HuOUVbjTBtvB4$BtCFdBy",
+  "guid": "3y9ssB9ZHLzg1zsEVudiuO",
   "name": "Container 20 ft",
   "kind": "boat",
   "category": "vehicles",
@@ -2438,7 +2438,7 @@
  },
  "cargo_pile_a": {
   "file": "vehicles.ifc",
-  "guid": "2THXnCD1fEow4p3wBxSPpk",
+  "guid": "24QTyNc35JUgzgM$8NXEDy",
   "name": "Container stack",
   "kind": "boat",
   "category": "vehicles",
@@ -2454,7 +2454,7 @@
  },
  "buoy": {
   "file": "vehicles.ifc",
-  "guid": "2f3k9Ibp57pu$Syn1ikrop",
+  "guid": "3yXR2TT6rJfwvEWdhi1hEu",
   "name": "Buoy",
   "kind": "boat",
   "category": "vehicles",
@@ -2470,7 +2470,7 @@
  },
  "train_locomotive_passenger_a": {
   "file": "vehicles.ifc",
-  "guid": "0L4ThbjAv2EOF6lq_k9qtD",
+  "guid": "3c94If71rSswngEa0yi5FL",
   "name": "Passenger locomotive",
   "kind": "vehicle",
   "category": "vehicles",
@@ -2486,7 +2486,7 @@
  },
  "train_electric_city_a": {
   "file": "vehicles.ifc",
-  "guid": "2IH7$FEvHDZx0NBDkKeFBq",
+  "guid": "0TNe$6IlXJaADrbDrgSzHW",
   "name": "Commuter train car",
   "kind": "vehicle",
   "category": "vehicles",
@@ -2502,7 +2502,7 @@
  },
  "train_electric_city_b": {
   "file": "vehicles.ifc",
-  "guid": "3hq_CBGXT3i97mvBEaHg62",
+  "guid": "21$kqCzrnMW8mS9Xy8qzMR",
   "name": "Commuter train car, end",
   "kind": "vehicle",
   "category": "vehicles",
@@ -2518,7 +2518,7 @@
  },
  "train_tram_modern": {
   "file": "vehicles.ifc",
-  "guid": "0CREO97$j9HQPBfjPfviRN",
+  "guid": "1u4tMv5V9RRA24dcWdtlmi",
   "name": "Tram",
   "kind": "vehicle",
   "category": "vehicles",
@@ -2534,7 +2534,7 @@
  },
  "train_tram_classic": {
   "file": "vehicles.ifc",
-  "guid": "1BVm8EcRD9KxacOH3g6ZGs",
+  "guid": "2lLOT8sJDMfPrwWqMdcURF",
   "name": "Heritage tram",
   "kind": "vehicle",
   "category": "vehicles",
@@ -2550,7 +2550,7 @@
  },
  "train_carriage_box": {
   "file": "vehicles.ifc",
-  "guid": "2qCXCHSpT3IOcmNAQPBz1Z",
+  "guid": "0KQofKrR5JP9Rk5Vmq9EbW",
   "name": "Freight wagon",
   "kind": "vehicle",
   "category": "vehicles",

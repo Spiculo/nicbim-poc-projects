@@ -14,6 +14,7 @@ import json
 import math
 import pathlib
 import sys
+import uuid
 
 import ifcopenshell
 import ifcopenshell.api.context
@@ -111,10 +112,16 @@ def _symbol(parts, kind: str, symbol: str):
 
 # ---------------------------------------------------------------- IFC
 
+def stable_guid(key: str) -> str:
+    """The same GlobalId for the same asset on every build, so a rebuild does not change every file."""
+    return ifcopenshell.guid.compress(uuid.uuid5(uuid.NAMESPACE_URL, f"nicbim-poc/entourage/{key}").hex)
+
+
 class Library:
     def __init__(self, name: str):
         f = ifcopenshell.api.project.create_file(version="IFC4")
-        ifcopenshell.api.root.create_entity(f, ifc_class="IfcProject", name=f"POC entourage: {name}")
+        project = ifcopenshell.api.root.create_entity(f, ifc_class="IfcProject", name=f"POC entourage: {name}")
+        project.GlobalId = stable_guid(f"project/{name}")
         ifcopenshell.api.unit.assign_unit(f)  # millimetres, like new NicBim projects
         model = ifcopenshell.api.context.add_context(f, context_type="Model")
         plan = ifcopenshell.api.context.add_context(f, context_type="Plan")
@@ -123,6 +130,8 @@ class Library:
         self.annotation = ifcopenshell.api.context.add_context(f, context_type="Plan", context_identifier="Annotation",
                                                                 target_view="PLAN_VIEW", parent=plan)
         self.lib = ifcopenshell.api.root.create_entity(f, ifc_class="IfcProjectLibrary", name=f"POC entourage: {name}")
+        self.lib.GlobalId = stable_guid(f"library/{name}")
+        self.name = name
         self.f = f
         self.styles = {}
         self.types = []
@@ -161,6 +170,7 @@ class Library:
         maps = [f.createIfcRepresentationMap(origin, body), f.createIfcRepresentationMap(origin, plan)]
         ifc_class, element_type = CLASSES[kind]
         t = ifcopenshell.api.root.create_entity(f, ifc_class=ifc_class, name=name, predefined_type="USERDEFINED")
+        t.GlobalId = stable_guid(f"type/{asset_id}")
         t.ElementType = element_type
         t.Description = description
         t.Tag = asset_id
@@ -169,7 +179,7 @@ class Library:
         return t.GlobalId
 
     def write(self, path: pathlib.Path) -> None:
-        self.f.createIfcRelDeclares(ifcopenshell.guid.new(), None, None, None, self.lib, self.types)
+        self.f.createIfcRelDeclares(stable_guid(f"declares/{self.name}"), None, None, None, self.lib, self.types)
         self.f.write(str(path))
 
 
