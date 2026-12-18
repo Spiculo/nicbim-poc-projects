@@ -1,0 +1,16 @@
+# Decisions: Club Neptuno
+
+Project decisions. Repository-wide decisions are in `docs/decisions.md` at the root.
+
+| ID | Date | Decision | Why | Status |
+|---|---|---|---|---|
+| N1 | 2026-12-17 | **The real lot.** The model uses the OpenStreetMap area "Club Neptuno" (4,571 m²) and a grid at 22.97° along Piedras. The main block ends on a straight line 83 m from Piedras; the annex takes the north-west corner. | The building must sit on its real block. A straight north side avoids sliver walls where the lot edge bends. | Decided |
+| N2 | 2026-12-17 | **Keep the 1945 structure and walls.** The existing walls, slabs, frame and pool tanks are modelled with status existing; only the ground-floor walls on Piedras and Cuestas, the level 1 wall on Cuestas, the level 4 walls on Piedras and Monteverde and the roof over the garden are demolished. | Lower cost and waste; the building keeps its memory. The renovation purpose shows the demolition. | Decided |
+| N3 | 2026-12-17 | **Facade B, ceramic fins on a glass base.** Options A (glass skin) and C (tile screen) stay as NicBim design options. | See [options.md](options.md). | Decided |
+| N4 | 2026-12-17 | **The program stacks up.** Water on the ground floor, gyms on level 1, the sports hall on levels 2 and 3, studios and a library on Piedras, homes and the public garden on level 4. | The heaviest public use stays at street level; the homes get light and quiet; the garden gets the port view. | Decided |
+| N5 | 2026-12-17 | **Fifteen homes**: eight on Cuestas (66–97 m²), six on the north side (84–136 m²), one at the north-east corner. | A first try with four homes on the north side gave 200–250 m² flats, too big for social housing. | Decided |
+| N6 | 2026-12-17 | **A day centre with its own door**, in the north annex on Monteverde. | People who sleep against the club's walls today get a place inside, without crossing the pool entrance. | Decided |
+| N7 | 2026-12-17 | **The streets are graded** (root P31): 20 cm below the ground floor on Piedras, falling 1.2 % towards the port; a masonry plinth closes the gap on the north side. | The raw surface model buried the Piedras corner 3.5 m and left the north edge 1.9 m in the air. | Decided |
+| N8 | 2026-12-17 | **Built-in oak benches** along the canopy, on Cuestas, in the changing rooms and in the garden. | The brief asks for a covered entrance with seats; long benches are part of the building, and the library's benches were the wrong shape. | Decided |
+| N9 | 2026-12-18 | **Drawings**: plans at 1:250 (two per A1 sheet), sections and street elevations at 1:200, the site plan at 1:1000 (the OpenStreetMap map in the Pool colours, root finding F23), the facade section at 1:50. Floor plans hide the terrain mesh, the city meshes and parked cars; sections look 6 m past the cut, elevations 9–13 m. | Readable sheets, and drawings that generate in seconds (root finding F19). | Decided |
+| N10 | 2026-12-18 | **Renders at 10:30 on a January morning.** The Piedras front faces south-south-east and is in shade most of the day; an earlier sun (08:30) was tried and changed little. Renders get a light grade and the line drawing laid over them. | True to the place; the line overlay keeps the fins and edges clear in shade. | Decided |
