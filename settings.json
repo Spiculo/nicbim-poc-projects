@@ -6524,9 +6524,20 @@
  "sea_level": 0.0,
  "selection_criteria": {},
  "selection_sets": {},
- "sheet_files": [],
+ "sheet_files": [
+  "874a4e84ba6340e7561cda45ef57816dc1e2d94c.png"
+ ],
  "sheet_paper": "A1",
- "sheet_purposes": {},
+ "sheet_purposes": {
+  "A-100": "Pool presentation",
+  "A-101": "Pool presentation",
+  "A-102": "Pool presentation",
+  "A-103": "Pool presentation",
+  "A-201": "Pool presentation",
+  "A-301": "Pool presentation",
+  "A-401": "Pool renovation",
+  "A-501": "Pool presentation"
+ },
  "sheet_sets": {},
  "sketch_solver": "libslvs",
  "stair_arrow": "top",

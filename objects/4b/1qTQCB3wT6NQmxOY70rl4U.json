@@ -1,1 +1,1 @@
-{"a":{"GlobalId":"1qTQCB3wT6NQmxOY70rl4U","HasProperties":[{"@n":"4c11a64302398c86eebc436abfe79c6c"},{"@n":"8f0a3c61c732f26b8932bcd0ca60697e"},{"@n":"b8827b2cfe451b1bfa6c76eeda230c01"}],"Name":"EPset_Drawing"},"t":"IfcPropertySet"}
+{"a":{"GlobalId":"1qTQCB3wT6NQmxOY70rl4U","HasProperties":[{"@n":"4c11a64302398c86eebc436abfe79c6c"},{"a":{"Name":"HumanScale","NominalValue":{"@t":"IfcLabel","v":"1:100"}},"t":"IfcPropertySingleValue"},{"a":{"Name":"Scale","NominalValue":{"@t":"IfcLabel","v":"1/100"}},"t":"IfcPropertySingleValue"}],"Name":"EPset_Drawing"},"t":"IfcPropertySet"}
