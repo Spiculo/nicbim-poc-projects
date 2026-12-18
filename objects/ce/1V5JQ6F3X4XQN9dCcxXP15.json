@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"1V5JQ6F3X4XQN9dCcxXP15","RelatedObjects":[{"@o":"2qlt5BpLDCkRoBjJZbvSXc"}],"RelatingMaterial":{"a":{"LayerSetName":"Deck 80","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":80.0,"Material":{"@n":"33981b5888c271c1a6a4507ac8778f58"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

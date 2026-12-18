@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3SpioAhCr6WBybETym6N3j","RelatedObjects":[{"@o":"2$Qb_mQzTCwecAQ9gqiw9Z"}],"RelatingMaterial":{"a":{"LayerSetName":"Court 50","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":50.0,"Material":{"@n":"7d2ea53c53dd387d7c60c31082741cf3"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

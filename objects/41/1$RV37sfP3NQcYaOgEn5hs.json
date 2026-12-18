@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"1$RV37sfP3NQcYaOgEn5hs","RelatedObjects":[{"@o":"1ELEQhXDD7mQqqlktrw3Od"}],"RelatingMaterial":{"a":{"LayerSetName":"Pool tank 300","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":300.0,"Material":{"@n":"0d4e27902ce890ad5603cd5ccf5392b0"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

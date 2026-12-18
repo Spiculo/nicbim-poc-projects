@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3Cub_pTzb0CQZn$gifI6vm","RelatedObjects":[{"@o":"0wpY$kd2n02eOXwynJQQK$"}],"RelatingMaterial":{"a":{"LayerSetName":"Blue partition 150","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":150.0,"Material":{"@n":"93965e074dfdc14af27bfca392151580"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

@@ -1,0 +1,1 @@
+{"e":{"a":{"Name":"Ballast","Side":"BOTH","Styles":[{"a":{"ReflectanceMethod":"MATT","SpecularHighlight":{"@t":"IfcSpecularRoughness","v":1.0},"SurfaceColour":{"a":{"Blue":0.5254901960784314,"Green":0.5607843137254902,"Red":0.5843137254901961},"t":"IfcColourRgb"},"Transparency":0.0},"t":"IfcSurfaceStyleRendering"}]},"t":"IfcSurfaceStyle"},"n":1}

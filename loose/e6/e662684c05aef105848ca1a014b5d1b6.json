@@ -1,0 +1,1 @@
+{"e":{"a":{"Name":"Sand","Side":"BOTH","Styles":[{"a":{"ReflectanceMethod":"MATT","SpecularHighlight":{"@t":"IfcSpecularRoughness","v":1.0},"SurfaceColour":{"a":{"Blue":0.7137254901960784,"Green":0.8431372549019608,"Red":0.9019607843137255},"t":"IfcColourRgb"},"Transparency":0.0},"t":"IfcSurfaceStyleRendering"}]},"t":"IfcSurfaceStyle"},"n":1}

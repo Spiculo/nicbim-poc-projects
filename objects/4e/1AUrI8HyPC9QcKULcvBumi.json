@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"1AUrI8HyPC9QcKULcvBumi","RelatedObjects":[{"@o":"3JtrP6mOH50hpYIU$2MVli"}],"RelatingMaterial":{"a":{"LayerSetName":"Slab 300","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":300.0,"Material":{"@n":"df737322abee5a2f52e31aaa6191afd5"},"Priority":80},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
