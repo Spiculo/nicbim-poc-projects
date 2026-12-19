@@ -6549,7 +6549,9 @@
   "A-201": "Pool presentation",
   "A-301": "Pool presentation",
   "A-401": "Pool renovation",
-  "A-501": "Pool presentation"
+  "A-501": "Pool presentation",
+  "A-502": "Pool presentation",
+  "A-601": "Pool presentation"
  },
  "sheet_sets": {},
  "sketch_solver": "libslvs",
