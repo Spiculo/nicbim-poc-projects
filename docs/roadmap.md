@@ -17,8 +17,8 @@ The phases of the programme. Each project also has its own roadmap in `projects/
 | 0 | Set-up | Workflow, rules, decisions, graphic standard, project template | These docs are on `main` | **Done** |
 | 1 | Graphic standard in NicBim | Project fonts in NicBim (D389); identity fonts in `standards/fonts`; each project sets its identity from `identity.json` (the shared template was replaced by per-project identities, P16) | Fonts print in sheet PDFs | **Done** |
 | 2 | Choose the projects | All six go ahead (P24) | Q1 closed | **Done** |
-| 3 | Repository tooling | `tools/nbkit` (build scripts, renders, booklets) done; still planned: `.gitattributes` for `projects/*/model/**`, a scope check for commits | A commit that breaks the scope rule fails the check | In progress |
-| 4 | First project | F, Club Neptuno: model, options, drawings, sheets, renders, booklet | Release `concept-v1` mirrored (from the local repository, P19), outputs committed, tagged | In progress |
+| 3 | Repository tooling | `tools/nbkit` (build scripts, renders, booklets, sheet PDFs) and `tools/geo` (site, context, terrain grade, maps) done; still planned: `.gitattributes` for `projects/*/model/**`, a scope check for commits | A commit that breaks the scope rule fails the check | In progress |
+| 4 | First project | F, Club Neptuno: model, options, drawings, sheets, renders, booklet | Release `concept-v1` mirrored (from the local repository, P19), outputs committed, tagged | **Done** (tag `club-neptuno/concept-v1`) |
 | 5 | Next projects | One after the other, each larger than the last; each reuses what the previous one taught | Release `concept-v1` of each project mirrored and tagged | Planned |
 | 6 | Review | Compare the projects; sort the findings; update the standard | A findings summary goes to the NicBim and NicGit teams | Planned |
 
