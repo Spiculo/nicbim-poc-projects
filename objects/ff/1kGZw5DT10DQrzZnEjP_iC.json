@@ -1,0 +1,1 @@
+{"a":{"Description":"supply_air","FlowDirection":"SOURCE","GlobalId":"1kGZw5DT10DQrzZnEjP_iC","Name":"Port 1","ObjectPlacement":{"a":{"PlacementRelTo":{"@a":"3sqU$xvMj4fxd7n34g3vG7/ObjectPlacement"},"RelativePlacement":{"@n":"8659d99808e9df3c25f930f6a313437e"}},"t":"IfcLocalPlacement"},"PredefinedType":"DUCT","SystemType":"AIRCONDITIONING"},"t":"IfcDistributionPort"}

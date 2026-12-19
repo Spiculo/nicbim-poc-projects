@@ -1,0 +1,1 @@
+{"a":{"Description":"power","FlowDirection":"SINK","GlobalId":"3SeTZzRoD9DRWPR5qlwEsQ","Name":"Port 3","ObjectPlacement":{"a":{"PlacementRelTo":{"@a":"0nv0Xk$AP6UxP0G9nGy_Ll/ObjectPlacement"},"RelativePlacement":{"@n":"0c7e1eace3728a3b5625f433c630d022"}},"t":"IfcLocalPlacement"},"PredefinedType":"CABLE","SystemType":"ELECTRICAL"},"t":"IfcDistributionPort"}
