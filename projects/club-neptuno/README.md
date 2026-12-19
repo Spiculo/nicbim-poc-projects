@@ -16,6 +16,7 @@ public roof garden, fifteen homes and a day centre.
 - [Brief](docs/brief.md): site, program, levels, identity
 - [Decisions](docs/decisions.md): what was decided and why
 - [Options tried](docs/options.md): the three facades and the smaller choices
+- [Roadmap](docs/roadmap.md): the milestones and where each one is in the model history
 
 ## Folders
 

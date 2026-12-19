@@ -1,0 +1,30 @@
+# Roadmap
+
+Milestones for this project. They follow the [programme milestones](../../../docs/roadmap.md#project-milestones),
+merged where one NicBim version covers several of them (one build stage, one version). The model lives in the
+local repository `~/nicbim-projects/club-neptuno` (decision P19); `model/` mirrors its `main`.
+
+| Milestone | Content | NicBim version (stage) | Status |
+|---|---|---|---|
+| M0 Brief | Brief, site, programme | — ([brief.md](brief.md)) | **Done** |
+| M1 Site and levels | Georeference, graded terrain, Ciudad Vieja context, identity, levels | M0 Site, identity and levels (`setup`) | **Done** |
+| M2 Massing and walls | The 1945 club as it stands: walls, slabs, frame, pool tanks, windows (status existing) | M1 The club as it stands (`existing`) | **Done** |
+| M3 Floors and roof | Program walls, stair cores, bleachers, galleries, sports hall, homes | M2 Open water: the program (`program`) | **Done** |
+| M4 Openings | Glass base, ceramic fins, ribbon windows, canopy | M3 Facade B (`facade`) | **Done** |
+| M5 Rooms and areas | Rooms on every floor, area plans | M2 and M4 (`program`, `life`) | **Done** |
+| M6 Design options | Facade A (glass skin) and facade C (tile screen) as NicBim design options, compared in the booklet | M3 Facade A, M3 Facade C (`options`) | **Done** (no NicGit proposal: NicGit is not reachable, Q10) |
+| M7 Drawings | Plans 1:250, sections and elevations 1:200, facade section 1:50, site plan 1:1000 | M5 Drawings and sheets (`documents`) | **Done** |
+| M8 Sheets | Eight A1 sheets in the Pool print pen set | M5 Drawings and sheets (`documents`) | **Done** |
+| M9 Renders | Street, aerial, cutaway and option renders; exploded floors | `outputs.py renders options diagrams` | **Done** |
+| M10 Release | NicBim milestone `concept-v1`, outputs, monorepo tag `club-neptuno/concept-v1` | — | **Done** |
+
+## Design options
+
+| Option (NicBim branch) | Question | Result |
+|---|---|---|
+| `Facade A - glass skin` | Is a fully glazed facade the most open answer? | Not chosen: no shade, no privacy ([options.md](options.md)) |
+| `Facade C - tile screen` | Does a tile screen give the club a new face? | Not chosen: it closes the building again |
+
+## Findings from this project
+
+F16, F17, F18, F19, F20, F21, F22, F23, F24 in the [shared findings log](../../../docs/findings.md).
