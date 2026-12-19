@@ -638,6 +638,9 @@ STAGES = {"setup": setup, "existing": existing, "program": program, "options": o
           "life": life, "documents": documents}
 
 if __name__ == "__main__":
+    import revision  # revision C2, after the review of concept-v1 (scripts/revision.py)
+
+    STAGES.update(revision.STAGES)
     with Studio("club-neptuno", "Club Neptuno") as studio:
         studio.load_grid(SITE / "context")
         for stage in sys.argv[1:]:
