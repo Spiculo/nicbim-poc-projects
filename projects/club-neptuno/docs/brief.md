@@ -20,16 +20,21 @@
 | Level | Height (m) | Use |
 |---|---|---|
 | Basin | −2.2 | The pool tanks, the plinth |
-| Ground | 0.0 | Café and lobby on Piedras, changing rooms on Monteverde, the pool hall, the learner pool, first aid, the day centre in the north-west annex |
-| Level 1 | 4.8 | Gyms on Piedras, the gallery round the pool hall |
+| Ground | 0.0 | Club lobby, roof entrance and café on Piedras, changing rooms and service on Monteverde, the pool hall, the learner pool, first aid, the residents' entrance on Cuestas, the day centre in the north-west annex |
+| Level 1 | 4.8 | Gyms on Piedras, the club gallery round the pool hall, eleven homes on Cuestas and the north side, laundry and bikes |
 | Level 2 | 9.0 | The sports hall (double height, to level 4) |
-| Level 3 | 13.2 | Two studios and a library on Piedras, the gallery round the sports hall |
-| Level 4 | 16.8 | Fifteen homes on Cuestas and the north side, round a public roof garden |
-| Roof | 20.4 | The roof over the homes |
+| Level 3 | 13.2 | Two studios and a library on Piedras, the club gallery, twelve homes on Cuestas and the north side |
+| Level 4 | 16.8 | The public roof garden: six shops and a café on Cuestas, two shops, toilets and a store on the north side, a bar on Piedras, the splash pool, plant |
+| Roof | 20.4 | Roofs over the shops, the bar and the cores; air handling units |
 
 - The 50 m pool: 21 m × 50 m, eight lanes. The learner pool: 12 m × 8 m.
-- Two stair cores with lifts: the Piedras–Monteverde corner and the north-east corner.
-- The roof garden: decks, planters with jacarandas, a splash pool, a yellow pergola, benches. Open to the public.
+- Four cores: the club's (Piedras–Monteverde corner), the public stair and two lifts (Piedras, to the roof),
+  the residents' (Cuestas corner, to level 3) and the service lift (plant room to the roof store).
+- The roof garden: decks, planters with jacarandas and ceibos on the edges, lawn and a yellow pergola in the
+  middle, a splash pool on the Piedras side. Open to the public by day; a grille closes it at night.
+- Voids: glass 1.8 m high on every edge. Structure and services: [structure.md](structure.md),
+  [services.md](services.md).
+- Revision C2 (after the owner's review of concept-v1): see decisions N11 to N20.
 - The day centre: its own entrance from Monteverde in the north-west annex, beds, a table, showers next door.
 
 ## Identity

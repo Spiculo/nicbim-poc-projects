@@ -17,6 +17,13 @@ local repository `~/nicbim-projects/club-neptuno` (decision P19); `model/` mirro
 | M8 Sheets | Eight A1 sheets in the Pool print pen set | M5 Drawings and sheets (`documents`) | **Done** |
 | M9 Renders | Street, aerial, cutaway and option renders; exploded floors | `outputs.py renders options diagrams` | **Done** |
 | M10 Release | NicBim milestone `concept-v1`, outputs, monorepo tag `club-neptuno/concept-v1` | — | **Done** |
+| R1 Review | Owner review of concept-v1: roof use, routes, homes, safety, balconies, structure, services | — ([decisions.md](decisions.md) N11–N20) | **Done** |
+| R2 Routes and safe edges | Public, club, residents' and service routes; 1.8 m glass at the voids | M6 (`routes`) | **Done** |
+| R3 Public roof | Shops, café, bar, toilets, store, plant; garden; night grille and pool cover | M7 (`roof`) | **Done** |
+| R4 Homes | 23 homes on levels 1 and 3, galleries, balconies, fins by orientation, ramp | M8 (`homes`) | **Done** |
+| R5 Structure and services | Trusses, columns and pads; plant rooms, risers, pipes, ducts, fixtures | M9 (`engineering`) | **Done** |
+| R6 Documents | Balcony section, plant and roof plans, revision C2 on the sheets | M10 (`documents2`) | **Done** |
+| R7 Release | NicBim milestone `concept-v2`, outputs, monorepo tag `club-neptuno/concept-v2` | — | **Done** |
 
 ## Design options
 
@@ -27,4 +34,4 @@ local repository `~/nicbim-projects/club-neptuno` (decision P19); `model/` mirro
 
 ## Findings from this project
 
-F16, F17, F18, F19, F20, F21, F22, F23, F24 in the [shared findings log](../../../docs/findings.md).
+F16 to F26 in the [shared findings log](../../../docs/findings.md).

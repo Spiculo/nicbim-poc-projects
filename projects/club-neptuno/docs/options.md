@@ -26,3 +26,13 @@ club a clear new face on the Piedras corner, across from the Hotel Nacional.
 | Homes | A full fifth floor of homes; homes on two sides round a public garden | Homes on Cuestas and the north side, garden on the rest | The garden gets the port view and the afternoon sun; the homes get the quiet sides and the morning sun. |
 | Day centre | Inside the main block; in the north annex | The annex | Its own entrance on Monteverde, away from the pool entrance, and showers next to the changing rooms. |
 | Bleachers | None; four rows on the west side | Four rows | Galas and school races need seats; on the west side they block no light. |
+
+## Revision C2: what was tried after the review
+
+| Topic | Options | Chosen | Why |
+|---|---|---|---|
+| Level 4 | Homes round the garden (concept-v1); shops, café and bar round the garden; one food market | Shops, café and bar | The garden is the best public space; commerce keeps it alive and pays for its upkeep. |
+| Homes | Level 3 only (about 12); levels 1 and 3 on Cuestas and the north side (23); levels 1 to 3 on three sides (about 30) | Levels 1 and 3, Cuestas and north | Quiet edges with light, without shrinking the gyms, studios and library. |
+| Diving | A diving well with 1, 3 and 5 m boards; only safe edges; open the hall for a 10 m tower | Only safe edges | The owner chose to keep the pools as they are. A 10 m tower would cut the sports hall. |
+| Night closure | Close the whole roof; close the garden and keep the bar open | Close the garden, keep the bar | The bar can work late without opening the garden and the splash pool. |
+| Roof trusses | 2.4 m deep (5.1 m clear below); 1.8 m with precamber (5.7 m clear) | 1.8 m with precamber | More height for the sports hall; strength and live-load deflection work ([structure.md](structure.md)). |
