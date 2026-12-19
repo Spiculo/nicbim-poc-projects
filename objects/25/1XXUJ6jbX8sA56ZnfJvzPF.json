@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"1XXUJ6jbX8sA56ZnfJvzPF","RelatedObjects":[{"@o":"2J7kRj8U5EhOfkk5hYQnKS"}],"RelatingMaterial":{"a":{"LayerSetName":"Pool slab 450","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":450.0,"Material":{"@n":"df737322abee5a2f52e31aaa6191afd5"},"Priority":80},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

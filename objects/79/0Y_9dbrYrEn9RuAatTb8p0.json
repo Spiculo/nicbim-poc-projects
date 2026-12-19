@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"0Y_9dbrYrEn9RuAatTb8p0","RelatedObjects":[{"@o":"3jMhZzfDP1E8QLdzUT_10c"}],"RelatingMaterial":{"a":{"LayerSetName":"Balcony 200","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":200.0,"Material":{"@n":"df737322abee5a2f52e31aaa6191afd5"},"Priority":80},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
