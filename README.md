@@ -50,7 +50,7 @@ standards/fonts/         the identity fonts (SIL Open Font License)
 tools/fonts/             fetch and cut the fonts
 tools/nbkit/             build the models with NicBim's agent tools, print the booklets
 templates/project/       starting docs for a new project
-projects/                one folder per project (none yet)
+projects/                one folder per project
 ```
 
 ## Projects
@@ -60,7 +60,7 @@ projects/                one folder per project (none yet)
 | [F. Club Neptuno, "Open water"](projects/club-neptuno/README.md) | `club-neptuno` | local (P19, Q10) | `concept-v3` released (revision C3) |
 | A. Plaza Independencia, "Plaza of shade" | `plaza-independencia` | — | Planned |
 | B. Bahía Capurro, "Bay baths" | `bahia-capurro` | — | Planned |
-| C. Estación Central, "The station returns" | `estacion-central` | — | Planned |
+| [C. Estación Central, "The station returns"](projects/estacion-central/README.md) | `estacion-central` | local (P19, Q10) | `concept-v1` released |
 | E. Hotel Nacional, "Open house" | `hotel-nacional` | — | Planned |
 | D. Torre Aguada | `torre-aguada` | — | Planned |
 
