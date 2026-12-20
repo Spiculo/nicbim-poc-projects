@@ -12,7 +12,8 @@ Reads site/site.json and site/context.json (the project's choices) and writes si
 context.json keys: radius (context extent), terrain_radius, exclude_buildings (OSM ids the project replaces),
 exclude_areas (polygons where no context is drawn: the project's own site), zero (metres above sea level for
 the project zero, or "auto"), flatten (graded areas, applied before anything is draped: [polygon, z, blend]
-where z is metres above sea, or a plane [z0, gx, gy] giving z0 + gx * x + gy * y, and blend is the distance in
+where z is metres above sea, a plane [z0, gx, gy] giving z0 + gx * x + gy * y, or a beach {"shore": [z0, slope,
+zmax]} rising from z0 at the water's edge by slope per metre up to zmax, and blend is the distance in
 metres over which the grade meets the surrounding ground, default 25; the first area that holds a point wins),
 trees (street tree spacing, 0 for none), tree_mix, cars (parked cars per 100 m of street), people (count).
 """
@@ -54,9 +55,19 @@ class Ground:
         pad = np.pad(z, 1, mode="edge")
         z = sum(k[a, b] * pad[a:a + n, b:b + n] for a in range(3) for b in range(3))
         self.xs, self.z, self.step = xs, z, float(dem["step"])
-        self.flatten = [(Polygon(f[0]).buffer(0), f[1] if isinstance(f[1], list) else [float(f[1]), 0.0, 0.0],
+        self.flatten = [(Polygon(f[0]).buffer(0), f[1] if isinstance(f[1], (list, dict)) else [float(f[1]), 0.0, 0.0],
                          float(f[2]) if len(f) > 2 else 25.0) for f in flatten]
         self.land = land
+        self.shore = land.boundary if land is not None else None
+
+    def level(self, z, x, y):
+        """A graded height: a plane [z0, gx, gy], or {"shore": [z0, slope, zmax]}: z0 at the water's edge,
+        rising by `slope` per metre away from it, up to zmax (a beach)."""
+        if isinstance(z, dict):
+            z0, slope, zmax = z["shore"]
+            return min(z0 + slope * self.shore.distance(Point(x, y)), zmax)
+        z0, gx, gy = z
+        return z0 + gx * x + gy * y
 
     def raw(self, x, y):
         fx = np.clip((x - self.xs[0]) / self.step, 0, len(self.xs) - 1.001)
@@ -70,8 +81,8 @@ class Ground:
     def at(self, x, y):
         h = self.raw(x, y)
         p = Point(x, y)
-        for poly, (z0, gx, gy), blend in self.flatten:
-            level = z0 + gx * x + gy * y
+        for poly, z, blend in self.flatten:
+            level = self.level(z, x, y)
             d = poly.distance(p)
             if d == 0:
                 return level
