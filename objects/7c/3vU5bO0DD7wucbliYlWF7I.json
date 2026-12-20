@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3vU5bO0DD7wucbliYlWF7I","RelatedObjects":[{"@o":"3uvBRLCrz49QdMC_2ULFyq"}],"RelatingMaterial":{"a":{"DirectionSense":"POSITIVE","ForLayerSet":{"@a":"2fEE60VpHCvva9sbmDwAVp/RelatingMaterial"},"LayerSetDirection":"AXIS3","OffsetFromReferenceLine":0.0},"t":"IfcMaterialLayerSetUsage"}},"t":"IfcRelAssociatesMaterial"}

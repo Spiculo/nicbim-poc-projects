@@ -1,1 +1,1 @@
-{"a":{"GlobalId":"3q7u7p4hX7pAawbVH3KMzN","HasProperties":[{"@n":"4a499cf5751bc48c53e214bfac372f36"},{"a":{"Name":"Height","NominalValue":{"@t":"IfcPositiveLengthMeasure","v":1100.0}},"t":"IfcPropertySingleValue"}],"Name":"Pset_RailingCommon"},"t":"IfcPropertySet"}
+{"a":{"GlobalId":"3q7u7p4hX7pAawbVH3KMzN","HasProperties":[{"@n":"4a499cf5751bc48c53e214bfac372f36"},{"@n":"d422cb2e63fe19adff3e4b77c3730036"}],"Name":"Pset_RailingCommon"},"t":"IfcPropertySet"}
