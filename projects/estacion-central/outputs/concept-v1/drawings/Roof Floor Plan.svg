@@ -1,0 +1,1203 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ifc="http://www.ifcopenshell.org/ns" width="366.52mm" height="561.98mm" viewBox="84.695 330.975 366.523 561.977" font-family="Barlow">
+    <defs>
+        <marker id="arrowend" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+          <polygon points="0 0, 10 3.5, 0 7" />
+        </marker>
+        <marker id="arrowstart" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+          <polygon points="10 0, 0 3.5, 10 7" />
+        </marker>
+    </defs>
+    <g ifc:name="Elevation Roof Floor Plan" class="section" ifc:plane="[[1.000000,0.000000,0.000000,0.000000],[0.000000,1.000000,0.000000,0.000000],[0.000000,0.000000,1.000000,16.100000],[0.000000,0.000000,0.000000,1.000000]]" ifc:matrix3="[[3.333333,0.000000,282.608007],[0.000000,3.333333,598.618681],[0.000000,0.000000,1.000000]]">
+        <g id="product-5e4a9854-ed52-44ec-b38e-be7ebc41fd02-body" class="IfcWall" ifc:name="Clock lantern wall" ifc:guid="1UIfXKxL94xBEEldwyGVq2"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M311.05684380708374,821.24172029753129 L311.21250526078654,823.23565352247795 L291.27250477795167,824.79232022683834 L291.11684332424886,822.79838700189168 L311.05684380708374,821.24172029753129"/>
+        </g>
+        <g id="product-6f430c1b-64f8-496b-b2c7-c88784c9d47d-body" class="IfcWall" ifc:name="Clock lantern wall" ifc:guid="1lGmmRPFX9QxB7o8U4oTHz"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M313.68830785076887,842.10085666598809 L311.69437462582221,842.2565181196909 L310.13770792146181,822.31651763685602 L312.13164114640847,822.16085618315333 L313.68830785076887,842.10085666598809"/>
+        </g>
+        <g id="product-2a6e1406-fd94-45b0-b9cd-6535168d2ab5-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0gRXG6$PH5iBdDPJKMZIgr"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M354.07467557370092,782.10535260486722 L354.0616541851561,781.93919538244404 L354.22781140757928,781.92617399389928 L354.2408327961241,782.09233121632235 L354.07467557370092,782.10535260486722"/>
+        </g>
+        <g id="product-4b7cc1fd-4b21-4892-8952-61500b773a9f-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1BVC7zIo58aebIOL0BTpgV"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M358.06244891185725,781.79283927979156 L358.04942752331243,781.62668205736838 L358.21558474573561,781.61366066882351 L358.22860613428043,781.77981789124669 L358.06244891185725,781.79283927979156"/>
+        </g>
+        <g id="product-59770cda-67b7-401a-8835-beb370011fd7-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1PTmpQPxT06eWrlhDm0H$N"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M242.3785149943964,790.83169916104589 L242.36550198253909,790.66554128237192 L242.53165986121303,790.65252827051461 L242.54467287307034,790.81868614918858 L242.3785149943964,790.83169916104589"/>
+        </g>
+        <g id="product-5fbc0bd7-c63e-42be-b925-23da542b747b-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1Vl0lNnZv2lhab8zfKAtHx"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M241.38246183654076,790.90970720771293 L241.36944882468345,790.74354932903896 L241.53560670335739,790.73053631718165 L241.5486197152147,790.89669419585562 L241.38246183654073,790.90970720771293"/>
+        </g>
+        <g id="product-60bb2888-91ab-4569-8a3b-3da262aa47eb-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1WkoY8aQj5QOexFQ9YgaVh"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M359.05518514256778,781.71504065031229 L359.04216375402297,781.54888342788911 L359.20832097644615,781.53586203934424 L359.22134236499096,781.70201926176742 L359.05518514256778,781.71504065031229"/>
+        </g>
+        <g id="product-deb9d78d-3cca-4781-90e0-4716b49103a6-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="3UkTUDFCf7WP3WHnQqaGEc"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M237.39467274836625,791.22201949228838 L237.38165973650894,791.05586161361441 L237.54781761518288,791.0428486017571 L237.56083062704019,791.20900648043107 L237.39467274836625,791.22201949228838"/>
+        </g>
+        <g id="product-03690332-c3b5-45a3-aea2-91f44ae52f4b-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="03QGComxL5ewwYaVHAvIzB"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M271.89184837412785,788.52502390310565 L271.87884389768965,788.35886535618249 L272.04500244461275,788.34586087974435 L272.05800692105095,788.51201942666739 L271.89184837412785,788.52502390310565"/>
+        </g>
+        <g id="product-18c89182-c38f-4747-b3e5-8c4bf7669744-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0Oo962muz7HxFbZ4ltPfT4"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M269.7424785612402,788.69324533742997 L269.72947408480201,788.52708679050681 L269.89563263172511,788.51408231406867 L269.9086371081633,788.68024086099183 L269.7424785612402,788.69324533742997"/>
+        </g>
+        <g id="product-31744f85-6ece-4850-8ab5-6a0bf8bf3ea4-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0nT4_5Riv8K8grQWlulpwa"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M330.69851593022577,783.93168362695928 L330.68551828537591,783.76552454549994 L330.85167736683513,783.75252690065008 L330.86467501168499,783.91868598210942 L330.69851593022577,783.93168362695928"/>
+        </g>
+        <g id="product-62f6e89a-80db-4eee-accb-43dfffc76752-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1YzkYQWDjExgpBGz$$nsTI"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M324.55800819230626,784.41201932738841 L324.5450105474564,784.24586024592918 L324.71116962891563,784.23286260107932 L324.72416727376549,784.39902168253855 L324.55800819230626,784.41201932738841"/>
+        </g>
+        <g id="product-63c1939f-9470-4a71-ad32-bd825fed2545-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1ZmPEVb71ASQqolO9VxIL5"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M265.75467343508626,789.00535277194649 L265.74166895864806,788.83919422502345 L265.90782750557116,788.82618974858519 L265.92083198200936,788.99234829550835 L265.75467343508626,789.00535277194649"/>
+        </g>
+        <g id="product-8718a57e-74e9-454c-aaa8-236db5820286-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="276AL_TEb5JAge8ssrWWA6"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M328.545826147328,784.1000758509914 L328.53282850247814,783.93391676953206 L328.69898758393737,783.9209191246822 L328.71198522878723,784.08707820614154 L328.545826147328,784.10007585099129"/>
+        </g>
+        <g id="product-032231ee-db75-45b7-a76c-a0d33cf3ced1-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="038Z7kstL5jwTieDCyyyxH"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M336.83184988717562,783.45168968750568 L336.81884617015635,783.28553108114806 L336.98500477651396,783.27252736412879 L336.99800849353323,783.4386859704864 L336.83184988717562,783.45168968750568"/>
+        </g>
+        <g id="product-22630ccb-9c25-4615-a3e1-4bca56809433-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0YOmpBd2L65QFXIyfMW9Gp"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M259.61800661982397,789.4853527835694 L259.60500992323989,789.31919362793565 L259.77116907887364,789.30619693135156 L259.78416577545772,789.47235608698531 L259.61800661982397,789.4853527835694"/>
+        </g>
+        <g id="product-28f21835-1fd3-43f2-8f62-3de49a142020-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0eyXWr7zD3yezYFUIQ520W"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M265.58851427945251,789.01834946853057 L265.57551758286843,788.85219031289682 L265.74167673850218,788.83919361631274 L265.75467343508626,789.00535277194649 L265.58851427945251,789.01834946853057"/>
+        </g>
+        <g id="product-595b4b47-f021-4d74-8e9e-a69744f4afef-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1PMqj7y25DT8wUffT4zA$l"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M330.86467501168499,783.91868598210931 L330.85167129466572,783.7525273757517 L331.01782990102333,783.73952365873242 L331.03083361804261,783.90568226509004 L330.86467501168499,783.91868598210931"/>
+        </g>
+        <g id="product-988a1231-3617-4651-81c2-2adef934c7fb-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2OYX8nDXT6KO72AjxvDCVx"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M334.85248156426769,783.60659677364629 L334.83947784724836,783.44043816728868 L335.00563645360597,783.4274344502694 L335.0186401706253,783.59359305662701 L334.85248156426769,783.60659677364629"/>
+        </g>
+        <g id="product-cf52999e-1713-49ac-a4f2-421d848f4ce3-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="3FKfcU5nD9hAJoGXs4ZqpZ"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M263.60582635503414,789.17343206555188 L263.59282965845011,789.00727290991813 L263.75898881408386,788.99427621333405 L263.77198551066789,789.1604353689678 L263.60582635503414,789.17343206555188"/>
+        </g>
+        <g id="product-2671366f-e1da-4f9f-8605-812c5034e789-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0cSJPluTfFduO5WInGDEU9"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M363.20925101723304,781.39123741507547 L363.19630177362086,781.22507455456537 L363.36246463413096,781.21212531095318 L363.37541387774314,781.37828817146328 L363.20925101723304,781.39123741507547"/>
+        </g>
+        <g id="product-31fbafdc-6f70-4d9b-a6a1-b2685ade80c0-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0n_w$SRt1DcwQXicXQte30"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M236.54924795023879,791.28790432138385 L236.53629870662664,791.12174146087375 L236.70246156713671,791.10879221726157 L236.71541081074886,791.27495507777166 L236.54924795023879,791.28790432138385"/>
+        </g>
+        <g id="product-77a1c684-be0d-4de0-82d8-e5444211af50-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1teSQ4lWrDu8BOvKH24QzG"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M232.56133929799671,791.5986861680758 L232.54839005438456,791.4325233075657 L232.71455291489463,791.41957406395352 L232.72750215850681,791.58573692446362 L232.56133929799671,791.5986861680758"/>
+        </g>
+        <g id="product-b48f04f6-4120-4569-bd30-cee7c1131825-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2qZmJsGI15QRqmpkV14nWb"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M359.22134236499096,781.70201926176742 L359.20839312137883,781.53585640125732 L359.37455598188888,781.52290715764514 L359.38750522550106,781.68907001815523 L359.22134236499096,781.70201926176742"/>
+        </g>
+        <g id="product-cfb095b6-18a8-40a7-acad-8008e48114b2-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="3Fi9Ms6AX0fwojW0ZaWHIo"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M237.22850988785618,791.23496873590057 L237.21556064424399,791.06880587539047 L237.38172350475409,791.05585663177828 L237.39467274836625,791.22201949228838 L237.22850988785618,791.23496873590057"/>
+        </g>
+        <g id="product-f850e119-5e21-4b10-8803-6c0c8d7f3cca-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="3uKE4PNY5B48W3R0oDVppA"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M363.8885129548504,781.33830182959218 L363.87556371123827,781.17213896908208 L364.04172657174831,781.1591897254699 L364.0546758153605,781.32535258598 L363.8885129548504,781.33830182959218"/>
+        </g>
+        <g id="product-51908fc1-9940-44a5-95b8-6ec7586a9991-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1Ha8$1cK14fPMuRiTOQfcH"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M352.62261879280982,782.21834967053701 L352.60968811456343,782.0521853642523 L352.7758524208482,782.03925468600585 L352.78878309909464,782.20541899229067 L352.62261879280982,782.21834967053701"/>
+        </g>
+        <g id="product-74645536-c47f-4a79-b782-d0f51d8a0041-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1qP5Ksn7zAURU2qFKTYW11"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M353.90851126741609,782.11828328311367 L353.8955805891697,781.95211897682884 L354.06174489545447,781.93918829858239 L354.07467557370092,782.10535260486722 L353.90851126741609,782.11828328311367"/>
+        </g>
+        <g id="product-748a31e6-4414-405a-a15e-dae082965acc-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1qYZ7cH1H0Mg5Usk22bbhC"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M247.8151759785201,790.40829136415357 L247.80223741997102,790.24212767129109 L247.9684011128335,790.22918911274201 L247.98133967138256,790.39535280560449 L247.8151759785201,790.40829136415357"/>
+        </g>
+        <g id="product-875461a5-d430-4fcc-bacb-3bb5f380919a-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="27L66br31FpBhBExNpW96Q"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M242.54467287307034,790.81868614918858 L242.53173431452126,790.6525224563261 L242.69789800738374,790.63958389777702 L242.71083656593282,790.8057475906395 L242.54467287307034,790.81868614918858"/>
+        </g>
+        <g id="product-94f4e2e3-d451-4854-bbbd-d5f2222dae06-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2KzEBZr558LBkzrV8YBQu6"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M348.63467544197465,782.52868594845131 L348.6217447637282,782.36252164216648 L348.78790907001303,782.34959096392015 L348.80083974825948,782.51575527020486 L348.63467544197465,782.52868594845131"/>
+        </g>
+        <g id="product-cb1018ad-4a8c-4307-aa63-24584ff5d609-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="3B41YjIen31wfZ95XFzTO9"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M246.53260150176965,790.50816074401087 L246.5196629432206,790.34199705114838 L246.68582663608305,790.32905849259942 L246.69876519463213,790.49522218546178 L246.53260150176965,790.50816074401087"/>
+        </g>
+        <g id="product-1d08f506-63a3-407f-a730-9757939521fc-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0T2FK6OwD0VwSmbrUJbI7y"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M289.03253474865392,787.18729139312768 L289.01955997050101,787.02113052452466 L289.18572083910402,787.00815574637181 L289.19869561725693,787.17431661497483 L289.03253474865392,787.18729139312768"/>
+        </g>
+        <g id="product-3ce60954-873f-416c-962a-9ac547612b98-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0yvWbKXpz1R9OgciL7OIkO"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M291.49517986046396,786.99499416777223 L291.48220508231111,786.82883329916922 L291.64836595091413,786.81585852101637 L291.66134072906698,786.98201938961938 L291.49517986046396,786.99499416777223"/>
+        </g>
+        <g id="product-42931915-6e33-49ca-a145-ddbc06e14ef7-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="12anaLRZD9og55tRm6uKxt"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M311.40518085026042,785.43833396345553 L311.39219957206393,785.27217360254053 L311.55835993297893,785.25919232434399 L311.57134121117542,785.42535268525899 L311.40518085026042,785.43833396345553"/>
+        </g>
+        <g id="product-680bfa91-b4a5-4b94-bbf2-68d3531ef91a-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1e2$gHjALBbBloQDDJ7laQ"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M285.04467390218178,787.49868606879681 L285.03169912402893,787.3325252001938 L285.19785999263189,787.31955042204095 L285.2108347707848,787.48571129064396 L285.04467390218178,787.49868606879681"/>
+        </g>
+        <g id="product-b52cbb66-2b2f-4afd-8ae9-d176051d6d52-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2rBBjcAozA$OhfqNO57MrI"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M308.94585637966458,785.63046868772074 L308.93287510146808,785.46430832680574 L309.09903546238309,785.4513270486093 L309.11201674057958,785.6174874095243 L308.94585637966458,785.63046868772074"/>
+        </g>
+        <g id="product-e88ced9d-4d4d-4e52-8ae2-86f642fc8204-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="3eZEsTJKrEKehYXlP2$884"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M304.95800771770428,785.94201936443642 L304.94502643950779,785.77585900352142 L305.11118680042279,785.76287772532498 L305.12416807861928,785.92903808623998 L304.95800771770428,785.94201936443642"/>
+        </g>
+        <g id="product-719d1ea8-cc03-4a81-b104-58e7665c644f-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="1ndHwep0DAWR44METcN6HF"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M359.22134236499096,781.70201926176742 L359.21098297010127,781.56908897335938 L364.04431642047075,781.19242229757197 L364.0546758153605,781.32535258598 L359.22134236499096,781.70201926176742"/>
+        </g>
+        <g id="product-ef63a52d-8cc7-42ff-8295-e047ecea042d-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="3lOwKjZCT2$uALu4ViwWGj"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M232.56133929799671,791.5986861680758 L232.55097990310699,791.46575587966777 L237.38431335347653,791.08908920388035 L237.39467274836625,791.22201949228838 L232.56133929799671,791.5986861680758"/>
+        </g>
+        <g id="product-408eae13-da69-4211-a177-51a2263093e7-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="10ZguJscb24Q5tKQ8cC9Fd"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M282.48924569808031,787.69786106381844 L282.47629465569167,787.53169834349865 L282.64245737601146,787.51874730111012 L282.6554084184001,787.6849100214298 L282.48924569808031,787.69786106381844"/>
+        </g>
+        <g id="product-672e69b1-24cb-4f75-993e-2ac29640b78a-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1dBccn9CjFTPa_AiAMGBUA"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M284.878511181862,787.51163711118545 L284.86556013947336,787.34547439086566 L285.03172285979315,787.33252334847703 L285.04467390218178,787.49868606879681 L284.878511181862,787.51163711118545"/>
+        </g>
+        <g id="product-77455ee7-3930-4211-b464-c92f1f14993b-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1tHLxdEJ124RHaoIyV59ax"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M311.57134121117542,785.42535268525899 L311.5583967232165,785.25918945420437 L311.72455995427106,785.24624496624551 L311.73750444223003,785.41240819730001 L311.57134121117542,785.42535268525899"/>
+        </g>
+        <g id="product-8899fe9e-f0f4-48f8-8501-0c88729e9ebc-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="28cVwUyFH8_8K138Xodfwy"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M315.55925875648569,785.11468497424448 L315.54631426852677,784.94852174318987 L315.71247749958133,784.9355772552309 L315.7254219875403,785.10174048628551 L315.55925875648569,785.11468497424448"/>
+        </g>
+        <g id="product-bc64bb85-30a0-43cd-a859-69fbe6df5395-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2yPBk5CA13pQXPQVlctrEL"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M317.951844805311,784.92829716086862 L317.93890031735208,784.76213392981401 L318.10506354840669,784.74918944185504 L318.11800803636561,784.91535267290965 L317.951844805311,784.92829716086862"/>
+        </g>
+        <g id="product-e7869b82-1237-4fbd-be28-1eb0b7b9cbce-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="3dXfk24ZTFlRue7h2tkSlE"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M278.50134041040565,788.00868608114615 L278.48838936801701,787.84252336082636 L278.65455208833674,787.82957231843773 L278.66750313072544,787.99573503875752 L278.50134041040565,788.00868608114615"/>
+        </g>
+        <g id="product-00a9c6f5-1be4-4dfa-83eb-91c84c4d4592-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="00gSRr6_HD_eFhaSXCJKMI"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M342.76518115668534,782.98832810521776 L342.75220567740132,782.82216729136451 L342.91836649125457,782.80919181208048 L342.9313419705386,782.97535262593374 L342.76518115668534,782.98832810521776"/>
+        </g>
+        <g id="product-1dd40d3f-6339-459a-b434-2a42bf3f8722-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0Tr0q$Opb5chGqAaA$FuSY"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M340.98586802601096,783.12727446766928 L340.97289254672694,782.96111365381603 L341.13905336058019,782.948138174532 L341.15202883986422,783.11429898838526 L340.98586802601096,783.12727446766928"/>
+        </g>
+        <g id="product-3c354166-867d-4719-834f-50514287fd19-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0yDK5cXdr76ODFK552X$qP"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M257.67253267529634,789.63727462530505 L257.65955719601232,789.4711138114518 L257.82571800986557,789.45813833216766 L257.83869348914959,789.62429914602092 L257.67253267529634,789.63727462530505"/>
+        </g>
+        <g id="product-7b0231fd-17b7-4ff6-8167-95bac4dde0bd-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1x0Z7z5xTFze5dbRh4tU2z"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M259.45184580597072,789.49832826285342 L259.4388703266867,789.33216744900017 L259.60503114053995,789.31919196971614 L259.61800661982397,789.4853527835694 L259.45184580597072,789.49832826285342"/>
+        </g>
+        <g id="product-adabbc77-6e78-4956-a936-24853025b83b-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2jgxntRdX9Lgas98Km9RWx"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M336.99800849353323,783.4386859704864 L336.98503301424921,783.27252515663315 L337.15119382810241,783.25954967734913 L337.16416930738649,783.42571049120238 L336.99800849353323,783.4386859704864"/>
+        </g>
+        <g id="product-c1114b2e-d1f4-4a44-8a69-080e7b1296cd-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="314KikqVHAH8ff20vx4fRD"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M253.68467314281861,789.94868612812206 L253.67169766353456,789.78252531426881 L253.83785847738781,789.76954983498479 L253.85083395667186,789.93571064883804 L253.68467314281861,789.94868612812206"/>
+        </g>
+        <g id="product-3894e684-8b33-4261-98b4-c68626d98c49-body" class="IfcWall" ifc:name="South-west tower wall Roof" ifc:guid="0ubEQ4YpD2OPYqneOcsOn9"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M164.40496443322985,857.10744087108026 L162.41104414708579,857.26326797468653 L159.29437740495095,817.38326700901678 L161.28829769109498,817.22743990541051 L164.40496443322985,857.10744087108026"/>
+        </g>
+        <g id="product-5462ad72-25c3-48dc-b88b-72fb69ad0ad0-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1KOgro9SD8tBYBSljfhGhG"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M318.11800803636561,784.91535267290965 L318.1050214155278,784.74919272947488 L318.27118135896256,784.73620610863713 L318.28416797980037,784.9023660520719 L318.11800803636561,784.91535267290965"/>
+        </g>
+        <g id="product-6cf8f30f-01c4-453f-8135-5a55fcce1eb6-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1i_FCF0SH5Fu4rMbNypXws"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M278.33517994520105,788.02166602436705 L278.32220000198021,787.85550555916245 L278.4883604671848,787.84252561594155 L278.50134041040565,788.00868608114615 L278.33517994520105,788.02166602436705"/>
+        </g>
+        <g id="product-8d20695e-67c5-4693-addc-f0e43123153a-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2D86bUPyL6awtSyEGn8nKw"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M322.10584667879942,784.60367377280227 L322.09286005796162,784.4375138293675 L322.25902000139632,784.42452720852964 L322.27200662223413,784.5906871519644 L322.10584667879942,784.60367377280227"/>
+        </g>
+        <g id="product-a98a72b2-15f9-4348-a847-9228e6d2672e-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2fYdAo5Vb3IAX7aYZcqcSk"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M324.3918482488715,784.42500594822627 L324.37886162803375,784.25884600479151 L324.54502157146845,784.24585938395364 L324.55800819230626,784.41201932738841 L324.39184824887155,784.42500594822627"/>
+        </g>
+        <g id="product-df86920f-038a-4164-ba8e-d33c825e71d2-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="3VXf8F0uf1PBgEqpo2Nd7I"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M272.05800692105095,788.51201942666739 L272.0450269778301,788.3458589614628 L272.2111874430347,788.33287901824201 L272.22416738625554,788.49903948344661 L272.05800692105095,788.51201942666739"/>
+        </g>
+        <g id="product-f4c0f3db-3d5d-43bf-8b36-481170478395-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="3qmFFRFLr3luisI15mHuEL"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M276.04585808596107,788.2005007893672 L276.03287814274023,788.0343403241626 L276.19903860794483,788.0213603809417 L276.21201855116567,788.1875208461463 L276.04585808596107,788.2005007893672"/>
+        </g>
+        <g id="product-419d7402-5ebd-48ed-9b51-9ca69c8a4ae2-body" class="IfcWall" ifc:name="South-west tower wall Roof" ifc:guid="11dNG2Nhr8xPjHdAQSYahY"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M160.36916827487437,818.30232006968697 L160.21350682117159,816.30838684474031 L200.09350778684131,813.19505343601952 L200.24916924054409,815.18898666096618 L160.36916827487434,818.30232006968697"/>
+        </g>
+        <g id="product-60a69cad-b48d-49ca-a27e-d2c41382d3f5-body" class="IfcWall" ifc:name="North-west tower wall Roof" ifc:guid="1Wffojj8r9og9_qiGJWjFr"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M163.52104467988335,357.99326235850538 L165.51496395418823,357.83742230822747 L168.63163069632307,397.71408994048318 L166.63771142201821,397.86992999076114 L163.52104467988335,357.99326235850543"/>
+        </g>
+        <g id="product-117126e9-ed44-4e07-bb20-faeb48934b67-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0HSIRfxKHE1xiW_kj8aqjd"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M298.3080075566786,786.4620193770279 L298.29501463719959,786.29585992599834 L298.46117408822914,786.28286700651938 L298.4741670077081,786.44902645754894 L298.3080075566786,786.4620193770279"/>
+        </g>
+        <g id="product-1f33a651-1ba6-4511-91a5-be4e518c8b3d-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0VCwPH6wP54P6blavHZ8iz"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M298.14184861219962,786.47501877288482 L298.12884921634264,786.30885982840584 L298.29500816082168,786.29586043254892 L298.3080075566786,786.4620193770279 L298.14184861219962,786.47501877288482"/>
+        </g>
+        <g id="product-5937f8eb-d0eb-4231-9e9b-7810df93da56-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1PD$ZhqEj2CPwRU13VazfM"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M295.64915539656306,786.670033889053 L295.63615600070614,786.50387494457402 L295.80231494518512,786.4908755487171 L295.81531434104204,786.65703449319608 L295.64915539656306,786.670033889053"/>
+        </g>
+        <g id="product-8a0a9834-d4e4-4bc4-8add-cdc32eab4477-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2A2fWqrEHBn8hTpSCkgqHt"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M302.29583438138724,786.15018930953192 L302.28284146190822,785.98402985850237 L302.44900091293778,785.97103693902341 L302.46199383241679,786.13719639005296 L302.29583438138724,786.15018930953192"/>
+        </g>
+        <g id="product-aa4c3035-15c8-4ff6-bb67-d77e51afcb02-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2gJ30r5SXFzhjdrtvHhyi2"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M304.79184826667478,785.95501228391549 L304.77885534719576,785.78885283288594 L304.94501479822526,785.77585991340686 L304.95800771770428,785.94201936443642 L304.79184826667478,785.95501228391549"/>
+        </g>
+        <g id="product-b7e3278b-e353-432f-a666-1e29a300ae6a-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2tuoUBurD3BwPc7YcZ0Avg"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M291.66134072906698,786.98201938961938 L291.64834133321006,786.8158604451404 L291.81450027768904,786.80286104928348 L291.82749967354596,786.96901999376246 L291.66134072906698,786.98201938961938"/>
+        </g>
+        <g id="product-001632d5-e883-4dda-9e91-3f84ef81b989-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="005ZBLw8DDsfwHFuJlWRc9"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M342.9313419705386,782.97535262593374 L342.91832902115351,782.80919474236714 L343.08448690472005,782.79618179298211 L343.09749985410519,782.96233967654859 L342.9313419705386,782.97535262593374"/>
+        </g>
+        <g id="product-042c2e8b-97e8-45ec-ad04-250e69341182-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="04B2wBb_X5xAq49GvfD162"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M247.98133967138256,790.39535280560449 L247.96832672199744,790.22919492203789 L248.13448460556401,790.21618197265286 L248.14749755494913,790.38233985621935 L247.98133967138256,790.39535280560449"/>
+        </g>
+        <g id="product-50b4a195-8792-4f41-8d1d-7275db8326eb-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1GjA6LXv9FGOqTSdNRWoRh"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M253.51851525925204,789.96169907750721 L253.50550230986693,789.79554119394061 L253.6716601934335,789.78252824455558 L253.68467314281861,789.94868612812206 L253.51851525925204,789.96169907750721"/>
+        </g>
+        <g id="product-5f619a23-bf1f-4c5d-8c8e-6d4a4a5d4d9a-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1VOPeZlnzCNOoERKfANKsQ"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M251.96912887698025,790.08304202036186 L251.95611592759514,789.91688413679537 L252.1222738111617,789.90387118741023 L252.13528676054682,790.07002907097683 L251.96912887698025,790.08304202036186"/>
+        </g>
+        <g id="product-8251bb54-453e-47bf-83ab-ddc2ca1e91cc-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="22KRjKHJv7luEhtSBA7f7C"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M348.46851755840805,782.54169889783645 L348.45550460902297,782.37554101426986 L348.62166249258956,782.36252806488483 L348.63467544197465,782.52868594845131 L348.46851755840805,782.54169889783645"/>
+        </g>
+        <g id="product-9b90d316-4f19-4fd3-a85f-be307015f8f0-body" class="IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2RaDCMJnbFqwXVlZ1m5VZm"  stroke="#1F2B26" stroke-width="0.7" stroke-linecap="butt" fill="#D8CDB5" fill-rule="evenodd">
+            <path d="M346.91913117613632,782.66304184069111 L346.90611822675118,782.49688395712451 L347.07227611031777,782.48387100773948 L347.08528905970286,782.65002889130596 L346.91913117613632,782.66304184069111"/>
+        </g>
+        <g id="product-c2dd8156-67b9-4906-b9fb-7d9d14da2ff5-body" class="IfcWall" ifc:name="North-west tower wall Roof" ifc:guid="32tO5MPxb91hdxVPqKsY$r"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M124.71925670991905,362.02896871265375 L124.56341665964111,360.03504943834884 L164.44008429189682,356.91838269621394 L164.59592434217475,358.91230197051891 L124.71925670991904,362.02896871265375"/>
+        </g>
+        <g id="product-03cf2d39-406f-4e00-bdc0-de9ca15127e1-body" class="IfcWall" ifc:name="Headhouse parapet" ifc:guid="03poqvG6zE0Bt0tfoXKIVX"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M203.32695491918145,854.56716830808705 L203.2490555924737,853.57020705341006 L402.47239374987788,838.0035400098061 L402.55029307658566,839.00050126448309 L203.32695491918145,854.56716830808716"/>
+        </g>
+        <g id="product-40c49a89-188f-4e98-b1e9-cfe3267a1944-body" class="IfcWall" ifc:name="North-east tower wall Roof" ifc:guid="10n9g968zEcB7fp_CcUXb4"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M363.82258935965712,343.34563543283446 L363.6667622560509,341.35171514669037 L403.54676322172071,338.23504840455564 L403.70259032532692,340.22896869069962 L363.82258935965712,343.34563543283446"/>
+        </g>
+        <g id="product-13020d5a-2f22-40ca-bbc7-499483ee5f30-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="0J0WrQBo90ohl7IPI3xbym"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M304.95800771770428,785.94201936443642 L304.94762269514706,785.80909107570437 L311.56095618861826,785.29242439652705 L311.57134121117542,785.42535268525899 L304.95800771770428,785.94201936443642"/>
+        </g>
+        <g id="product-16a8d7f5-162c-4b27-8aa0-cd70041ebf48-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="0MgDVr5YnB9ugWpN047hz8"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M259.61800661982397,789.4853527835694 L259.60760926255671,789.35242545906237 L265.74427607781899,788.87242544743947 L265.75467343508626,789.00535277194649 L259.61800661982397,789.4853527835694"/>
+        </g>
+        <g id="product-17b399e8-040a-462b-91a1-7c02322d0021-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="0Nivde10f6Av6XV08oBG0X"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M354.07467557370092,782.10535260486722 L354.06425846286504,781.97242682692865 L359.21092525415509,781.56909348382885 L359.22134236499096,781.70201926176742 L354.07467557370092,782.10535260486722"/>
+        </g>
+        <g id="product-1efb2af9-771a-4737-acf6-33c8558ae7dd-body" class="IfcWall" ifc:name="Clock pavilion wall" ifc:guid="0U_ohvTnf7DwpsCyXLYkVT"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M330.89729281845007,844.09819125579486 L328.23872380879061,844.30585029453835 L326.16205709183873,817.71918298409184 L328.82062610149819,817.51152394534836 L330.89729281845007,844.09819125579486"/>
+        </g>
+        <g id="product-7bc15d98-03e3-4e29-9daf-e18cc556c76f-body" class="IfcWall" ifc:name="South-east tower wall Roof" ifc:guid="1xmLsO0_DEAPsluOp5LiTl"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M438.27771799961425,795.58660628789301 L440.27163727391911,795.4307662376151 L443.38830401605395,835.30743386987081 L441.39438474174909,835.46327392014871 L438.27771799961425,795.58660628789301"/>
+        </g>
+        <g id="product-2917486a-be16-4138-b883-a3939c898bde-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="0f5qXglXP1EBY3evESYOlU"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M298.3080075566786,786.4620193770279 L298.29761322109539,786.32909181620425 L304.94761338212106,785.80909180361277 L304.95800771770428,785.94201936443642 L298.3080075566786,786.4620193770279"/>
+        </g>
+        <g id="product-b76a93f7-79b3-4f2d-9a2b-67bb9647d55a-body" class="IfcWall" ifc:name="North-east tower wall Roof" ifc:guid="2tQfFtURDFBPehPxkMHzLQ"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M402.62771016105052,339.30983927447903 L404.62164338599717,339.15417782077628 L407.73497679471791,379.03417878644598 L405.74104356977125,379.18984024014878 L402.62771016105052,339.30983927447897"/>
+        </g>
+        <g id="product-3c0c4c91-d3ee-4609-9458-5885ccbcc439-body" class="IfcWall" ifc:name="Headhouse parapet" ifc:guid="0y34oHq_v62PHOM8NClCGv"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M198.11285965212301,794.29099230401323 L199.10981729971351,794.21304682730272 L203.7864840796228,854.02971494239341 L202.78952643203232,854.10766041910381 L198.11285965212301,794.29099230401323"/>
+        </g>
+        <g id="product-7df62a1e-453c-46ed-86a4-ed11776c7bb9-body" class="IfcWall" ifc:name="South-east tower wall Roof" ifc:guid="1zzYeUHJn6xOQaxH5tR7kv"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M399.47593002964993,799.62231264204138 L399.32008997937197,797.62839336773641 L439.19675761162773,794.51172662560157 L439.35259766190569,796.50564589990654 L399.47593002964999,799.62231264204127"/>
+        </g>
+        <g id="product-4121361f-7681-4727-8cc5-c9e0b5e118ef-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="118JOVTe579up5oU2ruHZl"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M342.9313419705386,782.97535262593374 L342.92093161103054,782.84242631908046 L348.62426508246659,782.39575964159803 L348.63467544197465,782.52868594845131 L342.9313419705386,782.97535262593374"/>
+        </g>
+        <g id="product-feac8749-76bd-43d2-bd26-6e192250313f-body" class="IfcWall" ifc:name="North-west tower wall Roof" ifc:guid="3_h8T9Thr3qhqcRXaYK34$"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M167.55675750736754,396.79504982255008 L167.71258461097372,398.78897010869417 L127.83258364530397,401.90563685082896 L127.67675654169777,399.91171656468492 L167.55675750736754,396.79504982255008"/>
+        </g>
+        <g id="product-016b2a8e-d4c6-43f1-8f6a-afa5f475835d-body" class="IfcWall" ifc:name="North-west tower wall Roof" ifc:guid="01QogErCP3yOzghwNqTODT"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M128.75163620112636,400.83083951436714 L126.75770398587534,400.98651390114674 L123.64437057715455,361.10984626889103 L125.63830279240558,360.95417188211144 L128.75163620112636,400.83083951436714"/>
+        </g>
+        <g id="product-466c6fb5-2049-47c3-bf1c-b1f46f5f59cd-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="16R6_r84b7mxySiVHlNrdD"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M237.39467274836625,791.22201949228838 L237.3842623388804,791.08909318934923 L242.5342624635845,790.68575984624943 L242.54467287307034,790.81868614918858 L237.39467274836625,791.22201949228838"/>
+        </g>
+        <g id="product-471fb0ec-6a79-4fbb-9034-299cb748e40a-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="177x3iQdbFkv0qAPotIEGA"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M247.98133967138256,790.39535280560449 L247.97092931187447,790.26242649875121 L253.67426278331052,789.81575982126878 L253.68467314281861,789.94868612812206 L247.98133967138256,790.39535280560449"/>
+        </g>
+        <g id="product-48d2a8f4-babd-4707-976a-ca60aad60908-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="18qgZqkhr71vTgoc2grWa8"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M285.04467390218178,787.49868606879681 L285.0342940796595,787.36575737391445 L291.6509609065447,786.84909069473701 L291.66134072906698,786.98201938961938 L285.04467390218178,787.49868606879681"/>
+        </g>
+        <g id="product-71a6b62c-f950-4e43-b7f2-d4ea2442f4cb-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="1nfhOi_L1EGxVorEeaGlJB"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M348.63467544197465,782.52868594845131 L348.62433089937753,782.39575450342352 L354.06433103110379,781.97242115983943 L354.07467557370092,782.10535260486722 L348.63467544197465,782.52868594845131"/>
+        </g>
+        <g id="product-77dfbb9c-5982-469d-8502-769b2aa6873e-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="1ttxkSMO96dOK2TfigfeS_"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M278.50134041040565,788.00868608114615 L278.49097957649474,787.8757559048903 L285.03431306827088,787.36575589254096 L285.04467390218178,787.49868606879681 L278.50134041040565,788.00868608114615"/>
+        </g>
+        <g id="product-bf3e3340-c935-4125-ad73-e35905f8c26b-body" class="IfcWall" ifc:name="Headhouse parapet" ifc:guid="2$FZD0oJL19Qrpura5_C9h"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M403.00982439486518,838.46307550834831 L402.01286243159831,838.540965765941 L397.33952898510307,778.7242976508503 L398.33649094836994,778.64640739325773 L403.00982439486518,838.46307550834831"/>
+        </g>
+        <g id="product-bfed6037-87f8-4c43-b763-4c4fd6f67e69-body" class="IfcWall" ifc:name="Headhouse parapet" ifc:guid="2$xM0tX$XCGxTZJ4$Mzdvf"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M397.79906095110908,778.18687184410476 L397.87695898236404,779.18383320000339 L198.65028749154575,794.75050024360735 L198.57238946029076,793.7535388877086 L397.79906095110908,778.18687184410476"/>
+        </g>
+        <g id="product-8654eb55-6d0d-4ace-a477-431aa140bc7a-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="26LEjLRGrApgHtGngXGBnw"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M318.11800803636561,784.91535267290965 L318.1076187396954,784.78242471816191 L324.54761889563599,784.27909137264066 L324.55800819230626,784.41201932738841 L318.11800803636561,784.91535267290965"/>
+        </g>
+        <g id="product-1dc4d37e-ae3a-49b9-bc1e-cf9287b6a489-body" class="IfcWall" ifc:name="South-west tower wall Roof" ifc:guid="0TnDD_hZf9kRmUpvA7jgI9"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M203.21009170402445,853.07172753767657 L203.36591880763066,855.06564782382065 L163.48591784196091,858.18231456595538 L163.3300907383547,856.1883942798114 L203.21009170402448,853.07172753767657"/>
+        </g>
+        <g id="product-9ee53d6e-9a82-411a-b69c-1430bdf516d6-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="2UvJrkce916hQS532zzHRM"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M336.99800849353323,783.4386859704864 L336.98762811010602,783.30575731940382 L342.92096158711138,782.84242397485116 L342.9313419705386,782.97535262593374 L336.99800849353323,783.4386859704864"/>
+        </g>
+        <g id="product-99b0ae86-d6b4-4d95-8643-1bf6720c6e1e-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="2PiAw6rhHDbOP36$Po36uU"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M242.54467287307034,790.81868614918858 L242.53432202623108,790.68575519489855 L247.9709888245433,790.26242185131446 L247.98133967138256,790.39535280560449 L242.54467287307034,790.81868614918858"/>
+        </g>
+        <g id="product-be8399f9-722a-4921-afc9-329acd649f78-body" class="IfcWall" ifc:name="Clock pavilion wall" ifc:guid="2_WvdvSYf98Q$9CfhDP9zu"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M327.38742925294974,816.28607543184046 L327.59525394038718,818.94463149759974 L274.42191931949418,823.10129826491755 L274.21409463205674,820.44274219915826 L327.38742925294974,816.28607543184046"/>
+        </g>
+        <g id="product-b5c8bc9b-90db-4989-a7f4-74150b02ee59-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="2roBoRaDj9YQVqT1KB0kvP"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M291.66134072906698,786.98201938961938 L291.65094121238144,786.84909223403622 L298.29760803999307,786.32909222144474 L298.3080075566786,786.4620193770279 L291.66134072906698,786.98201938961938"/>
+        </g>
+        <g id="product-68298b88-032a-41fd-ad19-52ae23bab348-body" class="IfcWall" ifc:name="Clock pavilion wall" ifc:guid="1eAOk80of1$QqPKguZkhD8"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M329.46417232444537,842.87273677570477 L329.67184430279525,845.53130477462855 L276.50184301531635,849.68463820853231 L276.29417103696642,847.02607020960852 L329.46417232444537,842.87273677570477"/>
+        </g>
+        <g id="product-b8a55a16-667e-4203-88e6-3f03b84187ec-body" class="IfcWall" ifc:name="Clock pavilion wall" ifc:guid="2ufLeMPdv20uZcFmEuGOVi"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M272.98873643399156,821.87602835969597 L275.64727751755936,821.66801210437984 L277.72727756792528,848.25134608141229 L275.06873648435749,848.45936233672842 L272.98873643399156,821.87602835969608"/>
+        </g>
+        <g id="product-bd44f31d-07e6-432e-b8a6-675d10a2eddf-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="2zHFCT1_P3BhYcPrqGektV"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M253.68467314281861,789.94868612812206 L253.67429275939136,789.81575747703948 L259.60762623639675,789.35242413248682 L259.61800661982397,789.4853527835694 L253.68467314281861,789.94868612812206"/>
+        </g>
+        <g id="product-ffdbe61f-c5d4-4aec-a73c-a912cbf5b5c3-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="3$s_OVnTHAxASygHBBzRN3"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M311.57134121117542,785.42535268525899 L311.56098562080825,785.29242210041537 L318.10765244599844,784.78242208806603 L318.11800803636561,784.91535267290965 L311.57134121117542,785.42535268525899"/>
+        </g>
+        <g id="product-c3474a13-2ac5-4d36-846e-5268ef23f1b1-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="33HqeJAiLDDeHkKcZl8$6n"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M272.05800692105095,788.51201942666739 L272.04762296647425,788.37909105450376 L278.49095645582895,787.87575770898252 L278.50134041040565,788.00868608114615 L272.05800692105095,788.51201942666739"/>
+        </g>
+        <g id="product-ca766a19-10ee-437e-8767-905689da3c3c-body" class="IfcWall" ifc:name="Clock lantern wall" ifc:guid="3ATceP4Ev3VeTda5Q9sZmy"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M292.83251774987428,844.7323196998517 L292.67683042787513,842.73838849454808 L312.61349757729596,841.18172179018768 L312.76918489929511,843.1756529954913 L292.83251774987428,844.7323196998517"/>
+        </g>
+        <g id="product-ccf7c45a-2a0b-4ab7-8593-925c7ddf68f0-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="3CzyHQAWjAjuMJabnztsZm"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M265.75467343508626,789.00535277194649 L265.74426985393569,788.87242593440806 L272.04760333990038,788.37909258912896 L272.05800692105095,788.51201942666739 L265.75467343508626,789.00535277194649"/>
+        </g>
+        <g id="product-7bdbadae-f85c-4e29-9f9e-266007f6988b-body" class="IfcWall" ifc:name="South-east tower wall Roof" ifc:guid="1xswsk_5nEAP_U9c07zfYB"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M442.31343082709844,834.38839375193777 L442.46925793070466,836.38231403808174 L402.58925696503485,839.49898078021658 L402.43342986142869,837.50506049407261 L442.31343082709844,834.38839375193777"/>
+        </g>
+        <g id="product-dc6639ff-0690-4d2d-8e66-24c398a0669f-body" class="IfcWall" ifc:name="Clock lantern wall" ifc:guid="3SPZd$1f1DBOvc9CEOe6QV"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M290.19772038422627,823.87334998950655 L292.19162771797426,823.71735723922336 L293.7516277557487,843.65735772205835 L291.75772042200072,843.81335047234154 L290.19772038422627,823.87334998950655"/>
+        </g>
+        <g id="product-f2ebfca8-350d-4434-8474-f8bf880c7791-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="3ow$oeDGr4D8Hq_B_837UH"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M330.86467501168499,783.91868598210931 L330.85427203806955,783.78575909702317 L336.98760551991779,783.30575908540027 L336.99800849353323,783.4386859704864 L330.86467501168499,783.91868598210931"/>
+        </g>
+        <g id="product-d5b59dc9-0579-4945-abf4-bcc26f5a33db-body" class="cut IfcCurtainWall" ifc:name="Lunette" ifc:guid="3LjPt91Nb9HQlqlC9lMZFR"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M324.55800819230626,784.41201932738841 L324.54761007642639,784.27909206222103 L330.85427689580513,783.78575871694193 L330.86467501168499,783.91868598210931 L324.55800819230626,784.41201932738841"/>
+        </g>
+        <g id="product-7446f420-66dc-417e-8e80-b7f5194d3fa3-body" class="IfcWall" ifc:name="South-east tower wall Roof" ifc:guid="1qHlGWPjn1Vew0j$KPJJ_Z"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M403.50830952085732,838.42418344375483 L401.51437730560627,838.57985783053448 L398.40104389688548,798.70319019827878 L400.39497611213648,798.54751581149912 L403.50830952085732,838.42418344375483"/>
+        </g>
+        <g id="product-37945e3a-b019-47b3-a245-7fc71ad5ca30-body" class="IfcWall" ifc:name="South-west tower wall Roof" ifc:guid="0tb5uwi1b7iw95VySQrSem"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M199.17437887654026,814.2699400736318 L201.16829815084515,814.1141000233539 L204.28496489297999,853.9907676556096 L202.29104561867513,854.14660770588762 L199.17437887654029,814.2699400736318"/>
+        </g>
+        <g id="product-a9b2d91b-0dbc-4ae9-b024-53b4cab36631-body" class="IfcWall" ifc:name="North-east tower wall Roof" ifc:guid="2fijaR3RnAwR0aKxJAisOn"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M406.66017298885481,378.11504340567177 L406.81584737563441,380.10897562092282 L366.9391797433787,383.22230902964361 L366.78350535659911,381.22837681439256 L406.66017298885475,378.11504340567177"/>
+        </g>
+        <g id="product-40d05882-6809-418f-bd24-fdb6a316246b-body" class="IfcWall" ifc:name="North-east tower wall Roof" ifc:guid="10q5Y2Q0b1Zxqa$RQZ5YHh"  stroke="#1F2B26" stroke-width="0.5" stroke-linecap="butt" fill="#E3DDCF" fill-rule="evenodd">
+            <path d="M367.85830218714131,382.14742289687916 L365.86438291283645,382.30326294715712 L362.74771617070161,342.42659531490142 L364.74163544500647,342.27075526462346 L367.85830218714131,382.14742289687916"/>
+        </g>
+        <g id="product-5e4a9854-ed52-44ec-b38e-be7ebc41fd02" class="projection IfcWall" ifc:name="Clock lantern wall" ifc:guid="1UIfXKxL94xBEEldwyGVq2"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M311.05684380708374,821.24172029753129 L311.21250526078654,823.23565352247795"/>
+            <path d="M311.21250526078654,823.23565352247795 L291.27250477795167,824.79232022683834"/>
+            <path d="M291.27250477795167,824.79232022683834 L291.11684332424886,822.79838700189168"/>
+            <path d="M291.11684332424886,822.79838700189168 L311.05684380708374,821.24172029753129"/>
+        </g>
+        <g id="product-6f430c1b-64f8-496b-b2c7-c88784c9d47d" class="projection IfcWall" ifc:name="Clock lantern wall" ifc:guid="1lGmmRPFX9QxB7o8U4oTHz"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M313.68830785076887,842.10085666598809 L311.69437462582221,842.2565181196909"/>
+            <path d="M311.69437462582221,842.2565181196909 L310.13770792146181,822.31651763685602"/>
+            <path d="M310.13770792146181,822.31651763685602 L312.13164114640847,822.16085618315321"/>
+            <path d="M312.13164114640847,822.16085618315321 L313.68830785076887,842.10085666598809"/>
+        </g>
+        <g id="product-2a6e1406-fd94-45b0-b9cd-6535168d2ab5" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0gRXG6$PH5iBdDPJKMZIgr"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M354.06174489351412,781.93918827382277 L354.22781140757928,781.92617399389917"/>
+            <path d="M354.22781140757928,781.92617399389917 L354.2408327961241,782.09233121632235"/>
+            <path d="M354.2408327961241,782.09233121632235 L354.07467557370092,782.10535260486722"/>
+        </g>
+        <g id="product-4b7cc1fd-4b21-4892-8952-61500b773a9f" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1BVC7zIo58aebIOL0BTpgV"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M358.06244891185725,781.79283927979156 L358.04942752331243,781.62668205736838"/>
+            <path d="M358.04942752331243,781.62668205736838 L358.21558474573561,781.61366066882351"/>
+            <path d="M358.21558474573561,781.61366066882351 L358.22860613428043,781.77981789124669"/>
+            <path d="M358.22860613428043,781.77981789124669 L358.06244891185725,781.79283927979156"/>
+        </g>
+        <g id="product-59770cda-67b7-401a-8835-beb370011fd7" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1PTmpQPxT06eWrlhDm0H$N"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M242.3785149943964,790.83169916104589 L242.36550198253909,790.66554128237192"/>
+            <path d="M242.36550198253909,790.66554128237192 L242.53165986121303,790.65252827051461"/>
+            <path d="M242.53165986121303,790.65252827051461 L242.54467287307034,790.81868614918858"/>
+            <path d="M242.54467287307034,790.81868614918858 L242.3785149943964,790.83169916104589"/>
+        </g>
+        <g id="product-5fbc0bd7-c63e-42be-b925-23da542b747b" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1Vl0lNnZv2lhab8zfKAtHx"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M241.38246183654076,790.90970720771293 L241.36944882468345,790.74354932903896"/>
+            <path d="M241.36944882468345,790.74354932903896 L241.53560670335736,790.73053631718165"/>
+            <path d="M241.53560670335736,790.73053631718165 L241.54861971521467,790.89669419585562"/>
+            <path d="M241.54861971521467,790.89669419585562 L241.38246183654076,790.90970720771293"/>
+        </g>
+        <g id="product-60bb2888-91ab-4569-8a3b-3da262aa47eb" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1WkoY8aQj5QOexFQ9YgaVh"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M359.05518514256778,781.71504065031229 L359.04216375402297,781.54888342788911"/>
+            <path d="M359.04216375402297,781.54888342788911 L359.20832097644615,781.53586203934424"/>
+            <path d="M359.20832097644615,781.53586203934424 L359.22134236499096,781.70201926176742"/>
+            <path d="M359.22134236499096,781.70201926176742 L359.05518514256778,781.71504065031229"/>
+        </g>
+        <g id="product-deb9d78d-3cca-4781-90e0-4716b49103a6" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="3UkTUDFCf7WP3WHnQqaGEc"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M237.39467274836625,791.22201949228838 L237.38165973650894,791.05586161361441"/>
+            <path d="M237.38165973650894,791.05586161361441 L237.54781761518288,791.0428486017571"/>
+            <path d="M237.54781761518288,791.0428486017571 L237.56083062704019,791.20900648043107"/>
+            <path d="M237.56083062704019,791.20900648043107 L237.39467274836625,791.22201949228838"/>
+        </g>
+        <g id="product-03690332-c3b5-45a3-aea2-91f44ae52f4b" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="03QGComxL5ewwYaVHAvIzB"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M271.89184837412785,788.52502390310565 L271.87884389768965,788.35886535618249"/>
+            <path d="M271.87884389768965,788.35886535618249 L272.04500244461275,788.34586087974435"/>
+            <path d="M272.04500244461275,788.34586087974435 L272.05800692105095,788.51201942666739"/>
+            <path d="M272.05800692105095,788.51201942666739 L271.89184837412785,788.52502390310565"/>
+        </g>
+        <g id="product-18c89182-c38f-4747-b3e5-8c4bf7669744" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0Oo962muz7HxFbZ4ltPfT4"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M269.7424785612402,788.69324533742997 L269.72947408480206,788.52708679050681"/>
+            <path d="M269.72947408480206,788.52708679050681 L269.89563263172511,788.51408231406867"/>
+            <path d="M269.89563263172511,788.51408231406867 L269.9086371081633,788.68024086099183"/>
+            <path d="M269.9086371081633,788.68024086099172 L269.7424785612402,788.69324533742997"/>
+        </g>
+        <g id="product-31744f85-6ece-4850-8ab5-6a0bf8bf3ea4" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0nT4_5Riv8K8grQWlulpwa"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M330.69851593022577,783.93168362695917 L330.68551828537585,783.76552454549994"/>
+            <path d="M330.68551828537585,783.76552454549994 L330.85167736683513,783.75252690065008"/>
+            <path d="M330.85167736683513,783.75252690065008 L330.86467501168499,783.91868598210931"/>
+            <path d="M330.86467501168499,783.91868598210931 L330.69851593022577,783.93168362695917"/>
+        </g>
+        <g id="product-62f6e89a-80db-4eee-accb-43dfffc76752" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1YzkYQWDjExgpBGz$$nsTI"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M324.54502157143986,784.24585938358791 L324.71116962891563,784.23286260107932"/>
+            <path d="M324.71116962891563,784.23286260107932 L324.72416727376549,784.39902168253855"/>
+            <path d="M324.72416727376549,784.39902168253855 L324.55800819230626,784.41201932738841"/>
+        </g>
+        <g id="product-63c1939f-9470-4a71-ad32-bd825fed2545" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1ZmPEVb71ASQqolO9VxIL5"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M265.75467343508626,789.00535277194649 L265.74166895864806,788.83919422502345"/>
+            <path d="M265.74166895864806,788.83919422502345 L265.90782750557116,788.82618974858519"/>
+            <path d="M265.90782750557116,788.82618974858519 L265.92083198200936,788.99234829550835"/>
+            <path d="M265.92083198200936,788.99234829550835 L265.75467343508626,789.00535277194649"/>
+        </g>
+        <g id="product-8718a57e-74e9-454c-aaa8-236db5820286" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="276AL_TEb5JAge8ssrWWA6"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M328.545826147328,784.10007585099129 L328.53282850247814,783.93391676953206"/>
+            <path d="M328.53282850247814,783.93391676953206 L328.69898758393737,783.9209191246822"/>
+            <path d="M328.69898758393737,783.9209191246822 L328.71198522878723,784.08707820614143"/>
+            <path d="M328.71198522878723,784.08707820614143 L328.545826147328,784.10007585099129"/>
+        </g>
+        <g id="product-032231ee-db75-45b7-a76c-a0d33cf3ced1" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="038Z7kstL5jwTieDCyyyxH"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M336.83184988717562,783.45168968750568 L336.81884617015635,783.28553108114806"/>
+            <path d="M336.81884617015635,783.28553108114806 L336.98500477651396,783.27252736412879"/>
+            <path d="M336.98500477651396,783.27252736412879 L336.99800849353323,783.4386859704864"/>
+            <path d="M336.99800849353323,783.4386859704864 L336.83184988717562,783.45168968750568"/>
+        </g>
+        <g id="product-22630ccb-9c25-4615-a3e1-4bca56809433" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0YOmpBd2L65QFXIyfMW9Gp"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M259.61800661982397,789.4853527835694 L259.60500992323989,789.31919362793565"/>
+            <path d="M259.60500992323989,789.31919362793565 L259.77116907887364,789.30619693135156"/>
+            <path d="M259.77116907887364,789.30619693135156 L259.78416577545772,789.47235608698531"/>
+            <path d="M259.78416577545772,789.47235608698531 L259.61800661982397,789.4853527835694"/>
+        </g>
+        <g id="product-28f21835-1fd3-43f2-8f62-3de49a142020" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0eyXWr7zD3yezYFUIQ520W"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M265.58851427945251,789.01834946853057 L265.57551758286843,788.85219031289682"/>
+            <path d="M265.57551758286843,788.85219031289682 L265.74166895863385,788.83919422484132"/>
+            <path d="M265.75467343508626,789.00535277194649 L265.58851427945251,789.01834946853057"/>
+        </g>
+        <g id="product-595b4b47-f021-4d74-8e9e-a69744f4afef" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1PMqj7y25DT8wUffT4zA$l"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M330.85167736682644,783.75252690053912 L331.01782990102333,783.73952365873242"/>
+            <path d="M331.01782990102333,783.73952365873242 L331.03083361804261,783.90568226509004"/>
+            <path d="M331.03083361804261,783.90568226509004 L330.86467501168499,783.91868598210931"/>
+        </g>
+        <g id="product-988a1231-3617-4651-81c2-2adef934c7fb" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2OYX8nDXT6KO72AjxvDCVx"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M334.85248156426769,783.60659677364629 L334.83947784724836,783.44043816728868"/>
+            <path d="M334.83947784724836,783.44043816728868 L335.00563645360597,783.4274344502694"/>
+            <path d="M335.00563645360597,783.4274344502694 L335.0186401706253,783.59359305662701"/>
+            <path d="M335.0186401706253,783.59359305662701 L334.85248156426769,783.60659677364629"/>
+        </g>
+        <g id="product-cf52999e-1713-49ac-a4f2-421d848f4ce3" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="3FKfcU5nD9hAJoGXs4ZqpZ"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M263.60582635503414,789.17343206555188 L263.59282965845011,789.00727290991813"/>
+            <path d="M263.59282965845011,789.00727290991813 L263.75898881408386,788.99427621333405"/>
+            <path d="M263.75898881408386,788.99427621333405 L263.77198551066789,789.1604353689678"/>
+            <path d="M263.77198551066789,789.1604353689678 L263.60582635503414,789.17343206555188"/>
+        </g>
+        <g id="product-2671366f-e1da-4f9f-8605-812c5034e789" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0cSJPluTfFduO5WInGDEU9"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M363.20925101723304,781.39123741507547 L363.19630177362086,781.22507455456537"/>
+            <path d="M363.19630177362086,781.22507455456537 L363.36246463413096,781.21212531095318"/>
+            <path d="M363.36246463413096,781.21212531095318 L363.37541387774314,781.37828817146328"/>
+            <path d="M363.37541387774314,781.37828817146328 L363.20925101723304,781.39123741507547"/>
+        </g>
+        <g id="product-31fbafdc-6f70-4d9b-a6a1-b2685ade80c0" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0n_w$SRt1DcwQXicXQte30"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M236.54924795023879,791.28790432138385 L236.53629870662661,791.12174146087375"/>
+            <path d="M236.53629870662661,791.12174146087375 L236.70246156713671,791.10879221726157"/>
+            <path d="M236.70246156713671,791.10879221726157 L236.71541081074889,791.27495507777166"/>
+            <path d="M236.71541081074886,791.27495507777166 L236.54924795023879,791.28790432138385"/>
+        </g>
+        <g id="product-77a1c684-be0d-4de0-82d8-e5444211af50" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1teSQ4lWrDu8BOvKH24QzG"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M232.56133929799671,791.5986861680758 L232.54839005438456,791.4325233075657"/>
+            <path d="M232.54839005438456,791.4325233075657 L232.71455291489463,791.41957406395352"/>
+            <path d="M232.71455291489463,791.41957406395352 L232.72750215850681,791.58573692446362"/>
+            <path d="M232.72750215850681,791.58573692446362 L232.56133929799671,791.5986861680758"/>
+        </g>
+        <g id="product-b48f04f6-4120-4569-bd30-cee7c1131825" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2qZmJsGI15QRqmpkV14nWb"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M359.22134236499096,781.70201926176742 L359.20839312137878,781.53585640125732"/>
+            <path d="M359.20839312137878,781.53585640125732 L359.37455598188888,781.52290715764514"/>
+            <path d="M359.37455598188888,781.52290715764514 L359.38750522550106,781.68907001815523"/>
+            <path d="M359.38750522550106,781.68907001815523 L359.22134236499096,781.70201926176742"/>
+        </g>
+        <g id="product-cfb095b6-18a8-40a7-acad-8008e48114b2" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="3Fi9Ms6AX0fwojW0ZaWHIo"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M237.22850988785618,791.23496873590057 L237.21556064424399,791.06880587539047"/>
+            <path d="M237.21556064424399,791.06880587539047 L237.38165973555533,791.05586160137796"/>
+            <path d="M237.39467274836625,791.22201949228838 L237.22850988785618,791.23496873590057"/>
+        </g>
+        <g id="product-f850e119-5e21-4b10-8803-6c0c8d7f3cca" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="3uKE4PNY5B48W3R0oDVppA"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M363.8885129548504,781.33830182959218 L363.87556371123821,781.17213896908208"/>
+            <path d="M363.87556371123821,781.17213896908208 L364.04172657174831,781.1591897254699"/>
+            <path d="M364.04172657174831,781.1591897254699 L364.0546758153605,781.32535258598"/>
+            <path d="M364.0546758153605,781.32535258598 L363.8885129548504,781.33830182959218"/>
+        </g>
+        <g id="product-51908fc1-9940-44a5-95b8-6ec7586a9991" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1Ha8$1cK14fPMuRiTOQfcH"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M352.62261879280982,782.21834967053701 L352.60968811456343,782.0521853642523"/>
+            <path d="M352.60968811456343,782.0521853642523 L352.7758524208482,782.03925468600585"/>
+            <path d="M352.7758524208482,782.03925468600585 L352.78878309909464,782.20541899229056"/>
+            <path d="M352.78878309909464,782.20541899229056 L352.62261879280982,782.21834967053701"/>
+        </g>
+        <g id="product-74645536-c47f-4a79-b782-d0f51d8a0041" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1qP5Ksn7zAURU2qFKTYW11"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M353.90851126741609,782.11828328311367 L353.8955805891697,781.95211897682884"/>
+            <path d="M353.8955805891697,781.95211897682884 L354.06174489545447,781.93918829858239"/>
+            <path d="M354.06174489545447,781.93918829858239 L354.07467557370092,782.10535260486722"/>
+            <path d="M354.07467557370092,782.10535260486722 L353.90851126741609,782.11828328311367"/>
+        </g>
+        <g id="product-748a31e6-4414-405a-a15e-dae082965acc" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1qYZ7cH1H0Mg5Usk22bbhC"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M247.8151759785201,790.40829136415357 L247.80223741997102,790.24212767129109"/>
+            <path d="M247.80223741997102,790.24212767129109 L247.96832672070076,790.22919490538504"/>
+            <path d="M247.98133967138256,790.39535280560449 L247.8151759785201,790.40829136415357"/>
+        </g>
+        <g id="product-875461a5-d430-4fcc-bacb-3bb5f380919a" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="27L66br31FpBhBExNpW96Q"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M242.54467287307034,790.81868614918858 L242.53173431452126,790.6525224563261"/>
+            <path d="M242.53173431452126,790.6525224563261 L242.69789800738374,790.63958389777702"/>
+            <path d="M242.69789800738374,790.63958389777702 L242.71083656593282,790.8057475906395"/>
+            <path d="M242.71083656593282,790.8057475906395 L242.54467287307034,790.81868614918858"/>
+        </g>
+        <g id="product-94f4e2e3-d451-4854-bbbd-d5f2222dae06" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2KzEBZr558LBkzrV8YBQu6"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M348.63467544197465,782.52868594845131 L348.6217447637282,782.36252164216648"/>
+            <path d="M348.6217447637282,782.36252164216648 L348.78790907001303,782.34959096392015"/>
+            <path d="M348.78790907001303,782.34959096392004 L348.80083974825948,782.51575527020486"/>
+            <path d="M348.80083974825948,782.51575527020486 L348.63467544197465,782.52868594845131"/>
+        </g>
+        <g id="product-cb1018ad-4a8c-4307-aa63-24584ff5d609" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="3B41YjIen31wfZ95XFzTO9"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M246.53260150176965,790.50816074401087 L246.5196629432206,790.34199705114838"/>
+            <path d="M246.5196629432206,790.34199705114838 L246.68582663608305,790.3290584925993"/>
+            <path d="M246.68582663608305,790.3290584925993 L246.69876519463213,790.49522218546178"/>
+            <path d="M246.69876519463213,790.49522218546178 L246.53260150176965,790.50816074401087"/>
+        </g>
+        <g id="product-1d08f506-63a3-407f-a730-9757939521fc" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0T2FK6OwD0VwSmbrUJbI7y"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M289.03253474865392,787.18729139312768 L289.01955997050101,787.02113052452466"/>
+            <path d="M289.01955997050101,787.02113052452466 L289.18572083910402,787.00815574637181"/>
+            <path d="M289.18572083910402,787.00815574637181 L289.19869561725693,787.17431661497483"/>
+            <path d="M289.19869561725693,787.17431661497483 L289.03253474865392,787.18729139312768"/>
+        </g>
+        <g id="product-3ce60954-873f-416c-962a-9ac547612b98" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0yvWbKXpz1R9OgciL7OIkO"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M291.49517986046396,786.99499416777223 L291.48220508231111,786.82883329916922"/>
+            <path d="M291.48220508231111,786.82883329916922 L291.64834133306766,786.81586044331675"/>
+            <path d="M291.66134072906698,786.98201938961938 L291.49517986046396,786.99499416777223"/>
+        </g>
+        <g id="product-42931915-6e33-49ca-a145-ddbc06e14ef7" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="12anaLRZD9og55tRm6uKxt"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M311.40518085026042,785.43833396345553 L311.39219957206393,785.27217360254053"/>
+            <path d="M311.39219957206393,785.27217360254053 L311.55835993297893,785.25919232434399"/>
+            <path d="M311.55835993297893,785.25919232434399 L311.57134121117542,785.42535268525899"/>
+            <path d="M311.57134121117542,785.42535268525899 L311.40518085026042,785.43833396345553"/>
+        </g>
+        <g id="product-680bfa91-b4a5-4b94-bbf2-68d3531ef91a" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1e2$gHjALBbBloQDDJ7laQ"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M285.04467390218178,787.49868606879681 L285.03169912402893,787.3325252001938"/>
+            <path d="M285.03169912402893,787.3325252001938 L285.19785999263189,787.31955042204095"/>
+            <path d="M285.19785999263189,787.31955042204095 L285.2108347707848,787.48571129064396"/>
+            <path d="M285.2108347707848,787.48571129064396 L285.04467390218178,787.49868606879681"/>
+        </g>
+        <g id="product-b52cbb66-2b2f-4afd-8ae9-d176051d6d52" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2rBBjcAozA$OhfqNO57MrI"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M308.94585637966458,785.63046868772074 L308.93287510146808,785.46430832680574"/>
+            <path d="M308.93287510146808,785.46430832680574 L309.09903546238309,785.4513270486093"/>
+            <path d="M309.09903546238309,785.4513270486093 L309.11201674057958,785.6174874095243"/>
+            <path d="M309.11201674057958,785.6174874095243 L308.94585637966458,785.63046868772074"/>
+        </g>
+        <g id="product-e88ced9d-4d4d-4e52-8ae2-86f642fc8204" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="3eZEsTJKrEKehYXlP2$884"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M304.95800771770428,785.94201936443642 L304.94502643950779,785.77585900352142"/>
+            <path d="M304.94502643950779,785.77585900352142 L305.11118680042279,785.76287772532498"/>
+            <path d="M305.11118680042279,785.76287772532498 L305.12416807861928,785.92903808623998"/>
+            <path d="M305.12416807861928,785.92903808623998 L304.95800771770428,785.94201936443642"/>
+        </g>
+        <g id="product-719d1ea8-cc03-4a81-b104-58e7665c644f" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="1ndHwep0DAWR44METcN6HF"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M359.22134236499096,781.70201926176742 L359.21098297010121,781.56908897335938"/>
+            <path d="M359.21098297010121,781.56908897335938 L364.04431642047075,781.19242229757197"/>
+            <path d="M364.04431642047075,781.19242229757197 L364.0546758153605,781.32535258598"/>
+            <path d="M364.0546758153605,781.32535258598 L359.22134236499096,781.70201926176742"/>
+        </g>
+        <g id="product-ef63a52d-8cc7-42ff-8295-e047ecea042d" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="3lOwKjZCT2$uALu4ViwWGj"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M232.56133929799671,791.5986861680758 L232.55097990310699,791.46575587966777"/>
+            <path d="M232.55097990310699,791.46575587966777 L237.38426233811376,791.08909317956034"/>
+            <path d="M237.39467274836625,791.22201949228838 L232.56133929799671,791.5986861680758"/>
+        </g>
+        <g id="product-408eae13-da69-4211-a177-51a2263093e7" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="10ZguJscb24Q5tKQ8cC9Fd"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M282.48924569808031,787.69786106381844 L282.47629465569167,787.53169834349865"/>
+            <path d="M282.47629465569167,787.53169834349865 L282.64245737601146,787.51874730111001"/>
+            <path d="M282.64245737601146,787.51874730111001 L282.6554084184001,787.6849100214298"/>
+            <path d="M282.6554084184001,787.6849100214298 L282.48924569808031,787.69786106381844"/>
+        </g>
+        <g id="product-672e69b1-24cb-4f75-993e-2ac29640b78a" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1dBccn9CjFTPa_AiAMGBUA"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M284.878511181862,787.51163711118545 L284.86556013947336,787.34547439086566"/>
+            <path d="M284.86556013947336,787.34547439086566 L285.03169912389677,787.3325251984985"/>
+            <path d="M285.04467390218178,787.49868606879681 L284.878511181862,787.51163711118545"/>
+        </g>
+        <g id="product-77455ee7-3930-4211-b464-c92f1f14993b" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1tHLxdEJ124RHaoIyV59ax"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M311.57134121117542,785.42535268525899 L311.5583967232165,785.25918945420437"/>
+            <path d="M311.5583967232165,785.25918945420437 L311.72455995427106,785.24624496624551"/>
+            <path d="M311.72455995427106,785.24624496624551 L311.73750444223003,785.41240819730001"/>
+            <path d="M311.73750444223003,785.41240819730001 L311.57134121117542,785.42535268525899"/>
+        </g>
+        <g id="product-8899fe9e-f0f4-48f8-8501-0c88729e9ebc" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="28cVwUyFH8_8K138Xodfwy"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M315.55925875648569,785.11468497424448 L315.54631426852677,784.94852174318987"/>
+            <path d="M315.54631426852677,784.94852174318987 L315.71247749958133,784.9355772552309"/>
+            <path d="M315.71247749958133,784.9355772552309 L315.7254219875403,785.10174048628551"/>
+            <path d="M315.7254219875403,785.10174048628551 L315.55925875648569,785.11468497424448"/>
+        </g>
+        <g id="product-bc64bb85-30a0-43cd-a859-69fbe6df5395" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2yPBk5CA13pQXPQVlctrEL"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M317.951844805311,784.92829716086862 L317.93890031735208,784.76213392981401"/>
+            <path d="M317.93890031735208,784.76213392981401 L318.10506354840669,784.74918944185504"/>
+            <path d="M318.10506354840669,784.74918944185504 L318.11800803636561,784.91535267290965"/>
+            <path d="M318.11800803636561,784.91535267290965 L317.951844805311,784.92829716086862"/>
+        </g>
+        <g id="product-e7869b82-1237-4fbd-be28-1eb0b7b9cbce" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="3dXfk24ZTFlRue7h2tkSlE"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M278.50134041040565,788.00868608114615 L278.48838936801701,787.84252336082636"/>
+            <path d="M278.48838936801701,787.84252336082636 L278.6545520883368,787.82957231843773"/>
+            <path d="M278.6545520883368,787.82957231843773 L278.66750313072544,787.99573503875752"/>
+            <path d="M278.66750313072544,787.99573503875752 L278.50134041040565,788.00868608114615"/>
+        </g>
+        <g id="product-00a9c6f5-1be4-4dfa-83eb-91c84c4d4592" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="00gSRr6_HD_eFhaSXCJKMI"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M342.76518115668534,782.98832810521776 L342.75220567740132,782.82216729136451"/>
+            <path d="M342.75220567740132,782.82216729136451 L342.91836649125457,782.80919181208048"/>
+            <path d="M342.91836649125457,782.80919181208048 L342.9313419705386,782.97535262593374"/>
+            <path d="M342.9313419705386,782.97535262593374 L342.76518115668534,782.98832810521776"/>
+        </g>
+        <g id="product-1dd40d3f-6339-459a-b434-2a42bf3f8722" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0Tr0q$Opb5chGqAaA$FuSY"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M340.98586802601096,783.12727446766928 L340.97289254672694,782.96111365381603"/>
+            <path d="M340.97289254672694,782.96111365381603 L341.13905336058014,782.948138174532"/>
+            <path d="M341.13905336058019,782.948138174532 L341.15202883986422,783.11429898838526"/>
+            <path d="M341.15202883986422,783.11429898838526 L340.98586802601096,783.12727446766928"/>
+        </g>
+        <g id="product-3c354166-867d-4719-834f-50514287fd19" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0yDK5cXdr76ODFK552X$qP"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M257.67253267529634,789.63727462530505 L257.65955719601232,789.4711138114518"/>
+            <path d="M257.65955719601232,789.4711138114518 L257.82571800986557,789.45813833216778"/>
+            <path d="M257.82571800986557,789.45813833216766 L257.83869348914959,789.62429914602092"/>
+            <path d="M257.83869348914959,789.62429914602092 L257.67253267529634,789.63727462530505"/>
+        </g>
+        <g id="product-7b0231fd-17b7-4ff6-8167-95bac4dde0bd" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1x0Z7z5xTFze5dbRh4tU2z"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M259.45184580597072,789.49832826285342 L259.4388703266867,789.33216744900017"/>
+            <path d="M259.4388703266867,789.33216744900017 L259.60500992313411,789.31919362658095"/>
+            <path d="M259.61800661982397,789.4853527835694 L259.45184580597072,789.49832826285342"/>
+        </g>
+        <g id="product-adabbc77-6e78-4956-a936-24853025b83b" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2jgxntRdX9Lgas98Km9RWx"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M336.99800849353323,783.4386859704864 L336.98503301424921,783.27252515663315"/>
+            <path d="M336.98503301424921,783.27252515663315 L337.15119382810241,783.25954967734913"/>
+            <path d="M337.15119382810241,783.25954967734913 L337.16416930738649,783.42571049120238"/>
+            <path d="M337.16416930738649,783.42571049120238 L336.99800849353323,783.4386859704864"/>
+        </g>
+        <g id="product-c1114b2e-d1f4-4a44-8a69-080e7b1296cd" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="314KikqVHAH8ff20vx4fRD"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M253.68467314281861,789.94868612812206 L253.67169766353456,789.78252531426881"/>
+            <path d="M253.67169766353456,789.78252531426881 L253.83785847738781,789.76954983498479"/>
+            <path d="M253.83785847738781,789.76954983498479 L253.85083395667186,789.93571064883804"/>
+            <path d="M253.85083395667186,789.93571064883804 L253.68467314281861,789.94868612812206"/>
+        </g>
+        <g id="product-0a0337bf-c9ef-4709-bb77-30697d3091a0" class="projection IfcSlab" ifc:name="Cornice" ifc:guid="0A0pU$oUz72RjtC6bzC96W"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M161.6213375802281,859.99868782433987 L444.59134443217317,837.88868728895977"/>
+            <path d="M444.59134443217317,837.88868728895977 L444.3846777605022,835.23202055796355"/>
+            <path d="M444.3846777605022,835.23202055796355 L442.39153210400684,835.38775597325537"/>
+            <path d="M163.40807548771306,857.1862654470026 L161.41467090855713,857.34202109334365"/>
+            <path d="M161.41467090855713,857.34202109334365 L161.6213375802281,859.99868782433987"/>
+        </g>
+        <g id="product-3894e684-8b33-4261-98b4-c68626d98c49" class="projection IfcWall" ifc:name="South-west tower wall Roof" ifc:guid="0ubEQ4YpD2OPYqneOcsOn9"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M162.41104414708579,857.26326797468653 L164.40496443322985,857.10744087108026"/>
+            <path d="M159.29437740495095,817.38326700901678 L161.28829769109498,817.22743990541051"/>
+            <path d="M162.41104414708579,857.26326797468653 L159.29437740495095,817.38326700901678"/>
+            <path d="M164.40496443322985,857.10744087108026 L161.28829769109498,817.22743990541051"/>
+        </g>
+        <g id="product-5462ad72-25c3-48dc-b88b-72fb69ad0ad0" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1KOgro9SD8tBYBSljfhGhG"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M318.10506354798918,784.74918943651335 L318.27118135896256,784.73620610863713"/>
+            <path d="M318.27118135896256,784.73620610863713 L318.28416797980037,784.9023660520719"/>
+            <path d="M318.28416797980037,784.9023660520719 L318.11800803636561,784.91535267290965"/>
+        </g>
+        <g id="product-6cf8f30f-01c4-453f-8135-5a55fcce1eb6" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1i_FCF0SH5Fu4rMbNypXws"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M278.33517994520105,788.02166602436705 L278.32220000198021,787.85550555916245"/>
+            <path d="M278.32220000198021,787.85550555916245 L278.4883604671848,787.84252561594155"/>
+            <path d="M278.4883604671848,787.84252561594155 L278.50134041040565,788.00868608114615"/>
+            <path d="M278.50134041040565,788.00868608114615 L278.33517994520105,788.02166602436705"/>
+        </g>
+        <g id="product-8d20695e-67c5-4693-addc-f0e43123153a" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2D86bUPyL6awtSyEGn8nKw"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M322.10584667879942,784.60367377280227 L322.09286005796162,784.4375138293675"/>
+            <path d="M322.09286005796162,784.4375138293675 L322.25902000139632,784.42452720852964"/>
+            <path d="M322.25902000139632,784.42452720852964 L322.27200662223413,784.5906871519644"/>
+            <path d="M322.27200662223413,784.5906871519644 L322.10584667879942,784.60367377280227"/>
+        </g>
+        <g id="product-a98a72b2-15f9-4348-a847-9228e6d2672e" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2fYdAo5Vb3IAX7aYZcqcSk"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M324.3918482488715,784.42500594822627 L324.37886162803375,784.25884600479151"/>
+            <path d="M324.37886162803375,784.25884600479151 L324.54502157146845,784.24585938395364"/>
+            <path d="M324.54502157146845,784.24585938395364 L324.55800819230626,784.41201932738841"/>
+            <path d="M324.55800819230626,784.41201932738841 L324.3918482488715,784.42500594822627"/>
+        </g>
+        <g id="product-df86920f-038a-4164-ba8e-d33c825e71d2" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="3VXf8F0uf1PBgEqpo2Nd7I"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M272.05800692105095,788.51201942666739 L272.0450269778301,788.3458589614628"/>
+            <path d="M272.0450269778301,788.3458589614628 L272.2111874430347,788.33287901824201"/>
+            <path d="M272.2111874430347,788.33287901824201 L272.22416738625554,788.49903948344661"/>
+            <path d="M272.22416738625554,788.49903948344661 L272.05800692105095,788.51201942666739"/>
+        </g>
+        <g id="product-f4c0f3db-3d5d-43bf-8b36-481170478395" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="3qmFFRFLr3luisI15mHuEL"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M276.04585808596107,788.2005007893672 L276.03287814274023,788.0343403241626"/>
+            <path d="M276.03287814274023,788.0343403241626 L276.19903860794483,788.0213603809417"/>
+            <path d="M276.19903860794483,788.0213603809417 L276.21201855116567,788.1875208461463"/>
+            <path d="M276.21201855116567,788.1875208461463 L276.04585808596107,788.2005007893672"/>
+        </g>
+        <g id="product-419d7402-5ebd-48ed-9b51-9ca69c8a4ae2" class="projection IfcWall" ifc:name="South-west tower wall Roof" ifc:guid="11dNG2Nhr8xPjHdAQSYahY"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M160.21350682117159,816.30838684474031 L160.36916827487437,818.30232006968697"/>
+            <path d="M200.09350778684131,813.19505343601952 L200.24916924054409,815.18898666096618"/>
+            <path d="M160.21350682117159,816.30838684474031 L200.09350778684131,813.19505343601952"/>
+            <path d="M160.36916827487434,818.30232006968697 L200.24916924054409,815.18898666096618"/>
+        </g>
+        <g id="product-60a69cad-b48d-49ca-a27e-d2c41382d3f5" class="projection IfcWall" ifc:name="North-west tower wall Roof" ifc:guid="1Wffojj8r9og9_qiGJWjFr"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M165.51496395418823,357.83742230822747 L163.52104467988335,357.99326235850538"/>
+            <path d="M168.63163069632307,397.71408994048318 L166.63771142201821,397.86992999076114"/>
+            <path d="M165.51496395418823,357.83742230822747 L168.63163069632307,397.71408994048318"/>
+            <path d="M163.52104467988335,357.99326235850543 L166.63771142201821,397.86992999076114"/>
+        </g>
+        <g id="product-117126e9-ed44-4e07-bb20-faeb48934b67" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0HSIRfxKHE1xiW_kj8aqjd"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M298.3080075566786,786.4620193770279 L298.29501463719959,786.29585992599834"/>
+            <path d="M298.29501463719959,786.29585992599834 L298.46117408822914,786.28286700651938"/>
+            <path d="M298.46117408822914,786.28286700651938 L298.4741670077081,786.44902645754894"/>
+            <path d="M298.4741670077081,786.44902645754894 L298.3080075566786,786.4620193770279"/>
+        </g>
+        <g id="product-1f33a651-1ba6-4511-91a5-be4e518c8b3d" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="0VCwPH6wP54P6blavHZ8iz"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M298.14184861219962,786.47501877288482 L298.12884921634264,786.30885982840584"/>
+            <path d="M298.12884921634264,786.30885982840584 L298.29500816082168,786.29586043254892"/>
+            <path d="M298.29500816082168,786.29586043254892 L298.3080075566786,786.4620193770279"/>
+            <path d="M298.3080075566786,786.4620193770279 L298.14184861219962,786.47501877288482"/>
+        </g>
+        <g id="product-5937f8eb-d0eb-4231-9e9b-7810df93da56" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1PD$ZhqEj2CPwRU13VazfM"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M295.64915539656306,786.670033889053 L295.63615600070614,786.50387494457402"/>
+            <path d="M295.63615600070614,786.50387494457402 L295.80231494518512,786.4908755487171"/>
+            <path d="M295.80231494518512,786.4908755487171 L295.81531434104204,786.65703449319608"/>
+            <path d="M295.81531434104204,786.65703449319608 L295.64915539656306,786.670033889053"/>
+        </g>
+        <g id="product-8a0a9834-d4e4-4bc4-8add-cdc32eab4477" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2A2fWqrEHBn8hTpSCkgqHt"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M302.29583438138724,786.15018930953192 L302.28284146190822,785.98402985850237"/>
+            <path d="M302.28284146190822,785.98402985850237 L302.44900091293778,785.97103693902341"/>
+            <path d="M302.44900091293778,785.97103693902341 L302.46199383241679,786.13719639005296"/>
+            <path d="M302.46199383241679,786.13719639005296 L302.29583438138724,786.15018930953192"/>
+        </g>
+        <g id="product-aa4c3035-15c8-4ff6-bb67-d77e51afcb02" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2gJ30r5SXFzhjdrtvHhyi2"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M304.79184826667478,785.95501228391549 L304.77885534719576,785.78885283288594"/>
+            <path d="M304.77885534719576,785.78885283288594 L304.94501479822526,785.77585991340686"/>
+            <path d="M304.94501479822526,785.77585991340698 L304.95800771770428,785.94201936443642"/>
+            <path d="M304.95800771770428,785.94201936443642 L304.79184826667478,785.95501228391549"/>
+        </g>
+        <g id="product-b7e3278b-e353-432f-a666-1e29a300ae6a" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2tuoUBurD3BwPc7YcZ0Avg"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M291.66134072906698,786.98201938961938 L291.64834133321006,786.8158604451404"/>
+            <path d="M291.64834133321006,786.8158604451404 L291.81450027768904,786.80286104928348"/>
+            <path d="M291.81450027768904,786.80286104928348 L291.82749967354596,786.96901999376246"/>
+            <path d="M291.82749967354596,786.96901999376246 L291.66134072906698,786.98201938961938"/>
+        </g>
+        <g id="product-001632d5-e883-4dda-9e91-3f84ef81b989" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="005ZBLw8DDsfwHFuJlWRc9"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M342.91836649092369,782.80919180785565 L343.08448690472005,782.79618179298211"/>
+            <path d="M343.08448690472005,782.79618179298211 L343.09749985410519,782.96233967654859"/>
+            <path d="M343.09749985410519,782.96233967654859 L342.9313419705386,782.97535262593374"/>
+        </g>
+        <g id="product-042c2e8b-97e8-45ec-ad04-250e69341182" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="04B2wBb_X5xAq49GvfD162"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M247.98133967138256,790.39535280560449 L247.96832672199744,790.22919492203789"/>
+            <path d="M247.96832672199744,790.22919492203789 L248.13448460556401,790.21618197265286"/>
+            <path d="M248.13448460556401,790.21618197265286 L248.14749755494913,790.38233985621935"/>
+            <path d="M248.14749755494913,790.38233985621935 L247.98133967138256,790.39535280560449"/>
+        </g>
+        <g id="product-50b4a195-8792-4f41-8d1d-7275db8326eb" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1GjA6LXv9FGOqTSdNRWoRh"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M253.51851525925204,789.96169907750721 L253.50550230986693,789.79554119394061"/>
+            <path d="M253.50550230986693,789.79554119394061 L253.6716601934335,789.78252824455546"/>
+            <path d="M253.6716601934335,789.78252824455546 L253.68467314281858,789.94868612812206"/>
+            <path d="M253.68467314281861,789.94868612812206 L253.51851525925204,789.96169907750721"/>
+        </g>
+        <g id="product-5f619a23-bf1f-4c5d-8c8e-6d4a4a5d4d9a" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="1VOPeZlnzCNOoERKfANKsQ"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M251.96912887698025,790.08304202036186 L251.95611592759514,789.91688413679537"/>
+            <path d="M251.95611592759514,789.91688413679537 L252.1222738111617,789.90387118741023"/>
+            <path d="M252.1222738111617,789.90387118741023 L252.13528676054682,790.07002907097672"/>
+            <path d="M252.13528676054682,790.07002907097672 L251.96912887698025,790.08304202036186"/>
+        </g>
+        <g id="product-8251bb54-453e-47bf-83ab-ddc2ca1e91cc" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="22KRjKHJv7luEhtSBA7f7C"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M348.46851755840805,782.54169889783645 L348.45550460902297,782.37554101426986"/>
+            <path d="M348.45550460902297,782.37554101426986 L348.62166249258956,782.36252806488471"/>
+            <path d="M348.62166249258956,782.36252806488471 L348.63467544197465,782.52868594845131"/>
+            <path d="M348.63467544197465,782.52868594845131 L348.46851755840805,782.54169889783645"/>
+        </g>
+        <g id="product-9b90d316-4f19-4fd3-a85f-be307015f8f0" class="projection IfcMember" ifc:name="Curtain wall mullion" ifc:guid="2RaDCMJnbFqwXVlZ1m5VZm"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M346.91913117613632,782.66304184069111 L346.90611822675118,782.49688395712462"/>
+            <path d="M346.90611822675118,782.49688395712462 L347.07227611031777,782.48387100773948"/>
+            <path d="M347.07227611031777,782.48387100773948 L347.08528905970286,782.65002889130596"/>
+            <path d="M347.08528905970286,782.65002889130596 L346.91913117613632,782.66304184069111"/>
+        </g>
+        <g id="product-c2dd8156-67b9-4906-b9fb-7d9d14da2ff5" class="projection IfcWall" ifc:name="North-west tower wall Roof" ifc:guid="32tO5MPxb91hdxVPqKsY$r"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M124.56341665964111,360.03504943834884 L124.71925670991905,362.02896871265375"/>
+            <path d="M164.44008429189682,356.918382696214 L164.59592434217475,358.91230197051891"/>
+            <path d="M124.56341665964111,360.03504943834884 L164.44008429189682,356.918382696214"/>
+            <path d="M124.71925670991904,362.02896871265375 L164.59592434217473,358.91230197051891"/>
+        </g>
+        <g id="product-03cf2d39-406f-4e00-bdc0-de9ca15127e1" class="projection IfcWall" ifc:name="Headhouse parapet" ifc:guid="03poqvG6zE0Bt0tfoXKIVX"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M204.24600649814161,853.49230853534038 L275.02978097314156,847.96149342335138"/>
+            <path d="M330.8583194512504,843.59923206352448 L401.47546355984809,838.08143690922282"/>
+            <path d="M402.51134341323177,838.50202063714471 L402.55029307658566,839.00050126448309"/>
+            <path d="M402.55029307658566,839.00050126448309 L329.60691234143502,844.70006102209447"/>
+            <path d="M276.43700410060177,848.85458561735084 L203.32696203173307,854.56716775233531"/>
+        </g>
+        <g id="product-40c49a89-188f-4e98-b1e9-cfe3267a1944" class="projection IfcWall" ifc:name="North-east tower wall Roof" ifc:guid="10n9g968zEcB7fp_CcUXb4"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M363.6667622560509,341.35171514669042 L363.82258935965712,343.34563543283451"/>
+            <path d="M403.54676322172065,338.23504840455558 L403.70259032532687,340.22896869069967"/>
+            <path d="M363.6667622560509,341.35171514669042 L403.54676322172065,338.23504840455558"/>
+            <path d="M363.82258935965712,343.34563543283451 L403.70259032532687,340.22896869069967"/>
+        </g>
+        <g id="product-13020d5a-2f22-40ca-bbc7-499483ee5f30" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="0J0WrQBo90ohl7IPI3xbym"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M304.95800771770428,785.94201936443642 L304.94762269514706,785.80909107570437"/>
+            <path d="M304.94762269514706,785.80909107570437 L311.56095618861826,785.29242439652694"/>
+            <path d="M311.56095618861821,785.29242439652694 L311.57134121117542,785.42535268525899"/>
+            <path d="M311.57134121117542,785.42535268525899 L304.95800771770428,785.94201936443642"/>
+        </g>
+        <g id="product-16a8d7f5-162c-4b27-8aa0-cd70041ebf48" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="0MgDVr5YnB9ugWpN047hz8"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M259.61800661982397,789.4853527835694 L259.60760926255671,789.35242545906237"/>
+            <path d="M259.60760926255671,789.35242545906237 L265.74426985392432,788.87242593426231"/>
+            <path d="M265.75467343508626,789.00535277194649 L259.61800661982397,789.4853527835694"/>
+        </g>
+        <g id="product-17b399e8-040a-462b-91a1-7c02322d0021" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="0Nivde10f6Av6XV08oBG0X"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M354.06433102956231,781.97242114003075 L359.21092525415509,781.56909348382885"/>
+            <path d="M359.21092525415509,781.56909348382885 L359.22134236499096,781.70201926176742"/>
+            <path d="M359.22134236499096,781.70201926176742 L354.07467557370092,782.10535260486722"/>
+        </g>
+        <g id="product-1efb2af9-771a-4737-acf6-33c8558ae7dd" class="projection IfcWall" ifc:name="Clock pavilion wall" ifc:guid="0U_ohvTnf7DwpsCyXLYkVT"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M330.89729281845007,844.09819125579486 L328.23872380879061,844.30585029453835"/>
+            <path d="M328.23872380879061,844.30585029453835 L326.16205709183873,817.71918298409184"/>
+            <path d="M326.16205709183873,817.71918298409184 L328.82062610149819,817.51152394534836"/>
+            <path d="M328.82062610149819,817.51152394534836 L330.89729281845007,844.09819125579486"/>
+        </g>
+        <g id="product-7bc15d98-03e3-4e29-9daf-e18cc556c76f" class="projection IfcWall" ifc:name="South-east tower wall Roof" ifc:guid="1xmLsO0_DEAPsluOp5LiTl"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M440.27163727391911,795.4307662376151 L438.27771799961425,795.58660628789301"/>
+            <path d="M443.38830401605395,835.30743386987081 L441.39438474174909,835.46327392014871"/>
+            <path d="M440.27163727391911,795.4307662376151 L443.38830401605395,835.30743386987081"/>
+            <path d="M438.27771799961425,795.58660628789301 L441.39438474174909,835.46327392014871"/>
+        </g>
+        <g id="product-2917486a-be16-4138-b883-a3939c898bde" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="0f5qXglXP1EBY3evESYOlU"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M298.3080075566786,786.4620193770279 L298.29761322109539,786.32909181620425"/>
+            <path d="M298.29761322109539,786.32909181620425 L304.94761338212106,785.80909180361277"/>
+            <path d="M304.94761338212106,785.80909180361277 L304.95800771770428,785.94201936443642"/>
+            <path d="M304.95800771770428,785.94201936443642 L298.3080075566786,786.4620193770279"/>
+        </g>
+        <g id="product-b76a93f7-79b3-4f2d-9a2b-67bb9647d55a" class="projection IfcWall" ifc:name="North-east tower wall Roof" ifc:guid="2tQfFtURDFBPehPxkMHzLQ"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M404.62164338599717,339.15417782077623 L402.62771016105052,339.30983927447897"/>
+            <path d="M407.73497679471791,379.03417878644598 L405.74104356977125,379.18984024014873"/>
+            <path d="M404.62164338599717,339.15417782077623 L407.73497679471791,379.03417878644598"/>
+            <path d="M402.62771016105052,339.30983927447897 L405.74104356977125,379.18984024014873"/>
+        </g>
+        <g id="product-3c0c4c91-d3ee-4609-9458-5885ccbcc439" class="projection IfcWall" ifc:name="Headhouse parapet" ifc:guid="0y34oHq_v62PHOM8NClCGv"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M198.11285965212303,794.29099230401323 L199.10981729971351,794.21304682730272"/>
+            <path d="M199.10981729971351,794.21304682730272 L200.66880031241078,814.15313960196602"/>
+            <path d="M199.59389169977766,813.23405723285316 L198.11285965212303,794.29099230401323"/>
+        </g>
+        <g id="product-7df62a1e-453c-46ed-86a4-ed11776c7bb9" class="projection IfcWall" ifc:name="South-east tower wall Roof" ifc:guid="1zzYeUHJn6xOQaxH5tR7kv"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M399.32008997937197,797.62839336773641 L399.47593002964993,799.62231264204127"/>
+            <path d="M439.19675761162773,794.51172662560157 L439.35259766190569,796.50564589990643"/>
+            <path d="M399.32008997937197,797.62839336773641 L439.19675761162767,794.51172662560157"/>
+            <path d="M399.47593002964999,799.62231264204127 L439.35259766190569,796.50564589990643"/>
+        </g>
+        <g id="product-4121361f-7681-4727-8cc5-c9e0b5e118ef" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="118JOVTe579up5oU2ruHZl"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M342.92096158684745,782.84242397147125 L348.62426508246659,782.39575964159803"/>
+            <path d="M348.62426508246659,782.39575964159803 L348.63467544197465,782.52868594845131"/>
+            <path d="M348.63467544197465,782.52868594845131 L342.9313419705386,782.97535262593374"/>
+        </g>
+        <g id="product-feac8749-76bd-43d2-bd26-6e192250313f" class="projection IfcWall" ifc:name="North-west tower wall Roof" ifc:guid="3_h8T9Thr3qhqcRXaYK34$"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M167.71258461097372,398.78897010869417 L167.55675750736754,396.79504982255008"/>
+            <path d="M127.83258364530397,401.90563685082901 L127.67675654169777,399.91171656468492"/>
+            <path d="M167.71258461097372,398.78897010869417 L127.83258364530397,401.90563685082901"/>
+            <path d="M167.55675750736754,396.79504982255008 L127.67675654169777,399.91171656468492"/>
+        </g>
+        <g id="product-016b2a8e-d4c6-43f1-8f6a-afa5f475835d" class="projection IfcWall" ifc:name="North-west tower wall Roof" ifc:guid="01QogErCP3yOzghwNqTODT"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M126.75770398587534,400.98651390114679 L128.75163620112636,400.83083951436714"/>
+            <path d="M123.64437057715455,361.10984626889103 L125.63830279240558,360.95417188211144"/>
+            <path d="M126.75770398587534,400.98651390114679 L123.64437057715455,361.10984626889103"/>
+            <path d="M128.75163620112636,400.83083951436714 L125.63830279240558,360.95417188211144"/>
+        </g>
+        <g id="product-466c6fb5-2049-47c3-bf1c-b1f46f5f59cd" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="16R6_r84b7mxySiVHlNrdD"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M237.39467274836625,791.22201949228838 L237.3842623388804,791.08909318934923"/>
+            <path d="M237.3842623388804,791.08909318934923 L242.5342624635845,790.68575984624943"/>
+            <path d="M242.5342624635845,790.68575984624943 L242.54467287307034,790.81868614918858"/>
+            <path d="M242.54467287307034,790.81868614918858 L237.39467274836625,791.22201949228838"/>
+        </g>
+        <g id="product-471fb0ec-6a79-4fbb-9034-299cb748e40a" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="177x3iQdbFkv0qAPotIEGA"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M247.98133967138256,790.39535280560449 L247.97092931187447,790.26242649875121"/>
+            <path d="M247.97092931187447,790.26242649875121 L253.67426278331052,789.81575982126878"/>
+            <path d="M253.67426278331052,789.81575982126878 L253.68467314281861,789.94868612812206"/>
+            <path d="M253.68467314281861,789.94868612812206 L247.98133967138256,790.39535280560449"/>
+        </g>
+        <g id="product-48d2a8f4-babd-4707-976a-ca60aad60908" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="18qgZqkhr71vTgoc2grWa8"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M285.04467390218178,787.49868606879681 L285.0342940796595,787.36575737391445"/>
+            <path d="M285.0342940796595,787.36575737391445 L291.6509412122673,786.84909223257728"/>
+            <path d="M291.66134072906698,786.98201938961938 L285.04467390218178,787.49868606879681"/>
+        </g>
+        <g id="product-71a6b62c-f950-4e43-b7f2-d4ea2442f4cb" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="1nfhOi_L1EGxVorEeaGlJB"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M348.63467544197465,782.52868594845131 L348.62433089937753,782.39575450342352"/>
+            <path d="M348.62433089937753,782.39575450342352 L354.06433103110379,781.97242115983943"/>
+            <path d="M354.06433103110379,781.97242115983943 L354.07467557370092,782.10535260486722"/>
+            <path d="M354.07467557370092,782.10535260486722 L348.63467544197465,782.52868594845131"/>
+        </g>
+        <g id="product-77dfbb9c-5982-469d-8502-769b2aa6873e" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="1ttxkSMO96dOK2TfigfeS_"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M278.50134041040565,788.00868608114615 L278.49097957649474,787.8757559048903"/>
+            <path d="M278.49097957649474,787.8757559048903 L285.0342940795536,787.36575737255816"/>
+            <path d="M285.04467390218178,787.49868606879681 L278.50134041040565,788.00868608114615"/>
+        </g>
+        <g id="product-bf3e3340-c935-4125-ad73-e35905f8c26b" class="projection IfcWall" ifc:name="Headhouse parapet" ifc:guid="2$FZD0oJL19Qrpura5_C9h"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M402.51134341318073,838.50202063714869 L402.01286243159836,838.540965765941"/>
+            <path d="M402.01286243159831,838.54096576594088 L402.01286035871289,838.54093923389462"/>
+            <path d="M398.89740448267492,798.66443731128322 L397.33952898510307,778.7242976508503"/>
+            <path d="M397.33952898510307,778.7242976508503 L398.33649094836994,778.64640739325773"/>
+            <path d="M398.33649094836994,778.64640739325773 L399.81647711214208,797.58959691457756"/>
+        </g>
+        <g id="product-bfed6037-87f8-4c43-b763-4c4fd6f67e69" class="projection IfcWall" ifc:name="Headhouse parapet" ifc:guid="2$xM0tX$XCGxTZJ4$Mzdvf"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M397.79906095110908,778.18687184410464 L397.87695898236404,779.18383320000339"/>
+            <path d="M397.87695898236404,779.18383320000339 L198.65028749154575,794.75050024360735"/>
+            <path d="M198.65028749154575,794.75050024360735 L198.57238946029079,793.7535388877086"/>
+            <path d="M198.57238946029079,793.7535388877086 L397.79906095110903,778.18687184410464"/>
+        </g>
+        <g id="product-8654eb55-6d0d-4ace-a477-431aa140bc7a" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="26LEjLRGrApgHtGngXGBnw"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M318.10765244566556,784.78242208379254 L324.54761889563599,784.27909137264066"/>
+            <path d="M324.54761889563599,784.27909137264066 L324.55800819230626,784.41201932738841"/>
+            <path d="M324.55800819230626,784.41201932738841 L318.11800803636561,784.91535267290965"/>
+        </g>
+        <g id="product-1dc4d37e-ae3a-49b9-bc1e-cf9287b6a489" class="projection IfcWall" ifc:name="South-west tower wall Roof" ifc:guid="0TnDD_hZf9kRmUpvA7jgI9"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M203.36591880763066,855.06564782382065 L203.21009170402445,853.07172753767657"/>
+            <path d="M163.48591784196091,858.18231456595538 L163.33009073835473,856.18839427981129"/>
+            <path d="M203.36591880763066,855.06564782382065 L163.48591784196091,858.18231456595538"/>
+            <path d="M203.21009170402448,853.07172753767657 L163.33009073835473,856.18839427981129"/>
+        </g>
+        <g id="product-9ee53d6e-9a82-411a-b69c-1430bdf516d6" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="2UvJrkce916hQS532zzHRM"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M336.99800849353323,783.4386859704864 L336.98762811010602,783.30575731940382"/>
+            <path d="M336.98762811010602,783.30575731940382 L342.92096158711138,782.84242397485116"/>
+            <path d="M342.92096158711138,782.84242397485116 L342.9313419705386,782.97535262593374"/>
+            <path d="M342.9313419705386,782.97535262593374 L336.99800849353323,783.4386859704864"/>
+        </g>
+        <g id="product-99b0ae86-d6b4-4d95-8643-1bf6720c6e1e" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="2PiAw6rhHDbOP36$Po36uU"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M242.54467287307034,790.81868614918858 L242.53432202623108,790.68575519489855"/>
+            <path d="M242.53432202623108,790.68575519489855 L247.97092931083117,790.2624264854295"/>
+            <path d="M247.98133967138256,790.39535280560449 L242.54467287307034,790.81868614918858"/>
+        </g>
+        <g id="product-be8399f9-722a-4921-afc9-329acd649f78" class="projection IfcWall" ifc:name="Clock pavilion wall" ifc:guid="2_WvdvSYf98Q$9CfhDP9zu"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M327.38742925294974,816.28607543184046 L327.59525394038718,818.94463149759963"/>
+            <path d="M327.59525394038718,818.94463149759974 L274.42191931949418,823.10129826491755"/>
+            <path d="M274.42191931949418,823.10129826491755 L274.21409463205674,820.44274219915837"/>
+            <path d="M274.21409463205674,820.44274219915826 L327.38742925294974,816.28607543184046"/>
+        </g>
+        <g id="product-b5c8bc9b-90db-4989-a7f4-74150b02ee59" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="2roBoRaDj9YQVqT1KB0kvP"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M291.66134072906698,786.98201938961938 L291.65094121238144,786.84909223403622"/>
+            <path d="M291.65094121238144,786.84909223403622 L298.29760803999307,786.32909222144474"/>
+            <path d="M298.29760803999307,786.32909222144474 L298.3080075566786,786.4620193770279"/>
+            <path d="M298.3080075566786,786.4620193770279 L291.66134072906698,786.98201938961938"/>
+        </g>
+        <g id="product-68298b88-032a-41fd-ad19-52ae23bab348" class="projection IfcWall" ifc:name="Clock pavilion wall" ifc:guid="1eAOk80of1$QqPKguZkhD8"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M329.67184430279525,845.53130477462855 L329.46417232444537,842.87273677570477"/>
+            <path d="M276.50184301531635,849.68463820853231 L276.29417103696642,847.02607020960852"/>
+            <path d="M329.67184430279525,845.53130477462855 L276.50184301531635,849.68463820853231"/>
+            <path d="M329.46417232444537,842.87273677570477 L276.29417103696642,847.02607020960852"/>
+        </g>
+        <g id="product-b8a55a16-667e-4203-88e6-3f03b84187ec" class="projection IfcWall" ifc:name="Clock pavilion wall" ifc:guid="2ufLeMPdv20uZcFmEuGOVi"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M272.98873643399156,821.87602835969597 L275.64727751755936,821.66801210437984"/>
+            <path d="M275.64727751755936,821.66801210437984 L277.72727756792528,848.25134608141229"/>
+            <path d="M277.72727756792528,848.25134608141229 L275.06873648435749,848.45936233672842"/>
+            <path d="M275.06873648435749,848.45936233672842 L272.98873643399156,821.87602835969597"/>
+        </g>
+        <g id="product-bd44f31d-07e6-432e-b8a6-675d10a2eddf" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="2zHFCT1_P3BhYcPrqGektV"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M253.68467314281861,789.94868612812206 L253.67429275939139,789.81575747703948"/>
+            <path d="M253.67429275939139,789.81575747703948 L259.60760926247195,789.35242545797871"/>
+            <path d="M259.61800661982397,789.4853527835694 L253.68467314281861,789.94868612812206"/>
+        </g>
+        <g id="product-ffdbe61f-c5d4-4aec-a73c-a912cbf5b5c3" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="3$s_OVnTHAxASygHBBzRN3"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M311.57134121117542,785.42535268525899 L311.56098562080825,785.29242210041537"/>
+            <path d="M311.56098562080825,785.29242210041537 L318.10765244599844,784.78242208806603"/>
+            <path d="M318.10765244599844,784.78242208806603 L318.11800803636561,784.91535267290965"/>
+            <path d="M318.11800803636561,784.91535267290965 L311.57134121117542,785.42535268525899"/>
+        </g>
+        <g id="product-c3474a13-2ac5-4d36-846e-5268ef23f1b1" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="33HqeJAiLDDeHkKcZl8$6n"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M272.05800692105095,788.51201942666739 L272.04762296647425,788.37909105450376"/>
+            <path d="M272.04762296647425,788.37909105450376 L278.49095645582895,787.87575770898252"/>
+            <path d="M278.49095645582895,787.87575770898252 L278.50134041040565,788.00868608114615"/>
+            <path d="M278.50134041040565,788.00868608114615 L272.05800692105095,788.51201942666739"/>
+        </g>
+        <g id="product-ca766a19-10ee-437e-8767-905689da3c3c" class="projection IfcWall" ifc:name="Clock lantern wall" ifc:guid="3ATceP4Ev3VeTda5Q9sZmy"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M292.83251774987428,844.7323196998517 L292.67683042787513,842.73838849454808"/>
+            <path d="M292.67683042787513,842.73838849454808 L312.61349757729596,841.18172179018768"/>
+            <path d="M312.61349757729596,841.18172179018768 L312.76918489929511,843.1756529954913"/>
+            <path d="M312.76918489929511,843.1756529954913 L292.83251774987428,844.7323196998517"/>
+        </g>
+        <g id="product-ccf7c45a-2a0b-4ab7-8593-925c7ddf68f0" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="3CzyHQAWjAjuMJabnztsZm"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M265.75467343508626,789.00535277194649 L265.74426985393569,788.87242593440806"/>
+            <path d="M265.74426985393569,788.87242593440806 L272.04760333990038,788.37909258912896"/>
+            <path d="M272.04760333990038,788.37909258912896 L272.05800692105095,788.51201942666739"/>
+            <path d="M272.05800692105095,788.51201942666739 L265.75467343508626,789.00535277194649"/>
+        </g>
+        <g id="product-7bdbadae-f85c-4e29-9f9e-266007f6988b" class="projection IfcWall" ifc:name="South-east tower wall Roof" ifc:guid="1xswsk_5nEAP_U9c07zfYB"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M442.46925793070466,836.38231403808174 L442.31343082709844,834.38839375193777"/>
+            <path d="M402.58925696503485,839.49898078021658 L402.43342986142869,837.50506049407261"/>
+            <path d="M442.46925793070466,836.38231403808174 L402.58925696503485,839.49898078021658"/>
+            <path d="M442.31343082709844,834.38839375193777 L402.43342986142869,837.50506049407261"/>
+        </g>
+        <g id="product-dc6639ff-0690-4d2d-8e66-24c398a0669f" class="projection IfcWall" ifc:name="Clock lantern wall" ifc:guid="3SPZd$1f1DBOvc9CEOe6QV"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M290.19772038422627,823.87334998950655 L292.19162771797426,823.71735723922336"/>
+            <path d="M292.19162771797426,823.71735723922336 L293.7516277557487,843.65735772205824"/>
+            <path d="M293.7516277557487,843.65735772205824 L291.75772042200072,843.81335047234143"/>
+            <path d="M291.75772042200072,843.81335047234143 L290.19772038422627,823.87334998950655"/>
+        </g>
+        <g id="product-f2ebfca8-350d-4434-8474-f8bf880c7791" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="3ow$oeDGr4D8Hq_B_837UH"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M330.85427689579814,783.78575871685314 L336.98760551991779,783.30575908540027"/>
+            <path d="M336.98760551991779,783.30575908540027 L336.99800849353323,783.4386859704864"/>
+            <path d="M336.99800849353323,783.4386859704864 L330.86467501168499,783.91868598210931"/>
+        </g>
+        <g id="product-d5b59dc9-0579-4945-abf4-bcc26f5a33db" class="projection IfcCurtainWall" ifc:name="Lunette" ifc:guid="3LjPt91Nb9HQlqlC9lMZFR"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M324.54761889561314,784.27909137234803 L330.85427689580507,783.78575871694193"/>
+            <path d="M330.85427689580507,783.78575871694193 L330.86467501168499,783.91868598210931"/>
+            <path d="M330.86467501168499,783.91868598210931 L324.55800819230626,784.41201932738841"/>
+        </g>
+        <g id="product-7446f420-66dc-417e-8e80-b7f5194d3fa3" class="projection IfcWall" ifc:name="South-east tower wall Roof" ifc:guid="1qHlGWPjn1Vew0j$KPJJ_Z"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M401.51437730560622,838.57985783053448 L403.50830952085727,838.42418344375483"/>
+            <path d="M398.40104389688548,798.70319019827866 L400.39497611213648,798.54751581149912"/>
+            <path d="M401.51437730560622,838.57985783053448 L398.40104389688548,798.70319019827878"/>
+            <path d="M403.50830952085727,838.42418344375483 L400.39497611213648,798.54751581149912"/>
+        </g>
+        <g id="product-37945e3a-b019-47b3-a245-7fc71ad5ca30" class="projection IfcWall" ifc:name="South-west tower wall Roof" ifc:guid="0tb5uwi1b7iw95VySQrSem"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M201.16829815084515,814.1141000233539 L199.17437887654026,814.2699400736318"/>
+            <path d="M204.28496489297999,853.9907676556096 L202.29104561867513,854.1466077058875"/>
+            <path d="M201.16829815084515,814.1141000233539 L204.28496489297999,853.9907676556096"/>
+            <path d="M199.17437887654026,814.2699400736318 L202.29104561867513,854.1466077058875"/>
+        </g>
+        <g id="product-a9b2d91b-0dbc-4ae9-b024-53b4cab36631" class="projection IfcWall" ifc:name="North-east tower wall Roof" ifc:guid="2fijaR3RnAwR0aKxJAisOn"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M406.81584737563435,380.10897562092288 L406.66017298885475,378.11504340567183"/>
+            <path d="M366.9391797433787,383.22230902964367 L366.78350535659905,381.22837681439262"/>
+            <path d="M406.81584737563435,380.10897562092288 L366.9391797433787,383.22230902964367"/>
+            <path d="M406.66017298885475,378.11504340567183 L366.78350535659905,381.22837681439262"/>
+        </g>
+        <g id="product-40d05882-6809-418f-bd24-fdb6a316246b" class="projection IfcWall" ifc:name="North-east tower wall Roof" ifc:guid="10q5Y2Q0b1Zxqa$RQZ5YHh"  stroke="#55665E" stroke-width="0.18" stroke-linecap="butt" fill="none">
+            <path d="M365.86438291283645,382.30326294715712 L367.85830218714131,382.14742289687916"/>
+            <path d="M362.74771617070161,342.42659531490142 L364.74163544500647,342.27075526462352"/>
+            <path d="M365.86438291283645,382.30326294715712 L362.74771617070161,342.42659531490142"/>
+            <path d="M367.85830218714131,382.14742289687916 L364.74163544500647,342.27075526462352"/>
+        </g>
+    </g>
+<defs><clipPath id="kimbim-annotation-crop-1HG-sFj5D4M9IVctLklXbF"><rect x="84.695" y="330.975" width="366.523" height="561.977"/></clipPath></defs>
+<g clip-path="url(#kimbim-annotation-crop-1HG-sFj5D4M9IVctLklXbF)" class="kimbim-overlay" fill="none" stroke="#000000" stroke-width="0.18" font-family="Barlow">
+<g data-kind="window">
+<path d="M401.329,824.219 L401.693,828.872"/>
+<path d="M401.462,824.209 L401.826,828.861"/>
+</g>
+<g data-kind="window">
+<path d="M189.002,855.252 L193.654,854.888"/>
+<path d="M188.991,855.119 L193.644,854.755"/>
+</g>
+<g data-kind="window">
+<path d="M138.924,359.849 L134.272,360.212"/>
+<path d="M138.935,359.982 L134.282,360.345"/>
+</g>
+<g data-kind="window">
+<path d="M441.705,825.743 L441.341,821.090"/>
+<path d="M441.572,825.753 L441.208,821.101"/>
+</g>
+<g data-kind="window">
+<path d="M404.807,353.518 L404.444,348.866"/>
+<path d="M404.674,353.528 L404.311,348.876"/>
+</g>
+<g data-kind="window">
+<path d="M406.052,369.470 L405.689,364.817"/>
+<path d="M405.919,369.480 L405.556,364.827"/>
+</g>
+<g data-kind="window">
+<path d="M160.978,826.948 L161.342,831.600"/>
+<path d="M161.111,826.937 L161.475,831.590"/>
+</g>
+<g data-kind="window">
+<path d="M154.876,358.602 L150.223,358.966"/>
+<path d="M154.886,358.735 L150.233,359.099"/>
+</g>
+<g data-kind="window">
+<path d="M166.948,388.150 L166.584,383.497"/>
+<path d="M166.815,388.160 L166.451,383.507"/>
+</g>
+<g data-kind="window">
+<path d="M126.573,386.626 L126.936,391.279"/>
+<path d="M126.706,386.616 L127.069,391.268"/>
+</g>
+<g data-kind="window">
+<path d="M153.349,398.975 L158.001,398.612"/>
+<path d="M153.338,398.842 L157.991,398.479"/>
+</g>
+<g data-kind="window">
+<path d="M365.678,367.943 L366.042,372.595"/>
+<path d="M365.811,367.932 L366.175,372.585"/>
+</g>
+<g data-kind="window">
+<path d="M428.105,836.569 L432.758,836.205"/>
+<path d="M428.095,836.436 L432.747,836.072"/>
+</g>
+<g data-kind="window">
+<path d="M412.154,837.815 L416.806,837.452"/>
+<path d="M412.143,837.682 L416.796,837.319"/>
+</g>
+<g data-kind="window">
+<path d="M125.327,370.675 L125.691,375.327"/>
+<path d="M125.460,370.664 L125.823,375.317"/>
+</g>
+<g data-kind="window">
+<path d="M392.455,380.294 L397.108,379.931"/>
+<path d="M392.445,380.161 L397.097,379.798"/>
+</g>
+<g data-kind="window">
+<path d="M400.084,808.268 L400.447,812.920"/>
+<path d="M400.217,808.257 L400.580,812.910"/>
+</g>
+<g data-kind="window">
+<path d="M174.577,816.123 L169.925,816.486"/>
+<path d="M174.588,816.256 L169.935,816.619"/>
+</g>
+<g data-kind="window">
+<path d="M364.431,351.991 L364.795,356.644"/>
+<path d="M364.564,351.981 L364.928,356.633"/>
+</g>
+<g data-kind="window">
+<path d="M173.050,856.499 L177.703,856.135"/>
+<path d="M173.040,856.366 L177.693,856.002"/>
+</g>
+<g data-kind="window">
+<path d="M162.225,842.899 L162.588,847.552"/>
+<path d="M162.358,842.889 L162.721,847.541"/>
+</g>
+<g data-kind="window">
+<path d="M440.458,809.792 L440.094,805.139"/>
+<path d="M440.325,809.802 L439.961,805.149"/>
+</g>
+<g data-kind="window">
+<path d="M376.504,381.539 L381.156,381.176"/>
+<path d="M376.493,381.406 L381.146,381.043"/>
+</g>
+<g data-kind="window">
+<path d="M298.004,846.734 L307.974,845.956"/>
+<path d="M297.994,846.602 L307.963,845.823"/>
+</g>
+<g data-kind="window">
+<path d="M378.031,341.165 L373.378,341.529"/>
+<path d="M378.041,341.298 L373.389,341.662"/>
+</g>
+<g data-kind="window">
+<path d="M190.529,814.878 L185.876,815.241"/>
+<path d="M190.539,815.011 L185.887,815.374"/>
+</g>
+<g data-kind="window">
+<path d="M429.632,796.195 L424.980,796.559"/>
+<path d="M429.643,796.328 L424.990,796.692"/>
+</g>
+<g data-kind="window">
+<path d="M137.397,400.222 L142.050,399.858"/>
+<path d="M137.387,400.089 L142.039,399.725"/>
+</g>
+<g data-kind="window">
+<path d="M413.681,797.442 L409.028,797.806"/>
+<path d="M413.691,797.575 L409.039,797.939"/>
+</g>
+<g data-kind="window">
+<path d="M165.701,372.198 L165.338,367.546"/>
+<path d="M165.568,372.209 L165.205,367.556"/>
+</g>
+<g data-kind="window">
+<path d="M201.355,828.475 L200.991,823.822"/>
+<path d="M201.222,828.485 L200.858,823.833"/>
+</g>
+<g data-kind="window">
+<path d="M393.982,339.919 L389.330,340.282"/>
+<path d="M393.993,340.052 L389.340,340.415"/>
+</g>
+<g data-kind="window">
+<path d="M202.601,844.426 L202.238,839.774"/>
+<path d="M202.468,844.437 L202.105,839.784"/>
+</g>
+<g data-kind="marker">
+<path d="M307.885,926.141 L309.059,924.043 L310.544,925.933 Z"/>
+<text fill="#000000" stroke="none" x="309.370" y="928.031" font-size="2.500" text-anchor="middle" dominant-baseline="central">La Paz elevation</text>
+<path d="M249.784,148.303 L248.610,150.401 L247.125,148.511 Z"/>
+<text fill="#000000" stroke="none" x="248.299" y="146.413" font-size="2.500" text-anchor="middle" dominant-baseline="central">North elevation</text>
+<path d="M119.165,633.285 L245.448,623.419"/>
+<path d="M119.165,633.285 L118.957,630.627"/>
+<path d="M119.520,631.419 L118.957,630.627 L118.523,631.497"/>
+<path d="M245.448,623.419 L245.240,620.760"/>
+<path d="M245.804,621.552 L245.240,620.760 L244.807,621.630"/>
+<text fill="#000000" stroke="none" x="117.171" y="633.441" font-size="2.500" text-anchor="middle" dominant-baseline="central">Bay section</text>
+<path d="M96.111,594.965 L468.308,565.882"/>
+<path d="M96.111,594.965 L95.904,592.307"/>
+<path d="M96.467,593.099 L95.904,592.307 L95.470,593.177"/>
+<path d="M468.308,565.882 L468.100,563.223"/>
+<path d="M468.664,564.015 L468.100,563.223 L467.667,564.093"/>
+<text fill="#000000" stroke="none" x="94.117" y="595.121" font-size="2.500" text-anchor="middle" dominant-baseline="central">Section A-A</text>
+<path d="M309.215,926.035 L248.455,148.405"/>
+<path d="M309.215,926.035 L306.556,926.243"/>
+<path d="M307.348,925.680 L306.556,926.243 L307.426,926.677"/>
+<path d="M248.455,148.405 L245.796,148.613"/>
+<path d="M246.588,148.050 L245.796,148.613 L246.666,149.047"/>
+<text fill="#000000" stroke="none" x="309.370" y="928.029" font-size="2.500" text-anchor="middle" dominant-baseline="central">Section B-B</text>
+<path d="M443.125,585.905 L441.027,584.731 L442.917,583.246 Z"/>
+<text fill="#000000" stroke="none" x="445.015" y="584.420" font-size="2.500" text-anchor="start" dominant-baseline="central">Paraguay elevation</text>
+</g>
+</g>
+</svg>
