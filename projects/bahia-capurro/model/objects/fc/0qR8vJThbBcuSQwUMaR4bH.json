@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"0qR8vJThbBcuSQwUMaR4bH","RelatedObjects":[{"@o":"3WJwyH$Q9Eqw_jlKpjoqtE"}],"RelatingMaterial":{"a":{"LayerSetName":"Pad 300","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":300.0,"Material":{"@n":"df737322abee5a2f52e31aaa6191afd5"},"Priority":80},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

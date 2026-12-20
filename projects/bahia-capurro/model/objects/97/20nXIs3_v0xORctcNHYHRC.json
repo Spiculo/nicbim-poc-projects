@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"20nXIs3_v0xORctcNHYHRC","RelatedObjects":[{"@o":"2HRsj5ER5DFAznyBKW0lKA"}],"RelatingMaterial":{"a":{"LayerSetName":"Shade slat 50","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":50.0,"Material":{"@n":"1139d7572070b83098e442e760b2d264"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

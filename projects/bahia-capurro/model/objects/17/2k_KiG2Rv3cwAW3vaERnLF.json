@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2k_KiG2Rv3cwAW3vaERnLF","RelatedObjects":[{"@o":"06xtsgAhXFqRcH26VWZDFR"}],"RelatingMaterial":{"a":{"LayerSetName":"Boom 400","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":400.0,"Material":{"@n":"4a4298dd88c6eb1e6d1edce568485f6d"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2DpEx$aCD8Kg6GSuyVSJzC","RelatedObjects":[{"@o":"1Av13t6kn1yuDp42uKnMff"}],"RelatingMaterial":{"a":{"LayerSetName":"Roof 250","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":250.0,"Material":{"@n":"3c2dcebde4aa6a9614e37744579972dc"},"Priority":55},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

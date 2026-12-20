@@ -1,0 +1,1 @@
+{"e":{"a":{"Name":"Wet sand","Side":"BOTH","Styles":[{"a":{"ReflectanceMethod":"MATT","SpecularHighlight":{"@t":"IfcSpecularRoughness","v":0.95},"SurfaceColour":{"a":{"Blue":0.5764705882352941,"Green":0.7098039215686275,"Red":0.7843137254901961},"t":"IfcColourRgb"},"Transparency":0.0},"t":"IfcSurfaceStyleRendering"}]},"t":"IfcSurfaceStyle"},"n":1}

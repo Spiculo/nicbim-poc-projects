@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3m76iphC16GOOYb8aROTdr","RelatedObjects":[{"@o":"1oJx_7mvz0jfGun7iN5ccQ"}],"RelatingMaterial":{"a":{"LayerSetName":"Canopy 200","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":200.0,"Material":{"@n":"49e54854e14002ead35eed20878723fb"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

@@ -1,0 +1,1 @@
+{"a":{"BuildingAddress":{"a":{"AddressLines":["Playa Capurro, Montevideo"],"Purpose":"SITE"},"t":"IfcPostalAddress"},"GlobalId":"1G4jozjBL9gxqWq6vZitHD","Name":"Building","ObjectPlacement":{"a":{"PlacementRelTo":{"@a":"0Di2OaM1XCDg93yQlaZ9HA/ObjectPlacement"},"RelativePlacement":{"@n":"06b003bfbb75b593368119764ca65fc6"}},"t":"IfcLocalPlacement"}},"t":"IfcBuilding"}

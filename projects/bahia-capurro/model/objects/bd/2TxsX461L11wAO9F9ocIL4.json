@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2TxsX461L11wAO9F9ocIL4","HasProperties":[{"@n":"4c11a64302398c86eebc436abfe79c6c"},{"a":{"Name":"HumanScale","NominalValue":{"@t":"IfcLabel","v":"1:1000"}},"t":"IfcPropertySingleValue"},{"a":{"Name":"Scale","NominalValue":{"@t":"IfcLabel","v":"1/1000"}},"t":"IfcPropertySingleValue"}],"Name":"EPset_Drawing"},"t":"IfcPropertySet"}

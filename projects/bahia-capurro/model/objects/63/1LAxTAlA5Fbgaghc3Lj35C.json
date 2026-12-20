@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"1LAxTAlA5Fbgaghc3Lj35C","RelatedObjects":[{"@o":"3YD4fIVhbAZhljW8magpjC"}],"RelatingMaterial":{"a":{"LayerSetName":"Deck 250","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":250.0,"Material":{"@n":"6b747cde96592231867971f606723af5"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

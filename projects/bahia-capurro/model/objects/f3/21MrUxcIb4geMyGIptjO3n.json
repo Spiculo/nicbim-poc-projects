@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"21MrUxcIb4geMyGIptjO3n","RelatedObjects":[{"@o":"0qxXzkGijEkhLBctpij7jr"}],"RelatingMaterial":{"a":{"LayerSetName":"Gabion 600","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":600.0,"Material":{"@n":"9d8da3b114333a31123237548d392d11"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
