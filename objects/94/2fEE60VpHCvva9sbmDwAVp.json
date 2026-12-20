@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2fEE60VpHCvva9sbmDwAVp","RelatedObjects":[{"@o":"2prc48g9HFZhJdJO91Kjf3"}],"RelatingMaterial":{"a":{"LayerSetName":"Play deck 900","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":900.0,"Material":{"@n":"37f35719a53b0871ff44e1022faf51fc"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

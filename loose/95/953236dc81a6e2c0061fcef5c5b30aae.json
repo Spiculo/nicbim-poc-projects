@@ -1,0 +1,1 @@
+{"e":{"a":{"Name":"Square paving","Side":"BOTH","Styles":[{"a":{"ReflectanceMethod":"MATT","SpecularHighlight":{"@t":"IfcSpecularRoughness","v":0.95},"SurfaceColour":{"a":{"Blue":0.7764705882352941,"Green":0.8509803921568627,"Red":0.8862745098039215},"t":"IfcColourRgb"},"Transparency":0.0},"t":"IfcSurfaceStyleRendering"}]},"t":"IfcSurfaceStyle"},"n":1}

@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"1tLhLTzEr6D9r4_f6fDbwp","RelatedObjects":[{"@o":"1iteZPVm9AbPCTwvulSz0X"}],"RelatingMaterial":{"a":{"LayerSetName":"Stall counter 900","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":900.0,"Material":{"@n":"3c2dcebde4aa6a9614e37744579972dc"},"Priority":55},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

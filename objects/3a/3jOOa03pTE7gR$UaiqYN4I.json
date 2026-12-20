@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3jOOa03pTE7gR$UaiqYN4I","RelatedObjects":[{"@o":"0UWEa_C713TuW16zKSDmPz"}],"RelatingMaterial":{"a":{"LayerSetName":"Terrazzo floor 80","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":80.0,"Material":{"@n":"7f2cf563d33fc74ae451b047c8b84d5c"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

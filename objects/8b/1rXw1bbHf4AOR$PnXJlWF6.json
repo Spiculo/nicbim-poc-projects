@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"1rXw1bbHf4AOR$PnXJlWF6","RelatedObjects":[{"@o":"0hMTsg9QvDk8KAxhCRNXyK"}],"RelatingMaterial":{"a":{"LayerSetName":"Track bed 300","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":300.0,"Material":{"@n":"eb9a90ca20bd745d0cb372db43f73aee"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3nzcGCy6fDVxH7M$pvB8Hq","RelatedObjects":[{"@o":"2yBV6EO3nBRBiO3Ubx6UQJ"}],"RelatingMaterial":{"a":{"LayerSetName":"Shed glass 60","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":60.0,"Material":{"@n":"a0054e91059f015f3ca35c5b00159035"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

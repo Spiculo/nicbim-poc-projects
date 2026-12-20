@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"0LPgh6JFr5kxDZCgtW2RSg","RelatedObjects":[{"@o":"3cxtMZScT1CvvRdCpl88Qc"}],"RelatingMaterial":{"a":{"LayerSetName":"Stall wall 100","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":100.0,"Material":{"@n":"3c2dcebde4aa6a9614e37744579972dc"},"Priority":55},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

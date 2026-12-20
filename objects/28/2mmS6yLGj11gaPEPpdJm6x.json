@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2mmS6yLGj11gaPEPpdJm6x","RelatedObjects":[{"@o":"1T90wc4j122g1ATdGHGr80"}],"RelatingMaterial":{"a":{"LayerSetName":"Rib 400","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":400.0,"Material":{"@n":"74f8e685bc610e91525d22b10fc5650b"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
