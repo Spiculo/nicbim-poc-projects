@@ -6530,14 +6530,67 @@
   50,
   20
  ],
- "schedules": {},
+ "schedules": {
+  "room-areas": {
+   "classes": [
+    "IfcSpace"
+   ],
+   "fields": [
+    {
+     "label": "Level",
+     "name": "level",
+     "source": "info"
+    },
+    {
+     "label": "Room",
+     "name": "LongName",
+     "source": "attribute"
+    },
+    {
+     "label": "Area m²",
+     "name": "area",
+     "source": "quantity"
+    }
+   ],
+   "group_by": [
+    "info:level",
+    "attribute:LongName"
+   ],
+   "name": "Room areas",
+   "sort": [
+    {
+     "field": {
+      "name": "level",
+      "source": "info"
+     }
+    },
+    {
+     "field": {
+      "name": "LongName",
+      "source": "attribute"
+     }
+    }
+   ]
+  }
+ },
  "scope_boxes": {},
  "sea_level": 0.0,
  "selection_criteria": {},
  "selection_sets": {},
- "sheet_files": [],
+ "sheet_files": [
+  "423d22fba489d2aa21e8df089117621e6f82c106.png"
+ ],
  "sheet_paper": "A1",
- "sheet_purposes": {},
+ "sheet_purposes": {
+  "A-100": "Platform presentation",
+  "A-101": "Platform presentation",
+  "A-102": "Platform presentation",
+  "A-201": "Platform presentation",
+  "A-301": "Platform presentation",
+  "A-401": "Platform renovation",
+  "A-501": "Platform presentation",
+  "A-601": "Platform presentation"
+ },
  "sheet_sets": {},
  "sketch_solver": "libslvs",
  "stair_arrow": "top",
@@ -6553,7 +6606,7 @@
   "latitude": -34.8985,
   "longitude": -56.1938,
   "mode": "time",
-  "time": "09:40",
+  "time": "12:45",
   "utc_offset": -3.0
  },
  "tag_styles": {},
