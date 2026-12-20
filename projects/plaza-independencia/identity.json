@@ -1,0 +1,724 @@
+{
+ "name": "Civic calm",
+ "colors": {
+  "dark": "#5E5A55",
+  "light": "#EFEAE2",
+  "accent1": "#3F6B4A",
+  "accent2": "#C9A66B"
+ },
+ "fonts": {
+  "roles": {
+   "body": "Source Sans 3",
+   "heading": "Cormorant Garamond"
+  },
+  "files": {
+   "Source Sans 3": [
+    "Regular",
+    "Bold"
+   ],
+   "Cormorant Garamond": [
+    "Regular",
+    "Bold"
+   ]
+  }
+ },
+ "booklet_fonts": [
+  "Source Sans 3",
+  "Cormorant Garamond"
+ ],
+ "pens": {
+  "name": "Civic print",
+  "base": "Presentation",
+  "roles": {
+   "10": [
+    "#2F2C29",
+    0.5
+   ],
+   "11": [
+    "#6B665F",
+    0.18
+   ],
+   "12": [
+    "#E6E0D6",
+    0.18
+   ],
+   "13": [
+    "#2F2C29",
+    0.7
+   ],
+   "14": [
+    "#6B665F",
+    0.18
+   ],
+   "15": [
+    "#DCD4C6",
+    0.18
+   ],
+   "16": [
+    "#3F6B4A",
+    0.25
+   ],
+   "17": [
+    "#6B665F",
+    0.18
+   ],
+   "18": [
+    "#A39C90",
+    0.13
+   ],
+   "22": [
+    "#C9A66B",
+    0.13
+   ],
+   "23": [
+    "#5E5A55",
+    0.18
+   ],
+   "24": [
+    "#3F6B4A",
+    0.13
+   ],
+   "25": [
+    "#6B665F",
+    0.18
+   ],
+   "26": [
+    "#C9A66B",
+    0.35
+   ]
+  }
+ },
+ "purpose": {
+  "name": "Civic presentation",
+  "visibility": "Everything",
+  "renovation": "Planned"
+ },
+ "extra_purposes": [
+  {
+   "name": "Civic renovation",
+   "pen_set": "Permit",
+   "visibility": "Architectural",
+   "renovation": "Everything"
+  }
+ ],
+ "sun": {
+  "mode": "time",
+  "latitude": -34.9065,
+  "longitude": -56.1998,
+  "date": "2027-01-15",
+  "time": "17:15",
+  "utc_offset": -3.0
+ },
+ "materials": {
+  "surfaces": [
+   {
+    "name": "Granite",
+    "colour": "#8A847C",
+    "transparency": 0.0,
+    "shine": 0.15,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Paper stone",
+    "colour": "#EFEAE2",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Pale granite",
+    "colour": "#CFC8BC",
+    "transparency": 0.0,
+    "shine": 0.12,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Warm paving",
+    "colour": "#D9CFBF",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Palm green",
+    "colour": "#3F6B4A",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Salvo ochre",
+    "colour": "#C9A66B",
+    "transparency": 0.0,
+    "shine": 0.2,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Bronze",
+    "colour": "#5B4A33",
+    "transparency": 0.0,
+    "shine": 0.45,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Old stone",
+    "colour": "#B8AE9C",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Lawn",
+    "colour": "#86A35E",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Planting",
+    "colour": "#6E8E55",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Water",
+    "colour": "#79AEB8",
+    "transparency": 0.0,
+    "shine": 0.5,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Fountain stone",
+    "colour": "#C2B8A6",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Clear glass",
+    "colour": "#B7CDCD",
+    "transparency": 0.55,
+    "shine": 0.9,
+    "reflectance": "GLASS"
+   },
+   {
+    "name": "Steel",
+    "colour": "#4E5250",
+    "transparency": 0.0,
+    "shine": 0.35,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Oak",
+    "colour": "#C29A6B",
+    "transparency": 0.0,
+    "shine": 0.1,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Plaster white",
+    "colour": "#F0ECE4",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Street paving",
+    "colour": "#D6CFC2",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Square paving",
+    "colour": "#E0D8CA",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Asphalt",
+    "colour": "#7D8083",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Grass",
+    "colour": "#98AC74",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Context",
+    "colour": "#E4DFD6",
+    "transparency": 0.0,
+    "shine": 0.0,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Ground",
+    "colour": "#D2CABB",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Sand",
+    "colour": "#E6D7B6",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Ballast",
+    "colour": "#8F8A82",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Bay",
+    "colour": "#6C8F9B",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   }
+  ],
+  "materials": [
+   {
+    "name": "Granite",
+    "category": "Stone",
+    "surface": "Granite",
+    "pattern": "Concrete"
+   },
+   {
+    "name": "Pale granite",
+    "category": "Stone",
+    "surface": "Pale granite",
+    "pattern": "Concrete"
+   },
+   {
+    "name": "Warm stone",
+    "category": "Stone",
+    "surface": "Warm paving",
+    "pattern": "Concrete"
+   },
+   {
+    "name": "Old stone",
+    "category": "Masonry",
+    "surface": "Old stone",
+    "pattern": "Brick"
+   },
+   {
+    "name": "Bronze",
+    "category": "Metal",
+    "surface": "Bronze",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Lawn on soil",
+    "category": "Other",
+    "surface": "Lawn",
+    "pattern": "Empty"
+   },
+   {
+    "name": "Soil and planting",
+    "category": "Other",
+    "surface": "Planting",
+    "pattern": "Empty"
+   },
+   {
+    "name": "Water",
+    "category": "Other",
+    "surface": "Water",
+    "pattern": "Empty"
+   },
+   {
+    "name": "Fountain stone",
+    "category": "Stone",
+    "surface": "Fountain stone",
+    "pattern": "Concrete"
+   },
+   {
+    "name": "Glazing",
+    "category": "Glass",
+    "surface": "Clear glass",
+    "pattern": "Empty"
+   },
+   {
+    "name": "Steel",
+    "category": "Metal",
+    "surface": "Steel",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Ochre steel",
+    "category": "Metal",
+    "surface": "Salvo ochre",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Oak boards",
+    "category": "Wood",
+    "surface": "Oak",
+    "pattern": "Diagonal"
+   },
+   {
+    "name": "Plaster",
+    "category": "Finish",
+    "surface": "Plaster white",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Concrete",
+    "category": "Concrete",
+    "surface": "Pale granite",
+    "pattern": "Concrete"
+   }
+  ],
+  "composites": [
+   {
+    "name": "Stone wall 1200",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Old stone",
+      "thickness": 1.2,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Stone wall 600",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Old stone",
+      "thickness": 0.6,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Granite wall 600",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Granite",
+      "thickness": 0.6,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Parapet 400",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Granite",
+      "thickness": 0.4,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Basin wall 300",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Fountain stone",
+      "thickness": 0.3,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Mist rail 100",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Steel",
+      "thickness": 0.1,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Core wall 250",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Concrete",
+      "thickness": 0.25,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Partition 150",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Plaster",
+      "thickness": 0.15,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Glass wall 60",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Glazing",
+      "thickness": 0.06,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Granite paving 150",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Granite",
+      "thickness": 0.15,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Warm paving 120",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Warm stone",
+      "thickness": 0.12,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Lawn 300",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Lawn on soil",
+      "thickness": 0.3,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Planting 600",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Soil and planting",
+      "thickness": 0.6,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Water 50",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Water",
+      "thickness": 0.05,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Plinth 600",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Pale granite",
+      "thickness": 0.6,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Floor 300",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Concrete",
+      "thickness": 0.3,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Pedestal cap 800",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Pale granite",
+      "thickness": 0.8,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Shade slat 60",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Ochre steel",
+      "thickness": 0.06,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Stone bench 450",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Pale granite",
+      "thickness": 0.45,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Oak seat 80",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Oak boards",
+      "thickness": 0.08,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Roof 200",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Ochre steel",
+      "thickness": 0.2,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Canopy 300",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Ochre steel",
+      "thickness": 0.3,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Cornice 400",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Old stone",
+      "thickness": 0.4,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Bronze 2600",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Bronze",
+      "thickness": 2.6,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Bronze 2200",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Bronze",
+      "thickness": 2.2,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Bronze 1800",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Bronze",
+      "thickness": 1.8,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Bronze 1600",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Bronze",
+      "thickness": 1.6,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Bronze 800",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Bronze",
+      "thickness": 0.8,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Bronze 700",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Bronze",
+      "thickness": 0.7,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Lintel 2800",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Old stone",
+      "thickness": 2.8,
+      "core": true
+     }
+    ]
+   }
+  ]
+ },
+ "room_colors": {
+  "Mausoleum": "#E7E2F1",
+  "Toilets": "#CFE8E2",
+  "Lift": "#ECECEC",
+  "Stair": "#ECECEC",
+  "Hall": "#EFEAE2",
+  "Store": "#D9D9D9",
+  "Kiosk": "#F2E3C6"
+ }
+}
