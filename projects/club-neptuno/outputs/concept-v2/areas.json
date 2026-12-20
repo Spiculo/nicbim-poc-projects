@@ -1,0 +1,421 @@
+{
+ "Ground": {
+  "ok": true,
+  "gross": 26673.851,
+  "rentable": 4280.49,
+  "rooms": [
+   {
+    "guid": "0Gx2UvjMD6pf_etQ8Xkv2d",
+    "number": "201",
+    "name": "Pool hall",
+    "area": 2484.539
+   },
+   {
+    "guid": "1XmGLTpWnAQe4wCS972TU3",
+    "number": "202",
+    "name": "Club lobby",
+    "area": 192.624
+   },
+   {
+    "guid": "2gTRU28pv1yOzGVo5OXrE1",
+    "number": "203",
+    "name": "Roof entrance",
+    "area": 111.939
+   },
+   {
+    "guid": "26epaqxvzATvskd8YepewM",
+    "number": "204",
+    "name": "Café",
+    "area": 210.075
+   },
+   {
+    "guid": "3SKgoaQzX93O4QetPyhQU0",
+    "number": "205",
+    "name": "Changing rooms",
+    "area": 216.845
+   },
+   {
+    "guid": "10vc2aWOD5Bh4$W4jzOGOA",
+    "number": "206",
+    "name": "Changing rooms",
+    "area": 196.019
+   },
+   {
+    "guid": "3Z8US6_L5BQgXUb0HWHlw8",
+    "number": "207",
+    "name": "Changing rooms",
+    "area": 107.07
+   },
+   {
+    "guid": "1gYVq56MvCkQ$AdnT6wOVR",
+    "number": "208",
+    "name": "Service",
+    "area": 67.179
+   },
+   {
+    "guid": "0f7HpNXj99xv5ms_KPKUsE",
+    "number": "209",
+    "name": "Day centre",
+    "area": 159.717
+   },
+   {
+    "guid": "3AIWCmdezEiQuxJft7Ls0T",
+    "number": "210",
+    "name": "First aid",
+    "area": 84.793
+   },
+   {
+    "guid": "0QGVAmV7P47RGgQVmqUk57",
+    "number": "211",
+    "name": "Learner pool",
+    "area": 344.687
+   },
+   {
+    "guid": "0fJTVg5wH5i9a1vUIYEuh$",
+    "number": "212",
+    "name": "Residents' entrance",
+    "area": 105.003
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 1": {
+  "ok": true,
+  "gross": 4577.867,
+  "rentable": 1197.922,
+  "rooms": [
+   {
+    "guid": "1SmeSYeJ538hKmtYr8gIvX",
+    "number": "301",
+    "name": "Home",
+    "area": 58.768
+   },
+   {
+    "guid": "3t_Is_Hlr4BAiqOnuZTy6P",
+    "number": "302",
+    "name": "Home",
+    "area": 62.474
+   },
+   {
+    "guid": "329rNW_AzCEAaSsRhl4E8x",
+    "number": "303",
+    "name": "Home",
+    "area": 66.177
+   },
+   {
+    "guid": "277Cj87bfBEwG1wTx3EUrf",
+    "number": "304",
+    "name": "Home",
+    "area": 69.888
+   },
+   {
+    "guid": "0yTyxyvBH0LhHfguI6M2P5",
+    "number": "305",
+    "name": "Home",
+    "area": 73.594
+   },
+   {
+    "guid": "25W7ZaqoLBRQFHGARxtEA1",
+    "number": "306",
+    "name": "Home",
+    "area": 77.303
+   },
+   {
+    "guid": "28V18F6h99FB34W3f2$Ikt",
+    "number": "307",
+    "name": "Home",
+    "area": 84.006
+   },
+   {
+    "guid": "2ECbUDsy98nxVL4idwaRDz",
+    "number": "308",
+    "name": "Home",
+    "area": 70.612
+   },
+   {
+    "guid": "3AtO5QD3P2uPjLfb8YrXY7",
+    "number": "309",
+    "name": "Home",
+    "area": 70.62
+   },
+   {
+    "guid": "0FB5WQpRPFSPunfQUnn7B_",
+    "number": "310",
+    "name": "Home",
+    "area": 70.623
+   },
+   {
+    "guid": "2K7POD2LzBmBsA_PyWXI__",
+    "number": "311",
+    "name": "Home",
+    "area": 70.621
+   },
+   {
+    "guid": "0FHjqsLZ17Vfr2Y9ISgLMy",
+    "number": "312",
+    "name": "Corridor",
+    "area": 152.13
+   },
+   {
+    "guid": "2R41ZdWBjAJPnqBXZqacOT",
+    "number": "313",
+    "name": "Stair",
+    "area": 110.055
+   },
+   {
+    "guid": "0h4$dvro1Bexvea5FsuWcx",
+    "number": "314",
+    "name": "Laundry and bikes",
+    "area": 161.05
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 2": {
+  "ok": true,
+  "gross": 4513.066,
+  "rentable": 1643.746,
+  "rooms": [
+   {
+    "guid": "1J9Z11Z1T3cBPJR2eAo2ZC",
+    "number": "401",
+    "name": "Sports hall",
+    "area": 1643.746
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 3": {
+  "ok": true,
+  "gross": 4400.509,
+  "rentable": 2596.001,
+  "rooms": [
+   {
+    "guid": "3HX5dDTHHCPgRkg7qDEeAB",
+    "number": "501",
+    "name": "Studio",
+    "area": 169.876
+   },
+   {
+    "guid": "3t2NwuT5H2AfBCnUhZw94C",
+    "number": "502",
+    "name": "Studio",
+    "area": 160.68
+   },
+   {
+    "guid": "3Ky4mok89C$9bKkARVO6mO",
+    "number": "503",
+    "name": "Library",
+    "area": 194.471
+   },
+   {
+    "guid": "0z0E1vIK9Aj9WZxTkkRC3D",
+    "number": "504",
+    "name": "Home",
+    "area": 50.465
+   },
+   {
+    "guid": "0ItsI39014I9hui2YaJd0P",
+    "number": "505",
+    "name": "Home",
+    "area": 54.175
+   },
+   {
+    "guid": "2u0CY4YVf4PAA3hK8IOqd0",
+    "number": "506",
+    "name": "Home",
+    "area": 57.879
+   },
+   {
+    "guid": "1j7ZF$nsH8uwPi1IjtLsvR",
+    "number": "507",
+    "name": "Home",
+    "area": 61.592
+   },
+   {
+    "guid": "3OIrNF_9L9OukPyO2$jDQf",
+    "number": "508",
+    "name": "Home",
+    "area": 65.297
+   },
+   {
+    "guid": "04u8zYJy17Ihi60NRDEkzU",
+    "number": "509",
+    "name": "Home",
+    "area": 69.007
+   },
+   {
+    "guid": "3whvYyYtjAVPDtLM7gqmqY",
+    "number": "510",
+    "name": "Home",
+    "area": 75.409
+   },
+   {
+    "guid": "1pj7AgUNn0ngQanndsLsfI",
+    "number": "511",
+    "name": "Home",
+    "area": 85.602
+   },
+   {
+    "guid": "0duDvcOaP4Hh8flThGd1uc",
+    "number": "512",
+    "name": "Home",
+    "area": 83.464
+   },
+   {
+    "guid": "2CuTBQDpX8JBl8uu1IznJQ",
+    "number": "513",
+    "name": "Home",
+    "area": 83.459
+   },
+   {
+    "guid": "1dRZGINlL7tuAd3YKKTPJY",
+    "number": "514",
+    "name": "Home",
+    "area": 83.459
+   },
+   {
+    "guid": "3b8waT5kz2vBThAojzcfh4",
+    "number": "515",
+    "name": "Home",
+    "area": 83.463
+   },
+   {
+    "guid": "1rvHdVppf3Zgxan$vJ5bCO",
+    "number": "516",
+    "name": "Corridor",
+    "area": 184.264
+   },
+   {
+    "guid": "0CzwHeOYv69BRQgFuG0yhm",
+    "number": "517",
+    "name": "Stair",
+    "area": 99.364
+   },
+   {
+    "guid": "3wJX_e5s981fzd08OJNmCe",
+    "number": "518",
+    "name": "Club gallery",
+    "area": 934.074
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 4": {
+  "ok": true,
+  "gross": 4332.483,
+  "rentable": 3858.243,
+  "rooms": [
+   {
+    "guid": "0vYPn4Xpj7Fv8gM3oH0aeg",
+    "number": "601",
+    "name": "Café",
+    "area": 145.587
+   },
+   {
+    "guid": "3xe_urPZX9cRsCoPLbK4hL",
+    "number": "602",
+    "name": "Bar",
+    "area": 134.223
+   },
+   {
+    "guid": "3KNfuB7gD6GQRWez0tHrcP",
+    "number": "603",
+    "name": "Stair",
+    "area": 123.254
+   },
+   {
+    "guid": "1BZag3_yv7bucTVtIv0gUe",
+    "number": "604",
+    "name": "Bar terrace",
+    "area": 327.751
+   },
+   {
+    "guid": "16bzSv8oj6zeqzAtNVk0yh",
+    "number": "605",
+    "name": "Roof garden",
+    "area": 1646.197
+   },
+   {
+    "guid": "2JLCZHGXPCrwMnqqEDWHPk",
+    "number": "606",
+    "name": "Store",
+    "area": 208.567
+   },
+   {
+    "guid": "2NNdxIViHD4xNsvRqhnZgq",
+    "number": "607",
+    "name": "Public toilets",
+    "area": 182.912
+   },
+   {
+    "guid": "3ezk2CXav1GuPs_u4vOOJR",
+    "number": "608",
+    "name": "Plant",
+    "area": 242.781
+   },
+   {
+    "guid": "1Lh3KiJwHEHgvQfylOt6PA",
+    "number": "609",
+    "name": "Shop",
+    "area": 81.218
+   },
+   {
+    "guid": "07pPVEMPPEMPKSjMEV_yHG",
+    "number": "610",
+    "name": "Shop",
+    "area": 84.531
+   },
+   {
+    "guid": "1lZeizkczBg92Ok1GkEnYn",
+    "number": "611",
+    "name": "Shop",
+    "area": 87.827
+   },
+   {
+    "guid": "0n74kQiVrAw9ACAMDCLubv",
+    "number": "612",
+    "name": "Shop",
+    "area": 91.122
+   },
+   {
+    "guid": "1nSowzlsbBIgQ7enpjkOXz",
+    "number": "613",
+    "name": "Shop",
+    "area": 94.428
+   },
+   {
+    "guid": "1htdx8kK58qxUFqaOtXAvI",
+    "number": "614",
+    "name": "Shop",
+    "area": 97.729
+   },
+   {
+    "guid": "054xb2Cub0UPuboKgNxT6j",
+    "number": "615",
+    "name": "Shop",
+    "area": 155.057
+   },
+   {
+    "guid": "2M2kWdsRj4LeT2TmqtfhOr",
+    "number": "616",
+    "name": "Shop",
+    "area": 155.06
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Roof": {
+  "ok": true,
+  "gross": 4332.111,
+  "rentable": 0,
+  "rooms": [],
+  "boundaries": [],
+  "schemes": {}
+ }
+}
