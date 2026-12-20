@@ -6511,14 +6511,54 @@
   50,
   20
  ],
- "schedules": {},
+ "schedules": {
+  "surfaces": {
+   "classes": [
+    "IfcSlab"
+   ],
+   "fields": [
+    {
+     "label": "Surface",
+     "name": "type",
+     "source": "info"
+    },
+    {
+     "label": "Area m²",
+     "name": "area",
+     "source": "quantity"
+    }
+   ],
+   "group_by": [
+    "info:type"
+   ],
+   "name": "Surfaces",
+   "sort": [
+    {
+     "field": {
+      "name": "type",
+      "source": "info"
+     }
+    }
+   ]
+  }
+ },
  "scope_boxes": {},
  "sea_level": 0.0,
  "selection_criteria": {},
  "selection_sets": {},
- "sheet_files": [],
+ "sheet_files": [
+  "1b3527f8d98865c72aa813d3eb4e7c49e115675c.png"
+ ],
  "sheet_paper": "A1",
- "sheet_purposes": {},
+ "sheet_purposes": {
+  "A-100": "Civic presentation",
+  "A-101": "Civic presentation",
+  "A-102": "Civic presentation",
+  "A-201": "Civic presentation",
+  "A-401": "Civic renovation",
+  "A-501": "Civic presentation",
+  "A-601": "Civic presentation"
+ },
  "sheet_sets": {},
  "sketch_solver": "libslvs",
  "stair_arrow": "top",
