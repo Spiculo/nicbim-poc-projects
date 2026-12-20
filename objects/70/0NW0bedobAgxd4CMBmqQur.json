@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"0NW0bedobAgxd4CMBmqQur","RelatedObjects":[{"@o":"0IIYN44aP8A8kEZqyHNgsS"}],"RelatingMaterial":{"a":{"LayerSetName":"Cornice 400","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":400.0,"Material":{"@n":"003ce60e46da6094661283b8e175eac9"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

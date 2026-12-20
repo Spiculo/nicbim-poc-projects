@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2mboNULSfD1RHAp7q$Hpy4","RelatedObjects":[{"@o":"3absReHzn9leMvmBhAmGxe"}],"RelatingMaterial":{"a":{"LayerSetName":"Stone bench 450","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":450.0,"Material":{"@n":"ee180b36b6f067411abcd4d2c801e449"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3RBD0$okf3$8TqOisTUr4x","RelatedObjects":[{"@o":"3fAUiwsuDFChepedbahqkf"}],"RelatingMaterial":{"a":{"LayerSetName":"Lawn 300","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":300.0,"Material":{"@n":"37bb3ab630151e27e06ad874b30e6c29"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

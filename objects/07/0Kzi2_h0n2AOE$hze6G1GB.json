@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"0Kzi2_h0n2AOE$hze6G1GB","RelatedObjects":[{"@o":"31q7cUf090$wGXmBULFPLq"}],"RelatingMaterial":{"a":{"LayerSetName":"Pedestal cap 800","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":800.0,"Material":{"@n":"ee180b36b6f067411abcd4d2c801e449"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"0iNUA3kRr75xxaf$R3PYt4","RelatedObjects":[{"@o":"37mDk9Rz1FRu_OC8Ja6cBx"}],"RelatingMaterial":{"a":{"LayerSetName":"Oak seat 80","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":80.0,"Material":{"@n":"b624e75a95623fba90b34eef607cdba6"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
