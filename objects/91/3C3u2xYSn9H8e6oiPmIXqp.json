@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3C3u2xYSn9H8e6oiPmIXqp","RelatedObjects":[{"@o":"294z98UIT4j9XqsL0pYAEB"}],"RelatingMaterial":{"a":{"LayerSetName":"Pontoon 500","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":500.0,"Material":{"@n":"6b747cde96592231867971f606723af5"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3fZQXo68XBDPFZKtRgKP7a","RelatedObjects":[{"@o":"1EOiuJcUvCCum0eSae10$L"}],"RelatingMaterial":{"a":{"LayerSetName":"Reed bed 400","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":400.0,"Material":{"@n":"cc31699f0941304c63b29103537324ba"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"1K1awJ$CrAvQ_k7enpPGsr","RelatedObjects":[{"@o":"0Gp8i8UrH5CBlAsrz5c3a3"}],"RelatingMaterial":{"a":{"LayerSetName":"Pool floor 300","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":300.0,"Material":{"@n":"07372ddd77c670514824c6bc94790515"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

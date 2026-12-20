@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"35gNFxYJ12EA7ksECg$ajO","RelatedObjects":[{"@o":"0jXugBuHDDQRwU7JlJtU8Q"}],"RelatingMaterial":{"a":{"LayerSetName":"Screen 40","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":40.0,"Material":{"@n":"1139d7572070b83098e442e760b2d264"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

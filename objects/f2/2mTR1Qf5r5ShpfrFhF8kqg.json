@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2mTR1Qf5r5ShpfrFhF8kqg","RelatedObjects":[{"@o":"023Qd6XPnDDeQXgTq0zq$W"}],"RelatingMaterial":{"a":{"LayerSetName":"Canvas 30","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":30.0,"Material":{"@n":"666e609d916371bd5bae98917f512ac1"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

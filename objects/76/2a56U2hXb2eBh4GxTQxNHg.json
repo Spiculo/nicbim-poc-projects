@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2a56U2hXb2eBh4GxTQxNHg","RelatedObjects":[{"@o":"13Z1xrNMn8_RqfZzh5Ayn$"}],"RelatingMaterial":{"a":{"LayerSetName":"Rail 60","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":60.0,"Material":{"@n":"3684cde8f6d6a214ebc99dac3e472f20"},"Priority":90},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
