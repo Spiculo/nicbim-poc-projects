@@ -1,0 +1,95 @@
+{
+ "beach": 25513,
+ "lawn": 3303,
+ "reeds": 5341,
+ "boardwalk": 522,
+ "pier": 150,
+ "bridge": 107,
+ "pools": 880,
+ "deck": 2084,
+ "boom": 195,
+ "house": 1148,
+ "kiosks": 3,
+ "lamps": 22,
+ "frames": 7,
+ "rooms": [
+  {
+   "guid": "2lUm67Bcz1t9vIOJFmBmB4",
+   "number": "301",
+   "name": "Lifeguards",
+   "area": 58.923
+  },
+  {
+   "guid": "2WIRxdUZT9IQoRoZI9S_kq",
+   "number": "302",
+   "name": "Store",
+   "area": 59.156
+  },
+  {
+   "guid": "3Vp2awo4bFL9VQLGN5wkbQ",
+   "number": "303",
+   "name": "Showers",
+   "area": 59.159
+  },
+  {
+   "guid": "3PHZ0lnOjFjwl0Nq$m8R$c",
+   "number": "304",
+   "name": "Toilets",
+   "area": 59.161
+  },
+  {
+   "guid": "1LDJtFyif2PPhGkM6cIKYz",
+   "number": "305",
+   "name": "First aid",
+   "area": 59.163
+  },
+  {
+   "guid": "2MygEWl9588xwApiIJqKTf",
+   "number": "306",
+   "name": "Changing room",
+   "area": 79.113
+  },
+  {
+   "guid": "3MPvupMkL8kufOcySUEY3M",
+   "number": "307",
+   "name": "Changing room",
+   "area": 79.422
+  },
+  {
+   "guid": "3jGIvqT3D4NAj6E8JXiY4G",
+   "number": "308",
+   "name": "Showers",
+   "area": 79.423
+  },
+  {
+   "guid": "1_F_HGIzz3Rv_VpoE_6Tk7",
+   "number": "309",
+   "name": "Toilets",
+   "area": 79.421
+  },
+  {
+   "guid": "021xgQrBb3oP$wuPxOmAO$",
+   "number": "310",
+   "name": "Store",
+   "area": 79.423
+  },
+  {
+   "guid": "3nSMEisCPDpB659L8Yz3gl",
+   "number": "311",
+   "name": "Kiosk",
+   "area": 139.8
+  },
+  {
+   "guid": "2gckeBAgH7sgaE8JUEtee1",
+   "number": "312",
+   "name": "Kiosk",
+   "area": 139.801
+  },
+  {
+   "guid": "1d5s1uhGrB2fGaQrmvf7Aq",
+   "number": "313",
+   "name": "Kiosk",
+   "area": 139.254
+  }
+ ]
+}
