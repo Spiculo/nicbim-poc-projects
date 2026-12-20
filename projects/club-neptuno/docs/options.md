@@ -36,3 +36,12 @@ club a clear new face on the Piedras corner, across from the Hotel Nacional.
 | Diving | A diving well with 1, 3 and 5 m boards; only safe edges; open the hall for a 10 m tower | Only safe edges | The owner chose to keep the pools as they are. A 10 m tower would cut the sports hall. |
 | Night closure | Close the whole roof; close the garden and keep the bar open | Close the garden, keep the bar | The bar can work late without opening the garden and the splash pool. |
 | Roof trusses | 2.4 m deep (5.1 m clear below); 1.8 m with precamber (5.7 m clear) | 1.8 m with precamber | More height for the sports hall; strength and live-load deflection work ([structure.md](structure.md)). |
+
+## Revision C3: what replaced the homes
+
+| Place | Options | Chosen | Why |
+|---|---|---|---|
+| Level 1 (round the pool) | Homes with acoustic glazing; club rooms; a health centre | Sports health centre, library, classroom, office | Uses that belong to a sports club and do not mind its noise; the health centre also serves the neighbourhood. |
+| Level 2 (court level) | Changing on level 3; changing on level 2 round the court | Level 2 | Players change at court level and walk straight onto the court. |
+| Level 3 (round the sports hall) | Homes; studios and classrooms | Studios, classrooms, club room | Noise-tolerant uses that look onto the games. |
+| Under the roof bar (level 3, Piedras) | Library; studio | Studio | A library under a bar and a splash pool is a bad neighbour. |

@@ -20,7 +20,7 @@ for extra in (HERE, ROOT / "tools" / "nbkit", ROOT / "tools" / "geo"):
     sys.path.insert(0, str(extra))
 import build as b  # noqa: E402
 
-RELEASE = os.environ.get("RELEASE", "concept-v2")
+RELEASE = os.environ.get("RELEASE", "concept-v3")
 OUT = b.PROJECT / "outputs" / RELEASE
 WORK = OUT / "_work"                   # raw snapshots and the booklet HTML (ignored by git)
 SIZE = [2480, 1754]                      # A3 landscape at 150 dpi
@@ -43,24 +43,35 @@ def cam(eye_uv, eye_z, target_uv, target_z, fov=50):
 
 
 def grade(raw: pathlib.Path, lines: pathlib.Path | None, out: pathlib.Path, warm=True) -> None:
-    """The render, a little more contrast and colour, with the line drawing laid over it (multiply)."""
-    from PIL import Image, ImageChops, ImageEnhance
+    """A photographic grade of the render: a gentle S-curve, a little more colour, warm highlights and cool
+    shadows, a soft vignette and light sharpening. With `lines`, the line drawing is laid over it (multiply)."""
+    import numpy as np
+    from PIL import Image, ImageChops, ImageFilter
 
-    im = Image.open(raw).convert("RGB")
-    im = ImageEnhance.Contrast(im).enhance(1.10)
-    im = ImageEnhance.Color(im).enhance(1.12)
-    if warm:
-        r, g, bl = im.split()
-        im = Image.merge("RGB", (r.point(lambda v: min(255, int(v * 1.03 + 2))), g, bl.point(lambda v: int(v * 0.97))))
+    a = np.asarray(Image.open(raw).convert("RGB")).astype(np.float32) / 255.0
+    a = np.clip((a - 0.04) / 0.94, 0, 1)                                  # set the black and white points
+    a = a + 0.10 * (a - a * a) * (2 * a - 1) * -1.0 + 0.12 * (a * a * (3 - 2 * a) - a)   # gentle S-curve
+    lum = a @ np.array([0.2126, 0.7152, 0.0722], np.float32)
+    a = lum[..., None] + (a - lum[..., None]) * 1.16                     # saturation
+    if warm:                                                             # split toning
+        hi = np.clip((lum - 0.5) * 2, 0, 1)[..., None]
+        lo = np.clip((0.5 - lum) * 2, 0, 1)[..., None]
+        a = a + hi * np.array([0.030, 0.012, -0.020], np.float32) + lo * np.array([-0.015, 0.0, 0.025], np.float32)
+    h, w = lum.shape
+    yy, xx = np.mgrid[0:h, 0:w]
+    r = np.sqrt(((xx - w / 2) / (w / 2)) ** 2 + ((yy - h / 2) / (h / 2)) ** 2)
+    a = a * (1 - 0.16 * np.clip(r - 0.55, 0, 1) ** 1.6)[..., None]        # vignette
+    im = Image.fromarray((np.clip(a, 0, 1) * 255).astype(np.uint8))
+    im = im.filter(ImageFilter.UnsharpMask(radius=1.2, percent=60, threshold=2))
     if lines is not None and lines.exists():
         ln = Image.open(lines).convert("L").resize(im.size)
-        ln = ln.point(lambda v: 255 - int((255 - v) * 0.35))  # 35 % of the line weight
+        ln = ln.point(lambda v: 255 - int((255 - v) * 0.35))
         im = ImageChops.multiply(im, Image.merge("RGB", (ln, ln, ln)))
     out.parent.mkdir(parents=True, exist_ok=True)
-    im.save(out, quality=90)
+    im.save(out, quality=92)
 
 
-def shot(s, name: str, camera: dict, cut=None, level=None, lines=True, style="render", size=SIZE, **extra):
+def shot(s, name: str, camera: dict, cut=None, level=None, lines=False, style="render", size=SIZE, **extra):
     WORK.mkdir(parents=True, exist_ok=True)
     args = {"camera": camera, "size": size, "purpose": PURPOSE, **extra}
     if cut is not None:
@@ -79,8 +90,10 @@ VIEWS = {  # name: (camera, cut, level)
     "roof": (cam((-30, -30), 45, (25, 35), 16, 45), None, None),
     "pool-hall": (cam((86, -34), 56, (27, 41), -2, 40), 7.2, "Ground"),
     "sports-hall": (cam((84, -30), 52, (27, 38), 9, 40), 6.0, "Level 2"),
-    "homes": (cam((86, 14), 38, (48, 40), 13.2, 40), 2.6, "Level 3"),
-    "homes-north": (cam((30, 125), 40, (25, 76), 13.2, 42), 2.6, "Level 3"),
+    "studios": (cam((86, 14), 38, (48, 40), 13.2, 40), 2.6, "Level 3"),
+    "health-centre": (cam((86, 20), 30, (48, 44), 4.8, 40), 2.6, "Level 1"),
+    "changing": (cam((30, 125), 44, (25, 72), 9.0, 42), 2.8, "Level 2"),
+    "classrooms": (cam((30, 125), 40, (25, 76), 13.2, 42), 2.6, "Level 3"),
     "day-centre": (cam((30, 112), 22, (9, 90), 0, 45), 3.0, "Ground"),
     "cafe": (cam((44, -22), 20, (42, 6), 0, 44), 3.2, "Ground"),
     "balconies": (None, None, None),     # eye level on Cuestas: set from the terrain in renders()
@@ -121,9 +134,9 @@ def options(s):
 
 FLOORS = [("Roof", "Roof", "Plant for the pool hall, roofs over the shops"),
           ("Level 4", "Level 4", "The public garden: shops, café, bar, splash pool"),
-          ("Level 3", "Level 3", "Twelve homes, studios, the library, the club gallery"),
-          ("Level 2", "Level 2", "The sports hall"),
-          ("Level 1", "Level 1", "Eleven homes, gyms, the gallery round the pool"),
+          ("Level 3", "Level 3", "Studios, classrooms, the club room, the gallery over the court"),
+          ("Level 2", "Level 2", "The sports hall and its changing rooms, a fitness gym"),
+          ("Level 1", "Level 1", "Health centre, library, classroom, gyms, the gallery round the pool"),
           ("Ground", "Ground floor", "Café, club and roof entrances, the 50 m pool, the day centre")]
 ELEV = dict(b.LEVELS)
 
@@ -220,7 +233,7 @@ def finish(_s=None):
 
 
 SHEETS = ["A-100", "A-101", "A-102", "A-103", "A-201", "A-301", "A-401", "A-501", "A-502", "A-601"]
-DRAWINGS = ["Ground Floor Plan", "Level 1 Floor Plan", "Level 3 Floor Plan", "Level 4 Floor Plan", "Section A-A",
+DRAWINGS = ["Ground Floor Plan", "Level 1 Floor Plan", "Level 2 Floor Plan", "Level 3 Floor Plan", "Level 4 Floor Plan", "Section A-A",
             "Section B-B", "Cuestas elevation", "Piedras elevation", "Facade section", "Balcony section",
             "Basin Floor Plan"]
 
@@ -262,7 +275,8 @@ def booklet(_s=None):
     areas = json.loads((OUT / "areas.json").read_text())
     rooms = [x for lv in areas.values() for x in lv["rooms"]]
     total = lambda *names: sum(x["area"] for x in rooms if x["name"] in names)
-    homes = [x for x in rooms if x["name"] == "Home"]
+    changing = [x for x in rooms if x["name"] == "Team changing room"]
+    studios = [x for x in rooms if x["name"].endswith("studio") or x["name"] == "Studio"]
     shops = [x for x in rooms if x["name"] == "Shop"]
     garden = total("Roof garden", "Bar terrace")
     import map as M  # tools/geo/map.py  # noqa: E402
@@ -279,22 +293,22 @@ def booklet(_s=None):
         ("Built", "From 1945"),
         ("Pools", "50 × 21 m, eight lanes · learner pool 12 × 8 m · a splash pool on the roof"),
         ("Sport", f"Sports hall {total('Sports hall'):,.0f} m², gyms, studios, a library"),
-        ("Homes", f"{len(homes)} homes on levels 1 and 3, {min(h['area'] for h in homes):.0f} to "
-                  f"{max(h['area'] for h in homes):.0f} m², each with a balcony"),
+        ("Health and learning", "A sports health centre, a library, classrooms and the club office"),
+        ("Studios", f"{len(studios)} studios for spin, dance, yoga and classes"),
         ("Roof", f"A public garden of {garden:,.0f} m² with {len(shops)} shops, a café and a bar"),
         ("Day centre", "With its own door on Monteverde"),
     ], WORK / "site-map.svg", text=[
         "Club Neptuno had the only 50 m pool in Montevideo. It has been closed since 2019, one block from the "
         "port and across Piedras street from the Hotel Nacional.",
-        "The proposal opens it again as a public pool and sports club, with homes in the middle floors and a "
-        "public garden with shops on the roof."])
+        "The proposal opens it again as a public pool and sports club, with a health centre, studios and "
+        "classrooms in the middle floors and a public garden with shops on the roof."])
     bk.timeline("Seventy years of swimming in Ciudad Vieja", [
         {"year": "1945", "text": "The club opens its block on Piedras: a 50 m pool, courts and gyms on five floors."},
         {"year": "1960s–2000s", "text": "Generations of swimmers from the Old Town learn in its water and race in its galas."},
         {"year": "2019", "text": "The club closes for its debts. The Intendencia takes the building. Windows break; "
                                  "people without a home sleep against its walls."},
-        {"year": "Open water", "text": "The pool, the courts and the roof open to everyone, with homes in the middle "
-                                       "and a day centre with its own door.", "now": True, "image": r / "corner.jpg"},
+        {"year": "Open water", "text": "The pool, the courts and the roof open to everyone, with a health centre, "
+                                       "studios and a day centre with its own door.", "now": True, "image": r / "corner.jpg"},
     ])
     bk.chapter("01", "Open to the street", [
         "On Piedras and Cuestas the closed walls of the ground floor give way to glass. From the pavement you see "
@@ -304,7 +318,7 @@ def booklet(_s=None):
         "residents come in from Cuestas, up a ramp from the pavement.",
         "A yellow canopy runs along Piedras and round the corner, with long oak benches under it."],
         r / "corner.jpg", "The Piedras and Cuestas corner")
-    bk.image(r / "cuestas.jpg", "Juan Lindolfo Cuestas: glass onto the pool hall, homes with balconies above, "
+    bk.image(r / "cuestas.jpg", "Juan Lindolfo Cuestas: glass onto the pool hall, studios with terraces above, "
                                 "jacarandas and benches on the pavement.")
     bk.chapter("02", "The pool returns", [
         "The 50 m pool is filled again: eight lanes for clubs, schools and anyone who wants to swim. Four rows of "
@@ -315,11 +329,11 @@ def booklet(_s=None):
         "Over the pool, gyms on level 1 and the sports hall on levels 2 and 3."],
         r / "pool-hall.jpg", "The pool hall, cut open at level 1")
     bk.exploded("Five floors, one club", [
-        "Water at the bottom, sport in the middle with the homes round it, and a public garden at the top.",
+        "Water at the bottom, sport and health in the middle, and a public garden at the top.",
         "Four cores keep the routes apart: the club's on the Monteverde corner, the public stair to the roof on "
-        "Piedras, the residents' on the Cuestas corner, and a service lift from the plant room to the roof."],
+        "Piedras, the health centre's on the Cuestas corner, and a service lift from the plant room to the roof."],
         [(dg / f"floor-{lv.replace(' ', '-').lower()}.png", name, line) for lv, name, line in FLOORS],
-        key=[("Water", "#3DB7C4"), ("Sports floor", "#D98C5F"), ("Homes", "#F2E3C6"), ("Garden deck", "#BF946A"),
+        key=[("Water", "#3DB7C4"), ("Sports floor", "#D98C5F"), ("Rooms", "#F2E3C6"), ("Garden deck", "#BF946A"),
              ("Planting", "#7E9A5C")])
     bk.drawing("Ground floor", "Plan · 1:250", dr / "Ground Floor Plan.svg", [
         "Club lobby, with the club's stair and lift",
@@ -350,28 +364,38 @@ def booklet(_s=None):
         "The splash pool, its cover rolled up at one end",
         "The night grille: the garden closes, the bar and its terrace stay open",
         "Planters with jacarandas and ceibos on the edges; lawn and pergola in the middle"])
-    bk.chapter("04", "Homes in the middle", [
-        f"{len(homes)} homes take the edges of levels 1 and 3, along Cuestas and the north side, where the old "
-        "floors were empty. They have one and two bedrooms, from "
-        f"{min(h['area'] for h in homes):.0f} to {max(h['area'] for h in homes):.0f} m².",
-        "The residents reach them by galleries hung inside the pool and sports halls, behind full-height glass: "
-        "they see the water and the games, and the club does not cross their door.",
-        "Each home on Cuestas has a balcony 1.5 m deep between two deep fins that keep it private; the homes on "
-        "the north side look over the side yard from 1 m balconies."],
-        r / "homes.jpg", "Homes on level 3, cut open, over Cuestas")
-    bk.drawing("Level 1, homes round the pool", "Plan · 1:250", dr / "Level 1 Floor Plan.svg", [
-        "Seven homes on Cuestas, a balcony each",
-        "Four homes on the north side",
-        "The residents' gallery, glazed onto the pool",
-        "The residents' stair and lift",
-        "Laundry and bikes",
-        "Gyms on Piedras and the club's gallery, behind 1.8 m glass"])
-    bk.image(r / "balconies.jpg", "The balconies on Cuestas, framed by deep fins.")
-    bk.drawing("A balcony, close up", "Section · 1:50", dr / "Balcony section.svg", [
-        "Balcony slab, 1.5 m deep, with a glass and steel railing 1.1 m high",
+    bk.chapter("04", "Sport, health and learning", [
+        "The edges of the middle floors hold everything a club needs besides water and courts, in places "
+        "where its noise is welcome.",
+        "Level 1, round the pool: a sports health centre on Cuestas, with its own door on the street, three "
+        "consulting rooms and a physiotherapy room; the library, a swim-school classroom and the club office "
+        "on the quiet north side.",
+        "Level 2, at court level: four team changing rooms with lockers and showers, the referees' room, public "
+        "lockers and showers, first aid and the equipment store, on a corridor round the court. Level 3: spin, "
+        "dance and yoga studios over Cuestas, community classrooms and a club room to the north."],
+        r / "studios.jpg", "Studios on level 3 over Cuestas, cut open")
+    bk.drawing("Level 2, the court and its changing rooms", "Plan · 1:250", dr / "Level 2 Floor Plan.svg", [
+        "The sports hall: futsal, basketball, volleyball training",
+        "Four team changing rooms: lockers, four showers, a WC each",
+        "Referees' room",
+        "Public lockers and showers, toilets",
+        "Sports first aid and the equipment store",
+        "The corridor round the court, with doors onto it",
+        "A fitness gym on Piedras"])
+    bk.drawing("Level 1, health and learning round the pool", "Plan · 1:250", dr / "Level 1 Floor Plan.svg", [
+        "Health centre reception, from the Cuestas entrance",
+        "Three consulting rooms",
+        "Physiotherapy",
+        "Library and study room",
+        "Swim-school classroom and club office",
+        "Towel laundry",
+        "Gyms on Piedras and the club gallery, behind 1.8 m glass"])
+    bk.image(r / "balconies.jpg", "The terraces on Cuestas, framed by deep fins.")
+    bk.drawing("A terrace, close up", "Section · 1:50", dr / "Balcony section.svg", [
+        "Terrace slab, 1.5 m deep, with a glass and steel railing 1.1 m high",
         "French window, 2.6 m wide, in the 1945 wall",
         "Deep fin at each side of the balcony",
-        "The residents' gallery inside the sports hall",
+        "The gallery inside the sports hall",
         "Full-height glass between the gallery and the hall"])
     bk.drawing("Section A-A", "Long section through the pool · 1:200", dr / "Section A-A.svg", [
         "The pool basin, 2.2 m deep at its deepest",
@@ -388,7 +412,7 @@ def booklet(_s=None):
     bk.drawing("Cuestas elevation", "1:200", dr / "Cuestas elevation.svg", [
         "Glass over the ground floor, onto the pool hall",
         "White ceramic fins, 1.6 m apart: 0.9 m deep on Cuestas, 1.2 m on Monteverde, 0.6 m on Piedras",
-        "Balconies of the homes on levels 1 and 3, between deep fins",
+        "Terraces of the studios and classrooms on levels 1 and 3, between deep fins",
         "The yellow canopy on the Piedras corner"])
     loads = {k: sum(v.values()) for k, v in rv.LOADS.items()}
     bk.figures("How it stands", [
@@ -405,27 +429,28 @@ def booklet(_s=None):
         ("2", "", "air handling units on the roof dry and heat the pool hall"),
         ("4", "", "risers for water, drainage and power next to the cores"),
         ("90", "m³", "balance tank in the plant room under the changing rooms"),
-        (str(len(homes)), "", "homes, each with a kitchen and a bathroom on the riser")],
+        ("26", "", "showers for the court, the studios and the public lockers")],
         [("Pool water", "Filters, pumps, heat pumps; ring main round the pool; up to the splash pool"),
          ("Air", "Supply along Cuestas, return along Monteverde, under level 2"),
-         ("Water and drainage", "Cold and hot water up, waste down, in four risers"),
+         ("Water and drainage", "Cold and hot water up, waste down, in four risers by the changing rooms"),
          ("Power", "Main boards in the electrical room, a cable riser by the public stair")],
         r / "services.jpg", text=[
             "The plant sits where it is easy to reach and to replace: the pool plant and the electrical room "
             "below the changing rooms, with the service lift; the air plant on the roof over the shops."])
-    bk.multiples("Inside the club", "Every floor is open to the public, except the homes.", [
+    bk.multiples("Inside the club", "Every floor is open to the public.", [
         (r / "sports-hall.jpg", "Sports hall", "Futsal, basketball and volleyball training, with a gallery."),
         (r / "cafe.jpg", "Café", "On the corner, open to the street and to the pool."),
-        (r / "homes-north.jpg", "Homes on the north side", "Balconies over the side yard, the residents' gallery behind."),
+        (r / "changing.jpg", "Team changing rooms", "Lockers, showers and benches at court level."),
         (r / "day-centre.jpg", "Day centre", "Beds, showers and a table, with its own entrance on Monteverde.")])
     bk.figures("In numbers", [
         ("1,050", "m²", "of pool water, the 50 m pool"),
-        (str(len(homes)), "", "homes, each with a balcony"),
+        (str(len(changing)), "", "team changing rooms at court level"),
         (str(len(shops) + 2), "", "shops, café and bar on the roof"),
         (f"{garden:,.0f}", "m²", "public roof garden")],
         [(name, f"{total(name):,.0f} m²") for name in ("Pool hall", "Learner pool", "Changing rooms", "Café",
                                                        "Club lobby", "Day centre", "Sports hall", "Studio",
-                                                       "Library", "Home", "Shop", "Bar")],
+                                                       "Library and study room", "Physiotherapy",
+                                                       "Team changing room", "Shop", "Bar")],
         r / "pool-hall.jpg")
     bk.closing("Club Neptuno", "Open water, in the heart of Ciudad Vieja.", r / "garden.jpg")
     pdf = bk.write(OUT / "Club Neptuno - Open water.pdf", WORK)

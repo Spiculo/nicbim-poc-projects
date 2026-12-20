@@ -20,21 +20,23 @@
 | Level | Height (m) | Use |
 |---|---|---|
 | Basin | −2.2 | The pool tanks, the plinth |
-| Ground | 0.0 | Club lobby, roof entrance and café on Piedras, changing rooms and service on Monteverde, the pool hall, the learner pool, first aid, the residents' entrance on Cuestas, the day centre in the north-west annex |
-| Level 1 | 4.8 | Gyms on Piedras, the club gallery round the pool hall, eleven homes on Cuestas and the north side, laundry and bikes |
-| Level 2 | 9.0 | The sports hall (double height, to level 4) |
-| Level 3 | 13.2 | Two studios and a library on Piedras, the club gallery, twelve homes on Cuestas and the north side |
+| Ground | 0.0 | Club lobby, roof entrance and café on Piedras, changing rooms and service on Monteverde, the pool hall, the learner pool, first aid, the health centre entrance on Cuestas, the day centre in the north-west annex |
+| Level 1 | 4.8 | Gyms on Piedras, the club gallery round the pool hall, a sports health centre on Cuestas, the library, a swim-school classroom, the club office and the towel laundry on the north side |
+| Level 2 | 9.0 | The sports hall (double height, to level 4), its changing rooms round the court, a fitness gym on Piedras |
+| Level 3 | 13.2 | Three studios on Piedras, the club gallery, spin, dance and yoga studios on Cuestas, community classrooms and a club room on the north side |
 | Level 4 | 16.8 | The public roof garden: six shops and a café on Cuestas, two shops, toilets and a store on the north side, a bar on Piedras, the splash pool, plant |
 | Roof | 20.4 | Roofs over the shops, the bar and the cores; air handling units |
 
 - The 50 m pool: 21 m × 50 m, eight lanes. The learner pool: 12 m × 8 m.
 - Four cores: the club's (Piedras–Monteverde corner), the public stair and two lifts (Piedras, to the roof),
-  the residents' (Cuestas corner, to level 3) and the service lift (plant room to the roof store).
+  the north-east core (health centre entrance on Cuestas, to level 3) and the service lift (plant room to
+  the roof store).
+- No homes (revision C3, decision N21).
 - The roof garden: decks, planters with jacarandas and ceibos on the edges, lawn and a yellow pergola in the
   middle, a splash pool on the Piedras side. Open to the public by day; a grille closes it at night.
 - Voids: glass 1.8 m high on every edge. Structure and services: [structure.md](structure.md),
   [services.md](services.md).
-- Revision C2 (after the owner's review of concept-v1): see decisions N11 to N20.
+- Revision C2 (after the owner's review of concept-v1): decisions N11 to N20. Revision C3 (second review): N21 to N26.
 - The day centre: its own entrance from Monteverde in the north-west annex, beds, a table, showers next door.
 
 ## Identity

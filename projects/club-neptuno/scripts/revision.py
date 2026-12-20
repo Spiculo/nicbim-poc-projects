@@ -766,3 +766,273 @@ def documents2(s):
 
 
 STAGES = {"routes": routes, "roof": roof, "homes": homes, "engineering": engineering, "documents2": documents2}
+
+
+# ---------------------------------------------------------------- revision C3: no homes (owner, 2026-12-20)
+
+L2_HALL = (b.SPORTS[0] - 0.4, b.SPORTS[1] - 0.4, b.SPORTS[2] + 0.4, b.SPORTS[3] + 0.4)   # the court's glass walls
+L2_CORRIDOR = 1.8
+L2_NORTH_ROOMS = (2.0, 11.0, 20.0, 29.0, 38.0, 43.0)    # team changing x4, referees
+L2_EAST_WALLS = (24.0, 32.0, 40.0)                       # store | first aid | toilets | lockers and showers
+C3_ROOMS = {
+    "Level 1": {"east": ["Staff room", "Physiotherapy", None, "Consulting room", "Consulting room", "Consulting room",
+                         "Health centre reception"],
+                "north": ["Library and study room", None, "Swim school classroom", "Club office"],
+                "merge_east": (29.0,), "merge_north": (22.6,)},
+    "Level 3": {"east": ["Spin studio", None, "Dance studio", None, "Yoga studio", None, "Studio changing rooms"],
+                "north": ["Community classroom", None, "Community classroom", "Club room", None],
+                "merge_east": (20.5, 37.5, 54.5), "merge_north": (11.0, 35.0)},
+}
+
+
+def wall_ends(s, w):
+    """A wall's two ends in grid coordinates (u, v)."""
+    (x0, y0), (dx, dy) = axis(w)
+    length = s.t("elements.get", elements=[w.GlobalId])["items"][0]["dimensions"]["values"].get("Length", 0)
+    return G(x0, y0), G(x0 + dx * length, y0 + dy * length)
+
+
+def walls_on_line(s, level, types, u=None, v=None, span=None, tol=0.35):
+    """Walls of the given types whose both ends lie on the grid line u = const (or v = const), within a span
+    of the other coordinate."""
+    out = []
+    for w in contained(level):
+        if not w.is_a("IfcWall") or not any((r.RelatingType.Name or "") in types for r in w.IsTypedBy or ()):
+            continue
+        a, bb = wall_ends(s, w)
+        if u is not None and abs(a[0] - u) < tol and abs(bb[0] - u) < tol:
+            lo, hi = sorted((a[1], bb[1]))
+        elif v is not None and abs(a[1] - v) < tol and abs(bb[1] - v) < tol:
+            lo, hi = sorted((a[0], bb[0]))
+        else:
+            continue
+        if span is None or (lo > span[0] - tol and hi < span[1] + tol):
+            out.append(w)
+    return out
+
+
+def _door(s, level, u, v, width=1.0, height=2.1, kinds=("IfcWall",), sill=0.0):
+    walls = [e for e in contained(level) if any(e.is_a(k) for k in kinds)]
+    wall, t = wall_through(s, walls, u, v)
+    if wall is None:
+        print("door skipped:", level, u, v, flush=True)
+        return None
+    try:
+        return s.opening("door", wall.GlobalId, t, width, height, sill=sill)
+    except Exception as ex:  # noqa: BLE001
+        print("door skipped:", level, u, v, str(ex)[:100], flush=True)
+        return None
+
+
+def _place(s, level, asset, u, v, z=0.0, angle=0.0):
+    return s.place_at(asset, level, *F(u, v), z, angle)
+
+
+def _fixture(s, level, kind, u, v, rot=0.0):
+    x, y = F(u, v)
+    return ids(s.t("mep.place", kind=kind, level=LV(s, level), x=x, y=y, rotation=rot))
+
+
+def rooms_c3(s):
+    with s.milestone("M11 No homes: health, club and sports rooms (revision C3)",
+                     "After the second review there are no homes. Level 1, round the pool: a sports health "
+                     "centre on Cuestas (reception, consulting rooms, physiotherapy) entered from Cuestas, and "
+                     "the library, a swim-school classroom and the club office on the north side, away from the "
+                     "roof. Level 2, at court level: the sports hall's changing rooms (four team rooms with "
+                     "lockers and showers, referees, public lockers and showers, toilets, first aid, equipment "
+                     "store) on a corridor round the court, with doors onto it. Level 3: spin, dance and yoga "
+                     "studios on Cuestas, community classrooms and a club room on the north side; studios in "
+                     "place of the library under the roof bar. Doors on the main routes, toilets for the bar."):
+        made = []
+        # out: the homes' rooms, furniture, fixtures and people on levels 1 and 3; the library on level 3
+        drop = []
+        for lv in ("Level 1", "Level 3"):
+            for e in contained(lv):
+                if e.is_a("IfcSpace") and (e.Name in ("Home", "Library", "Laundry and bikes")
+                                           or e.LongName in ("Home", "Library", "Laundry and bikes")):
+                    drop.append(e.GlobalId)
+                elif any(e.is_a(k) for k in ("IfcFurniture", "IfcBuildingElementProxy", "IfcSanitaryTerminal",
+                                             "IfcElectricAppliance", "IfcFlowTerminal")) and status_of(e) == "new":
+                    drop.append(e.GlobalId)
+        drop += [e.GlobalId for e in spaces("Ground", "Residents' entrance")]
+        delete(s, drop)
+        # merge bays where a room takes two or three of the homes' widths
+        for lv, spec in C3_ROOMS.items():
+            front = HOME_FRONT[lv]
+            for v in spec["merge_east"]:
+                ws = walls_on_line(s, lv, {"Home wall 200"}, v=v, span=(front - 0.5, 60))
+                delete(s, [w.GlobalId for w in ws])
+                print("merged", lv, "v", v, len(ws), flush=True)
+            for u in spec["merge_north"]:
+                ws = walls_on_line(s, lv, {"Home wall 200"}, u=u, span=(71.0, 90))
+                delete(s, [w.GlobalId for w in ws])
+                print("merged", lv, "u", u, len(ws), flush=True)
+        # rooms on levels 1 and 3
+        for lv, spec in C3_ROOMS.items():
+            front = HOME_FRONT[lv]
+            for (v0, v1), name in zip(EAST_HOMES, spec["east"]):
+                if name:
+                    room(s, lv, (front + east_u(v0 + 2)) / 2, v0 + 2.5, name)
+            north = NORTH_HOMES_L1 if lv == "Level 1" else NORTH_HOMES_L3
+            for (u0, u1), name in zip(north, spec["north"]):
+                if name:
+                    room(s, lv, u0 + 2.5, 78, name)
+        room(s, "Level 1", 8, 78, "Towel laundry")
+        room(s, "Level 3", 39, 6, "Studio")
+        room(s, "Ground", 51, 73, "Health centre entrance")
+        # level 2: a corridor round the court and the sports changing rooms
+        l2, h2 = "Level 2", 4.2
+        hu0, hv0, hu1, hv1 = L2_HALL
+        made += s.walls(l2, seg(10, hv0 - 2.8, hu1 + L2_CORRIDOR, hv0 - 2.8, None), height=h2, type="Partition 150",
+                        closed=False, join=False)
+        made += s.walls(l2, seg(hu1 + L2_CORRIDOR, hv0 - 2.8, hu1 + L2_CORRIDOR, hv1 + L2_CORRIDOR, None),
+                        height=h2, type="Partition 150", closed=False, join=False)
+        made += s.walls(l2, seg(hu1 + L2_CORRIDOR, hv0 - 2.8, 52, hv0 - 2.8, "end"), height=h2,
+                        type="Partition 150", closed=False, join=False)          # the store's south side
+        made += s.walls(l2, seg(10, 0, 10, hv0 - 2.8, "start"), height=h2, type="Partition 150", closed=False,
+                        join=False)                                              # the gym's west side
+        for v in L2_EAST_WALLS:
+            made += s.walls(l2, seg(hu1 + L2_CORRIDOR, v, 52, v, "end"), height=h2, type="Partition 150",
+                            closed=False, join=False)
+        made += s.walls(l2, seg(0, hv1 + L2_CORRIDOR, hu1 + L2_CORRIDOR, hv1 + L2_CORRIDOR, "start"), height=h2,
+                        type="Partition 150", closed=False, join=False)
+        made += s.walls(l2, seg(hu1 + L2_CORRIDOR, hv1 + L2_CORRIDOR, 52, hv1 + L2_CORRIDOR, "end"), height=h2,
+                        type="Partition 150", closed=False, join=False)
+        for u in L2_NORTH_ROOMS[1:]:
+            made += s.walls(l2, seg(u, hv1 + L2_CORRIDOR, u, 80, "end"), height=h2, type="Partition 150",
+                            closed=False, join=False)
+        made += s.walls(l2, seg(43, 71.8, 52, 71.8, "end"), height=h2, type="Partition 150", closed=False, join=False)
+        names = ["Team changing room"] * 4 + ["Referees' room"]
+        for (u0, u1), name in zip(zip(L2_NORTH_ROOMS, L2_NORTH_ROOMS[1:]), names):
+            room(s, l2, (u0 + u1) / 2, 72, name)
+        for (v0, v1), name in zip(zip((hv0 - 2.8,) + L2_EAST_WALLS, L2_EAST_WALLS + (hv1 + L2_CORRIDOR,)),
+                                  ("Equipment store", "Sports first aid", "Toilets", "Lockers and showers")):
+            room(s, l2, (hu1 + L2_CORRIDOR + east_u((v0 + v1) / 2)) / 2, (v0 + v1) / 2, name)
+        room(s, l2, 47, 66, "Lockers and showers")
+        room(s, l2, 30, hv0 - 1.4, "Corridor")
+        room(s, l2, 20, 6, "Fitness gym")
+        made.append(_door(s, l2, 10.0, 11.0, 1.6))                   # the gym off the corridor
+        # doors: onto the court, along the routes, the day centre and service on Monteverde
+        for u in (16, 24, 33):
+            made.append(_door(s, l2, u, hv1, 1.6, 2.4))
+        for v in (28, 44):
+            made.append(_door(s, l2, hu1, v, 1.6, 2.4))
+        for (u0, u1) in zip(L2_NORTH_ROOMS, L2_NORTH_ROOMS[1:]):
+            made.append(_door(s, l2, (u0 + u1) / 2, hv1 + L2_CORRIDOR))
+        for v0, v1 in zip((hv0 - 2.8,) + L2_EAST_WALLS, L2_EAST_WALLS + (hv1 + L2_CORRIDOR,)):
+            made.append(_door(s, l2, hu1 + L2_CORRIDOR, (v0 + v1) / 2))
+        g = "Ground"
+        made.append(_door(s, g, 6.0, 12.0, 1.6))                     # club lobby to the changing rooms
+        for v in (22.0, 42.0, 58.0):
+            made.append(_door(s, g, 11.0, v, 1.2))                   # changing rooms to the pool deck
+        made.append(_door(s, g, 11.0, 77.0, 1.2))                    # first aid to the pool deck
+        made.append(_door(s, g, west_u(68) + 0.2, 68.0, 1.6, 2.4))  # service, bins, on Monteverde
+        made.append(_door(s, g, 3.2, 89.0, 1.2, 2.2))                # the day centre's own door
+        for lv, spec in C3_ROOMS.items():                            # every room onto its gallery
+            front = HOME_FRONT[lv]
+            for (v0, v1), name in zip(EAST_HOMES, spec["east"]):
+                if name:
+                    made.append(_door(s, lv, front, v0 + 2.0))
+            north = NORTH_HOMES_L1 if lv == "Level 1" else NORTH_HOMES_L3
+            for (u0, u1), name in zip(north, spec["north"]):
+                if name:
+                    made.append(_door(s, lv, u0 + 2.0, 71.8))
+        made.append(_door(s, "Level 1", 8.0, 70.0))                  # towel laundry onto the gallery
+        # the bar gets its own toilets, against the club core
+        l4 = "Level 4"
+        made += s.walls(l4, [F(BAR[0], 6.0), F(13.6, 6.0), F(13.6, 0.0)], height=3.6, type="Partition 150",
+                        closed=False, join=False)
+        room(s, l4, 11.8, 3.0, "Bar toilets")
+        for u in (10.8, 12.6):
+            made += _fixture(s, l4, "wc", u, 0.9, ANGLE)
+        made += _fixture(s, l4, "basin", 12.0, 5.4, ANGLE + 180)
+        made.append(_door(s, l4, 12.6, 6.0))
+        # fixtures: sports changing, studio changing, health centre
+        for u0, u1 in list(zip(L2_NORTH_ROOMS, L2_NORTH_ROOMS[1:]))[:4]:
+            for k in range(4):
+                made += _fixture(s, l2, "shower", u0 + 1.0 + 1.6 * k, 81.6)
+            made += _fixture(s, l2, "wc", u1 - 1.0, 77.0, ANGLE - 90)
+            made += _fixture(s, l2, "basin", u1 - 0.5, 74.5, ANGLE - 90)
+            made.append(b.bench(s, l2, u0 + 0.8, 64.5, u1 - 0.8, 65.1))
+            for k in range(3):
+                _place(s, l2, "bookcaseClosedWide", u0 + 1.4 + 2.2 * k, 63.0, 0.0, ANGLE + 180)
+        for k in range(6):
+            made += _fixture(s, l2, "shower", east_u(55) - 0.8, 42.0 + 2.0 * k, ANGLE + 90)
+            _place(s, l2, "bookcaseClosedWide", hu1 + L2_CORRIDOR + 0.5, 42.0 + 3.0 * k, 0.0, ANGLE - 90)
+        for k in range(4):
+            made += _fixture(s, l2, "wc", east_u(36) - 0.8, 33.0 + 1.6 * k, ANGLE + 90)
+        _place(s, l2, "bedSingle", hu1 + L2_CORRIDOR + 2.0, 28.0, 0.0, ANGLE)
+        for k in range(4):
+            _place(s, l2, "steel_frame_shelves_01", east_u(18) - 0.8, 15.0 + 2.2 * k, 0.0, ANGLE + 90)
+        v0, v1 = EAST_HOMES[6]
+        for k in range(4):
+            made += _fixture(s, "Level 3", "shower", east_u(v1) - 0.8, v0 + 1.0 + 1.6 * k, ANGLE + 90)
+        for v0, v1 in EAST_HOMES[3:6]:
+            made += _fixture(s, "Level 1", "basin", HOME_FRONT["Level 1"] + 0.5, v0 + 1.0, ANGLE - 90)
+        # furniture and people
+        f1, f3 = HOME_FRONT["Level 1"], HOME_FRONT["Level 3"]
+        for v0, v1 in EAST_HOMES[3:6]:                                # consulting rooms
+            _place(s, "Level 1", "desk", f1 + 2.5, (v0 + v1) / 2 - 1.5, 0.0, ANGLE + 90)
+            _place(s, "Level 1", "chairDesk", f1 + 3.4, (v0 + v1) / 2 - 1.5, 0.0, ANGLE + 90)
+            _place(s, "Level 1", "bedSingle", east_u(v0) - 2.0, (v0 + v1) / 2 + 1.0, 0.0, ANGLE)
+        for k in range(4):                                            # physiotherapy
+            _place(s, "Level 1", "bedSingle", f1 + 2.5 + 2.4 * (k % 2), 22 + 7 * (k // 2), 0.0, ANGLE)
+        _place(s, "Level 1", "desk", f1 + 3.0, 67.0, 0.0, ANGLE - 90)
+        _place(s, "Level 1", "loungeDesignSofa", east_u(67) - 1.5, 66.0, 0.0, ANGLE + 90)
+        _place(s, "Level 1", "table", f1 + 3.5, 16.0, 0.0, ANGLE)
+        for k in range(5):                                            # library
+            _place(s, "Level 1", "bookcaseOpen", 16.8 + 2.2 * k, 82.4, 0.0, ANGLE + 180)
+        for u in (18.5, 23.5):
+            for v in (75.5, 78.5):
+                _place(s, "Level 1", "table", u, v, 0.0, ANGLE)
+        for u in (31.0, 34.0):                                        # classroom
+            for v in (74.5, 77.0, 79.5):
+                _place(s, "Level 1", "desk", u, v, 0.0, ANGLE)
+        _place(s, "Level 1", "desk", 39.5, 76.0, 0.0, ANGLE)
+        _place(s, "Level 1", "computerScreen", 39.5, 76.0, 0.73, ANGLE)
+        for u in (3.0, 5.0, 7.0, 9.0):
+            _place(s, "Level 1", "washer", u, 82.3, 0.0, ANGLE + 180)
+        for v0, v1 in ((12, 29), (29, 46), (46, 63)):                 # studios
+            for k in range(6):
+                _place(s, "Level 3", "rugRectangle", f3 + 2.0 + 2.6 * (k % 2), v0 + 2.0 + 2.6 * (k // 2), 0.0, ANGLE)
+        for u0, u1 in ((3, 19), (19, 27)):                            # classrooms
+            for k in range(int((u1 - u0) // 3)):
+                _place(s, "Level 3", "desk", u0 + 1.5 + 3 * k, 76.0, 0.0, ANGLE)
+                _place(s, "Level 3", "desk", u0 + 1.5 + 3 * k, 79.0, 0.0, ANGLE)
+        for u in (30.0, 36.0):
+            _place(s, "Level 3", "loungeSofaCorner", u, 79.0, 0.0, ANGLE + 180)
+            _place(s, "Level 3", "tableCoffee", u, 76.5, 0.0, ANGLE)
+        for k in range(4):
+            _place(s, "Level 3", "rugRound", 30 + 4 * k, 6.0, 0.0)
+        crowd(s, "Level 1", (f1 + 1, 14, 52, 70), 10)
+        crowd(s, "Level 1", (17, 73, 42, 82), 8, seated=True)
+        crowd(s, "Level 2", (hu1 + 2.5, 14, 52, 60), 8)
+        crowd(s, "Level 2", (3, 64, 42, 82), 10)
+        crowd(s, "Level 3", (f3 + 1, 13, 52, 62), 12)
+        crowd(s, "Level 3", (4, 73, 40, 82), 10, seated=True)
+        s.status([m for m in made if m], "new")
+
+
+def recrop(s):
+    for level, _ in b.PLANS + [("Basin", "")]:
+        s.crop_world(f"{level} Floor Plan", b._box(-4, -5, 59, 99), margin=3)
+    for sec, (a0, a1, _d, (z0, z1)) in b.SECTIONS.items():
+        s.crop_world(sec, [F(*a0) + [z0], F(*a1) + [z1]], margin=4)
+    for ele, (a0, a1, _d) in b.ELEVATIONS.items():
+        s.crop_world(ele, [F(*a0) + [-3], F(*a1) + [b.TOP + 2]], margin=4)
+    dname, a0, a1, _d = b.DETAIL
+    s.crop_world(dname, [F(*a0) + [-2.6], F(*a1) + [b.TOP + 0.8]], margin=4)
+    v0, v1 = EAST_HOMES[2]
+    vb = (v0 + v1) / 2
+    s.crop_world("Balcony section", [F(40, vb) + [-1.5], F(east_u(vb) + 2.5, vb) + [b.TOP + 0.6]], margin=4)
+
+
+def documents3(s):
+    with s.milestone("M12 Drawings and sheets for revision C3",
+                     "Every drawing re-cropped, revision C3 on every title block."):
+        recrop(s)
+        for sheet in s.t("sheets.list")["sheets"]:
+            s.title_block(sheet["number"], revision="C3", date="December 2026", issued="Concept design, revision C3")
+
+
+STAGES.update({"rooms_c3": rooms_c3, "documents3": documents3})

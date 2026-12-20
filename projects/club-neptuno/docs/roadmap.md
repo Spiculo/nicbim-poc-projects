@@ -24,6 +24,10 @@ local repository `~/nicbim-projects/club-neptuno` (decision P19); `model/` mirro
 | R5 Structure and services | Trusses, columns and pads; plant rooms, risers, pipes, ducts, fixtures | M9 (`engineering`) | **Done** |
 | R6 Documents | Balcony section, plant and roof plans, revision C2 on the sheets | M10 (`documents2`) | **Done** |
 | R7 Release | NicBim milestone `concept-v2`, outputs, monorepo tag `club-neptuno/concept-v2` | — | **Done** |
+| S1 Review | Owner review of concept-v2: no homes, sports changing, flow, noise, access; photo renders | — ([decisions.md](decisions.md) N21–N26) | **Done** |
+| S2 Rooms | Health centre, library, studios, classrooms; sports changing at court level; doors; bar toilets | M11 (`rooms_c3`) | **Done** |
+| S3 Documents | Every drawing re-cropped, revision C3 on the sheets | M12 (`documents3`) | **Done** |
+| S4 Release | NicBim milestone `concept-v3`, photo renders, outputs, monorepo tag `club-neptuno/concept-v3` | — | **Done** |
 
 ## Design options
 
