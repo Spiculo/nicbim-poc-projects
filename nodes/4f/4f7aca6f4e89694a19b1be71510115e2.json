@@ -1,1 +1,1 @@
-{"a":{"Axis1":{"@n":"a1b7eb324ceca5538f6ec6e2deb9e709"},"Axis2":{"@n":"254adf53680000d641b3317b99bb6e84"},"Axis3":{"@n":"b1b61c9e46041aa3fcc09951819ace83"},"LocalOrigin":{"@n":"233f5bdc1c04300e8bbde277f05899a9"},"Scale":1.0},"t":"IfcCartesianTransformationOperator3D"}
+{"a":{"Axis1":{"@n":"a1b7eb324ceca5538f6ec6e2deb9e709"},"Axis2":{"a":{"DirectionRatios":[0.0,1.0,0.0]},"t":"IfcDirection"},"Axis3":{"@n":"b1b61c9e46041aa3fcc09951819ace83"},"LocalOrigin":{"@n":"233f5bdc1c04300e8bbde277f05899a9"},"Scale":1.0},"t":"IfcCartesianTransformationOperator3D"}

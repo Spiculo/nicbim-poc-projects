@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2QjyOHpcfFfwddQz7g4HGA","HasProperties":[{"@n":"58bad5013a8af92ad5383fe06185ada4"},{"a":{"Name":"HumanScale","NominalValue":{"@t":"IfcLabel","v":"1:50"}},"t":"IfcPropertySingleValue"},{"a":{"Name":"Scale","NominalValue":{"@t":"IfcLabel","v":"1/50"}},"t":"IfcPropertySingleValue"}],"Name":"EPset_Drawing"},"t":"IfcPropertySet"}

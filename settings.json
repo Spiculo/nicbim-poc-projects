@@ -6515,14 +6515,55 @@
   50,
   20
  ],
- "schedules": {},
+ "schedules": {
+  "rooms-2": {
+   "classes": [
+    "IfcSpace"
+   ],
+   "fields": [
+    {
+     "label": "Room",
+     "name": "LongName",
+     "source": "attribute"
+    },
+    {
+     "label": "Area m²",
+     "name": "area",
+     "source": "quantity"
+    }
+   ],
+   "group_by": [
+    "attribute:LongName"
+   ],
+   "name": "Rooms",
+   "sort": [
+    {
+     "field": {
+      "name": "LongName",
+      "source": "attribute"
+     }
+    }
+   ]
+  }
+ },
  "scope_boxes": {},
  "sea_level": 0.0,
  "selection_criteria": {},
  "selection_sets": {},
- "sheet_files": [],
+ "sheet_files": [
+  "8379d1aa2db8db070d22b0112a0f3c95b984839b.png"
+ ],
  "sheet_paper": "A1",
- "sheet_purposes": {},
+ "sheet_purposes": {
+  "A-100": "Estuary presentation",
+  "A-101": "Estuary presentation",
+  "A-102": "Estuary presentation",
+  "A-103": "Estuary presentation",
+  "A-201": "Estuary presentation",
+  "A-401": "Estuary renovation",
+  "A-501": "Estuary presentation",
+  "A-601": "Estuary presentation"
+ },
  "sheet_sets": {},
  "sketch_solver": "libslvs",
  "stair_arrow": "top",
