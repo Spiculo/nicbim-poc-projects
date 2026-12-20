@@ -1,0 +1,864 @@
+{
+ "name": "Platform",
+ "colors": {
+  "dark": "#2E4A3F",
+  "light": "#E8DCC4",
+  "accent1": "#D99A1E",
+  "accent2": "#A4462E"
+ },
+ "fonts": {
+  "roles": {
+   "body": "Barlow",
+   "heading": "Barlow Condensed"
+  },
+  "files": {
+   "Barlow": [
+    "Regular",
+    "Bold"
+   ],
+   "Barlow Condensed": [
+    "Regular",
+    "Bold"
+   ]
+  }
+ },
+ "booklet_fonts": [
+  "Barlow",
+  "Barlow Condensed"
+ ],
+ "pens": {
+  "name": "Platform print",
+  "base": "Presentation",
+  "roles": {
+   "10": [
+    "#1F2B26",
+    0.5
+   ],
+   "11": [
+    "#55665E",
+    0.18
+   ],
+   "12": [
+    "#E3DDCF",
+    0.18
+   ],
+   "13": [
+    "#1F2B26",
+    0.7
+   ],
+   "14": [
+    "#55665E",
+    0.18
+   ],
+   "15": [
+    "#D8CDB5",
+    0.18
+   ],
+   "16": [
+    "#A4462E",
+    0.25
+   ],
+   "17": [
+    "#55665E",
+    0.18
+   ],
+   "18": [
+    "#9A9180",
+    0.13
+   ],
+   "22": [
+    "#D99A1E",
+    0.13
+   ],
+   "23": [
+    "#2E4A3F",
+    0.18
+   ],
+   "24": [
+    "#A4462E",
+    0.13
+   ],
+   "25": [
+    "#55665E",
+    0.18
+   ],
+   "26": [
+    "#D99A1E",
+    0.35
+   ]
+  }
+ },
+ "purpose": {
+  "name": "Platform presentation",
+  "visibility": "Everything",
+  "renovation": "Planned"
+ },
+ "extra_purposes": [
+  {
+   "name": "Platform renovation",
+   "pen_set": "Permit",
+   "visibility": "Architectural",
+   "renovation": "Everything"
+  }
+ ],
+ "sun": {
+  "mode": "time",
+  "latitude": -34.8985,
+  "longitude": -56.1938,
+  "date": "2027-03-24",
+  "time": "12:45",
+  "utc_offset": -3.0
+ },
+ "materials": {
+  "surfaces": [
+   {
+    "name": "Stucco cream",
+    "colour": "#E8DCC4",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Stucco shade",
+    "colour": "#D6C7AA",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Iron green",
+    "colour": "#2E4A3F",
+    "transparency": 0.0,
+    "shine": 0.25,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Brick red",
+    "colour": "#A4462E",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Signal amber",
+    "colour": "#D99A1E",
+    "transparency": 0.0,
+    "shine": 0.2,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Clear glass",
+    "colour": "#B4CDC8",
+    "transparency": 0.55,
+    "shine": 0.9,
+    "reflectance": "GLASS"
+   },
+   {
+    "name": "Roof glass",
+    "colour": "#C9DAD6",
+    "transparency": 0.45,
+    "shine": 0.9,
+    "reflectance": "GLASS"
+   },
+   {
+    "name": "Zinc",
+    "colour": "#8E9696",
+    "transparency": 0.0,
+    "shine": 0.3,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Slate",
+    "colour": "#5E6468",
+    "transparency": 0.0,
+    "shine": 0.1,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Platform stone",
+    "colour": "#A9A39A",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Granite paving",
+    "colour": "#CFC8BA",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Street paving",
+    "colour": "#D8D1C3",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Square paving",
+    "colour": "#E2D9C6",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Asphalt",
+    "colour": "#7E8184",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Ballast",
+    "colour": "#8F8A82",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Rail steel",
+    "colour": "#6B5E55",
+    "transparency": 0.0,
+    "shine": 0.4,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Timber",
+    "colour": "#B48A5A",
+    "transparency": 0.0,
+    "shine": 0.1,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Oak",
+    "colour": "#C9A57D",
+    "transparency": 0.0,
+    "shine": 0.1,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Lawn",
+    "colour": "#8FA866",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Planting",
+    "colour": "#71905A",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Grass",
+    "colour": "#9BAE74",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Play surface",
+    "colour": "#C8754E",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Plaster white",
+    "colour": "#F1EDE4",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Terrazzo",
+    "colour": "#DCD3C2",
+    "transparency": 0.0,
+    "shine": 0.2,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Context",
+    "colour": "#E6E1D7",
+    "transparency": 0.0,
+    "shine": 0.0,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Ground",
+    "colour": "#D3CBBB",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Sand",
+    "colour": "#E6D7B6",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Bay",
+    "colour": "#6C8F9B",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Market awning",
+    "colour": "#2E4A3F",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Water",
+    "colour": "#7FB4BF",
+    "transparency": 0.0,
+    "shine": 0.4,
+    "reflectance": "MATT"
+   }
+  ],
+  "materials": [
+   {
+    "name": "Old masonry",
+    "category": "Masonry",
+    "surface": "Stucco cream",
+    "pattern": "Brick"
+   },
+   {
+    "name": "Stucco",
+    "category": "Finish",
+    "surface": "Stucco cream",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Brick",
+    "category": "Masonry",
+    "surface": "Brick red",
+    "pattern": "Brick"
+   },
+   {
+    "name": "Cast iron",
+    "category": "Metal",
+    "surface": "Iron green",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Amber steel",
+    "category": "Metal",
+    "surface": "Signal amber",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Glazing",
+    "category": "Glass",
+    "surface": "Clear glass",
+    "pattern": "Empty"
+   },
+   {
+    "name": "Roof glazing",
+    "category": "Glass",
+    "surface": "Roof glass",
+    "pattern": "Empty"
+   },
+   {
+    "name": "Zinc sheet",
+    "category": "Metal",
+    "surface": "Zinc",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Slate roofing",
+    "category": "Other",
+    "surface": "Slate",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Platform stone",
+    "category": "Stone",
+    "surface": "Platform stone",
+    "pattern": "Concrete"
+   },
+   {
+    "name": "Granite",
+    "category": "Stone",
+    "surface": "Granite paving",
+    "pattern": "Concrete"
+   },
+   {
+    "name": "Ballast",
+    "category": "Other",
+    "surface": "Ballast",
+    "pattern": "Empty"
+   },
+   {
+    "name": "Rail",
+    "category": "Metal",
+    "surface": "Rail steel",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Timber",
+    "category": "Wood",
+    "surface": "Timber",
+    "pattern": "Diagonal"
+   },
+   {
+    "name": "Oak boards",
+    "category": "Wood",
+    "surface": "Oak",
+    "pattern": "Diagonal"
+   },
+   {
+    "name": "Lawn on soil",
+    "category": "Other",
+    "surface": "Lawn",
+    "pattern": "Empty"
+   },
+   {
+    "name": "Soil and planting",
+    "category": "Other",
+    "surface": "Planting",
+    "pattern": "Empty"
+   },
+   {
+    "name": "Rubber play floor",
+    "category": "Other",
+    "surface": "Play surface",
+    "pattern": "Empty"
+   },
+   {
+    "name": "Plaster",
+    "category": "Finish",
+    "surface": "Plaster white",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Terrazzo",
+    "category": "Finish",
+    "surface": "Terrazzo",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Concrete",
+    "category": "Concrete",
+    "surface": "Stucco shade",
+    "pattern": "Concrete"
+   },
+   {
+    "name": "Water",
+    "category": "Other",
+    "surface": "Water",
+    "pattern": "Empty"
+   }
+  ],
+  "composites": [
+   {
+    "name": "Existing wall 800",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Old masonry",
+      "thickness": 0.8,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Existing wall 600",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Old masonry",
+      "thickness": 0.6,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Existing wall 400",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Old masonry",
+      "thickness": 0.4,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Brick wall 300",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Brick",
+      "thickness": 0.3,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Partition 150",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Plaster",
+      "thickness": 0.15,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Glass wall 60",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Glazing",
+      "thickness": 0.06,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Stall wall 100",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Timber",
+      "thickness": 0.1,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Parapet 300",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Stucco",
+      "thickness": 0.3,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Planter wall 250",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Concrete",
+      "thickness": 0.25,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Core wall 250",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Concrete",
+      "thickness": 0.25,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Floor 300",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Concrete",
+      "thickness": 0.3,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Terrazzo floor 80",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Terrazzo",
+      "thickness": 0.08,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Platform 900",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Platform stone",
+      "thickness": 0.9,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Track bed 300",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Ballast",
+      "thickness": 0.3,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Rail 150",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Rail",
+      "thickness": 0.15,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Lawn 300",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Lawn on soil",
+      "thickness": 0.3,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Planting 600",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Soil and planting",
+      "thickness": 0.6,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Play floor 80",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Rubber play floor",
+      "thickness": 0.08,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Granite paving 150",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Granite",
+      "thickness": 0.15,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Boardwalk 150",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Oak boards",
+      "thickness": 0.15,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Bench 450",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Oak boards",
+      "thickness": 0.45,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Stall counter 900",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Timber",
+      "thickness": 0.9,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Awning 80",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Amber steel",
+      "thickness": 0.08,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Canopy 200",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Amber steel",
+      "thickness": 0.2,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Shed glass 60",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Roof glazing",
+      "thickness": 0.06,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Shed zinc 120",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Zinc sheet",
+      "thickness": 0.12,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Slate roof 250",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Slate roofing",
+      "thickness": 0.25,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Rib 400",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Cast iron",
+      "thickness": 0.4,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Step 450",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Granite",
+      "thickness": 0.45,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Water 100",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Water",
+      "thickness": 0.1,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Stage 900",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Oak boards",
+      "thickness": 0.9,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Lawn 600",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Lawn on soil",
+      "thickness": 0.6,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Play deck 900",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Rubber play floor",
+      "thickness": 0.9,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Paving fill 900",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Granite",
+      "thickness": 0.9,
+      "core": true
+     }
+    ]
+   }
+  ]
+ },
+ "room_colors": {
+  "Civic hall": "#E7E2F1",
+  "Arcade": "#EFE8DA",
+  "Café": "#F6D5C8",
+  "Market hall": "#F6E3C0",
+  "Market kitchen": "#F6D5C8",
+  "Covered park": "#E3EBD2",
+  "Workshop": "#DDEBCF",
+  "Tech studio": "#DCE6EE",
+  "Co-working": "#DCE6EE",
+  "Reading room": "#F5DCE3",
+  "Toilets": "#CFE8E2",
+  "First aid": "#CFE8E2",
+  "Stair": "#ECECEC",
+  "Lift": "#ECECEC",
+  "Store": "#D9D9D9",
+  "Plant": "#D9D9D9",
+  "Bike hub": "#EEF3C8",
+  "Information": "#E7E2F1",
+  "Corridor": "#ECECEC",
+  "Meeting room": "#DCE6EE",
+  "Platform 1": "#EFE8DA",
+  "Rail stop": "#EFE8DA",
+  "Gallery": "#E7E2F1",
+  "Producers' office": "#F2E3C6",
+  "Childcare": "#F5DCE3",
+  "Terrace": "#F2E3C6"
+ }
+}
