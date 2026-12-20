@@ -601,7 +601,7 @@ def documents(s: Studio):
         s.put("A-103", "Bath house plan", (20, 20), 200)
         s.t("sheets.place_symbol", sheet="A-103", kind="north", at=[800, 40])
         s.t("sheets.place_symbol", sheet="A-103", kind="scalebar", at=[620, 470], drawing="Bath house plan")
-        _sheet(s, "A-201", "Sections and elevation")
+        _sheet(s, "A-201", "Sections")
         s.put("A-201", "Section B-B", (20, 20), 250)
         s.put("A-201", "Section A-A", (20, 190), 250)
         s.put("A-201", "Section C-C", (20, 360), 250)

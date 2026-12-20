@@ -96,7 +96,7 @@ def renders(s):
     e = b.PIER[1]
     VIEWS["beach"] = ({"eye": s.eye(*F(205, -14)), "target": F(20, -60) + [1.5], "fov": 60}, None, None)
     VIEWS["pier"] = ({"eye": F(-112, -107) + [1.9], "target": F(60, 20) + [2.0], "fov": 60}, None, None)
-    VIEWS["bridge"] = ({"eye": s.eye(*F(-192, -35)), "target": F(-198, 24) + [5.5], "fov": 62}, None, None)
+    VIEWS["bridge"] = ({"eye": s.eye(*F(-140, -36)), "target": F(-200, 20) + [6.0], "fov": 58}, None, None)
     VIEWS["kiosks"] = ({"eye": s.eye(*F(238, 12)), "target": F(236, 40) + [2.2], "fov": 62}, None, None)
     VIEWS["lawn"] = ({"eye": s.eye(*F(60, 28)), "target": F(165, 20) + [2.0], "fov": 62}, None, None)
     VIEWS["boardwalk"] = ({"eye": F(-60, b.vk(-60) - 4.0) + [s.ground(*F(-60, b.vk(-60) - 4.0)) + 1.9],
