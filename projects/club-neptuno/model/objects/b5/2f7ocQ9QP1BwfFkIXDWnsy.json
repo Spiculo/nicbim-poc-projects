@@ -1,0 +1,1 @@
+{"a":{"Description":"supply_air","FlowDirection":"SINK","GlobalId":"2f7ocQ9QP1BwfFkIXDWnsy","Name":"Port 1","ObjectPlacement":{"a":{"PlacementRelTo":{"@a":"38XP$_muf1YeaGI2NNZELo/ObjectPlacement"},"RelativePlacement":{"@n":"56280d094cdc2ad3ab5020d4e91727bb"}},"t":"IfcLocalPlacement"},"PredefinedType":"DUCT","SystemType":"AIRCONDITIONING"},"t":"IfcDistributionPort"}

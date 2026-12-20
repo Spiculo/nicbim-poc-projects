@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3MRsYUIvP8HuShJ_3gKu0f","RelatedObjects":[{"@o":"3OD8Nw_NHCzvbEU3d8QUEK"}],"RelatingMaterial":{"a":{"LayerSetName":"Night grille 60","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":60.0,"Material":{"@n":"68daeca6417dfb5d2ff4c93c176adfdc"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

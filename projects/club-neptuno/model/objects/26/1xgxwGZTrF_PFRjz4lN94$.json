@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"1xgxwGZTrF_PFRjz4lN94$","RelatedObjects":[{"@o":"0_JHzxaJn07OvH1bT3dDms"}],"RelatingMaterial":{"a":{"LayerSetName":"Cover box 600","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":600.0,"Material":{"@n":"8207213d815cc1ddc26ec55c3ae94e6a"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

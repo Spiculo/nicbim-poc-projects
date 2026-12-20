@@ -1,0 +1,1 @@
+{"a":{"Description":"hot_water","FlowDirection":"SINK","GlobalId":"1F1fDLlBrD3PKY3keSVFFm","Name":"Port 2","ObjectPlacement":{"a":{"PlacementRelTo":{"@a":"2_3QwbSwbBJPfhP2O5RGo$/ObjectPlacement"},"RelativePlacement":{"@n":"6f6b13efb1ade0b6f2b13ff6e4eebd18"}},"t":"IfcLocalPlacement"},"PredefinedType":"PIPE","SystemType":"DOMESTICHOTWATER"},"t":"IfcDistributionPort"}

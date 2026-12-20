@@ -1,0 +1,1 @@
+{"a":{"Description":"sanitary","FlowDirection":"SOURCE","GlobalId":"1uPQtgBnn17ReyEluS0x6x","Name":"Port 2","ObjectPlacement":{"a":{"PlacementRelTo":{"@a":"02SCWGH_n6dgDQmbIRrTgI/ObjectPlacement"},"RelativePlacement":{"@n":"b7c08caeded05d76a147b30880cf53fe"}},"t":"IfcLocalPlacement"},"PredefinedType":"PIPE","SystemType":"SEWAGE"},"t":"IfcDistributionPort"}

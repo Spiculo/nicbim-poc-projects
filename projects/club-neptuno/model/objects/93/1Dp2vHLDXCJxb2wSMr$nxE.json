@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"1Dp2vHLDXCJxb2wSMr$nxE","RelatedObjects":[{"@o":"2GdDQSyYT3EPpMdUrsJRXX"}],"RelatingMaterial":{"a":{"LayerSetName":"Shaft 100","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":100.0,"Material":{"@n":"df737322abee5a2f52e31aaa6191afd5"},"Priority":80},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

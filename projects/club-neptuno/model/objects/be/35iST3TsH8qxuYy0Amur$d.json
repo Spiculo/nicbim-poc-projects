@@ -1,0 +1,1 @@
+{"a":{"Description":"return_air","FlowDirection":"SOURCE","GlobalId":"35iST3TsH8qxuYy0Amur$d","Name":"Port 1","ObjectPlacement":{"a":{"PlacementRelTo":{"@a":"3KUAi6Hr92ieByD9KnsZAc/ObjectPlacement"},"RelativePlacement":{"@n":"163d5478e4e443e299b380b8f632a38c"}},"t":"IfcLocalPlacement"},"PredefinedType":"DUCT","SystemType":"VENTILATION"},"t":"IfcDistributionPort"}
