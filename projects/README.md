@@ -10,6 +10,7 @@ One folder per project. Each folder is its own scope: a commit changes one proje
 | [F. Club Neptuno, "Open water"](club-neptuno/README.md) | `club-neptuno` | local (P19, Q10) | `club-neptuno/concept-v3` | Revision C3 released |
 | [C. Estación Central, "The station returns"](estacion-central/README.md) | `estacion-central` | local (P19, Q10) | `estacion-central/concept-v1` | Concept design released |
 | [A. Plaza Independencia, "A plaza of shade"](plaza-independencia/README.md) | `plaza-independencia` | local (P19, Q10) | `plaza-independencia/concept-v1` | Concept design released |
+| [B. Bahía Capurro, "Bay baths"](bahia-capurro/README.md) | `bahia-capurro` | local (P19, Q10) | `bahia-capurro/concept-v1` | Concept design released |
 
 ## Folder layout
 

@@ -19,7 +19,7 @@ The phases of the programme. Each project also has its own roadmap in `projects/
 | 2 | Choose the projects | All six go ahead (P24) | Q1 closed | **Done** |
 | 3 | Repository tooling | `tools/nbkit` (build scripts, renders, booklets, sheet PDFs) and `tools/geo` (site, context, terrain grade, maps) done; still planned: `.gitattributes` for `projects/*/model/**`, a scope check for commits | A commit that breaks the scope rule fails the check | In progress |
 | 4 | First project | F, Club Neptuno: model, options, drawings, sheets, renders, booklet | Release `concept-v1` mirrored (from the local repository, P19), outputs committed, tagged | **Done** (tag `club-neptuno/concept-v1`) |
-| 5 | Next projects | One after the other, each larger than the last; each reuses what the previous one taught | Release `concept-v1` of each project mirrored and tagged | In progress (C, Estación Central, and A, Plaza Independencia, released) |
+| 5 | Next projects | One after the other, each larger than the last; each reuses what the previous one taught | Release `concept-v1` of each project mirrored and tagged | In progress (A, Plaza Independencia, B, Bahía Capurro, and C, Estación Central, released) |
 | 6 | Review | Compare the projects; sort the findings; update the standard | A findings summary goes to the NicBim and NicGit teams | Planned |
 
 Phases 4 and 5 can overlap: the next project can start once the previous one has passed milestone M3.
