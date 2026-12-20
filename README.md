@@ -57,7 +57,7 @@ projects/                one folder per project (none yet)
 
 | Project | Slug | NicGit | Status |
 |---|---|---|---|
-| [F. Club Neptuno, "Open water"](projects/club-neptuno/README.md) | `club-neptuno` | local (P19, Q10) | `concept-v1` released |
+| [F. Club Neptuno, "Open water"](projects/club-neptuno/README.md) | `club-neptuno` | local (P19, Q10) | `concept-v2` released (revision C2) |
 | A. Plaza Independencia, "Plaza of shade" | `plaza-independencia` | — | Planned |
 | B. Bahía Capurro, "Bay baths" | `bahia-capurro` | — | Planned |
 | C. Estación Central, "The station returns" | `estacion-central` | — | Planned |
