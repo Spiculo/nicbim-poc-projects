@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"15YJ5w1EXFEA3hht5vdUMN","RelatedObjects":[{"@o":"3xzX2yHmP44xR3APQUAOX7"}],"RelatingMaterial":{"a":{"LayerSetName":"Brick wall 300","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":300.0,"Material":{"@n":"0b47b9b0df78f534b420f26c5ac9f5e1"},"Priority":60},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2apAr4z6D11BrlugVvd1jS","RelatedObjects":[{"@o":"0VnEltTbb0$vyJdsjgjULH"}],"RelatingMaterial":{"a":{"LayerSetName":"Step 450","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":450.0,"Material":{"@n":"42834d3b888f4ba11ae7cb2fc213aa6a"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

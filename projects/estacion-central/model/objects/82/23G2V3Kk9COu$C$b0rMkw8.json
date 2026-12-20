@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"23G2V3Kk9COu$C$b0rMkw8","RelatedObjects":[{"@o":"1WGqush$jBgxlEMzYhhkjc"}],"RelatingMaterial":{"a":{"LayerSetName":"Awning 80","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":80.0,"Material":{"@n":"30e3f8faff5378e799c35f9e6b4dad80"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

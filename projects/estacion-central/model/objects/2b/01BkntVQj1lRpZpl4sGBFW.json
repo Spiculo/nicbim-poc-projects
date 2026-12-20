@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"01BkntVQj1lRpZpl4sGBFW","RelatedObjects":[{"@o":"0TwXbTDR969vKsJppgg032"}],"RelatingMaterial":{"a":{"LayerSetName":"Slate roof 250","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":250.0,"Material":{"@a":"3ouC2YqGDBNg1IUn1a6sP0/RelatingMaterial"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3uHvfw5wLA1xNCiDAxjQut","RelatedObjects":[{"@o":"0Ph0qKTr92guWC5LvqpK6_"}],"RelatingMaterial":{"a":{"LayerSetName":"Stage 900","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":900.0,"Material":{"@n":"b624e75a95623fba90b34eef607cdba6"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

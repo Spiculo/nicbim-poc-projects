@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"1Za1WdmMzAwBponZq2Rmag","RelatedObjects":[{"@o":"3woRtGEuP2KgD843cMwfU4"}],"RelatingMaterial":{"a":{"LayerSetName":"Play floor 80","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":80.0,"Material":{"@n":"37f35719a53b0871ff44e1022faf51fc"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

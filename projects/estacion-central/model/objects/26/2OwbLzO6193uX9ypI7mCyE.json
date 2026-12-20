@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2OwbLzO6193uX9ypI7mCyE","RelatedObjects":[{"@o":"2CSA7igwP6JuFCIuNx1LSQ"}],"RelatingMaterial":{"a":{"LayerSetName":"Shed zinc 120","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":120.0,"Material":{"@n":"b17400e5e78c839544f48efebd1a5926"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
