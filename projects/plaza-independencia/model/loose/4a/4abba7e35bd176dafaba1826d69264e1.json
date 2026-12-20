@@ -1,0 +1,1 @@
+{"e":{"a":{"Name":"Plaster","Side":"BOTH","Styles":[{"a":{"ReflectanceMethod":"MATT","SpecularHighlight":{"@t":"IfcSpecularRoughness","v":0.9},"SurfaceColour":{"a":{"Blue":0.9019607843137255,"Green":0.9294117647058824,"Red":0.9411764705882353},"t":"IfcColourRgb"},"Transparency":0.0},"t":"IfcSurfaceStyleRendering"}]},"t":"IfcSurfaceStyle"},"n":1}

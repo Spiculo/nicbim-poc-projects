@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"0vEm6GIdP3AujMpz$UszB8","RelatedObjects":[{"@o":"1yLJsVd1bBuBCIe4Qoe$IK"}],"RelatingMaterial":{"a":{"LayerSetName":"Bronze 1800","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":1800.0,"Material":{"@n":"6b20c302e41c7d2533f8f384e2321e55"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
