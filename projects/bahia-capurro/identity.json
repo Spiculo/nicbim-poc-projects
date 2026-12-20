@@ -1,0 +1,678 @@
+{
+ "name": "Estuary",
+ "colors": {
+  "dark": "#43606C",
+  "light": "#EDE3D1",
+  "accent1": "#E07A3F",
+  "accent2": "#6B8F4E"
+ },
+ "fonts": {
+  "roles": {
+   "body": "Work Sans",
+   "heading": "Bricolage Grotesque"
+  },
+  "files": {
+   "Work Sans": [
+    "Regular",
+    "Bold"
+   ],
+   "Bricolage Grotesque": [
+    "Regular",
+    "Bold"
+   ]
+  }
+ },
+ "booklet_fonts": [
+  "Work Sans",
+  "Bricolage Grotesque"
+ ],
+ "pens": {
+  "name": "Estuary print",
+  "base": "Presentation",
+  "roles": {
+   "10": [
+    "#24343A",
+    0.5
+   ],
+   "11": [
+    "#5E7A84",
+    0.18
+   ],
+   "12": [
+    "#E2D8C4",
+    0.18
+   ],
+   "13": [
+    "#24343A",
+    0.7
+   ],
+   "14": [
+    "#5E7A84",
+    0.18
+   ],
+   "15": [
+    "#D9CDB4",
+    0.18
+   ],
+   "16": [
+    "#6B8F4E",
+    0.25
+   ],
+   "17": [
+    "#5E7A84",
+    0.18
+   ],
+   "18": [
+    "#9AAAB0",
+    0.13
+   ],
+   "22": [
+    "#E07A3F",
+    0.13
+   ],
+   "23": [
+    "#43606C",
+    0.18
+   ],
+   "24": [
+    "#6B8F4E",
+    0.13
+   ],
+   "25": [
+    "#5E7A84",
+    0.18
+   ],
+   "26": [
+    "#E07A3F",
+    0.35
+   ]
+  }
+ },
+ "purpose": {
+  "name": "Estuary presentation",
+  "visibility": "Everything",
+  "renovation": "Planned"
+ },
+ "extra_purposes": [
+  {
+   "name": "Estuary renovation",
+   "pen_set": "Permit",
+   "visibility": "Architectural",
+   "renovation": "Everything"
+  }
+ ],
+ "sun": {
+  "mode": "time",
+  "latitude": -34.873,
+  "longitude": -56.2125,
+  "date": "2027-01-20",
+  "time": "17:40",
+  "utc_offset": -3.0
+ },
+ "materials": {
+  "surfaces": [
+   {
+    "name": "Timber",
+    "colour": "#B08A5E",
+    "transparency": 0.0,
+    "shine": 0.08,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Weathered timber",
+    "colour": "#9C8C78",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Sand",
+    "colour": "#E8D4A6",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Wet sand",
+    "colour": "#C8B593",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Concrete",
+    "colour": "#BDB8AE",
+    "transparency": 0.0,
+    "shine": 0.06,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Sunset orange",
+    "colour": "#E07A3F",
+    "transparency": 0.0,
+    "shine": 0.15,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Reed green",
+    "colour": "#6B8F4E",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Reeds",
+    "colour": "#8E9A5A",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Lawn",
+    "colour": "#8DA65F",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Bay",
+    "colour": "#5E7F8A",
+    "transparency": 0.0,
+    "shine": 0.5,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Pool water",
+    "colour": "#5FB3C2",
+    "transparency": 0.0,
+    "shine": 0.6,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Pool tile",
+    "colour": "#D7E8E8",
+    "transparency": 0.0,
+    "shine": 0.3,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Gabion",
+    "colour": "#8C857A",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Steel",
+    "colour": "#4E5657",
+    "transparency": 0.0,
+    "shine": 0.35,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Clear glass",
+    "colour": "#B7CDCD",
+    "transparency": 0.55,
+    "shine": 0.9,
+    "reflectance": "GLASS"
+   },
+   {
+    "name": "Boom yellow",
+    "colour": "#E2B33C",
+    "transparency": 0.0,
+    "shine": 0.2,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Canvas",
+    "colour": "#F2EBDD",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Plaster white",
+    "colour": "#EFEBE3",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Street paving",
+    "colour": "#D2CCC0",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Square paving",
+    "colour": "#DCD5C8",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Asphalt",
+    "colour": "#7B7F82",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Grass",
+    "colour": "#9AAE72",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Context",
+    "colour": "#E2DED6",
+    "transparency": 0.0,
+    "shine": 0.0,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Ground",
+    "colour": "#E4CE9C",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Ballast",
+    "colour": "#8F8A82",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   }
+  ],
+  "materials": [
+   {
+    "name": "Timber deck",
+    "category": "Wood",
+    "surface": "Timber",
+    "pattern": "Diagonal"
+   },
+   {
+    "name": "Timber",
+    "category": "Wood",
+    "surface": "Timber",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Weathered timber",
+    "category": "Wood",
+    "surface": "Weathered timber",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Concrete",
+    "category": "Concrete",
+    "surface": "Concrete",
+    "pattern": "Concrete"
+   },
+   {
+    "name": "Sand",
+    "category": "Other",
+    "surface": "Sand",
+    "pattern": "Empty"
+   },
+   {
+    "name": "Lawn on soil",
+    "category": "Other",
+    "surface": "Lawn",
+    "pattern": "Empty"
+   },
+   {
+    "name": "Reed bed",
+    "category": "Other",
+    "surface": "Reeds",
+    "pattern": "Empty"
+   },
+   {
+    "name": "Gabion",
+    "category": "Stone",
+    "surface": "Gabion",
+    "pattern": "Brick"
+   },
+   {
+    "name": "Pool water",
+    "category": "Other",
+    "surface": "Pool water",
+    "pattern": "Empty"
+   },
+   {
+    "name": "Pool tile",
+    "category": "Finish",
+    "surface": "Pool tile",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Steel",
+    "category": "Metal",
+    "surface": "Steel",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Orange steel",
+    "category": "Metal",
+    "surface": "Sunset orange",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Glazing",
+    "category": "Glass",
+    "surface": "Clear glass",
+    "pattern": "Empty"
+   },
+   {
+    "name": "Boom",
+    "category": "Other",
+    "surface": "Boom yellow",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Canvas",
+    "category": "Other",
+    "surface": "Canvas",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Plaster",
+    "category": "Finish",
+    "surface": "Plaster white",
+    "pattern": "Solid"
+   }
+  ],
+  "composites": [
+   {
+    "name": "Sea wall 600",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Concrete",
+      "thickness": 0.6,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Timber wall 200",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Timber",
+      "thickness": 0.2,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Concrete wall 250",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Concrete",
+      "thickness": 0.25,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Partition 120",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Plaster",
+      "thickness": 0.12,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Glass wall 60",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Glazing",
+      "thickness": 0.06,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Basin wall 200",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Pool tile",
+      "thickness": 0.2,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Boom 400",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Boom",
+      "thickness": 0.4,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Gabion 600",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Gabion",
+      "thickness": 0.6,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Rail 60",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Steel",
+      "thickness": 0.06,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Screen 40",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Weathered timber",
+      "thickness": 0.04,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Deck 250",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Timber deck",
+      "thickness": 0.25,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Pontoon 500",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Timber deck",
+      "thickness": 0.5,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Bridge deck 600",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Concrete",
+      "thickness": 0.6,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Pool water 50",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Pool water",
+      "thickness": 0.05,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Pool floor 300",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Pool tile",
+      "thickness": 0.3,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Lawn 200",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Lawn on soil",
+      "thickness": 0.2,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Reed bed 400",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Reed bed",
+      "thickness": 0.4,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Floor 250",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Concrete",
+      "thickness": 0.25,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Roof 250",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Timber",
+      "thickness": 0.25,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Canopy 200",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Orange steel",
+      "thickness": 0.2,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Shade slat 50",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Weathered timber",
+      "thickness": 0.05,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Canvas 30",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Canvas",
+      "thickness": 0.03,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Stage 900",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Timber deck",
+      "thickness": 0.9,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Bench 450",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Timber",
+      "thickness": 0.45,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Pad 300",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Concrete",
+      "thickness": 0.3,
+      "core": true
+     }
+    ]
+   }
+  ]
+ },
+ "room_colors": {
+  "Changing room": "#D6E6EA",
+  "Showers": "#CFE8E2",
+  "Toilets": "#CFE8E2",
+  "First aid": "#F4D6CF",
+  "Lifeguards": "#F4D6CF",
+  "Kiosk": "#F6DCC4",
+  "Store": "#D9D9D9",
+  "Sorting": "#E3E8CF",
+  "Lift": "#ECECEC",
+  "Stair": "#ECECEC"
+ }
+}
