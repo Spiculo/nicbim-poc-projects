@@ -1,1 +1,1 @@
-{"a":{"GlobalId":"3Nk8UaAmzD4O3DLNCuZI8c","HasProperties":[{"a":{"Name":"SeedX","NominalValue":{"@t":"IfcReal","v":-3.579}},"t":"IfcPropertySingleValue"},{"a":{"Name":"SeedY","NominalValue":{"@t":"IfcReal","v":17.681}},"t":"IfcPropertySingleValue"}],"Name":"KIMBIM_Room"},"t":"IfcPropertySet"}
+{"a":{"GlobalId":"3Nk8UaAmzD4O3DLNCuZI8c","HasProperties":[{"@n":"3c87a88e10073a42b86523d304a82165"},{"@n":"800122821d2b04da9755e862fd772e34"}],"Name":"KIMBIM_Room"},"t":"IfcPropertySet"}
