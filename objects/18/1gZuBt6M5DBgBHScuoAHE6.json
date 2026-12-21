@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"1gZuBt6M5DBgBHScuoAHE6","HasProperties":[{"@n":"8f671465f7ec88d303debe66c09b5f69"},{"a":{"Name":"Height","NominalValue":{"@t":"IfcPositiveLengthMeasure","v":1500.0}},"t":"IfcPropertySingleValue"},{"a":{"Name":"Width","NominalValue":{"@t":"IfcPositiveLengthMeasure","v":3000.0}},"t":"IfcPropertySingleValue"}],"Name":"KIMBIM_OpeningDefaults"},"t":"IfcPropertySet"}
