@@ -1,0 +1,973 @@
+{
+ "name": "Restored",
+ "colors": {
+  "dark": "#2B2B2B",
+  "light": "#D8CBB3",
+  "accent1": "#B0306A",
+  "accent2": "#C58B3B"
+ },
+ "fonts": {
+  "roles": {
+   "body": "IBM Plex Sans",
+   "heading": "Playfair Display"
+  },
+  "files": {
+   "IBM Plex Sans": [
+    "Regular",
+    "Bold"
+   ],
+   "Playfair Display": [
+    "Regular",
+    "Bold"
+   ]
+  }
+ },
+ "booklet_fonts": [
+  "IBM Plex Sans",
+  "Playfair Display"
+ ],
+ "pens": {
+  "name": "Restored print",
+  "base": "Presentation",
+  "roles": {
+   "10": [
+    "#2B2B2B",
+    0.5
+   ],
+   "11": [
+    "#6B655C",
+    0.18
+   ],
+   "12": [
+    "#E6DED0",
+    0.18
+   ],
+   "13": [
+    "#2B2B2B",
+    0.7
+   ],
+   "14": [
+    "#6B655C",
+    0.18
+   ],
+   "15": [
+    "#D8CBB3",
+    0.18
+   ],
+   "16": [
+    "#B0306A",
+    0.25
+   ],
+   "17": [
+    "#6B655C",
+    0.18
+   ],
+   "18": [
+    "#9C9384",
+    0.13
+   ],
+   "22": [
+    "#C58B3B",
+    0.13
+   ],
+   "23": [
+    "#2B2B2B",
+    0.18
+   ],
+   "24": [
+    "#B0306A",
+    0.13
+   ],
+   "25": [
+    "#6B655C",
+    0.18
+   ],
+   "26": [
+    "#C58B3B",
+    0.35
+   ]
+  }
+ },
+ "purpose": {
+  "name": "Restored presentation",
+  "visibility": "Everything",
+  "renovation": "Planned"
+ },
+ "extra_purposes": [
+  {
+   "name": "Restored renovation",
+   "pen_set": "Permit",
+   "visibility": "Architectural",
+   "renovation": "Everything"
+  },
+  {
+   "name": "Restored survey",
+   "pen_set": "Permit",
+   "visibility": "Architectural",
+   "renovation": "Existing plan"
+  }
+ ],
+ "sun": {
+  "mode": "time",
+  "latitude": -34.9076,
+  "longitude": -56.2141,
+  "date": "2027-10-20",
+  "time": "13:20",
+  "utc_offset": -3.0
+ },
+ "materials": {
+  "surfaces": [
+   {
+    "name": "Lime stone",
+    "colour": "#D8CBB3",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Stucco shade",
+    "colour": "#C9BB9F",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Wrought iron",
+    "colour": "#2B2B2B",
+    "transparency": 0.0,
+    "shine": 0.3,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Bougainvillea",
+    "colour": "#B0306A",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Faded ochre",
+    "colour": "#C58B3B",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Lime render",
+    "colour": "#EDE4D3",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Clear glass",
+    "colour": "#B9CCCB",
+    "transparency": 0.55,
+    "shine": 0.9,
+    "reflectance": "GLASS"
+   },
+   {
+    "name": "Roof glass",
+    "colour": "#CBDAD8",
+    "transparency": 0.45,
+    "shine": 0.9,
+    "reflectance": "GLASS"
+   },
+   {
+    "name": "Zinc",
+    "colour": "#8E9696",
+    "transparency": 0.0,
+    "shine": 0.3,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Brick",
+    "colour": "#A85A3C",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Marble",
+    "colour": "#ECE8E1",
+    "transparency": 0.0,
+    "shine": 0.3,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Terrazzo",
+    "colour": "#D9CFBF",
+    "transparency": 0.0,
+    "shine": 0.2,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Oak",
+    "colour": "#BE9566",
+    "transparency": 0.0,
+    "shine": 0.1,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Timber",
+    "colour": "#A97E52",
+    "transparency": 0.0,
+    "shine": 0.1,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Granite paving",
+    "colour": "#BDB6A8",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Street paving",
+    "colour": "#CFC8BA",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Square paving",
+    "colour": "#DDD3C0",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Asphalt",
+    "colour": "#6F7275",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Lawn",
+    "colour": "#8FA866",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Planting",
+    "colour": "#6F8E57",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Grass",
+    "colour": "#9BAE74",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Plaster white",
+    "colour": "#F2EEE6",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Context",
+    "colour": "#E4DED3",
+    "transparency": 0.0,
+    "shine": 0.0,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Ground",
+    "colour": "#CFC6B5",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Sand",
+    "colour": "#E6D7B6",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Bay",
+    "colour": "#6F909A",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Water",
+    "colour": "#7FB4BF",
+    "transparency": 0.0,
+    "shine": 0.4,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Concrete",
+    "colour": "#BEB8AD",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Insulation",
+    "colour": "#E7D9A8",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Shade linen",
+    "colour": "#EFE6D2",
+    "transparency": 0.0,
+    "shine": 0.05,
+    "reflectance": "MATT"
+   }
+  ],
+  "materials": [
+   {
+    "name": "Old masonry",
+    "category": "Masonry",
+    "surface": "Lime stone",
+    "pattern": "Brick"
+   },
+   {
+    "name": "Brick",
+    "category": "Masonry",
+    "surface": "Brick",
+    "pattern": "Brick"
+   },
+   {
+    "name": "Lime plaster",
+    "category": "Finish",
+    "surface": "Lime render",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Stucco",
+    "category": "Finish",
+    "surface": "Lime stone",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Wood fibre",
+    "category": "Insulation",
+    "surface": "Insulation",
+    "pattern": "Insulation"
+   },
+   {
+    "name": "Wrought iron",
+    "category": "Metal",
+    "surface": "Wrought iron",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Ochre steel",
+    "category": "Metal",
+    "surface": "Faded ochre",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Glazing",
+    "category": "Glass",
+    "surface": "Clear glass",
+    "pattern": "Empty"
+   },
+   {
+    "name": "Roof glazing",
+    "category": "Glass",
+    "surface": "Roof glass",
+    "pattern": "Empty"
+   },
+   {
+    "name": "Zinc sheet",
+    "category": "Metal",
+    "surface": "Zinc",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Marble",
+    "category": "Stone",
+    "surface": "Marble",
+    "pattern": "Concrete"
+   },
+   {
+    "name": "Terrazzo",
+    "category": "Finish",
+    "surface": "Terrazzo",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Oak boards",
+    "category": "Wood",
+    "surface": "Oak",
+    "pattern": "Diagonal"
+   },
+   {
+    "name": "Timber",
+    "category": "Wood",
+    "surface": "Timber",
+    "pattern": "Diagonal"
+   },
+   {
+    "name": "Granite",
+    "category": "Stone",
+    "surface": "Granite paving",
+    "pattern": "Concrete"
+   },
+   {
+    "name": "Concrete",
+    "category": "Concrete",
+    "surface": "Concrete",
+    "pattern": "Concrete"
+   },
+   {
+    "name": "Plaster",
+    "category": "Finish",
+    "surface": "Plaster white",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Soil and planting",
+    "category": "Other",
+    "surface": "Planting",
+    "pattern": "Empty"
+   },
+   {
+    "name": "Lawn on soil",
+    "category": "Other",
+    "surface": "Lawn",
+    "pattern": "Empty"
+   },
+   {
+    "name": "Water",
+    "category": "Other",
+    "surface": "Water",
+    "pattern": "Empty"
+   },
+   {
+    "name": "Linen",
+    "category": "Other",
+    "surface": "Shade linen",
+    "pattern": "Empty"
+   },
+   {
+    "name": "Vaulted floor",
+    "category": "Masonry",
+    "surface": "Brick",
+    "pattern": "Brick"
+   }
+  ],
+  "composites": [
+   {
+    "name": "Existing wall 900",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Stucco",
+      "thickness": 0.03,
+      "core": false
+     },
+     {
+      "material": "Old masonry",
+      "thickness": 0.84,
+      "core": true
+     },
+     {
+      "material": "Lime plaster",
+      "thickness": 0.03,
+      "core": false
+     }
+    ]
+   },
+   {
+    "name": "Existing wall 700",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Stucco",
+      "thickness": 0.03,
+      "core": false
+     },
+     {
+      "material": "Old masonry",
+      "thickness": 0.64,
+      "core": true
+     },
+     {
+      "material": "Lime plaster",
+      "thickness": 0.03,
+      "core": false
+     }
+    ]
+   },
+   {
+    "name": "Existing wall 500",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Lime plaster",
+      "thickness": 0.02,
+      "core": false
+     },
+     {
+      "material": "Old masonry",
+      "thickness": 0.46,
+      "core": true
+     },
+     {
+      "material": "Lime plaster",
+      "thickness": 0.02,
+      "core": false
+     }
+    ]
+   },
+   {
+    "name": "Existing wall 300",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Lime plaster",
+      "thickness": 0.02,
+      "core": false
+     },
+     {
+      "material": "Brick",
+      "thickness": 0.26,
+      "core": true
+     },
+     {
+      "material": "Lime plaster",
+      "thickness": 0.02,
+      "core": false
+     }
+    ]
+   },
+   {
+    "name": "Courtyard wall 640",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Lime plaster",
+      "thickness": 0.03,
+      "core": false
+     },
+     {
+      "material": "Wood fibre",
+      "thickness": 0.08,
+      "core": false
+     },
+     {
+      "material": "Old masonry",
+      "thickness": 0.5,
+      "core": true
+     },
+     {
+      "material": "Lime plaster",
+      "thickness": 0.03,
+      "core": false
+     }
+    ]
+   },
+   {
+    "name": "Pilaster 200",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Stucco",
+      "thickness": 0.2,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Parapet 300",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Stucco",
+      "thickness": 0.3,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Partition 120",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Plaster",
+      "thickness": 0.12,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Room wall 200",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Plaster",
+      "thickness": 0.015,
+      "core": false
+     },
+     {
+      "material": "Brick",
+      "thickness": 0.17,
+      "core": true
+     },
+     {
+      "material": "Plaster",
+      "thickness": 0.015,
+      "core": false
+     }
+    ]
+   },
+   {
+    "name": "Glass wall 60",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Glazing",
+      "thickness": 0.06,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Core wall 250",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Concrete",
+      "thickness": 0.25,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Balustrade 250",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Stucco",
+      "thickness": 0.25,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Planter wall 200",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Ochre steel",
+      "thickness": 0.2,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Vaulted floor 450",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Terrazzo",
+      "thickness": 0.03,
+      "core": false
+     },
+     {
+      "material": "Vaulted floor",
+      "thickness": 0.42,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Floor 300",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Concrete",
+      "thickness": 0.3,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Oak floor 400",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Oak boards",
+      "thickness": 0.03,
+      "core": false
+     },
+     {
+      "material": "Vaulted floor",
+      "thickness": 0.37,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Marble floor 450",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Marble",
+      "thickness": 0.03,
+      "core": false
+     },
+     {
+      "material": "Vaulted floor",
+      "thickness": 0.42,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Roof terrace 500",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Terrazzo",
+      "thickness": 0.04,
+      "core": false
+     },
+     {
+      "material": "Wood fibre",
+      "thickness": 0.12,
+      "core": false
+     },
+     {
+      "material": "Vaulted floor",
+      "thickness": 0.34,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Cornice 500",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Stucco",
+      "thickness": 0.5,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Cornice 250",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Stucco",
+      "thickness": 0.25,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Balcony 180",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Oak boards",
+      "thickness": 0.04,
+      "core": false
+     },
+     {
+      "material": "Ochre steel",
+      "thickness": 0.14,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Iron balcony 150",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Wrought iron",
+      "thickness": 0.15,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Shade slat 60",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Timber",
+      "thickness": 0.06,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Shade sail 30",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Linen",
+      "thickness": 0.03,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Granite paving 150",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Granite",
+      "thickness": 0.15,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Courtyard paving 150",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Granite",
+      "thickness": 0.15,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Planting 600",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Soil and planting",
+      "thickness": 0.6,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Lawn 300",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Lawn on soil",
+      "thickness": 0.3,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Water 100",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Water",
+      "thickness": 0.1,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Step 450",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Granite",
+      "thickness": 0.45,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Bench 450",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Oak boards",
+      "thickness": 0.45,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Counter 1000",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Oak boards",
+      "thickness": 1.0,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Skylight 60",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Roof glazing",
+      "thickness": 0.06,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Zinc roof 200",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Zinc sheet",
+      "thickness": 0.2,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Pergola 200",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Ochre steel",
+      "thickness": 0.2,
+      "core": true
+     }
+    ]
+   }
+  ]
+ },
+ "room_colors": {
+  "Library": "#F5DCE3",
+  "Study room": "#F5DCE3",
+  "Café": "#F6D5C8",
+  "Workshop": "#DDEBCF",
+  "Hall": "#EFE8DA",
+  "Courtyard": "#E3EBD2",
+  "Student room": "#DCE6EE",
+  "Studio flat": "#D5E0EC",
+  "Shared kitchen": "#F6E3C0",
+  "Common room": "#F2E3C6",
+  "Laundry": "#CFE8E2",
+  "Toilets": "#CFE8E2",
+  "Stair": "#ECECEC",
+  "Lift": "#ECECEC",
+  "Store": "#D9D9D9",
+  "Plant": "#D9D9D9",
+  "Corridor": "#ECECEC",
+  "Gallery": "#ECECEC",
+  "Reception": "#E7E2F1",
+  "Bike store": "#EEF3C8",
+  "Roof terrace": "#F2E3C6",
+  "Exhibition": "#E7E2F1",
+  "Office": "#E7E2F1"
+ }
+}
