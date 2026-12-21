@@ -1,0 +1,64 @@
+{
+ "paper": "#F3EEE4",
+ "land": "#F3EEE4",
+ "water": "#C3D2D3",
+ "green": "#DCE1CB",
+ "street": "#FFFFFF",
+ "street_edge": "#E2DACB",
+ "building": "#DED6C6",
+ "building_edge": "#C9BFAD",
+ "highlight": "#B0306A",
+ "highlight_outline": [
+  [
+   -37.24,
+   -31.3
+  ],
+  [
+   -40.43,
+   -29.8
+  ],
+  [
+   -54.08,
+   9.08
+  ],
+  [
+   -52.32,
+   12.21
+  ],
+  [
+   -7.68,
+   31.8
+  ],
+  [
+   -4.15,
+   30.31
+  ],
+  [
+   10.4,
+   -9.51
+  ],
+  [
+   8.95,
+   -13.5
+  ],
+  [
+   -37.24,
+   -31.3
+  ]
+ ],
+ "rail": "#958C7E",
+ "label_font": "IBM Plex Sans",
+ "label_colour": "#2B2B2B",
+ "size_mm": [
+  250,
+  250
+ ],
+ "extent": [
+  -230,
+  -230,
+  230,
+  230
+ ],
+ "scale_bar": 100,
+ "north": true
+}
