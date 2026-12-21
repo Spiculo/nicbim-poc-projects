@@ -1,0 +1,45 @@
+{
+ "paper": "#F3EEE3",
+ "land": "#F3EEE3",
+ "water": "#C6D6D6",
+ "green": "#D7DEC6",
+ "street": "#FFFFFF",
+ "street_edge": "#E0D9CB",
+ "building": "#DED6C6",
+ "building_edge": "#C9BFAC",
+ "highlight": "#D2382C",
+ "highlight_ids": [],
+ "highlight_outline": [
+  [
+   -19.35,
+   -45.79
+  ],
+  [
+   40.42,
+   -40.62
+  ],
+  [
+   32.83,
+   47.06
+  ],
+  [
+   -26.94,
+   41.88
+  ]
+ ],
+ "rail": "#8C8476",
+ "label_font": "Inter",
+ "label_colour": "#1F2A44",
+ "size_mm": [
+  280,
+  200
+ ],
+ "extent": [
+  -260,
+  -200,
+  260,
+  170
+ ],
+ "scale_bar": 100,
+ "north": true
+}
