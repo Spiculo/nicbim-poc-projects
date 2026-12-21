@@ -1,0 +1,1 @@
+{"e":{"a":{"Name":"Concrete","Side":"BOTH","Styles":[{"a":{"ReflectanceMethod":"MATT","SpecularHighlight":{"@t":"IfcSpecularRoughness","v":0.95},"SurfaceColour":{"a":{"Blue":0.6784313725490196,"Green":0.7215686274509804,"Red":0.7450980392156863},"t":"IfcColourRgb"},"Transparency":0.0},"t":"IfcSurfaceStyleRendering"}]},"t":"IfcSurfaceStyle"},"n":1}

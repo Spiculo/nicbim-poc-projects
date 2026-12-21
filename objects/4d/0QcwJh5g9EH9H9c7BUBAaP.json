@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"0QcwJh5g9EH9H9c7BUBAaP","RelatedObjects":[{"@o":"0tfPDaSAz4H8KWL648R5AD"}],"RelatingMaterial":{"a":{"LayerSetName":"Play surface 100","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":100.0,"Material":{"@n":"dd1041a436721c9db1afb443616929e9"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

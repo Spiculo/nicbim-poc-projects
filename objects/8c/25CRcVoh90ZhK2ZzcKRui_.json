@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"25CRcVoh90ZhK2ZzcKRui_","RelatedObjects":[{"@o":"21Tz0jhE13Kwm8tm7CDowg"}],"RelatingMaterial":{"a":{"LayerSetName":"Granite paving 150","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":150.0,"Material":{"@n":"42834d3b888f4ba11ae7cb2fc213aa6a"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
