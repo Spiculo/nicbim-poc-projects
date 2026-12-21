@@ -1,0 +1,1 @@
+{"e":{"a":{"Material":{"@n":"d28acde8d40bd499d94ab8404a099198"},"Name":"Pset_MaterialCommon","Properties":[{"a":{"Name":"MassDensity","NominalValue":{"@t":"IfcMassDensityMeasure","v":2600.0}},"t":"IfcPropertySingleValue"}]},"t":"IfcMaterialProperties"},"n":1}
