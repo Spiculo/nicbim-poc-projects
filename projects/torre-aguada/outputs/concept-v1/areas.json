@@ -1,0 +1,4919 @@
+{
+ "Ground": {
+  "ok": true,
+  "gross": 44151.526,
+  "rentable": 5738.222,
+  "rooms": [
+   {
+    "guid": "1WT2NtnKj6UwhFxaiJNa_L",
+    "number": "101",
+    "name": "Health centre",
+    "area": 309.814
+   },
+   {
+    "guid": "3lxeQa3pP7ReY_u8Pi4TZp",
+    "number": "102",
+    "name": "Health centre",
+    "area": 215.718
+   },
+   {
+    "guid": "2QKlqkht1F2wQED$uOyPW4",
+    "number": "103",
+    "name": "Bike store",
+    "area": 128.7
+   },
+   {
+    "guid": "0GwMeF_db4wBx0AAFjRH2p",
+    "number": "104",
+    "name": "Café",
+    "area": 171.864
+   },
+   {
+    "guid": "3xvPy_xwPEwBRrLHRGZa38",
+    "number": "105",
+    "name": "Shop",
+    "area": 86.073
+   },
+   {
+    "guid": "0g6QT4oBn5oh6WvTsl3L1D",
+    "number": "106",
+    "name": "Shop",
+    "area": 86.068
+   },
+   {
+    "guid": "2Qv2xbYGX4tu4ZwH29rRFz",
+    "number": "107",
+    "name": "Shop",
+    "area": 86.073
+   },
+   {
+    "guid": "0G4Mz5S4j5_8Jb7F9vmW$X",
+    "number": "108",
+    "name": "Shop",
+    "area": 86.067
+   },
+   {
+    "guid": "368X_$T3D7ew2pjsg31LY6",
+    "number": "109",
+    "name": "Lobby",
+    "area": 347.55
+   },
+   {
+    "guid": "1YEwnhRWr3cPAOjCMezTaV",
+    "number": "110",
+    "name": "Shop",
+    "area": 84.705
+   },
+   {
+    "guid": "2SJEXuMY92s8Vo_bKY61AT",
+    "number": "111",
+    "name": "Corridor",
+    "area": 248.273
+   },
+   {
+    "guid": "3KuJNSPYTEEeR14VemTmHO",
+    "number": "112",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "3IMONZXRL1wvJPmiKrC7xf",
+    "number": "113",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "31EmKYad9D8v4DrCztkY9E",
+    "number": "114",
+    "name": "Childcare",
+    "area": 153.806
+   },
+   {
+    "guid": "1rn$1v5WzArPNIJK4l3cQe",
+    "number": "115",
+    "name": "Childcare",
+    "area": 155.03
+   },
+   {
+    "guid": "0tj6PJCk15j9Eo_yHBQwf_",
+    "number": "116",
+    "name": "School",
+    "area": 215.723
+   },
+   {
+    "guid": "3PzhixMIX1yv6r95RPGjnF",
+    "number": "117",
+    "name": "School",
+    "area": 128.692
+   },
+   {
+    "guid": "3vLa8aicH7Hu3MRzwXbvUV",
+    "number": "118",
+    "name": "Childcare",
+    "area": 171.861
+   },
+   {
+    "guid": "1H0288ORLEz8NnFgaJMEp_",
+    "number": "119",
+    "name": "Shop",
+    "area": 173.231
+   },
+   {
+    "guid": "0OZEGd0Mz7k8KbZRvT6VzA",
+    "number": "120",
+    "name": "School",
+    "area": 173.23
+   },
+   {
+    "guid": "2HZ408DPP2Uwgv30PHrOMp",
+    "number": "121",
+    "name": "Lobby",
+    "area": 347.55
+   },
+   {
+    "guid": "1TFGb_IPj988yESkr9QRtI",
+    "number": "122",
+    "name": "Shop",
+    "area": 84.707
+   },
+   {
+    "guid": "2kq60WzUT4Xv_wdcuaxyry",
+    "number": "123",
+    "name": "Corridor",
+    "area": 248.298
+   },
+   {
+    "guid": "05P1Rs7P59cQqufpdWlOxu",
+    "number": "124",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "0de_5jii99ggsbef_hjbtt",
+    "number": "125",
+    "name": "Core",
+    "area": 56.067
+   },
+   {
+    "guid": "2nbIm_oE9AWuYQJjMhGt_t",
+    "number": "126",
+    "name": "Garden",
+    "area": 891.771
+   },
+   {
+    "guid": "3dxiH0z3zC8uQc6liTABHd",
+    "number": "127",
+    "name": "Schoolyard",
+    "area": 890.755
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 1": {
+  "ok": true,
+  "gross": 4224.045,
+  "rentable": 3913.824,
+  "rooms": [
+   {
+    "guid": "2LIfun7ibDCRuYPERIfV66",
+    "number": "201",
+    "name": "Health centre",
+    "area": 153.805
+   },
+   {
+    "guid": "21Qvo3r9T5vgRdIcEgRfiU",
+    "number": "202",
+    "name": "Health centre",
+    "area": 155.035
+   },
+   {
+    "guid": "1D$iqyxCjAGwLQAVYPbZaW",
+    "number": "203",
+    "name": "Health centre",
+    "area": 215.718
+   },
+   {
+    "guid": "0o6fVbBqvBIeayE7DHfTPT",
+    "number": "204",
+    "name": "Health centre",
+    "area": 128.7
+   },
+   {
+    "guid": "1PQVMcIK116Pv7effWtgu3",
+    "number": "205",
+    "name": "Health centre",
+    "area": 83.58
+   },
+   {
+    "guid": "2l3AIlfEP2Ou9dGDvpAUcY",
+    "number": "206",
+    "name": "Health centre",
+    "area": 84.921
+   },
+   {
+    "guid": "0Kxm4wVB17dxvsInX39tmD",
+    "number": "207",
+    "name": "Health centre",
+    "area": 84.928
+   },
+   {
+    "guid": "04a_85mif1FgXHk$V27g1P",
+    "number": "208",
+    "name": "Health centre",
+    "area": 84.922
+   },
+   {
+    "guid": "1PukOC4AH9JukZnZgQfJvP",
+    "number": "209",
+    "name": "Health centre",
+    "area": 84.928
+   },
+   {
+    "guid": "2y47Pwwqb56u3L2ZuMAZaJ",
+    "number": "210",
+    "name": "Health centre",
+    "area": 84.921
+   },
+   {
+    "guid": "1ILlPvnCb4M8E0FCGNJ7NJ",
+    "number": "211",
+    "name": "Health centre",
+    "area": 84.922
+   },
+   {
+    "guid": "1jKnD2r8n8fAeoUSxCKm3f",
+    "number": "212",
+    "name": "Health centre",
+    "area": 84.928
+   },
+   {
+    "guid": "1Uri8vw5rDpQsgwdc9780N",
+    "number": "213",
+    "name": "Health centre",
+    "area": 84.922
+   },
+   {
+    "guid": "3BRlsHNvXCDfMpInAbzo3C",
+    "number": "214",
+    "name": "Health centre",
+    "area": 84.927
+   },
+   {
+    "guid": "10rZb8xcP7TRL4qC9JhI2I",
+    "number": "215",
+    "name": "Health centre",
+    "area": 83.577
+   },
+   {
+    "guid": "3yAVofJanE4Q0g6IVwB8Z2",
+    "number": "216",
+    "name": "Corridor",
+    "area": 248.272
+   },
+   {
+    "guid": "3mpFnjxVr6vvFtSmsmvdHj",
+    "number": "217",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "3dLRmcWsXCHx1$u8O1X53b",
+    "number": "218",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "1mDuVZc_PC1QhST0FIm32B",
+    "number": "219",
+    "name": "School",
+    "area": 73.575
+   },
+   {
+    "guid": "2acglzdwn4E9UsYJd3_G1V",
+    "number": "220",
+    "name": "School",
+    "area": 74.803
+   },
+   {
+    "guid": "3U$5MSnRzF7hgGGT7NaoTu",
+    "number": "221",
+    "name": "School",
+    "area": 74.793
+   },
+   {
+    "guid": "0HFx6QG9f0ARePGRD7$UNB",
+    "number": "222",
+    "name": "School",
+    "area": 74.803
+   },
+   {
+    "guid": "1KIv7cNdH5QvR1W3yJrnqG",
+    "number": "223",
+    "name": "School",
+    "area": 74.793
+   },
+   {
+    "guid": "0PnVq$5aj3TBML1Wgflhlb",
+    "number": "224",
+    "name": "School",
+    "area": 74.803
+   },
+   {
+    "guid": "07mALSUSj4BBv9tEyZxg2k",
+    "number": "225",
+    "name": "School",
+    "area": 73.087
+   },
+   {
+    "guid": "0k6P3znjXAbB9kyl00lJXZ",
+    "number": "226",
+    "name": "School",
+    "area": 63.609
+   },
+   {
+    "guid": "10KuGnE2X0GQaePndHhDGh",
+    "number": "227",
+    "name": "School",
+    "area": 64.108
+   },
+   {
+    "guid": "2qnt9e3n135eKpdQPVGDtQ",
+    "number": "228",
+    "name": "School",
+    "area": 83.576
+   },
+   {
+    "guid": "26yVt26CD39vUFQucJW3L6",
+    "number": "229",
+    "name": "School",
+    "area": 84.922
+   },
+   {
+    "guid": "3utKzvtLj8A9jHEwndaKmE",
+    "number": "230",
+    "name": "School",
+    "area": 84.928
+   },
+   {
+    "guid": "2aqsFfMzX1L8iRbON5PlBf",
+    "number": "231",
+    "name": "School",
+    "area": 84.922
+   },
+   {
+    "guid": "0SmbpB4M52Kgoq1M_HtXs9",
+    "number": "232",
+    "name": "School",
+    "area": 84.927
+   },
+   {
+    "guid": "1C5CRjhAvD08toBXORIRUH",
+    "number": "233",
+    "name": "School",
+    "area": 84.922
+   },
+   {
+    "guid": "15mOR7Ipv7G9hxcoIRD3H6",
+    "number": "234",
+    "name": "School",
+    "area": 84.922
+   },
+   {
+    "guid": "35$J$tYQH4cBRjUBnEHzBk",
+    "number": "235",
+    "name": "School",
+    "area": 84.927
+   },
+   {
+    "guid": "1SdffJVLf5yBZb9$N70bGu",
+    "number": "236",
+    "name": "School",
+    "area": 84.922
+   },
+   {
+    "guid": "3fMTIgk3L6UPVKVtWndjPo",
+    "number": "237",
+    "name": "School",
+    "area": 84.928
+   },
+   {
+    "guid": "0kuHVhdOb2NfmnPwX50aus",
+    "number": "238",
+    "name": "School",
+    "area": 83.58
+   },
+   {
+    "guid": "3e_02F3bL8jAUSp9ZGpK5k",
+    "number": "239",
+    "name": "Corridor",
+    "area": 248.298
+   },
+   {
+    "guid": "3o6rDnH114NwpPGPK6M4TD",
+    "number": "240",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "1hMwefrg52geRIf46$Qe8L",
+    "number": "241",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 2": {
+  "ok": true,
+  "gross": 5281.938,
+  "rentable": 3914.799,
+  "rooms": [
+   {
+    "guid": "3agu8rMaT3au8AA8CRcjIA",
+    "number": "301",
+    "name": "Cooperative hall",
+    "area": 309.814
+   },
+   {
+    "guid": "3XmXScAtf1lfsrHJTbFrFQ",
+    "number": "302",
+    "name": "Cooperative hall",
+    "area": 215.718
+   },
+   {
+    "guid": "0bGaF2xDb7EPQ2sakBn2jt",
+    "number": "303",
+    "name": "Cooperative hall",
+    "area": 128.7
+   },
+   {
+    "guid": "2Hp93s_BzFLw$hWsgIo7jY",
+    "number": "304",
+    "name": "Cooperative hall",
+    "area": 83.58
+   },
+   {
+    "guid": "0hE8YSErrDVgMeuKvg9WHY",
+    "number": "305",
+    "name": "Cooperative hall",
+    "area": 84.921
+   },
+   {
+    "guid": "2LGAzpoz93HRFaCFeUAqsT",
+    "number": "306",
+    "name": "Cooperative hall",
+    "area": 84.928
+   },
+   {
+    "guid": "3yWoLjaCr3cuB0Ao2CZfMx",
+    "number": "307",
+    "name": "Cooperative hall",
+    "area": 84.922
+   },
+   {
+    "guid": "2y7Z$Ac8b2lgLH0f$5rHn8",
+    "number": "308",
+    "name": "Cooperative hall",
+    "area": 84.928
+   },
+   {
+    "guid": "176ikSBGnFQOSHYvcRTIPv",
+    "number": "309",
+    "name": "Cooperative hall",
+    "area": 84.921
+   },
+   {
+    "guid": "2EuM7J2wvC6RMOJR2tsZjv",
+    "number": "310",
+    "name": "Cooperative hall",
+    "area": 84.922
+   },
+   {
+    "guid": "39JN9f58r6oe1JShsM1Hip",
+    "number": "311",
+    "name": "Cooperative hall",
+    "area": 84.928
+   },
+   {
+    "guid": "0tjJ4mZHP6XARAdSsepb8f",
+    "number": "312",
+    "name": "Cooperative hall",
+    "area": 84.922
+   },
+   {
+    "guid": "03lU9tA1PFrv7HoxpzwsKM",
+    "number": "313",
+    "name": "Cooperative hall",
+    "area": 84.927
+   },
+   {
+    "guid": "3URNWxMtfAsRBEwopQN_Yv",
+    "number": "314",
+    "name": "Cooperative hall",
+    "area": 83.577
+   },
+   {
+    "guid": "31JR5IeZr4cwoJ9ByvGt__",
+    "number": "315",
+    "name": "Corridor",
+    "area": 248.272
+   },
+   {
+    "guid": "3bMGbjh6XDTeFGG4mAwvEv",
+    "number": "316",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "02L07VToT9q9ZmFpFul1P4",
+    "number": "317",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "0r1oz9mbX8nua5kp_W0in9",
+    "number": "318",
+    "name": "School",
+    "area": 73.575
+   },
+   {
+    "guid": "1oIqVPQwz2ZBmjD$eam6Ly",
+    "number": "319",
+    "name": "School",
+    "area": 74.803
+   },
+   {
+    "guid": "2kWw7qShD1mPSvMGfwhCeW",
+    "number": "320",
+    "name": "School",
+    "area": 74.793
+   },
+   {
+    "guid": "3EletQBuzCGPLN_CIIFDfT",
+    "number": "321",
+    "name": "School",
+    "area": 74.803
+   },
+   {
+    "guid": "0$pe38xdj8ZRRoX__QrBsk",
+    "number": "322",
+    "name": "School",
+    "area": 74.793
+   },
+   {
+    "guid": "0U$3QZtMb2zxAEFI8BUlH6",
+    "number": "323",
+    "name": "School",
+    "area": 74.803
+   },
+   {
+    "guid": "27m6GObwDDDBzMOdYgxN3I",
+    "number": "324",
+    "name": "School",
+    "area": 73.087
+   },
+   {
+    "guid": "3ykdqblEfAO9sgAy2t0XBb",
+    "number": "325",
+    "name": "School",
+    "area": 63.609
+   },
+   {
+    "guid": "1S5KKKKITF1Ab2dzPpiCTs",
+    "number": "326",
+    "name": "School",
+    "area": 64.108
+   },
+   {
+    "guid": "1KO9u2Ev15uu4pT13OGWae",
+    "number": "327",
+    "name": "School",
+    "area": 83.576
+   },
+   {
+    "guid": "0a3NdLukTEVus9AtE5QzDi",
+    "number": "328",
+    "name": "School",
+    "area": 84.922
+   },
+   {
+    "guid": "2SGkn4ykr0jwfXud2BhDFR",
+    "number": "329",
+    "name": "School",
+    "area": 84.928
+   },
+   {
+    "guid": "1sGJgMlWnCVeEMVdfVr2$Q",
+    "number": "330",
+    "name": "School",
+    "area": 84.922
+   },
+   {
+    "guid": "0zjqjOD514lxmKg1VSl79M",
+    "number": "331",
+    "name": "School",
+    "area": 84.927
+   },
+   {
+    "guid": "3PRtukRzb4G8gHbvjEGAFc",
+    "number": "332",
+    "name": "School",
+    "area": 84.922
+   },
+   {
+    "guid": "2vatolzHv44xELyV6$Q8xS",
+    "number": "333",
+    "name": "School",
+    "area": 84.922
+   },
+   {
+    "guid": "1h1vdEdcLA_8gfcagB17BE",
+    "number": "334",
+    "name": "School",
+    "area": 84.927
+   },
+   {
+    "guid": "1FY8EMvq1C5gm_BefjsyQ7",
+    "number": "335",
+    "name": "School",
+    "area": 84.922
+   },
+   {
+    "guid": "11RJfETGb98xdnqlzNFloH",
+    "number": "336",
+    "name": "School",
+    "area": 84.928
+   },
+   {
+    "guid": "1BfI_fH0b8wOOCjyv73AfT",
+    "number": "337",
+    "name": "School",
+    "area": 83.58
+   },
+   {
+    "guid": "3wr13IXt5FVf6twfxXCU7o",
+    "number": "338",
+    "name": "Corridor",
+    "area": 248.298
+   },
+   {
+    "guid": "0BZBnSRB50vw6uVpVgncTl",
+    "number": "339",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "11G4yKnqj0Ah6gUMPGCrhL",
+    "number": "340",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 3": {
+  "ok": true,
+  "gross": 4521.637,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "3g5iIfBiPFkBJRdgGdh4RR",
+    "number": "401",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "0a2EDam2X5lP_VgQE8m6FQ",
+    "number": "402",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "2sjB1YZ$X3h8ppgz6IY5SU",
+    "number": "403",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "1RjCXDqm13O8wa3hfJ$6Gy",
+    "number": "404",
+    "name": "Cooperative home",
+    "area": 70.161
+   },
+   {
+    "guid": "2KsZDKBsX4DupLNNfXTbN6",
+    "number": "405",
+    "name": "Cooperative home",
+    "area": 70.158
+   },
+   {
+    "guid": "3hhHQbnkb7AfpiD1qBO$5n",
+    "number": "406",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "0kmKUtYPD5GwH$ggjeuspk",
+    "number": "407",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "25Y_0mUTXDuvWIrITaFxJW",
+    "number": "408",
+    "name": "Cooperative home",
+    "area": 105.703
+   },
+   {
+    "guid": "3zprzCxZfBZP1fVrkjXRiH",
+    "number": "409",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "30wqteBcn8MffN2l58i0L6",
+    "number": "410",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "1x5849LU56r9h08ETaIE_p",
+    "number": "411",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "3rU25YgMz6wO96$NFwOOKj",
+    "number": "412",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "3pR_qqm7H5AgrFoFZR5zMa",
+    "number": "413",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 4": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "0wJZZX36f8Z8LZ_f8FRKGX",
+    "number": "501",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "15av20IMz1F8cX8HVx5oFD",
+    "number": "502",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "32HbAzL_1AxR_VtFmDOskI",
+    "number": "503",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "1ef5ucsMfA8e2TYUGw$GnF",
+    "number": "504",
+    "name": "Cooperative home",
+    "area": 70.161
+   },
+   {
+    "guid": "3_mPxM6nv9rhn011O9u0Il",
+    "number": "505",
+    "name": "Cooperative home",
+    "area": 70.158
+   },
+   {
+    "guid": "3Ebv9PnIXAEQvwKVzBfXmw",
+    "number": "506",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "1eJuurnmD2CPR$LhoxENbQ",
+    "number": "507",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "0RNOvax3XE38djSrmbfUK5",
+    "number": "508",
+    "name": "Cooperative home",
+    "area": 105.703
+   },
+   {
+    "guid": "3WzXeqRWb07wCnNzvqeITp",
+    "number": "509",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "3og$GFmHPCbuu0e7T6HTOT",
+    "number": "510",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "171wYRUGn8iPq7O1lPivRN",
+    "number": "511",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "3g_oveXFfF4RRiToQv8eEu",
+    "number": "512",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "2Y8RUqpjH5Ku2CPVmFzxBm",
+    "number": "513",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 5": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "0F2QW9ZG9AwAYL$koOTFPM",
+    "number": "601",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "0SdV5BtBT5aOYXo2Uj3ng7",
+    "number": "602",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "0xfh07_rj8AArCQOtpszVn",
+    "number": "603",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "0OuGqR4D9Fhx$ta8IVpxx8",
+    "number": "604",
+    "name": "Cooperative home",
+    "area": 70.161
+   },
+   {
+    "guid": "1jeJ87GzrBnw47WYq_Wshb",
+    "number": "605",
+    "name": "Cooperative home",
+    "area": 70.158
+   },
+   {
+    "guid": "0ATk5um1PF8R2mpgKHxl6t",
+    "number": "606",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "3YafMPvYP7$OKDQYzjflCn",
+    "number": "607",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "2sinFblyvDfQbT7ez2F$L1",
+    "number": "608",
+    "name": "Cooperative home",
+    "area": 105.703
+   },
+   {
+    "guid": "3JnGWTpk95IxyPsivz5s1K",
+    "number": "609",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "1cRXm6TMrD6uSESKEwmjOh",
+    "number": "610",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "1u5PJGVAr0kvmGQ4t807$$",
+    "number": "611",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "1th5WtKZT9run6wy10LK6j",
+    "number": "612",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "1LP0qIekLFkwgV9RcP5Hb4",
+    "number": "613",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 6": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "1D3K0u86nCJg73yMp$iTy0",
+    "number": "701",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "2F5jauXOfFSvUgRvCd7PWZ",
+    "number": "702",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "1oOwWuPWD91AC58TNQMt7d",
+    "number": "703",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "161x9B3mD5QQnGQCwPFci9",
+    "number": "704",
+    "name": "Cooperative home",
+    "area": 70.161
+   },
+   {
+    "guid": "2gpI925YD6dBIJD5UMsFFu",
+    "number": "705",
+    "name": "Cooperative home",
+    "area": 70.158
+   },
+   {
+    "guid": "0HB91Cauj7Uh6L15B3BrNd",
+    "number": "706",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "2h6d3HB7PCcu6Px0$k2UMz",
+    "number": "707",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "35ejicOCfEEgJBXuqFNVpW",
+    "number": "708",
+    "name": "Cooperative home",
+    "area": 105.703
+   },
+   {
+    "guid": "1tBgYCkVD6TOe9$c5yRfWm",
+    "number": "709",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "1Z2$BxClD6a8eDBkTlN6W$",
+    "number": "710",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "3Xz2IU$VLAivANkAL$GOPk",
+    "number": "711",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "1OwG0lWtbFSB_uuSbTibz6",
+    "number": "712",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "21lwGR71b54uPjLj9ILhIs",
+    "number": "713",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 7": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "2HiWPbjSnAmwiMiGDZC7uK",
+    "number": "801",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "3GYW8jBCf60vx9fytDVGRX",
+    "number": "802",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "0cVq4y1If1OBZoKoo4POoV",
+    "number": "803",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "2Uv9IvTtDEUO5EVrF9MKfx",
+    "number": "804",
+    "name": "Cooperative home",
+    "area": 70.161
+   },
+   {
+    "guid": "0utgwfokDAIvuZZzzVGpjL",
+    "number": "805",
+    "name": "Cooperative home",
+    "area": 70.158
+   },
+   {
+    "guid": "2idxq3d$fFWgzUP6Pi3VGv",
+    "number": "806",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "3y7wp_S7909wv4jfzVzwUy",
+    "number": "807",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "2dyG1PQyD4NB0xb1mi8WT3",
+    "number": "808",
+    "name": "Cooperative home",
+    "area": 105.703
+   },
+   {
+    "guid": "2qbqO88qjEvwtZG3DvF46k",
+    "number": "809",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "1YJ6jPGFH61gWUrCKzaXXA",
+    "number": "810",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "2YqH5tdnn47foCedf5okSt",
+    "number": "811",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "25qTrzAWz9o89r6DVEgBts",
+    "number": "812",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "2MF0wGa5zFuxIIFRVAgHSa",
+    "number": "813",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 8": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "2dPUlsujT4Bvy12qkmWTJg",
+    "number": "901",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "1$D5aLRzv8RACxY5OQOcrR",
+    "number": "902",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "1vYoJGCEX8Eh_p3XiFgk$W",
+    "number": "903",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "3Doi3JAILAyOiWkstKLfH0",
+    "number": "904",
+    "name": "Cooperative home",
+    "area": 70.161
+   },
+   {
+    "guid": "2hGAPynzXEj9DAKOqUooRh",
+    "number": "905",
+    "name": "Cooperative home",
+    "area": 70.158
+   },
+   {
+    "guid": "2t2FtWBMb1jgjeuyTVAtcG",
+    "number": "906",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "1ipxRQWWnDav7sUdvuaiBb",
+    "number": "907",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "1IjfqQQNv9ZOzw2Jbatw$S",
+    "number": "908",
+    "name": "Cooperative home",
+    "area": 105.703
+   },
+   {
+    "guid": "153HmgaYX0iQM2nuk7d7YL",
+    "number": "909",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "3$T3I1lS13cw382IF7TwgH",
+    "number": "910",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "3FDzG6mBv7rwXp6uTU_Mwa",
+    "number": "911",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "1BmCslNY57hvehgb0QbeqX",
+    "number": "912",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "3SlQkKTbv1Me3H76dfrMAp",
+    "number": "913",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 9": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "1z2XRkU9DBL9eps46PnYGB",
+    "number": "1001",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "10u4uxSVv0IuH3bgFx$JmA",
+    "number": "1002",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "3yekkBho1FHvEYoLrm$sfH",
+    "number": "1003",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "0Su__S70j3LxKaQwyOUozh",
+    "number": "1004",
+    "name": "Cooperative home",
+    "area": 70.161
+   },
+   {
+    "guid": "3NJo069T50ogBcJPcDje5E",
+    "number": "1005",
+    "name": "Cooperative home",
+    "area": 70.158
+   },
+   {
+    "guid": "1Ddb6Plxv2GPKo$zYNxWxe",
+    "number": "1006",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "3qNhaObzHFWgesEC0bi85X",
+    "number": "1007",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "11RTP2uTHCAwAXjQ4LkAbC",
+    "number": "1008",
+    "name": "Cooperative home",
+    "area": 105.703
+   },
+   {
+    "guid": "0KwwUbSoH3Du8$ZM7dLMNE",
+    "number": "1009",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "2j4z21u3b8xwwVjfgxIEMr",
+    "number": "1010",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "1SAgYyi$z4wRXRpl8x6pNd",
+    "number": "1011",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "1d9cG7Eqj5H9knj$e4P2qp",
+    "number": "1012",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "1g9wEY6hH9Zxunb3JPd7$J",
+    "number": "1013",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 10": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "0$rVLh6Lb2OR8_qKA4BT2O",
+    "number": "1101",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "33MojxQS1BOP6JV6rZpYbk",
+    "number": "1102",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "0V7bhc7Tj75hrXLQ4QXgf1",
+    "number": "1103",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "3nXjwOpSfFbgBe_qmDc_fY",
+    "number": "1104",
+    "name": "Cooperative home",
+    "area": 70.161
+   },
+   {
+    "guid": "3BFatcB856mvAn$XVa6Q7S",
+    "number": "1105",
+    "name": "Cooperative home",
+    "area": 70.158
+   },
+   {
+    "guid": "1dyIK6Ns14gAnGUO0n34C4",
+    "number": "1106",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "2uCVH0R$n3qRqewm4PD8zC",
+    "number": "1107",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "3dqmhFjY18Aw7N$YLQh4Kl",
+    "number": "1108",
+    "name": "Cooperative home",
+    "area": 105.703
+   },
+   {
+    "guid": "282LvhFfT9dO9nxaEgCoN$",
+    "number": "1109",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "1YCy5dSaj0KegMYRyiRI4b",
+    "number": "1110",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "3_JiVTyQL0Rw8LtbxsWYEu",
+    "number": "1111",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "1E2PzPy0D0ewuzW1dz9xMF",
+    "number": "1112",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "3fLvlEU3j7ywpgHh4OxVGl",
+    "number": "1113",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Sky garden 1": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1333.539,
+  "rooms": [
+   {
+    "guid": "0ZAMlD3BX1cg$WR7tZ5QbD",
+    "number": "1201",
+    "name": "Sky garden",
+    "area": 106.741
+   },
+   {
+    "guid": "0qMVF7kRXEy9_$gdK_tc2V",
+    "number": "1202",
+    "name": "Sky garden",
+    "area": 974.132
+   },
+   {
+    "guid": "3JO8xq$PP1LPpRE88lxKIk",
+    "number": "1203",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "1sGV1xynHDo8UhntYSz$UW",
+    "number": "1204",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "3_C05C9in6jQySeT5Qn0wS",
+    "number": "1205",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "2ac1ti2I93zRfWWkWQjpEk",
+    "number": "1206",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 11": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "1RYQo6KV5ByvLILnMUsiEu",
+    "number": "1301",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "3dV66xxtT2cw7jgo9I3xzO",
+    "number": "1302",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "3YvL6oyMb9twFh3yyTUmg0",
+    "number": "1303",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "3FkR89W9r1kPDea3IV95vK",
+    "number": "1304",
+    "name": "Cooperative home",
+    "area": 70.161
+   },
+   {
+    "guid": "05SFaUOfTDNw$OiyCML3uK",
+    "number": "1305",
+    "name": "Cooperative home",
+    "area": 70.158
+   },
+   {
+    "guid": "30n2hGv_T9BheX9na7nytK",
+    "number": "1306",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "0G_XW_Qt50dhmBmhRVygd3",
+    "number": "1307",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "0bWNqnEIz1WuImklKth1JN",
+    "number": "1308",
+    "name": "Cooperative home",
+    "area": 105.703
+   },
+   {
+    "guid": "07aqGQN4H40eDsGi23Ngwn",
+    "number": "1309",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "2mErlYLmj68RphsL089$WT",
+    "number": "1310",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "3A5GHhVfzDpBU1DjPvD$MU",
+    "number": "1311",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "1KxPUUHJ53wRAnRl1dt4i6",
+    "number": "1312",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "0pm3yd4k584OAR4isBEx9L",
+    "number": "1313",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 12": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "2tOZSRRanElOww9owL4BEf",
+    "number": "1401",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "05knUIuMn7zxTNnpHG7uPC",
+    "number": "1402",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "3vB24CLsz1HgC0HyA0fpFU",
+    "number": "1403",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "3TMoWJtE55ix8EZj8McTrP",
+    "number": "1404",
+    "name": "Cooperative home",
+    "area": 70.161
+   },
+   {
+    "guid": "3ZPkyzG$z4aP1OpsykKd0o",
+    "number": "1405",
+    "name": "Cooperative home",
+    "area": 70.158
+   },
+   {
+    "guid": "1JClp1AuL6qxlX1pJAjhyv",
+    "number": "1406",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "0axemc7QPD9Rszxit363Cf",
+    "number": "1407",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "3ghhlVcQf3_BaXRgUWrqkP",
+    "number": "1408",
+    "name": "Cooperative home",
+    "area": 105.703
+   },
+   {
+    "guid": "3CUUDdfNjC29rs2JqCYySW",
+    "number": "1409",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "1hyIPbqlL81hDc2_FvSc_K",
+    "number": "1410",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "0yw6XZmRv4yPh2VTaWk5E1",
+    "number": "1411",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "1piWFW_AL4ge7cmbUpviYu",
+    "number": "1412",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "3wT$kLRFHDcBKa9BOuVMLY",
+    "number": "1413",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 13": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "1R_g9f1Pr7TAJcbblHMHbj",
+    "number": "1501",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "2tc7aww8T6EwkkRV$LtxqE",
+    "number": "1502",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "03DkExCDb7iB8zmuBU8ZsU",
+    "number": "1503",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "0qO7BpiFP7QuFNKkoQ2ih8",
+    "number": "1504",
+    "name": "Cooperative home",
+    "area": 70.161
+   },
+   {
+    "guid": "1VbBpi$z1CqhfpDMamHH$d",
+    "number": "1505",
+    "name": "Cooperative home",
+    "area": 70.158
+   },
+   {
+    "guid": "3rtYbAfQX3cQdMcHBP17lK",
+    "number": "1506",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "00LgBizRbAp8cm$na3LPSu",
+    "number": "1507",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "3nqD4D4dX1rBaLJ3VSTUJ0",
+    "number": "1508",
+    "name": "Cooperative home",
+    "area": 105.703
+   },
+   {
+    "guid": "2lKKYjMafAHRLDQ3DLq9A8",
+    "number": "1509",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "2lv4xTgG54E8vYnYB1bP7I",
+    "number": "1510",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "2oVHGvYyD1s9C2CbnkpUTG",
+    "number": "1511",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "2yeBXxPErCawiFjPOloq6K",
+    "number": "1512",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "13Jy$OoND42Po3hEarRLEN",
+    "number": "1513",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 14": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "3_bWUQtpP0m8uIxz98aiIL",
+    "number": "1601",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "0jN$XZVvH6KRmmpqw1vTDb",
+    "number": "1602",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "0TnEfY91n2vQQrJYoEjSMk",
+    "number": "1603",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "0UHL$JnzX3P96OSd1HgGMX",
+    "number": "1604",
+    "name": "Cooperative home",
+    "area": 70.161
+   },
+   {
+    "guid": "3awAUD4o15MxQf1kcSbRNa",
+    "number": "1605",
+    "name": "Cooperative home",
+    "area": 70.158
+   },
+   {
+    "guid": "3TXNvJt8b3pRxrZOujqCgm",
+    "number": "1606",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "1WLo$IcKz8wBRAMNphUoMX",
+    "number": "1607",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "3M1qvZBnfBvBruMy4BZYRm",
+    "number": "1608",
+    "name": "Cooperative home",
+    "area": 105.703
+   },
+   {
+    "guid": "0OXUOLAi1E2Q_zRw3$ivwX",
+    "number": "1609",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "0sj4d1xTL7QwXWZi7IEpgG",
+    "number": "1610",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "36WMUd9VP2FxEamzA8Rzv8",
+    "number": "1611",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "1z64BjjQnEkBxcgae3pY1C",
+    "number": "1612",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "2VfeXq3ef4gu0sj3EOWahf",
+    "number": "1613",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 15": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "0u4O5KWJn0JPaCknVhWA0s",
+    "number": "1701",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "3YG3oVytj8y8He1IlhoFOU",
+    "number": "1702",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "1ykST9zof4bQtSMMIKgI0L",
+    "number": "1703",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "1jzpaczg5Dkwkgmg2BfBls",
+    "number": "1704",
+    "name": "Cooperative home",
+    "area": 70.161
+   },
+   {
+    "guid": "0YwWQVFc9CGu3H1pUxXevb",
+    "number": "1705",
+    "name": "Cooperative home",
+    "area": 70.158
+   },
+   {
+    "guid": "2c9sj8Z1D45QwaTyMK7NnZ",
+    "number": "1706",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "1KTvOLkb9DCvK$EZ4PnAyY",
+    "number": "1707",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "3U3WKnK8j5AP3nf2ErIi5C",
+    "number": "1708",
+    "name": "Cooperative home",
+    "area": 105.703
+   },
+   {
+    "guid": "334MJ1nYLBgxFMxg8p226S",
+    "number": "1709",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "3FmVWcwgD1xwZx5fUVm_ZH",
+    "number": "1710",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "0UvqRDTnX4Z8nwKLnJ9qj6",
+    "number": "1711",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "3$tszJeoX3cgJI2tRnuLhi",
+    "number": "1712",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "1J$aI50knBWB$ptAx52Nqo",
+    "number": "1713",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 16": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "3AjmyxyID7juEj0dvmjG0n",
+    "number": "1801",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "2Hj$tDGb92JAAl2v8bDfr$",
+    "number": "1802",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "0AfXgsFSb2yQSHfeA4nXfE",
+    "number": "1803",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "36XvRuHHj25QsnUpdIeB3l",
+    "number": "1804",
+    "name": "Cooperative home",
+    "area": 70.161
+   },
+   {
+    "guid": "0RmbRdZc94ZuF9kmFb7jE1",
+    "number": "1805",
+    "name": "Cooperative home",
+    "area": 70.158
+   },
+   {
+    "guid": "3MvpAvv2D5quFKj9CiyYZJ",
+    "number": "1806",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "19QgRKvUfAa9KTstazuyV8",
+    "number": "1807",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "2ILEgTwDf8sv16XV363ikY",
+    "number": "1808",
+    "name": "Cooperative home",
+    "area": 105.703
+   },
+   {
+    "guid": "1L8drGAp9EiBOwzZqd4tZT",
+    "number": "1809",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "34$oFMXbf5cg4V10dxcoYf",
+    "number": "1810",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "3N1SZcbzjCu879wLZty$fp",
+    "number": "1811",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "1EIjTHVdL1weRgE_uLbPXc",
+    "number": "1812",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "2VXauSu4H6kALF0ywmSh5l",
+    "number": "1813",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 17": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "3sR8br_ib6ses9F7Yu5VC3",
+    "number": "1901",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "3ITyuzQuL2XxsuuZ_8Y8vm",
+    "number": "1902",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "1N56NDXhj7qfP7j$J1YqWq",
+    "number": "1903",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "00R62Jkfb33B02Xn2quK4N",
+    "number": "1904",
+    "name": "Cooperative home",
+    "area": 70.161
+   },
+   {
+    "guid": "1Y4JIXLXH5twFnfnaYEKBS",
+    "number": "1905",
+    "name": "Cooperative home",
+    "area": 70.158
+   },
+   {
+    "guid": "32xKwel1n9feJxgGynjCdb",
+    "number": "1906",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "1RUCUyA8X3TO2BbZcIxTR1",
+    "number": "1907",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "0uAkDxBwXFyBppbwtub0$0",
+    "number": "1908",
+    "name": "Cooperative home",
+    "area": 105.703
+   },
+   {
+    "guid": "252tBosc5DZeWR2nJULg0v",
+    "number": "1909",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "1jqccpA_T5sQHyYJEZXfmJ",
+    "number": "1910",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "2ZJ09C2$b5DgdSlYX8NNfO",
+    "number": "1911",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "1vj5v9aybA5RUMl25hUb$6",
+    "number": "1912",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "3K9wvqYzb2l8z9vzkAooPX",
+    "number": "1913",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 18": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "3PtaWHeWr9hAb7buWm60jo",
+    "number": "2001",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "3FbVyWCvH1VBGUsrNPI08T",
+    "number": "2002",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "2JRybyX21EChes$xHd_bkD",
+    "number": "2003",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "0JhJC0cZr2Yhd8Q1gGQdBq",
+    "number": "2004",
+    "name": "Cooperative home",
+    "area": 70.161
+   },
+   {
+    "guid": "2MoylOL6f3$RFeLwqcTimq",
+    "number": "2005",
+    "name": "Cooperative home",
+    "area": 70.158
+   },
+   {
+    "guid": "2n4bOUOqH1fRLA8DxLe1nJ",
+    "number": "2006",
+    "name": "Cooperative home",
+    "area": 70.163
+   },
+   {
+    "guid": "0lTgXAt2fE_w9zS4KsnxwY",
+    "number": "2007",
+    "name": "Cooperative home",
+    "area": 105.69
+   },
+   {
+    "guid": "1c3$zuynX3T9OMPdcDw1XG",
+    "number": "2008",
+    "name": "Cooperative home",
+    "area": 105.703
+   },
+   {
+    "guid": "0MOdTC5tPChBBE8UgdcwLd",
+    "number": "2009",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "3SuL2$vtXEqgIbQsUOUfoA",
+    "number": "2010",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "3uGH0wKwXAbwDIqeTwHnEE",
+    "number": "2011",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "3Vf0dKTRT85PhddiCMvmbn",
+    "number": "2012",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "2fAe8rbDr42wiYLfN6s_7m",
+    "number": "2013",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Sky garden 2": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1333.539,
+  "rooms": [
+   {
+    "guid": "2i2rxMKsL7rQ8bTMxFdWk3",
+    "number": "2101",
+    "name": "Sky garden",
+    "area": 106.741
+   },
+   {
+    "guid": "1BNWISB0X7aPkWs66tKqFc",
+    "number": "2102",
+    "name": "Sky garden",
+    "area": 974.132
+   },
+   {
+    "guid": "2_mq5d1Uf4VOa5utMhzyOo",
+    "number": "2103",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "0AuYZ3xB16KOmj0pROi0jX",
+    "number": "2104",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "1hXoU27BP3Hh7bKS5HZHIK",
+    "number": "2105",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "3T2EGX1KvBiO4avsiIJMbH",
+    "number": "2106",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 19": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "0DucQ$$$5DxfoYULidsEo2",
+    "number": "2201",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "2mluwy46r91wyWuvKy$EEf",
+    "number": "2202",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "2s6Oqc2FH8Gwpbb5If7C16",
+    "number": "2203",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "0HVRVx1FX8QOOXiyQKJ19F",
+    "number": "2204",
+    "name": "Social rent home",
+    "area": 70.161
+   },
+   {
+    "guid": "34UjvdYFH4qeElxjF6RuAv",
+    "number": "2205",
+    "name": "Social rent home",
+    "area": 70.158
+   },
+   {
+    "guid": "3GLttRnOz7W8Aj3qiG01rS",
+    "number": "2206",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "1DdItPLpXBxv9biOhoF70D",
+    "number": "2207",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "0HFdu_IPjCcwDnNoFrUuBK",
+    "number": "2208",
+    "name": "Social rent home",
+    "area": 105.703
+   },
+   {
+    "guid": "2mqcyscFz2b9Z$c_htweb_",
+    "number": "2209",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "2QU5OZoL9FBOODsr4cDJgG",
+    "number": "2210",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "0QgIudWCP1$OiVm2sEN8Om",
+    "number": "2211",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "2c1UFQw_1EbuieFqOh4_we",
+    "number": "2212",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "2Su7zqI41EKOaLT7ox1xyL",
+    "number": "2213",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 20": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "0WMJyJd3z7OxKM3ZgRJIa7",
+    "number": "2301",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "01aNPcrnHEsgCJjc_nG5ok",
+    "number": "2302",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "3$7EK6vuH8GwNSvkQXQWJ0",
+    "number": "2303",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "0Lr96FT394BQrohbRVdS9L",
+    "number": "2304",
+    "name": "Social rent home",
+    "area": 70.161
+   },
+   {
+    "guid": "2osmfb89TAhuTZWfKIRETM",
+    "number": "2305",
+    "name": "Social rent home",
+    "area": 70.158
+   },
+   {
+    "guid": "0JZf9G7qz1beEK3ZyI35Xu",
+    "number": "2306",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "314CA0JVvBNPb0wuj3EWFl",
+    "number": "2307",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "3hsamqEGv3evktFlMBweas",
+    "number": "2308",
+    "name": "Social rent home",
+    "area": 105.703
+   },
+   {
+    "guid": "3KF$MzKy91fwvefV0JcHF8",
+    "number": "2309",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "1lZma99mr1MBisFgzLy61W",
+    "number": "2310",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "23Qck6CHH2Uejy46O6EMlJ",
+    "number": "2311",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "2ewM9fgV162B1wHR41NKsB",
+    "number": "2312",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "2lRlURIM9AgAMuaThanS_A",
+    "number": "2313",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 21": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "14s1Ueycv2WPx0rNTA3npq",
+    "number": "2401",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "1_1TIEWej30B1MWzQwAScR",
+    "number": "2402",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "01U1kA1yL2gRxEMoUa7Y7F",
+    "number": "2403",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "270WqjROLBJvWBm5uw7hzr",
+    "number": "2404",
+    "name": "Social rent home",
+    "area": 70.161
+   },
+   {
+    "guid": "3Qy1mw6MLBuQAQbpqmZzRz",
+    "number": "2405",
+    "name": "Social rent home",
+    "area": 70.158
+   },
+   {
+    "guid": "2hD8EEvzTETupMi_6AhUyJ",
+    "number": "2406",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "2ac_f7WTD3su1A3EOAfRM$",
+    "number": "2407",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "2sTyXmFJ5Aaxwv8c7xmIJ_",
+    "number": "2408",
+    "name": "Social rent home",
+    "area": 105.703
+   },
+   {
+    "guid": "2UP6Aqu5r3BgmaKguRy9pg",
+    "number": "2409",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "0BgUsNWfPBAenYmRR$7KLw",
+    "number": "2410",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "2tYd_D6vLEEhLepZklzEhk",
+    "number": "2411",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "1PkuzY04H1rv9qd4sBk$uh",
+    "number": "2412",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "0xjhZ$izr56hmE50uuD_im",
+    "number": "2413",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 22": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "0jDcSO3a58WPIJpvZHPbx9",
+    "number": "2501",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "3l8BiYMl12nxSKb_2Y1Ilw",
+    "number": "2502",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "3BMhMvQfvA0vi5BdcZxEkt",
+    "number": "2503",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "3$M2a9Ov9EbPHo4880tWM3",
+    "number": "2504",
+    "name": "Social rent home",
+    "area": 70.161
+   },
+   {
+    "guid": "0zuxO1cwzBW8kY1TX58ntL",
+    "number": "2505",
+    "name": "Social rent home",
+    "area": 70.158
+   },
+   {
+    "guid": "0XTYRrK197wRsHPRIxUEo0",
+    "number": "2506",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "0eiKqw5Of3yPpuEO_P7nVV",
+    "number": "2507",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "1wFPb7WyTFbBfgp1MQNDKq",
+    "number": "2508",
+    "name": "Social rent home",
+    "area": 105.703
+   },
+   {
+    "guid": "3rMhDunBP3g8x1qMAy4HBJ",
+    "number": "2509",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "1J8AAiVCHD58L9z52SB1Kc",
+    "number": "2510",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "2dZHvtL7P8H8tMjO_qveCg",
+    "number": "2511",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "0bk_yC9x50aRAdL4J2XyRk",
+    "number": "2512",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "31jkZHRuD7LBhj9VED2JaB",
+    "number": "2513",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 23": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "3jJeEuTurAHOk0FftiUARe",
+    "number": "2601",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "0fC2$AYnD0tfiEbkZv6Jo$",
+    "number": "2602",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "1oEwngFlz9KfgtSdzF7tiD",
+    "number": "2603",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "3rEeKuS9j1hhWncCeaCA9v",
+    "number": "2604",
+    "name": "Social rent home",
+    "area": 70.161
+   },
+   {
+    "guid": "3kWzLP8vLEbhLyhJWBv$WB",
+    "number": "2605",
+    "name": "Social rent home",
+    "area": 70.158
+   },
+   {
+    "guid": "0v4LKl7FL90gMFv5LYuc3c",
+    "number": "2606",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "2VZD0JNcXAX84Gs8PXlYKt",
+    "number": "2607",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "1RMThQlvv9hx13TnXB_Q6r",
+    "number": "2608",
+    "name": "Social rent home",
+    "area": 105.703
+   },
+   {
+    "guid": "2vLHPMKULCcQR0hLxA7I76",
+    "number": "2609",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "0zq4OqTnjA_P$$_IqV4Kbm",
+    "number": "2610",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "1UGEM4wTPFTu3uNFMA66df",
+    "number": "2611",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "0yjqC_VHP2zQcXvMNw5wde",
+    "number": "2612",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "16cJjEl5P9F88ZBh45fcii",
+    "number": "2613",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 24": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "3EGdnQvYDFHwQ_l7Vt3Lk_",
+    "number": "2701",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "3gJTaW0grDkvNd1OFDAGpu",
+    "number": "2702",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "02jihydavFUPdukQsChT58",
+    "number": "2703",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "0kqyYnyXr3SRiWNeUlzsZi",
+    "number": "2704",
+    "name": "Social rent home",
+    "area": 70.161
+   },
+   {
+    "guid": "2uxlEYj1P4wvHVEV8IAdQ_",
+    "number": "2705",
+    "name": "Social rent home",
+    "area": 70.158
+   },
+   {
+    "guid": "1N0gdyD550mwycO6akKein",
+    "number": "2706",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "3T47u5LGv18BAu3a_JdKzq",
+    "number": "2707",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "0sWoRN0VH1nuTuAjFEe5PB",
+    "number": "2708",
+    "name": "Social rent home",
+    "area": 105.703
+   },
+   {
+    "guid": "25U2jQdY9ByAV7ILIHRCiy",
+    "number": "2709",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "3mRj9m1TXDl9GxyPtcS9LG",
+    "number": "2710",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "2z$EAGOMz8O9hMPkXxKkMb",
+    "number": "2711",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "0SPYXa_GT0mABYBaguknve",
+    "number": "2712",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "3xNKMcswzCRxwXr1h3iXsB",
+    "number": "2713",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 25": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "2pOg$2uxD7TQ4krgCGjprx",
+    "number": "2801",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "3KooXeBFbEk9DiIJV39h3o",
+    "number": "2802",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "3Fnod3$6jBBfIWQ51YSZRZ",
+    "number": "2803",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "21nYX3LgTAtRMkTJiNG2cp",
+    "number": "2804",
+    "name": "Social rent home",
+    "area": 70.161
+   },
+   {
+    "guid": "1rENT$$vf8gO9RNfZOvBUN",
+    "number": "2805",
+    "name": "Social rent home",
+    "area": 70.158
+   },
+   {
+    "guid": "3e$OsSFurExRjjWj9ljrQI",
+    "number": "2806",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "1iPZbmxgn57PD0iOXhQ5wE",
+    "number": "2807",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "3ClJPU9N1B3fi1cR67j1Xc",
+    "number": "2808",
+    "name": "Social rent home",
+    "area": 105.703
+   },
+   {
+    "guid": "2CaLUgt6b2DvVkC2egwffT",
+    "number": "2809",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "33DgM$2k51g95KSO8UKiYN",
+    "number": "2810",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "1M9u5Sv2L9gQQKhIIT_rPj",
+    "number": "2811",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "2ewUVNzen4N88Y$cn_LCO8",
+    "number": "2812",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "3suovT9i98bws0jRzs7_hZ",
+    "number": "2813",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 26": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "1BgI$Zddz4UhTkayaWN6Ji",
+    "number": "2901",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "2f6SVaDsD9ngtvkM4UJc5k",
+    "number": "2902",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "1WEwq5f6f8iQC7L$xZy5kn",
+    "number": "2903",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "0AIVMebA1D1OalGzJn9fY5",
+    "number": "2904",
+    "name": "Social rent home",
+    "area": 70.161
+   },
+   {
+    "guid": "01egP6gLvDMRp4E$cmbcaJ",
+    "number": "2905",
+    "name": "Social rent home",
+    "area": 70.158
+   },
+   {
+    "guid": "36MSsf7a1Bth2lDPhezgla",
+    "number": "2906",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "1ABKqyJVH5_w5dj9ZdOH27",
+    "number": "2907",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "0P2llFa6L0DOiJ4pDUIgof",
+    "number": "2908",
+    "name": "Social rent home",
+    "area": 105.703
+   },
+   {
+    "guid": "0pioB5QYbA7BlGhmz986ex",
+    "number": "2909",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "0$cy7zO8X7DgcQ4ijHh7qV",
+    "number": "2910",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "3emxiEnm93DejVmvtOIlNc",
+    "number": "2911",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "2BZ2Abfi5BKP0NKoghxX5n",
+    "number": "2912",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "2Fhs0q4v95pArnU0yA0_rk",
+    "number": "2913",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Sky garden 3": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1333.539,
+  "rooms": [
+   {
+    "guid": "3Hg1Zt3ED5WOLmKJsCsgLC",
+    "number": "3001",
+    "name": "Sky garden",
+    "area": 106.741
+   },
+   {
+    "guid": "3wf5Gog7n5b8_GNAITf9An",
+    "number": "3002",
+    "name": "Sky garden",
+    "area": 974.132
+   },
+   {
+    "guid": "0kOIZUqL91B9dISjjZuJl2",
+    "number": "3003",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "1uZhH3uB12DhDJBXWX01YW",
+    "number": "3004",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "2ZRLFuTCHFyRQsxyH8pf9V",
+    "number": "3005",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "0mGVWCdyn7bQq966ei$9tr",
+    "number": "3006",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 27": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "0ekhORYiPBUfZOSqfPHm6X",
+    "number": "3101",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "36bUv8yb9CiufWPAgka970",
+    "number": "3102",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "3k2NGZkF19nPJnwWR93vca",
+    "number": "3103",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "1LQjDYger1ShH3Qyf06tQH",
+    "number": "3104",
+    "name": "Social rent home",
+    "area": 70.161
+   },
+   {
+    "guid": "0BJ45RRqDB9xu3BhMf5ajv",
+    "number": "3105",
+    "name": "Social rent home",
+    "area": 70.158
+   },
+   {
+    "guid": "2KogunGUXC6eoMjNILY4pk",
+    "number": "3106",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "2EeV$5PQT3aO5Fcbe6aLbS",
+    "number": "3107",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "1UhbYjcHPBsh6k3BQ211XC",
+    "number": "3108",
+    "name": "Social rent home",
+    "area": 105.703
+   },
+   {
+    "guid": "0k8I0GffjF$ezoYJgkxuio",
+    "number": "3109",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "0l$DMzK_j0fgX7pwsoM0Bc",
+    "number": "3110",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "0gdjuYzwb0OuXpdYA4b1_7",
+    "number": "3111",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "1N6LLtC$rD1Rj9CdqTnYqp",
+    "number": "3112",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "3fCZZpI1T1xwKleNXfyRSZ",
+    "number": "3113",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 28": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "06lAXO0pHD68Wp_9OHEvYC",
+    "number": "3201",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "3LfQe0gOzFiBLXusVshdHU",
+    "number": "3202",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "2jOWNQSzP5SvmXVHd1WmPA",
+    "number": "3203",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "0DNy_TXazC7QbA17jZkZjH",
+    "number": "3204",
+    "name": "Social rent home",
+    "area": 70.161
+   },
+   {
+    "guid": "0E8n7wUdn5tRfu5kCwexdY",
+    "number": "3205",
+    "name": "Social rent home",
+    "area": 70.158
+   },
+   {
+    "guid": "0RjpCVE8P0vAzoR8a_YJVJ",
+    "number": "3206",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "3JdlmHmX19CvnL$$SwNfZn",
+    "number": "3207",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "0DLAdmjln4NBv3JKp6YYYX",
+    "number": "3208",
+    "name": "Social rent home",
+    "area": 105.703
+   },
+   {
+    "guid": "3hEtKiYw9DduKMt3zr05zC",
+    "number": "3209",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "1zATjihcL0wQrfi6ecu6wM",
+    "number": "3210",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "3E6mEVJfL69f89Fr9H2zYP",
+    "number": "3211",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "1H_1_a0j5DkPyyyShCT64T",
+    "number": "3212",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "1MuVGmlIL31x$4xyY_LCHS",
+    "number": "3213",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 29": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "3WvePmemX7vvcA447fRo8a",
+    "number": "3301",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "36YVEvy1r1Ku0sFZAV5QVZ",
+    "number": "3302",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "0WqMSErrHCfQmbEkUkSjKQ",
+    "number": "3303",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "0ppqpp6_T8ChG9xQbWEaYD",
+    "number": "3304",
+    "name": "Social rent home",
+    "area": 70.161
+   },
+   {
+    "guid": "27WMTtvEn3XQjcDYGQH7za",
+    "number": "3305",
+    "name": "Social rent home",
+    "area": 70.158
+   },
+   {
+    "guid": "1NNU7knnTDJAocC8bbAzWg",
+    "number": "3306",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "0c8hTxyYH8VhuH$UmHyaxZ",
+    "number": "3307",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "11gWob56L5JfdwMAkinyj$",
+    "number": "3308",
+    "name": "Social rent home",
+    "area": 105.703
+   },
+   {
+    "guid": "2oXV3xepn0rhErMynXMiyh",
+    "number": "3309",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "0xCZSBNMv6XeSlGYr3DxnW",
+    "number": "3310",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "3Yb6Ee56zFkQZz047zdVe_",
+    "number": "3311",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "3pp8DbdxjFGA$tULGhCt15",
+    "number": "3312",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "3z$sfQraz5TQfGV4gvfd__",
+    "number": "3313",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 30": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "1$fr6QP3r9Q8F4Q6OM1juQ",
+    "number": "3401",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "1n1kOPN9L9cOFFrNGxEG55",
+    "number": "3402",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "3WGg2Md590mASoXUfqI_Hk",
+    "number": "3403",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "1vkFPilTn5UhxSDRsqlHLz",
+    "number": "3404",
+    "name": "Social rent home",
+    "area": 70.161
+   },
+   {
+    "guid": "2Sd$Y3XNb8I9J7gCOnzAl6",
+    "number": "3405",
+    "name": "Social rent home",
+    "area": 70.158
+   },
+   {
+    "guid": "3el2m3OerBu9oBuslOm464",
+    "number": "3406",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "09es0avzD9OglhOMPOxm9m",
+    "number": "3407",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "1Vn5lEpDTEe8lpn8upNSEB",
+    "number": "3408",
+    "name": "Social rent home",
+    "area": 105.703
+   },
+   {
+    "guid": "0jkprR12n6gQZsF6lK1_va",
+    "number": "3409",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "3cJuOsStz8997Ot7srNeNB",
+    "number": "3410",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "3fu4jqjPv0kgqMWPjYKtXh",
+    "number": "3411",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "2Ak_ANE7nAw9lKIHgVYIe9",
+    "number": "3412",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "3MZ8oLIS97LRNTnpgMPPxS",
+    "number": "3413",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 31": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "2IQUVy2nb6_u$5sAYO7ClE",
+    "number": "3501",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "0s5EX0USzEVAQIyCMnyMUJ",
+    "number": "3502",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "1qaj74PIT3PfknlXVSc063",
+    "number": "3503",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "2P2I0dxgX0gPXMaDUatKTV",
+    "number": "3504",
+    "name": "Social rent home",
+    "area": 70.161
+   },
+   {
+    "guid": "3dUCPenz587eFC7zY1Ptml",
+    "number": "3505",
+    "name": "Social rent home",
+    "area": 70.158
+   },
+   {
+    "guid": "2Usnd62hP3QRXPv$9rvM67",
+    "number": "3506",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "3lm9z$bS96Ker6VGDxxmoA",
+    "number": "3507",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "0Uey_qkNjBVxWIgIuZw7NY",
+    "number": "3508",
+    "name": "Social rent home",
+    "area": 105.703
+   },
+   {
+    "guid": "31JSC4EfXDohYKhZVJSVMi",
+    "number": "3509",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "22MkO19RX3Z9zxeYUDovZr",
+    "number": "3510",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "0Vvl$xVSn1Jx_GY2BcxgPj",
+    "number": "3511",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "34votaGnz3GgbfaCBnwwCC",
+    "number": "3512",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "3v2nTA8FP74wLBqIs6iZ2O",
+    "number": "3513",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 32": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "2Xk97wzqzFEevTUF1XDTsd",
+    "number": "3601",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "2uLIhE6hP5xfh1K6IHnw6W",
+    "number": "3602",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "1lji_5onjEZhgecJvW3Lb7",
+    "number": "3603",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "2fpjLnY3z3$9pjRRmnnAVh",
+    "number": "3604",
+    "name": "Social rent home",
+    "area": 70.161
+   },
+   {
+    "guid": "1gC5d2SEn8JOBr0Mys6wPp",
+    "number": "3605",
+    "name": "Social rent home",
+    "area": 70.158
+   },
+   {
+    "guid": "3mvSFJeEj7mOX7w4iKD4is",
+    "number": "3606",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "3p_7bwnqL6JuscvWt$Jo4w",
+    "number": "3607",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "2PAE1T8jr398q5HW4hNHLc",
+    "number": "3608",
+    "name": "Social rent home",
+    "area": 105.703
+   },
+   {
+    "guid": "3aaK5wrVH5P8fTksSGySc5",
+    "number": "3609",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "0LGeR_kg92MB$F5f70oLqu",
+    "number": "3610",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "0sSbLCC7n7lRYQXXBCW883",
+    "number": "3611",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "00QQ9af6jA8vIzSfdiLypE",
+    "number": "3612",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "3RkMdwmSf4RgurBWDN5xA5",
+    "number": "3613",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 33": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "24jr41_LfCIeevJgh$D_$w",
+    "number": "3701",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "2UGx4_z0X9WxfyDqR$DONl",
+    "number": "3702",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "0tOE0ytGL57hnoOiAdyI0K",
+    "number": "3703",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "1X2GwAHBDCjAmmppwpPT1H",
+    "number": "3704",
+    "name": "Social rent home",
+    "area": 70.161
+   },
+   {
+    "guid": "1yaAO6xF90Ge4O3VzEYlqf",
+    "number": "3705",
+    "name": "Social rent home",
+    "area": 70.158
+   },
+   {
+    "guid": "1ORxS_Ao9F$wtqwsNWMNh$",
+    "number": "3706",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "2WkxHIynf23x42FtmJXZ7H",
+    "number": "3707",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "1DM1$4LU5BmA$duc5ZvtUT",
+    "number": "3708",
+    "name": "Social rent home",
+    "area": 105.703
+   },
+   {
+    "guid": "1_mXNLqQL5qP6YvEmmJ6Mp",
+    "number": "3709",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "0lrZtXMYf7MOXTvN1LpF6g",
+    "number": "3710",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "0DpWoIPcf8EQfNwyEbjQxu",
+    "number": "3711",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "3j5aqJ2Q953uEsN9YBFV$S",
+    "number": "3712",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "2LbfuYqVv9$xpmbbQ9xt$f",
+    "number": "3713",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 34": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "3bzsJkMnrE1R3LXHf$XnIZ",
+    "number": "3801",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "1wlTPCYGz8yunMLf_d_kJL",
+    "number": "3802",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "1kSrZ0evbFsetAOweFNR7F",
+    "number": "3803",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "3OauGwngjE5RkwOD1Oat2G",
+    "number": "3804",
+    "name": "Social rent home",
+    "area": 70.161
+   },
+   {
+    "guid": "3Z7$Fy9vzCwOrFuPlVNW8S",
+    "number": "3805",
+    "name": "Social rent home",
+    "area": 70.158
+   },
+   {
+    "guid": "3gPCnJPorFO8fQxgZh3Pym",
+    "number": "3806",
+    "name": "Social rent home",
+    "area": 70.163
+   },
+   {
+    "guid": "1KEIXNeq50BOsR6f1f0lwL",
+    "number": "3807",
+    "name": "Social rent home",
+    "area": 105.69
+   },
+   {
+    "guid": "1Sz3vtI4z8Ju4OThvJUQrW",
+    "number": "3808",
+    "name": "Social rent home",
+    "area": 105.703
+   },
+   {
+    "guid": "0440EBNRn1xg5TN6idYXoU",
+    "number": "3809",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "2jYV5TxV5EzvCZKQ2xVyrK",
+    "number": "3810",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "38YX9TPjX8HfYXUFtDZ1Ci",
+    "number": "3811",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "0XruuCq$X5oeRBusa9yHIl",
+    "number": "3812",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "23nlqErOD7Cx6XKCL5U5sB",
+    "number": "3813",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Sky garden 4": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1333.539,
+  "rooms": [
+   {
+    "guid": "3eP8bzNODDKgPNEy5WcRIp",
+    "number": "3901",
+    "name": "Sky garden",
+    "area": 106.741
+   },
+   {
+    "guid": "3IoysnWsD7HA150UcDRA8m",
+    "number": "3902",
+    "name": "Sky garden",
+    "area": 974.132
+   },
+   {
+    "guid": "1sn$a1Arb8U8lr4fQC3SEh",
+    "number": "3903",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "0OJJjrVTHBcvdRKxUWbGuv",
+    "number": "3904",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "3IRy5ndyH07RQ$Fs2hy9E7",
+    "number": "3905",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "3FI2kgMbj0tgEZ1vBV2agl",
+    "number": "3906",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 35": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "2kVJAt7fbDB8ste1LVaYDJ",
+    "number": "4001",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "07T9QNk$5339DI0IA6_a46",
+    "number": "4002",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "2cbMPmCgz51hV8Fy$pVsTY",
+    "number": "4003",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "2Mj6JfWCTC_hocNcuuUnxv",
+    "number": "4004",
+    "name": "Market home",
+    "area": 70.161
+   },
+   {
+    "guid": "1ambGrhyjECxmZZdxRU1TR",
+    "number": "4005",
+    "name": "Market home",
+    "area": 70.158
+   },
+   {
+    "guid": "1CZHpJCGH4Yu7nLzG0A4e7",
+    "number": "4006",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "39i_HjwT98qAwhF$4_pNaq",
+    "number": "4007",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "0jH2a60DfAme_tuWOWEALz",
+    "number": "4008",
+    "name": "Market home",
+    "area": 105.703
+   },
+   {
+    "guid": "0RpM9H_IH9nuw8UgGhBKuh",
+    "number": "4009",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "100J9SskL2aAMtOHNzl3P7",
+    "number": "4010",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "0Ev7i6ZFD1cRa3zNoOeU70",
+    "number": "4011",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "3zScrCNoj5$RC63qqjzKYe",
+    "number": "4012",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "2ENAWIz7H5K9UNni36PoUS",
+    "number": "4013",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 36": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "0y4vRoJqjB4wf8R8bnX05f",
+    "number": "4101",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "0pW9m4V$LBOArShm9et6Eq",
+    "number": "4102",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "39dX_9jBLDPO5b4VZt4nb$",
+    "number": "4103",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "0B8MIcDnrAufNCHQ2m7xN5",
+    "number": "4104",
+    "name": "Market home",
+    "area": 70.161
+   },
+   {
+    "guid": "1iqlDWETD76AamxnhW5ucA",
+    "number": "4105",
+    "name": "Market home",
+    "area": 70.158
+   },
+   {
+    "guid": "2GT9cibBX3_vIOKinPnjsh",
+    "number": "4106",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "3afoovB4n2hQUix08N4cd8",
+    "number": "4107",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "2oYD1$rGLEluZ7HKPmrt_f",
+    "number": "4108",
+    "name": "Market home",
+    "area": 105.703
+   },
+   {
+    "guid": "0mn_JQc2v5VBK3bZKeDQEu",
+    "number": "4109",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "2WdmFa62L3RwVrCYxW3qXq",
+    "number": "4110",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "2h59ELIpv0_vlTZUE6u6rW",
+    "number": "4111",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "3lD2LGAwv1Oxmw2NKaOFON",
+    "number": "4112",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "0yaEqN0Br5dO5kzahD1bgc",
+    "number": "4113",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 37": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "01BI_$d5n8IRB8skKi5pGU",
+    "number": "4201",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "2r90PUw6vFLfMP4HYaUSjO",
+    "number": "4202",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "3Eo18$Lpn1NeE4vmR44QXt",
+    "number": "4203",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "1bVeHoEHjCdP$Vj3aYetrS",
+    "number": "4204",
+    "name": "Market home",
+    "area": 70.161
+   },
+   {
+    "guid": "0i9jndtDb9xPPYUA$VVml8",
+    "number": "4205",
+    "name": "Market home",
+    "area": 70.158
+   },
+   {
+    "guid": "1EG2luZIT1Du76BxdQuDEo",
+    "number": "4206",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "2sjU6V4BX9nAfRIH0sCg6B",
+    "number": "4207",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "0MPMGdnbnBYB4t$_w9_2Df",
+    "number": "4208",
+    "name": "Market home",
+    "area": 105.703
+   },
+   {
+    "guid": "2XrtDhyafESg$kx218hkux",
+    "number": "4209",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "1Rau9uj$P0fRxA8bDZbk92",
+    "number": "4210",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "1XB8KYMcv9Fe7McWMqNsEc",
+    "number": "4211",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "05ylZ78If2XQLVqFOPGHQp",
+    "number": "4212",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "1aQR4Z5CrE5AlLw3vd0IGK",
+    "number": "4213",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 38": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "05ApmHdmL5afp7jeIinGFk",
+    "number": "4301",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "3oBts6aBT8ZuIS5tmQUNm0",
+    "number": "4302",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "05oqCeFyf3UvL50RXXOzqL",
+    "number": "4303",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "39XjKe5yH1ZwH10n43R85V",
+    "number": "4304",
+    "name": "Market home",
+    "area": 70.161
+   },
+   {
+    "guid": "3J5DuMU3fCePNtAlcKmkLU",
+    "number": "4305",
+    "name": "Market home",
+    "area": 70.158
+   },
+   {
+    "guid": "0euHsVHJ97TRfulkHgSXwa",
+    "number": "4306",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "2wGDd9cnnFJBYz3jepQIMS",
+    "number": "4307",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "2qhco97or6Hx4paU5PI3Wg",
+    "number": "4308",
+    "name": "Market home",
+    "area": 105.703
+   },
+   {
+    "guid": "1sskmvR59ExB6ghEgyhZhQ",
+    "number": "4309",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "3yDl9RfU92a8WRBL1tno4N",
+    "number": "4310",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "00TqryaU5EMgofzKmK0RU6",
+    "number": "4311",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "2Z2g1byI5APxqbcnZ$_0y0",
+    "number": "4312",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "3$SFbujfL0Chfe2y4yFM62",
+    "number": "4313",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 39": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "3ZhAHCrBT9fQmZpCgmylQt",
+    "number": "4401",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "1Cv2b5iInCnPUwaQKVc1CH",
+    "number": "4402",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "2WAAJW2CP8bPJUKDTVDt6J",
+    "number": "4403",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "2lX0gWggr4ZAha0q4TbMno",
+    "number": "4404",
+    "name": "Market home",
+    "area": 70.161
+   },
+   {
+    "guid": "2cMywf6jXDHfu5apJ56VxC",
+    "number": "4405",
+    "name": "Market home",
+    "area": 70.158
+   },
+   {
+    "guid": "2ANn4qfsPBpQbHcDZsgSVM",
+    "number": "4406",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "24ByEUGj18BfS4OzOJVZQ8",
+    "number": "4407",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "3zHx1R$D18YwdkXYY4y7j1",
+    "number": "4408",
+    "name": "Market home",
+    "area": 105.703
+   },
+   {
+    "guid": "2d_kaE97nBZeX1B5pqnOhY",
+    "number": "4409",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "2bYJufUvT8PvHah2EgrM_Y",
+    "number": "4410",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "1nvzCOLY96s85YDNaOh_iV",
+    "number": "4411",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "3L50tmxW9Bmh8y6J48rMHg",
+    "number": "4412",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "17lGproBv7BQ8CQlWz6v1A",
+    "number": "4413",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 40": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "0KkfPlMS5E98HofI8NmXsB",
+    "number": "4501",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "1DDUKoE9n7MAhkC$JMOLp1",
+    "number": "4502",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "0DGir22Kj1R9VI2a8rJH4x",
+    "number": "4503",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "3s4mJDagj3oQ23sFUNEB$s",
+    "number": "4504",
+    "name": "Market home",
+    "area": 70.161
+   },
+   {
+    "guid": "1V3aYKs1n0SPgvROxKTnOh",
+    "number": "4505",
+    "name": "Market home",
+    "area": 70.158
+   },
+   {
+    "guid": "2wGum79CX8afrE4Cil$vbx",
+    "number": "4506",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "3hWKUJJv13YR$wWEtcIZaL",
+    "number": "4507",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "3jfqi4xkDBlfgVivOthOet",
+    "number": "4508",
+    "name": "Market home",
+    "area": 105.703
+   },
+   {
+    "guid": "2YI_6N3qT8QAq$nTdm3Vwe",
+    "number": "4509",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "2QHkKMtdn1VQruFsUmvIjn",
+    "number": "4510",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "3nyk1NSNn8QfPEcqChpdO0",
+    "number": "4511",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "17csr$pFDAE9sEtf1_JFxS",
+    "number": "4512",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "1nvNVl1wL2$PkutWDwfMoN",
+    "number": "4513",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 41": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "0APXOgoW54AxVdegm4bEXt",
+    "number": "4601",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "1Mr$J8LBzDOP_cSsXOu7HU",
+    "number": "4602",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "2pscdOccHBNwH18uP2TaZD",
+    "number": "4603",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "3G9cMk2i9D6QwMI7OeOo21",
+    "number": "4604",
+    "name": "Market home",
+    "area": 70.161
+   },
+   {
+    "guid": "1nmxY$KAHBjxYn3Tk8xG6u",
+    "number": "4605",
+    "name": "Market home",
+    "area": 70.158
+   },
+   {
+    "guid": "23nOeDgWL4FOFj0wnSfM7h",
+    "number": "4606",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "32Z$oOVyX36AMjyjravHAu",
+    "number": "4607",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "3KfhFVmE94g8rJJ4IQqusP",
+    "number": "4608",
+    "name": "Market home",
+    "area": 105.703
+   },
+   {
+    "guid": "33sQlyr7LAoPwwIkjxbedj",
+    "number": "4609",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "0dPnUfmvb84QMxWzJpALsh",
+    "number": "4610",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "1YtkCuPQbDWx9CJkP27F3j",
+    "number": "4611",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "00ncxjKnD0awBLeSxrgDs0",
+    "number": "4612",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "26KLZiKEn0uh76yckc51kD",
+    "number": "4613",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 42": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "1DTK5rgB1EnhjSF5ud1qNH",
+    "number": "4701",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "0mveRRdjrE_92ipjiSmrF3",
+    "number": "4702",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "0gXQrZv7vAWeq4TYg24mBW",
+    "number": "4703",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "0JREkzFWfB1AW2tdcqxu3g",
+    "number": "4704",
+    "name": "Market home",
+    "area": 70.161
+   },
+   {
+    "guid": "1TZC46C8X9wewe_7ZgoeYP",
+    "number": "4705",
+    "name": "Market home",
+    "area": 70.158
+   },
+   {
+    "guid": "3EoSScCpP0$wfgd7_WmUs6",
+    "number": "4706",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "1IgNGQmd96NQwvTN7vausN",
+    "number": "4707",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "2gz_ZErov4ahzw4wrf6b4c",
+    "number": "4708",
+    "name": "Market home",
+    "area": 105.703
+   },
+   {
+    "guid": "2ZraMndITCHejLqwU74O1I",
+    "number": "4709",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "20bFPGpI5CnQeq$HMoTqKM",
+    "number": "4710",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "0EF1Kogoj6v8BoWCThPgs9",
+    "number": "4711",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "0o7JoXN791Hg9wR4tpPqFd",
+    "number": "4712",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "0YJcIH2ZTDpAGFPG_YScAM",
+    "number": "4713",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Sky garden 5": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1333.539,
+  "rooms": [
+   {
+    "guid": "1mogs795nABQLB04VDj1it",
+    "number": "4801",
+    "name": "Sky garden",
+    "area": 106.741
+   },
+   {
+    "guid": "1GVw6OCHTCWAELfylMdNJK",
+    "number": "4802",
+    "name": "Sky garden",
+    "area": 974.132
+   },
+   {
+    "guid": "1niuMiWD91NQOzaYyHVg8r",
+    "number": "4803",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "0QEEoj5NT868FNAJqpZeOG",
+    "number": "4804",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "0lKv2EidP3dP3VJyZdd6Bo",
+    "number": "4805",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "1Dkzzy4KD7HQl249Hldyyh",
+    "number": "4806",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 43": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "3ZS3vjL8D4eBPTW0d2aCTI",
+    "number": "4901",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "2GWDZ3_VX4bhjGkbjx3$Lm",
+    "number": "4902",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "2px3ArxCD6Xx0Wf2BxN6ty",
+    "number": "4903",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "26h$otmLrENQdDpiZx51ev",
+    "number": "4904",
+    "name": "Market home",
+    "area": 70.161
+   },
+   {
+    "guid": "2rWw8wRin9l9WRLfATsecz",
+    "number": "4905",
+    "name": "Market home",
+    "area": 70.158
+   },
+   {
+    "guid": "3Vww8NWpP27PDrpHzJBYZH",
+    "number": "4906",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "1W6N7fbSf3thYqb8Uff4eW",
+    "number": "4907",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "3aTu$hetz13wUZ0k1TXHj$",
+    "number": "4908",
+    "name": "Market home",
+    "area": 105.703
+   },
+   {
+    "guid": "3F09Y_0_L83wZsoBluBLAb",
+    "number": "4909",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "3atTrOm6PFVgUeymmR51FO",
+    "number": "4910",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "04rSKyYLHELQpl2jxjvi4D",
+    "number": "4911",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "3U0j525N500eK6AsO0HV6O",
+    "number": "4912",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "2k5_qYqor4_xyxQZrjm6k3",
+    "number": "4913",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 44": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "0Z3o03kQz0hRQungFO9CpC",
+    "number": "5001",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "3lOKmZCBr25O59X8utA0Tl",
+    "number": "5002",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "2ocXyhiWL7exyHX8bMrZ99",
+    "number": "5003",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "2daveKV013GQZCcsppNKxU",
+    "number": "5004",
+    "name": "Market home",
+    "area": 70.161
+   },
+   {
+    "guid": "3BxgQ9EIf3ePtZ8O2CwTs8",
+    "number": "5005",
+    "name": "Market home",
+    "area": 70.158
+   },
+   {
+    "guid": "0PwY_YhBj0uQ$Ts1Ld$b2H",
+    "number": "5006",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "0cRGWfcT14VRJ7JFrELshP",
+    "number": "5007",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "2s8c8LVGD6C8FBY19TeDz0",
+    "number": "5008",
+    "name": "Market home",
+    "area": 105.703
+   },
+   {
+    "guid": "0RCz5O6Lr85vdsPg776qjo",
+    "number": "5009",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "0IQKOeA4j9zQ73awanZdm9",
+    "number": "5010",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "3i_XQj7oT3AOUFThz$StoJ",
+    "number": "5011",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "01sIIXUzn5OxoJsJkCRUQ4",
+    "number": "5012",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "1WX$ZHEj52ZxubyG0X2_uM",
+    "number": "5013",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 45": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "1FTcvPp6zBPOD3fnO7Eebp",
+    "number": "5101",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "38o0Mm_cP2eAAC5EeZkaX$",
+    "number": "5102",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "1xhcfkw1P9Kw6FxpKa5brA",
+    "number": "5103",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "0OOmicUsn7AA9WsvVx_KPO",
+    "number": "5104",
+    "name": "Market home",
+    "area": 70.161
+   },
+   {
+    "guid": "2mzXACLsT9JvNxMysQcxA_",
+    "number": "5105",
+    "name": "Market home",
+    "area": 70.158
+   },
+   {
+    "guid": "3Szo2DXMD6EBD6zQjglpXp",
+    "number": "5106",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "0z7WAXptD53O2LPEuNCC5S",
+    "number": "5107",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "3b583EsGbBXAMsSjJoFIdH",
+    "number": "5108",
+    "name": "Market home",
+    "area": 105.703
+   },
+   {
+    "guid": "3StCEIIA99VP2a$zWtJ0TC",
+    "number": "5109",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "15YbUZsVr5vwgO$gJme7Rk",
+    "number": "5110",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "1dpTXhVOr1xAohXBUZO0QH",
+    "number": "5111",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "3xyZDQo3XDOfhED4VoLr8$",
+    "number": "5112",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "2$sRkktZH1YO8EcYODYHty",
+    "number": "5113",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 46": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "0ZpY2ps79ArxImePDWakQB",
+    "number": "5201",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "1_1$z8r2bCevFsE6C1BsS6",
+    "number": "5202",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "0fX6_z9DL6gwPDmOm9rrkQ",
+    "number": "5203",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "2am$uPcqTFm9Z645DZdGUI",
+    "number": "5204",
+    "name": "Market home",
+    "area": 70.161
+   },
+   {
+    "guid": "3j3wGfim98j9Qtky8_cuOK",
+    "number": "5205",
+    "name": "Market home",
+    "area": 70.158
+   },
+   {
+    "guid": "3QF97Qa4bDa9m$_tRVIk9_",
+    "number": "5206",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "2xEmZNYjv4UAIVPaS2XOSZ",
+    "number": "5207",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "2x5Yc9X$901OiKQByn18xC",
+    "number": "5208",
+    "name": "Market home",
+    "area": 105.703
+   },
+   {
+    "guid": "35r1fvLDL4Q8RmsdUa6Foa",
+    "number": "5209",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "0CxE0HjanFdP4BleJAa5Bg",
+    "number": "5210",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "0K9pvm0rP6GhIASNzx9Pgj",
+    "number": "5211",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "2i7wd9OIrDv8Sk0gqesrT0",
+    "number": "5212",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "102XZFpofAYQ9OM04LgznR",
+    "number": "5213",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 47": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "0KlGeOaaz5whKCS$6vGCzc",
+    "number": "5301",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "1KwHPb5IL2v9LJOOvzVn_a",
+    "number": "5302",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "3FQmmkVPr93x$cl6Vv_n8d",
+    "number": "5303",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "2EHm6rKOn57R6KT1GI0yea",
+    "number": "5304",
+    "name": "Market home",
+    "area": 70.161
+   },
+   {
+    "guid": "1CDIzDXmb629fQNq4zrLRi",
+    "number": "5305",
+    "name": "Market home",
+    "area": 70.158
+   },
+   {
+    "guid": "31ZiP19zf5Pwd$izgiDSkh",
+    "number": "5306",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "0rwDEsnoP0geurs2nBjdci",
+    "number": "5307",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "2_j82jMPf8Tw9DKWcNIKDz",
+    "number": "5308",
+    "name": "Market home",
+    "area": 105.703
+   },
+   {
+    "guid": "37ar$iYjTBPxX4$5Uaeo5u",
+    "number": "5309",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "2$Sf__0wH1SOt2ICSwKOCM",
+    "number": "5310",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "1Wi4p3G0fAIPsVR9gNrVvA",
+    "number": "5311",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "0p8u2xQ1nC0fdiiRu$o7ie",
+    "number": "5312",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "3kwcYgljH85e_Hpf1BFWrD",
+    "number": "5313",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 48": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 1021.596,
+  "rooms": [
+   {
+    "guid": "2Jaa8HaZLD3xGWUTsEYPPV",
+    "number": "5401",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "0pDWWd5_j9FwrNKM4aWsEp",
+    "number": "5402",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "0BY1Ewrpf3L9tmnyKzgNlo",
+    "number": "5403",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "1cZgHFRZzBDQNa_nVG1Lzs",
+    "number": "5404",
+    "name": "Market home",
+    "area": 70.161
+   },
+   {
+    "guid": "25O2IAA8nDCx5BhdLEKiko",
+    "number": "5405",
+    "name": "Market home",
+    "area": 70.158
+   },
+   {
+    "guid": "0sZkz4jq19C8f7EXDSVz5b",
+    "number": "5406",
+    "name": "Market home",
+    "area": 70.163
+   },
+   {
+    "guid": "3HyBBAfmnDwPA9UU5nl41C",
+    "number": "5407",
+    "name": "Market home",
+    "area": 105.69
+   },
+   {
+    "guid": "3T0bl8s5T2uALriapBY$hd",
+    "number": "5408",
+    "name": "Market home",
+    "area": 105.703
+   },
+   {
+    "guid": "3qTulJaV10tx$77eCRE5o3",
+    "number": "5409",
+    "name": "Corridor",
+    "area": 65.512
+   },
+   {
+    "guid": "39yhb0Sx5BQhHZdv8beQVV",
+    "number": "5410",
+    "name": "Core",
+    "area": 70.267
+   },
+   {
+    "guid": "1amLoTHav7bgOdun5dJMYG",
+    "number": "5411",
+    "name": "Core",
+    "area": 56.068
+   },
+   {
+    "guid": "0f2xfdNpr4NPgkhK16T03Z",
+    "number": "5412",
+    "name": "Core",
+    "area": 70.264
+   },
+   {
+    "guid": "1G$3KVYAf2qxfQsFoEDG6I",
+    "number": "5413",
+    "name": "Core",
+    "area": 56.067
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Viewpoint": {
+  "ok": true,
+  "gross": 1488.03,
+  "rentable": 943.272,
+  "rooms": [
+   {
+    "guid": "2xAM0jA5DAUBIqGdUoRzcY",
+    "number": "5501",
+    "name": "Viewpoint",
+    "area": 943.272
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ }
+}
