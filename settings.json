@@ -6471,7 +6471,7 @@
    "overrides": "None",
    "pen_set": "Permit",
    "renovation": "Existing plan",
-   "visibility": "Architectural"
+   "visibility": "Survey"
   },
   "Structural results": {
    "layers": null,
@@ -6533,14 +6533,166 @@
   50,
   20
  ],
- "schedules": {},
+ "schedules": {
+  "doors-2": {
+   "classes": [
+    "IfcDoor"
+   ],
+   "fields": [
+    {
+     "label": "Mark",
+     "name": "Name",
+     "source": "attribute"
+    },
+    {
+     "label": "Status",
+     "name": "Status",
+     "pset": "Pset_DoorCommon",
+     "source": "property"
+    },
+    {
+     "label": "Width m",
+     "name": "width",
+     "source": "quantity"
+    },
+    {
+     "label": "Height m",
+     "name": "height",
+     "source": "quantity"
+    },
+    {
+     "label": "Count",
+     "name": "count",
+     "source": "quantity"
+    }
+   ],
+   "group_by": [
+    "attribute:Name",
+    "property:Pset_DoorCommon.Status",
+    "quantity:width",
+    "quantity:height"
+   ],
+   "name": "Doors",
+   "sort": [
+    {
+     "field": {
+      "name": "Name",
+      "source": "attribute"
+     }
+    }
+   ]
+  },
+  "room-areas": {
+   "classes": [
+    "IfcSpace"
+   ],
+   "fields": [
+    {
+     "label": "Level",
+     "name": "level",
+     "source": "info"
+    },
+    {
+     "label": "Room",
+     "name": "LongName",
+     "source": "attribute"
+    },
+    {
+     "label": "Area m²",
+     "name": "area",
+     "source": "quantity"
+    }
+   ],
+   "group_by": [
+    "info:level",
+    "attribute:LongName"
+   ],
+   "name": "Room areas",
+   "sort": [
+    {
+     "field": {
+      "name": "level",
+      "source": "info"
+     }
+    },
+    {
+     "field": {
+      "name": "LongName",
+      "source": "attribute"
+     }
+    }
+   ]
+  },
+  "windows-2": {
+   "classes": [
+    "IfcWindow"
+   ],
+   "fields": [
+    {
+     "label": "Mark",
+     "name": "Name",
+     "source": "attribute"
+    },
+    {
+     "label": "Status",
+     "name": "Status",
+     "pset": "Pset_WindowCommon",
+     "source": "property"
+    },
+    {
+     "label": "Width m",
+     "name": "width",
+     "source": "quantity"
+    },
+    {
+     "label": "Height m",
+     "name": "height",
+     "source": "quantity"
+    },
+    {
+     "label": "Count",
+     "name": "count",
+     "source": "quantity"
+    }
+   ],
+   "group_by": [
+    "attribute:Name",
+    "property:Pset_WindowCommon.Status",
+    "quantity:width",
+    "quantity:height"
+   ],
+   "name": "Windows",
+   "sort": [
+    {
+     "field": {
+      "name": "Name",
+      "source": "attribute"
+     }
+    }
+   ]
+  }
+ },
  "scope_boxes": {},
  "sea_level": 0.0,
  "selection_criteria": {},
  "selection_sets": {},
- "sheet_files": [],
+ "sheet_files": [
+  "d5bfde3da3b4f7fce7feabe7072878205133210f.png"
+ ],
  "sheet_paper": "A1",
- "sheet_purposes": {},
+ "sheet_purposes": {
+  "A-100": "Restored presentation",
+  "A-101": "Restored presentation",
+  "A-102": "Restored presentation",
+  "A-103": "Restored presentation",
+  "A-201": "Restored presentation",
+  "A-202": "Restored presentation",
+  "A-301": "Restored presentation",
+  "A-401": "Restored survey",
+  "A-402": "Restored renovation",
+  "A-501": "Restored presentation",
+  "A-601": "Restored presentation"
+ },
  "sheet_sets": {},
  "sketch_solver": "libslvs",
  "stair_arrow": "top",
@@ -6576,7 +6728,61 @@
  "view_depth": 0.5,
  "view_depth_levels": {},
  "view_filters": {},
- "visibility_sets": {},
+ "visibility_sets": {
+  "Architectural": {
+   "hidden_kinds": [
+    "plumbing",
+    "hvac",
+    "electrical"
+   ],
+   "rules": []
+  },
+  "Everything": {
+   "hidden_kinds": [],
+   "rules": []
+  },
+  "No furniture": {
+   "hidden_kinds": [
+    "furniture"
+   ],
+   "rules": []
+  },
+  "Structure only": {
+   "hidden_kinds": [
+    "doors",
+    "windows",
+    "furniture",
+    "plumbing",
+    "hvac",
+    "electrical",
+    "coverings",
+    "railings",
+    "rooms"
+   ],
+   "rules": [
+    {
+     "name": "Not load-bearing",
+     "then": {
+      "hide": true
+     },
+     "when": {
+      "op": "false",
+      "property": "LoadBearing"
+     }
+    }
+   ]
+  },
+  "Survey": {
+   "hidden_kinds": [
+    "rooms",
+    "furniture",
+    "plumbing",
+    "hvac",
+    "electrical"
+   ],
+   "rules": []
+  }
+ },
  "visual_scripts": {},
  "walkthroughs": {},
  "wall_profiles": {},
