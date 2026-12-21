@@ -1,1 +1,0 @@
-{"a":{"Description":"cold_water","FlowDirection":"SINK","GlobalId":"1ghOOzN0X9y9UvXSpKE_x6","Name":"Port 1","ObjectPlacement":{"a":{"PlacementRelTo":{"@a":"1Q5Gb884vCrOTHpvdA_spA/ObjectPlacement"},"RelativePlacement":{"@n":"e92b5eb99145a5a847ee7f517efe861a"}},"t":"IfcLocalPlacement"},"PredefinedType":"PIPE","SystemType":"DOMESTICCOLDWATER"},"t":"IfcDistributionPort"}
