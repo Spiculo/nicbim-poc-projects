@@ -67,6 +67,7 @@ def rotate(points, angle, cx=0.0, cy=0.0):
 # ---------------------------------------------------------------- the project
 
 DRAWING_TIMEOUT = 240  # seconds per drawing; a drawing that needs more is too heavy to keep
+PLACE_TIMEOUT = 900  # seconds per drawing when it goes on a sheet
 
 
 class Studio:
@@ -519,7 +520,15 @@ class Studio:
         if self.drawings()[drawing]["guid"] in placed:
             self.t("sheets.set_drawing", sheet=sheet, drawing=drawing, at=list(at), scale=scale)
         else:
-            self.t("sheets.place_drawing", sheet=sheet, drawing=drawing, at=list(at), scale=scale)
+            from kimbim import drawings as DR
+            DR.set_drawing_timeout(PLACE_TIMEOUT)  # placing generates the cropped drawing again
+            for attempt in range(3):  # the drawing worker can stop on a heavy drawing; a new one usually succeeds
+                try:
+                    self.t("sheets.place_drawing", sheet=sheet, drawing=drawing, at=list(at), scale=scale)
+                    break
+                except ToolError:
+                    if attempt == 2:
+                        raise
 
     def title_block(self, sheet, **fields):
         self.t("sheets.set_title_block", sheet=sheet, fields=fields)
