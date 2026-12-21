@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"1NYMDTbEH8HRgEJskZWO3G","RelatedObjects":[{"@o":"3ocIM6rpf0OBwU$l7lnVty"}],"RelatingMaterial":{"a":{"LayerSetName":"Pilaster 200","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":200.0,"Material":{"@n":"3e70ef46bd5632430ca8fb8164727e48"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

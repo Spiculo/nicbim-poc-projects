@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2_owWWkAbEIu1VlAYENXgd","RelatedObjects":[{"@o":"1gwjjfMz16kAKwhD6AlQlH"}],"RelatingMaterial":{"a":{"LayerSetName":"Bench 450","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":450.0,"Material":{"@n":"b624e75a95623fba90b34eef607cdba6"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

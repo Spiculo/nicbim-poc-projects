@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"0Ur0oRUfj2jO4r63BXZHX0","RelatedObjects":[{"@o":"3d2e8Wos9CpwcClocdZR__"}],"RelatingMaterial":{"a":{"LayerSetName":"Skylight 60","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":60.0,"Material":{"@n":"a0054e91059f015f3ca35c5b00159035"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

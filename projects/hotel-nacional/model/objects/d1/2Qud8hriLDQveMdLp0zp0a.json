@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2Qud8hriLDQveMdLp0zp0a","RelatedObjects":[{"@o":"1Ydzxsbe58Bx4aI07lvI2C"}],"RelatingMaterial":{"a":{"LayerSetName":"Shade sail 30","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":30.0,"Material":{"@n":"57b11cd0a27777e94bd9623290a060fd"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
