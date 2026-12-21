@@ -1,1 +1,0 @@
-{"a":{"OuterCurve":{"a":{"Points":{"a":{"CoordList":[[0.0,-150.0],[0.0,150.0],[17900.361784053417,150.0],[17900.361784053417,-150.0]]},"t":"IfcCartesianPointList2D"},"Segments":[{"@t":"IfcLineIndex","v":[1,2,3,4,1]}]},"t":"IfcIndexedPolyCurve"},"ProfileType":"AREA"},"t":"IfcArbitraryClosedProfileDef"}
