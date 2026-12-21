@@ -1,0 +1,923 @@
+{
+ "Basement": {
+  "ok": true,
+  "gross": 2519.493,
+  "rentable": 1234.474,
+  "rooms": [
+   {
+    "guid": "1GjWOkdAL1N9SJypi0CE4z",
+    "number": "101",
+    "name": "Bike store",
+    "area": 44.448
+   },
+   {
+    "guid": "2zfqKINJ51KQz2Wx96Uga7",
+    "number": "102",
+    "name": "Store",
+    "area": 54.807
+   },
+   {
+    "guid": "2heTZ7fEHAPPRKLqqkCcOt",
+    "number": "103",
+    "name": "Store",
+    "area": 44.449
+   },
+   {
+    "guid": "19xAMOWUr2VegDM1oM2mWO",
+    "number": "104",
+    "name": "Plant",
+    "area": 44.446
+   },
+   {
+    "guid": "0Nmz5JWn5EexC4Wu8s5$QB",
+    "number": "105",
+    "name": "Plant",
+    "area": 44.445
+   },
+   {
+    "guid": "1rvxbzsZTC0ApOhpqq9kBO",
+    "number": "106",
+    "name": "Store",
+    "area": 63.683
+   },
+   {
+    "guid": "1Xu1ve4rj8px108UnI4i$q",
+    "number": "107",
+    "name": "Workshop",
+    "area": 63.681
+   },
+   {
+    "guid": "2XZ4lTtvfFEgqZbfA419Eb",
+    "number": "108",
+    "name": "Store",
+    "area": 311.372
+   },
+   {
+    "guid": "1Tp5Ez5Kz8iADW69QQWb2C",
+    "number": "109",
+    "name": "Store",
+    "area": 311.385
+   },
+   {
+    "guid": "1CSFgU3Cj6AQ4lLWaP_MPH",
+    "number": "110",
+    "name": "Stair hall",
+    "area": 251.757
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Ground": {
+  "ok": true,
+  "gross": 2578.637,
+  "rentable": 1844.231,
+  "rooms": [
+   {
+    "guid": "3XGqad_p10pfjf2FRX2eeD",
+    "number": "301",
+    "name": "Library",
+    "area": 150.854
+   },
+   {
+    "guid": "3pBEhgd$n2NBkwB0g26sCL",
+    "number": "302",
+    "name": "Library",
+    "area": 78.791
+   },
+   {
+    "guid": "1oIh64Fy12HQRzZoR$H6nG",
+    "number": "303",
+    "name": "Reception",
+    "area": 78.794
+   },
+   {
+    "guid": "1PdPbzMkf0sPuygaj7lOja",
+    "number": "304",
+    "name": "Café",
+    "area": 78.794
+   },
+   {
+    "guid": "0bZJClNkv9SPMZ1EaPAGuR",
+    "number": "305",
+    "name": "Workshop",
+    "area": 78.791
+   },
+   {
+    "guid": "3s$EN4jWH9wvX85pgZCI8u",
+    "number": "306",
+    "name": "Exhibition",
+    "area": 21.378
+   },
+   {
+    "guid": "1TlbPnpwnAueXgre_nCs2l",
+    "number": "307",
+    "name": "Exhibition",
+    "area": 44.448
+   },
+   {
+    "guid": "0_hElxvAP8NfyEvWZJLeb1",
+    "number": "308",
+    "name": "Hall",
+    "area": 52.281
+   },
+   {
+    "guid": "1beLUlu3rCtA3kQPk1YhY4",
+    "number": "309",
+    "name": "Café",
+    "area": 44.449
+   },
+   {
+    "guid": "2LA0QsQ7D8aQXYwQR2Teku",
+    "number": "310",
+    "name": "Café",
+    "area": 21.375
+   },
+   {
+    "guid": "1VIpYUNMfDyA6Y6FG5OPJp",
+    "number": "311",
+    "name": "Study room",
+    "area": 21.376
+   },
+   {
+    "guid": "1kEHDx7nTCcuX_O$_FTacs",
+    "number": "312",
+    "name": "Study room",
+    "area": 44.446
+   },
+   {
+    "guid": "1nVp8IIHj0ewvhhUKNGq_7",
+    "number": "313",
+    "name": "Hall",
+    "area": 52.279
+   },
+   {
+    "guid": "1Fjrr8h$P5iwriLymp4iFg",
+    "number": "314",
+    "name": "Workshop",
+    "area": 44.445
+   },
+   {
+    "guid": "0NPX3o6bj8mQAWkBuHC10n",
+    "number": "315",
+    "name": "Workshop",
+    "area": 21.374
+   },
+   {
+    "guid": "2PdCaOgoH6YPhzSm8UZz98",
+    "number": "316",
+    "name": "Workshop",
+    "area": 41.889
+   },
+   {
+    "guid": "3fwjQKAyjFSgAYGel4is7s",
+    "number": "317",
+    "name": "Workshop",
+    "area": 61.156
+   },
+   {
+    "guid": "1c6iOosub1Ify95s0x9y9F",
+    "number": "318",
+    "name": "Workshop",
+    "area": 41.894
+   },
+   {
+    "guid": "38WWsjygz4tvgTdKyxdbNe",
+    "number": "319",
+    "name": "Courtyard",
+    "area": 17.478
+   },
+   {
+    "guid": "32utpmyEzAkvUnMTB83pdZ",
+    "number": "320",
+    "name": "Courtyard",
+    "area": 264.763
+   },
+   {
+    "guid": "0mPsxzTlr82BZfW0Bk9x3e",
+    "number": "321",
+    "name": "Stair hall",
+    "area": 251.757
+   },
+   {
+    "guid": "3EBYB9Vmj5ohrRAaRZC6fd",
+    "number": "322",
+    "name": "Corridor",
+    "area": 72.75
+   },
+   {
+    "guid": "2jEhyuWlH7ihScPofR51pA",
+    "number": "323",
+    "name": "Corridor",
+    "area": 92.965
+   },
+   {
+    "guid": "0Rth_Jr2v56RoBDTtrPTEf",
+    "number": "324",
+    "name": "Corridor",
+    "area": 92.979
+   },
+   {
+    "guid": "1yQlJGuN5A$w8X7KlxGbKk",
+    "number": "325",
+    "name": "Corridor",
+    "area": 72.725
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 1": {
+  "ok": true,
+  "gross": 2128.766,
+  "rentable": 1494.825,
+  "rooms": [
+   {
+    "guid": "1upO8dSHj1PwLdTs6cc5fV",
+    "number": "401",
+    "name": "Student room",
+    "area": 18.548
+   },
+   {
+    "guid": "1txEfhCXb2ZQwGlref8I$M",
+    "number": "402",
+    "name": "Student room",
+    "area": 18.733
+   },
+   {
+    "guid": "14nuUMfQzDIfmeoAjpXGIW",
+    "number": "403",
+    "name": "Student room",
+    "area": 18.84
+   },
+   {
+    "guid": "3jYsJdkxP6KuIVZ9Z2Xu3Z",
+    "number": "404",
+    "name": "Student room",
+    "area": 18.734
+   },
+   {
+    "guid": "19cP2YbhvF4vJaleqV56Od",
+    "number": "405",
+    "name": "Student room",
+    "area": 18.841
+   },
+   {
+    "guid": "3umxfhg3rEIBFOgnUr2cEW",
+    "number": "406",
+    "name": "Student room",
+    "area": 18.55
+   },
+   {
+    "guid": "0r1pZ9HvXFyBMsUzdVMP1i",
+    "number": "407",
+    "name": "Student room",
+    "area": 18.55
+   },
+   {
+    "guid": "0zVo5zT8LFmR9X1rmIpSPd",
+    "number": "408",
+    "name": "Student room",
+    "area": 18.843
+   },
+   {
+    "guid": "3B_T4ujLz9ixm05cCKRIG4",
+    "number": "409",
+    "name": "Student room",
+    "area": 18.735
+   },
+   {
+    "guid": "37JYXYUCf6r8Dip931FtRf",
+    "number": "410",
+    "name": "Student room",
+    "area": 18.842
+   },
+   {
+    "guid": "1K4WDi3vP2URtS78kSOUON",
+    "number": "411",
+    "name": "Student room",
+    "area": 18.736
+   },
+   {
+    "guid": "1fxYohRav8HQd4qcNdunK3",
+    "number": "412",
+    "name": "Student room",
+    "area": 18.548
+   },
+   {
+    "guid": "30bP3N60z8wxSg1fhXlK5x",
+    "number": "413",
+    "name": "Student room",
+    "area": 17.516
+   },
+   {
+    "guid": "0gaxOqslz2b9w7EGAVzdG6",
+    "number": "414",
+    "name": "Student room",
+    "area": 17.406
+   },
+   {
+    "guid": "3tY8K28ov70es5l6x7rcxO",
+    "number": "415",
+    "name": "Student room",
+    "area": 17.518
+   },
+   {
+    "guid": "2sBgZJmS12$8BXfbt0eGfD",
+    "number": "416",
+    "name": "Student room",
+    "area": 17.7
+   },
+   {
+    "guid": "3Gq2Y3sDbClh8g_BWf46Ie",
+    "number": "417",
+    "name": "Student room",
+    "area": 17.406
+   },
+   {
+    "guid": "3gbj$TkwPBBeaRqyveqjDn",
+    "number": "418",
+    "name": "Student room",
+    "area": 17.514
+   },
+   {
+    "guid": "1Bvw5RwpD53xjwF_OrrZvR",
+    "number": "419",
+    "name": "Student room",
+    "area": 17.405
+   },
+   {
+    "guid": "3LvfFqM$f5JB92Uh2BxNpU",
+    "number": "420",
+    "name": "Student room",
+    "area": 17.405
+   },
+   {
+    "guid": "17ymOaOqT2YhJshsDIOxAg",
+    "number": "421",
+    "name": "Student room",
+    "area": 17.515
+   },
+   {
+    "guid": "187X$RorT2CAZ4fO5MdT6m",
+    "number": "422",
+    "name": "Student room",
+    "area": 17.406
+   },
+   {
+    "guid": "0hhfmVTfb3Luu1YfCyFlkZ",
+    "number": "423",
+    "name": "Student room",
+    "area": 17.7
+   },
+   {
+    "guid": "1gup9$kEfCIxiyikrDEh2F",
+    "number": "424",
+    "name": "Student room",
+    "area": 17.52
+   },
+   {
+    "guid": "00eFOqUsDANOJCc9sF9eTz",
+    "number": "425",
+    "name": "Student room",
+    "area": 17.408
+   },
+   {
+    "guid": "1B6Xz7mAbDUv5uIiTYr7Dk",
+    "number": "426",
+    "name": "Student room",
+    "area": 17.518
+   },
+   {
+    "guid": "1ZXmDIiunApfpaOx$mEe89",
+    "number": "427",
+    "name": "Shared kitchen",
+    "area": 82.179
+   },
+   {
+    "guid": "3Z6o2CvQbEvOsuEDRYC4H9",
+    "number": "428",
+    "name": "Common room",
+    "area": 82.173
+   },
+   {
+    "guid": "0Bc6qsAjL1TeR_UR6irAIF",
+    "number": "429",
+    "name": "Shared kitchen",
+    "area": 82.183
+   },
+   {
+    "guid": "0VHxXGEvj03fpx5WmHyc4n",
+    "number": "430",
+    "name": "Common room",
+    "area": 82.179
+   },
+   {
+    "guid": "0qqhQUiqH1iPpiqrSCwWe9",
+    "number": "431",
+    "name": "Study room",
+    "area": 56.751
+   },
+   {
+    "guid": "2a0vKLfAnAXhSS_5nuktPI",
+    "number": "432",
+    "name": "Laundry",
+    "area": 56.751
+   },
+   {
+    "guid": "0ehrQtLEv4XAZQt4uKbImQ",
+    "number": "433",
+    "name": "Stair hall",
+    "area": 251.757
+   },
+   {
+    "guid": "1pxIOHqbvDrfSCcOuFSDU9",
+    "number": "434",
+    "name": "Corridor",
+    "area": 72.75
+   },
+   {
+    "guid": "1RZhWiNGH0twsQb8twLRTe",
+    "number": "435",
+    "name": "Corridor",
+    "area": 92.965
+   },
+   {
+    "guid": "0HR2YjrKLCyvyzQRcOjcPE",
+    "number": "436",
+    "name": "Corridor",
+    "area": 92.979
+   },
+   {
+    "guid": "1Z8ajXpQz8Fu4Q7cWwl05K",
+    "number": "437",
+    "name": "Corridor",
+    "area": 72.725
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 2": {
+  "ok": true,
+  "gross": 2060.556,
+  "rentable": 1494.825,
+  "rooms": [
+   {
+    "guid": "38DvOJ7QfBZ84pS2FrCvOK",
+    "number": "501",
+    "name": "Student room",
+    "area": 18.548
+   },
+   {
+    "guid": "1rYs21nCP9FRu2CzZ$Xp_B",
+    "number": "502",
+    "name": "Student room",
+    "area": 18.733
+   },
+   {
+    "guid": "3PpGlJqtrEJu2ev$4fI8Cl",
+    "number": "503",
+    "name": "Student room",
+    "area": 18.84
+   },
+   {
+    "guid": "2E2b_f_Dr3kuoNBVxIY_ww",
+    "number": "504",
+    "name": "Student room",
+    "area": 18.734
+   },
+   {
+    "guid": "1YAA4hvSP8tPGEAsXgIIcQ",
+    "number": "505",
+    "name": "Student room",
+    "area": 18.841
+   },
+   {
+    "guid": "0kXxIMfjjFquY$Pqx29We9",
+    "number": "506",
+    "name": "Student room",
+    "area": 18.55
+   },
+   {
+    "guid": "2kcTukfob3pQadBXQl5cNh",
+    "number": "507",
+    "name": "Student room",
+    "area": 18.55
+   },
+   {
+    "guid": "3g2UPpUBr1ruqI8lu62yT6",
+    "number": "508",
+    "name": "Student room",
+    "area": 18.843
+   },
+   {
+    "guid": "3tP$0Hob57nvhLhUig3b8_",
+    "number": "509",
+    "name": "Student room",
+    "area": 18.735
+   },
+   {
+    "guid": "0rvxpuSAj16xyTH6zntoT1",
+    "number": "510",
+    "name": "Student room",
+    "area": 18.842
+   },
+   {
+    "guid": "0LhXmb4uD8jeiZdDIjWgzA",
+    "number": "511",
+    "name": "Student room",
+    "area": 18.736
+   },
+   {
+    "guid": "1EPAU2h3X30RigcHWKXyIP",
+    "number": "512",
+    "name": "Student room",
+    "area": 18.548
+   },
+   {
+    "guid": "2XxblJq3n9jvxWGTdRw579",
+    "number": "513",
+    "name": "Student room",
+    "area": 17.516
+   },
+   {
+    "guid": "1ZjKEA4l95xvGdydaAyAfJ",
+    "number": "514",
+    "name": "Student room",
+    "area": 17.406
+   },
+   {
+    "guid": "0HJWUwpq54HB8gxeW5lrjr",
+    "number": "515",
+    "name": "Student room",
+    "area": 17.518
+   },
+   {
+    "guid": "1U_9GQ6xX6DxkoAAi9kEzd",
+    "number": "516",
+    "name": "Student room",
+    "area": 17.7
+   },
+   {
+    "guid": "1KnZD7e2f9qQ3Hk74YQe6H",
+    "number": "517",
+    "name": "Student room",
+    "area": 17.406
+   },
+   {
+    "guid": "1NYE7NAWP3Ffsoawvmett7",
+    "number": "518",
+    "name": "Student room",
+    "area": 17.514
+   },
+   {
+    "guid": "0wuzBq$EH2NwBlgfKkV5HZ",
+    "number": "519",
+    "name": "Student room",
+    "area": 17.405
+   },
+   {
+    "guid": "3$Nd2zfIf1CeD1ZW8RfCR3",
+    "number": "520",
+    "name": "Student room",
+    "area": 17.405
+   },
+   {
+    "guid": "2zwpJsUvP7Qgp$k8yM7fZQ",
+    "number": "521",
+    "name": "Student room",
+    "area": 17.515
+   },
+   {
+    "guid": "1x6EopqVL0TfN7tSQzxatv",
+    "number": "522",
+    "name": "Student room",
+    "area": 17.406
+   },
+   {
+    "guid": "1j3NqZCunFW9BwyZ8sX3au",
+    "number": "523",
+    "name": "Student room",
+    "area": 17.7
+   },
+   {
+    "guid": "0RwAEqU_58ygySWA$nYZCk",
+    "number": "524",
+    "name": "Student room",
+    "area": 17.52
+   },
+   {
+    "guid": "0RoVd1KRT7GQvomrJPdEnw",
+    "number": "525",
+    "name": "Student room",
+    "area": 17.408
+   },
+   {
+    "guid": "28M4j9GEDE98AixZgA8w7F",
+    "number": "526",
+    "name": "Student room",
+    "area": 17.518
+   },
+   {
+    "guid": "19Zg3s$lfBpxDhssnI51a_",
+    "number": "527",
+    "name": "Shared kitchen",
+    "area": 82.179
+   },
+   {
+    "guid": "3tGeOYPfD3E9Bl$y8am3L3",
+    "number": "528",
+    "name": "Common room",
+    "area": 82.173
+   },
+   {
+    "guid": "1zHWSavKrBuOAP62_tIkV8",
+    "number": "529",
+    "name": "Shared kitchen",
+    "area": 82.183
+   },
+   {
+    "guid": "0sgEpNvbb4ivAcojyL8Ynl",
+    "number": "530",
+    "name": "Common room",
+    "area": 82.179
+   },
+   {
+    "guid": "1f$kzx55X0guV7hQ1ixK6q",
+    "number": "531",
+    "name": "Study room",
+    "area": 56.751
+   },
+   {
+    "guid": "2yiuershDBtelvNmlGC60c",
+    "number": "532",
+    "name": "Common room",
+    "area": 56.751
+   },
+   {
+    "guid": "3mPhmRiVH9egBQ7e83eQh2",
+    "number": "533",
+    "name": "Stair hall",
+    "area": 251.757
+   },
+   {
+    "guid": "1yv7PC2F10zwb2YZJGjfD_",
+    "number": "534",
+    "name": "Corridor",
+    "area": 72.75
+   },
+   {
+    "guid": "35V70VOMT4ShUnepW1EXDQ",
+    "number": "535",
+    "name": "Corridor",
+    "area": 92.965
+   },
+   {
+    "guid": "2MrhKHS0X48870Hhis$IzO",
+    "number": "536",
+    "name": "Corridor",
+    "area": 92.979
+   },
+   {
+    "guid": "1v7b6XNNDCOxZNOC2CoV5V",
+    "number": "537",
+    "name": "Corridor",
+    "area": 72.725
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 3": {
+  "ok": true,
+  "gross": 2082.844,
+  "rentable": 1531.735,
+  "rooms": [
+   {
+    "guid": "2BcGvosQX74wol_8bhTiZy",
+    "number": "601",
+    "name": "Studio flat",
+    "area": 19.303
+   },
+   {
+    "guid": "1wWmIzR0j0p8vnP857jtZn",
+    "number": "602",
+    "name": "Studio flat",
+    "area": 19.499
+   },
+   {
+    "guid": "32j5bxpbn3jOXlWVyPVj_1",
+    "number": "603",
+    "name": "Studio flat",
+    "area": 19.607
+   },
+   {
+    "guid": "10TyY109n9dvp5GfPDqbCn",
+    "number": "604",
+    "name": "Studio flat",
+    "area": 19.499
+   },
+   {
+    "guid": "1h1UL4YVf4zAAlhVRqcYhs",
+    "number": "605",
+    "name": "Studio flat",
+    "area": 19.608
+   },
+   {
+    "guid": "1YQaPGvy93XhnV2rywTVdz",
+    "number": "606",
+    "name": "Studio flat",
+    "area": 19.302
+   },
+   {
+    "guid": "3_vw4kIjPCSwcYjbylVxEB",
+    "number": "607",
+    "name": "Studio flat",
+    "area": 19.305
+   },
+   {
+    "guid": "2ndF2zDUL2Ox_RsXse600W",
+    "number": "608",
+    "name": "Studio flat",
+    "area": 19.608
+   },
+   {
+    "guid": "0QEb1Xe0PE9AHAJ9gYfvz3",
+    "number": "609",
+    "name": "Studio flat",
+    "area": 19.497
+   },
+   {
+    "guid": "1FAtD8vE98cwS_GlX3azWV",
+    "number": "610",
+    "name": "Studio flat",
+    "area": 19.607
+   },
+   {
+    "guid": "0$gyNd2Vn41xFgm1UeSJsX",
+    "number": "611",
+    "name": "Studio flat",
+    "area": 19.498
+   },
+   {
+    "guid": "1H1lnv28P6mPN4O6FQS8Ep",
+    "number": "612",
+    "name": "Studio flat",
+    "area": 19.305
+   },
+   {
+    "guid": "27HHDFKm9AlvxbQtj7j2cV",
+    "number": "613",
+    "name": "Studio flat",
+    "area": 18.239
+   },
+   {
+    "guid": "3MCpDQma19QxuFaQZYtw31",
+    "number": "614",
+    "name": "Studio flat",
+    "area": 18.128
+   },
+   {
+    "guid": "0GzoWhTuvEFwILJuwBUUpV",
+    "number": "615",
+    "name": "Studio flat",
+    "area": 18.237
+   },
+   {
+    "guid": "0d4_S$yEr2Mx5evWdLai4j",
+    "number": "616",
+    "name": "Studio flat",
+    "area": 18.431
+   },
+   {
+    "guid": "1TaISSYErCT9M8Llf_r8fR",
+    "number": "617",
+    "name": "Studio flat",
+    "area": 18.129
+   },
+   {
+    "guid": "1d3XaVKaXCO9gRiQHyNnR4",
+    "number": "618",
+    "name": "Studio flat",
+    "area": 18.234
+   },
+   {
+    "guid": "2dq4J7qtz3mBEH1B6f5S8h",
+    "number": "619",
+    "name": "Studio flat",
+    "area": 18.126
+   },
+   {
+    "guid": "3ZXpgJQJHDghOznPpUKTr2",
+    "number": "620",
+    "name": "Studio flat",
+    "area": 18.128
+   },
+   {
+    "guid": "1hQvOmHTbAyAJbknKm5JhB",
+    "number": "621",
+    "name": "Studio flat",
+    "area": 18.237
+   },
+   {
+    "guid": "0aGEbVG8PCcfFZGQDulkyj",
+    "number": "622",
+    "name": "Studio flat",
+    "area": 18.13
+   },
+   {
+    "guid": "1Ky95U_H17DerZkPfbZu5N",
+    "number": "623",
+    "name": "Studio flat",
+    "area": 18.432
+   },
+   {
+    "guid": "0zzquyUybEsOxQUFcnPtRk",
+    "number": "624",
+    "name": "Studio flat",
+    "area": 18.237
+   },
+   {
+    "guid": "1l4GeMmrH9Rxt5zfOtPIWi",
+    "number": "625",
+    "name": "Studio flat",
+    "area": 18.129
+   },
+   {
+    "guid": "20ROSguHT0ovAXwAJbYWaA",
+    "number": "626",
+    "name": "Studio flat",
+    "area": 18.239
+   },
+   {
+    "guid": "3wuL0E5wf9FAW7_FneICPL",
+    "number": "627",
+    "name": "Shared kitchen",
+    "area": 85.627
+   },
+   {
+    "guid": "0yJATkuijAFeRAuMXydhp8",
+    "number": "628",
+    "name": "Common room",
+    "area": 85.621
+   },
+   {
+    "guid": "2ZAi$hppj9KRMoNsf1b0I3",
+    "number": "629",
+    "name": "Shared kitchen",
+    "area": 85.625
+   },
+   {
+    "guid": "1UkmRUSPfETA29KVAR4t$i",
+    "number": "630",
+    "name": "Common room",
+    "area": 85.62
+   },
+   {
+    "guid": "2_DUdeKWD6cQw10r5KHzoi",
+    "number": "631",
+    "name": "Common room",
+    "area": 58.684
+   },
+   {
+    "guid": "2F7yWI_YT57xRe35Fjcya$",
+    "number": "632",
+    "name": "Laundry",
+    "area": 58.69
+   },
+   {
+    "guid": "2g_wVx6an6UAS$Odwwqggg",
+    "number": "633",
+    "name": "Stair hall",
+    "area": 251.757
+   },
+   {
+    "guid": "3ESqemcB94HuprMNzbh$BD",
+    "number": "634",
+    "name": "Corridor",
+    "area": 72.75
+   },
+   {
+    "guid": "3pMjzQEnj5uv06i2givtAQ",
+    "number": "635",
+    "name": "Corridor",
+    "area": 92.965
+   },
+   {
+    "guid": "1yr4ThocT69QV2OqDy8l8H",
+    "number": "636",
+    "name": "Corridor",
+    "area": 92.979
+   },
+   {
+    "guid": "2oyoKhyLn4sPeBxO3RJL1Q",
+    "number": "637",
+    "name": "Corridor",
+    "area": 72.725
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ }
+}
