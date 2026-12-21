@@ -6524,14 +6524,145 @@
   50,
   20
  ],
- "schedules": {},
+ "schedules": {
+  "homes-per-floor": {
+   "classes": [
+    "IfcSpace"
+   ],
+   "fields": [
+    {
+     "label": "Level",
+     "name": "level",
+     "source": "info"
+    },
+    {
+     "label": "Homes",
+     "name": "LongName",
+     "source": "attribute"
+    },
+    {
+     "label": "Count",
+     "name": "count",
+     "source": "quantity"
+    },
+    {
+     "label": "Area m²",
+     "name": "area",
+     "source": "quantity"
+    }
+   ],
+   "filters": {
+    "op": "and",
+    "rules": [
+     {
+      "field": {
+       "name": "LongName",
+       "source": "attribute"
+      },
+      "op": "ends_with",
+      "value": "home"
+     }
+    ]
+   },
+   "group_by": [
+    "info:level",
+    "attribute:LongName"
+   ],
+   "name": "Homes per floor",
+   "sort": [
+    {
+     "field": {
+      "name": "level",
+      "source": "info"
+     }
+    }
+   ]
+  },
+  "shared-rooms": {
+   "classes": [
+    "IfcSpace"
+   ],
+   "fields": [
+    {
+     "label": "Room",
+     "name": "LongName",
+     "source": "attribute"
+    },
+    {
+     "label": "Count",
+     "name": "count",
+     "source": "quantity"
+    },
+    {
+     "label": "Area m²",
+     "name": "area",
+     "source": "quantity"
+    }
+   ],
+   "filters": {
+    "op": "and",
+    "rules": [
+     {
+      "field": {
+       "name": "LongName",
+       "source": "attribute"
+      },
+      "op": "not_contains",
+      "value": "home"
+     },
+     {
+      "field": {
+       "name": "LongName",
+       "source": "attribute"
+      },
+      "op": "ne",
+      "value": "Corridor"
+     },
+     {
+      "field": {
+       "name": "LongName",
+       "source": "attribute"
+      },
+      "op": "ne",
+      "value": "Core"
+     }
+    ]
+   },
+   "group_by": [
+    "attribute:LongName"
+   ],
+   "name": "Shared rooms",
+   "sort": [
+    {
+     "field": {
+      "name": "LongName",
+      "source": "attribute"
+     }
+    }
+   ]
+  }
+ },
  "scope_boxes": {},
  "sea_level": 0.0,
  "selection_criteria": {},
  "selection_sets": {},
- "sheet_files": [],
+ "sheet_files": [
+  "925a0e87a73f98d52efcac62055a07adccaa1b83.png"
+ ],
  "sheet_paper": "A1",
- "sheet_purposes": {},
+ "sheet_purposes": {
+  "A-100": "Ceibo presentation",
+  "A-101": "Ceibo presentation",
+  "A-102": "Ceibo presentation",
+  "A-103": "Ceibo presentation",
+  "A-104": "Ceibo presentation",
+  "A-105": "Ceibo presentation",
+  "A-201": "Ceibo presentation",
+  "A-301": "Ceibo presentation",
+  "A-302": "Ceibo presentation",
+  "A-501": "Ceibo presentation",
+  "A-601": "Ceibo presentation"
+ },
  "sheet_sets": {},
  "sketch_solver": "libslvs",
  "stair_arrow": "top",
