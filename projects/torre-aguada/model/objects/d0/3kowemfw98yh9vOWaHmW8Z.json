@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3kowemfw98yh9vOWaHmW8Z","RelatedObjects":[{"@o":"1PfBd3w3v5NAGh4SwxTgHQ"}],"RelatingMaterial":{"a":{"LayerSetName":"Transfer 1500","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":1500.0,"Material":{"@n":"df737322abee5a2f52e31aaa6191afd5"},"Priority":80},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

@@ -1,0 +1,1 @@
+{"e":{"a":{"Name":"Context","Side":"BOTH","Styles":[{"a":{"ReflectanceMethod":"MATT","SpecularHighlight":{"@t":"IfcSpecularRoughness","v":1.0},"SurfaceColour":{"a":{"Blue":0.8549019607843137,"Green":0.8784313725490196,"Red":0.8862745098039215},"t":"IfcColourRgb"},"Transparency":0.0},"t":"IfcSurfaceStyleRendering"}]},"t":"IfcSurfaceStyle"},"n":1}

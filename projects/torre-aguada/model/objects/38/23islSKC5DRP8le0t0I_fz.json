@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"23islSKC5DRP8le0t0I_fz","RelatedObjects":[{"@o":"2mm69xSIbEPOmhz04k7RjW"}],"RelatingMaterial":{"a":{"LayerSetName":"Screen 60","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":60.0,"Material":{"@n":"d901e7fdc497772dd1e37ddfbbe07414"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

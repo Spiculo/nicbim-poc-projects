@@ -1,0 +1,1 @@
+{"a":{"PlacementRelTo":{"@n":"8c20eac43b4bc6337b5deb4c421a8edc"},"RelativePlacement":{"a":{"Axis":{"@n":"b1b61c9e46041aa3fcc09951819ace83"},"Location":{"a":{"Coordinates":[0.0,1.7763568394002505e-12,0.0]},"t":"IfcCartesianPoint"},"RefDirection":{"@n":"a27e8ba535e178d966a30e2bce1ca0f3"}},"t":"IfcAxis2Placement3D"}},"t":"IfcLocalPlacement"}

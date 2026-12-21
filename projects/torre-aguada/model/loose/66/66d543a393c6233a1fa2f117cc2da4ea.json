@@ -1,0 +1,1 @@
+{"e":{"a":{"Name":"Night blue","Side":"BOTH","Styles":[{"a":{"ReflectanceMethod":"MATT","SpecularHighlight":{"@t":"IfcSpecularRoughness","v":0.8},"SurfaceColour":{"a":{"Blue":0.26666666666666666,"Green":0.16470588235294117,"Red":0.12156862745098039},"t":"IfcColourRgb"},"Transparency":0.0},"t":"IfcSurfaceStyleRendering"}]},"t":"IfcSurfaceStyle"},"n":1}
