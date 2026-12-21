@@ -62,7 +62,7 @@ projects/                one folder per project
 | [B. Bahía Capurro, "Bay baths"](projects/bahia-capurro/README.md) | `bahia-capurro` | local (P19, Q10) | `concept-v1` released |
 | [C. Estación Central, "The station returns"](projects/estacion-central/README.md) | `estacion-central` | local (P19, Q10) | `concept-v1` released |
 | [E. Hotel Nacional, "Open house"](projects/hotel-nacional/README.md) | `hotel-nacional` | local (P19, Q10) | `concept-v1` released |
-| D. Torre Aguada | `torre-aguada` | — | Planned |
+| [D. Torre Aguada, "Vertical neighbourhood"](projects/torre-aguada/README.md) | `torre-aguada` | local (P19, Q10) | `concept-v1` released |
 
 Add a project: [projects/README.md](projects/README.md).
 

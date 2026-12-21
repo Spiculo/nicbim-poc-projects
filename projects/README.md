@@ -12,6 +12,7 @@ One folder per project. Each folder is its own scope: a commit changes one proje
 | [A. Plaza Independencia, "A plaza of shade"](plaza-independencia/README.md) | `plaza-independencia` | local (P19, Q10) | `plaza-independencia/concept-v1` | Concept design released |
 | [B. Bahía Capurro, "Bay baths"](bahia-capurro/README.md) | `bahia-capurro` | local (P19, Q10) | `bahia-capurro/concept-v1` | Concept design released |
 | [E. Hotel Nacional, "Open house"](hotel-nacional/README.md) | `hotel-nacional` | local (P19, Q10) | `hotel-nacional/concept-v1` | Concept design released |
+| [D. Torre Aguada, "Vertical neighbourhood"](torre-aguada/README.md) | `torre-aguada` | local (P19, Q10) | `torre-aguada/concept-v1` | Concept design released |
 
 ## Folder layout
 
