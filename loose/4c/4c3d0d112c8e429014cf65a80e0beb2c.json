@@ -1,0 +1,1 @@
+{"e":{"a":{"Name":"Bougainvillea","Side":"BOTH","Styles":[{"a":{"ReflectanceMethod":"MATT","SpecularHighlight":{"@t":"IfcSpecularRoughness","v":0.95},"SurfaceColour":{"a":{"Blue":0.41568627450980394,"Green":0.18823529411764706,"Red":0.6901960784313725},"t":"IfcColourRgb"},"Transparency":0.0},"t":"IfcSurfaceStyleRendering"}]},"t":"IfcSurfaceStyle"},"n":1}

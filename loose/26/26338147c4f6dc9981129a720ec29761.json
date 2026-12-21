@@ -1,0 +1,1 @@
+{"e":{"a":{"Name":"Stucco shade","Side":"BOTH","Styles":[{"a":{"ReflectanceMethod":"MATT","SpecularHighlight":{"@t":"IfcSpecularRoughness","v":0.95},"SurfaceColour":{"a":{"Blue":0.6235294117647059,"Green":0.7333333333333333,"Red":0.788235294117647},"t":"IfcColourRgb"},"Transparency":0.0},"t":"IfcSurfaceStyleRendering"}]},"t":"IfcSurfaceStyle"},"n":1}

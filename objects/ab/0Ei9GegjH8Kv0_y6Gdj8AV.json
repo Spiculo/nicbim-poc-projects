@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"0Ei9GegjH8Kv0_y6Gdj8AV","RelatedObjects":[{"@o":"09CyUuG3TCEgoRIvFSeCJq"}],"RelatingMaterial":{"a":{"LayerSetName":"Counter 1000","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":1000.0,"Material":{"@n":"b624e75a95623fba90b34eef607cdba6"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

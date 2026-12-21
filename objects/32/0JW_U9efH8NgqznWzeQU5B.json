@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"0JW_U9efH8NgqznWzeQU5B","HasProperties":[{"a":{"Name":"Bulges","NominalValue":{"@t":"IfcLabel","v":"[]"}},"t":"IfcPropertySingleValue"},{"a":{"Name":"Points","NominalValue":{"@t":"IfcLabel","v":"[[-27.429356,320.0],[79.999672,320.0],[10.74,294.16],[6.76,292.67]]"}},"t":"IfcPropertySingleValue"}],"Name":"KIMBIM_Slab"},"t":"IfcPropertySet"}

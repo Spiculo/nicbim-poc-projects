@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"1XOB6s1_zAFP88$FdXHvv0","RelatedObjects":[{"@o":"1ITYUe_Pr0_flMIHTpZ1O_"}],"RelatingMaterial":{"a":{"LayerSetName":"Iron balcony 150","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":150.0,"Material":{"@n":"938b9abc384541d43be08a5821eb8153"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
