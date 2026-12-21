@@ -1,1 +1,1 @@
-{"a":{"GlobalId":"0nQrf3l7H7dRCHnXll7618","Name":"Slab opening","ObjectPlacement":{"a":{"PlacementRelTo":{"@a":"1w170RIHP8j8e4o9e23Vhs/ObjectPlacement"},"RelativePlacement":{"@n":"6e5933a83575dc14768b5fd7c1d120f8"}},"t":"IfcLocalPlacement"},"Representation":{"@n":"d9742cbc6449b8db39def3950f7fae38"}},"t":"IfcOpeningElement"}
+{"a":{"GlobalId":"0nQrf3l7H7dRCHnXll7618","Name":"Slab opening","ObjectPlacement":{"@n":"1dd4721b50a5e30151af3545356466b7"},"Representation":{"@n":"d9742cbc6449b8db39def3950f7fae38"}},"t":"IfcOpeningElement"}
