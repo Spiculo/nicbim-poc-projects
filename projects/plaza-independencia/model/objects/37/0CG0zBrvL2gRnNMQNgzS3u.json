@@ -1,1 +1,0 @@
-{"a":{"GlobalId":"0CG0zBrvL2gRnNMQNgzS3u","RelatedObjects":[{"@o":"3KgOeZ9mbDy9UoocGiOWdd"}],"RelatingMaterial":{"a":{"MaterialProfiles":[{"a":{"Material":{"@n":"3684cde8f6d6a214ebc99dac3e472f20"},"Profile":{"@n":"01c3f4d3c0300c2d550ed20f871c01ed"}},"t":"IfcMaterialProfile"}],"Name":"Beam 200x400"},"t":"IfcMaterialProfileSet"}},"t":"IfcRelAssociatesMaterial"}

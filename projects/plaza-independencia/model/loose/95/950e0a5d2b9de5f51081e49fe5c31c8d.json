@@ -1,1 +1,0 @@
-{"e":{"a":{"Material":{"@n":"bb344149b9b72cf16abe79623a58a6db"},"Name":"Pset_MaterialThermal","Properties":[{"@n":"5ca0e8800c0a785971e021df829f01a3"},{"a":{"Name":"SpecificHeatCapacity","NominalValue":{"@t":"IfcSpecificHeatCapacityMeasure","v":1080.0}},"t":"IfcPropertySingleValue"}]},"t":"IfcMaterialProperties"},"n":1}

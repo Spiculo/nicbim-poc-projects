@@ -1,1 +1,0 @@
-{"a":{"GlobalId":"340CHIfUL95OobHbOFmCsv","HasProperties":[{"@n":"4c11a64302398c86eebc436abfe79c6c"},{"a":{"Name":"HumanScale","NominalValue":{"@t":"IfcLabel","v":"1:200"}},"t":"IfcPropertySingleValue"},{"a":{"Name":"Scale","NominalValue":{"@t":"IfcLabel","v":"1/200"}},"t":"IfcPropertySingleValue"}],"Name":"EPset_Drawing"},"t":"IfcPropertySet"}

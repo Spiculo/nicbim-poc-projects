@@ -1,1 +1,0 @@
-{"a":{"GlobalId":"1WMJCZTzD7MxEJIRYxlsoi","RelatedObjects":[{"@o":"1G8IgE_qX4qB4xpyZozyZc"}],"RelatingMaterial":{"a":{"LayerSetName":"Planting 600","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":600.0,"Material":{"@n":"18a07bb88a4bba6604068e4b71166980"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

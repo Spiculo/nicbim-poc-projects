@@ -1,1 +1,0 @@
-{"a":{"GlobalId":"32_6EpwY15GAPSv4m$R5uK","RelatedObjects":[{"@o":"2ByYgbYJfFLOi_Ihna8poN"}],"RelatingMaterial":{"a":{"LayerSetName":"Plinth 600","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":600.0,"Material":{"@n":"ee180b36b6f067411abcd4d2c801e449"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

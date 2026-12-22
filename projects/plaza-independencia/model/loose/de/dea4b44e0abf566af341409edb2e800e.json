@@ -1,1 +1,0 @@
-{"e":{"a":{"Name":"Asphalt","Side":"BOTH","Styles":[{"a":{"ReflectanceMethod":"MATT","SpecularHighlight":{"@t":"IfcSpecularRoughness","v":0.95},"SurfaceColour":{"a":{"Blue":0.5137254901960784,"Green":0.5019607843137255,"Red":0.49019607843137253},"t":"IfcColourRgb"},"Transparency":0.0},"t":"IfcSurfaceStyleRendering"}]},"t":"IfcSurfaceStyle"},"n":1}

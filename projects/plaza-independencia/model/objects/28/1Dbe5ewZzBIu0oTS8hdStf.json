@@ -1,1 +1,0 @@
-{"a":{"GlobalId":"1Dbe5ewZzBIu0oTS8hdStf","RelatedObjects":[{"@o":"1pfeD_y3zDnRXekewb_ugp"}],"RelatingMaterial":{"a":{"LayerSetName":"Core wall 250","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":250.0,"Material":{"@n":"df737322abee5a2f52e31aaa6191afd5"},"Priority":80},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

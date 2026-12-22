@@ -1,1 +1,0 @@
-{"e":{"a":{"Material":{"@n":"3c2dcebde4aa6a9614e37744579972dc"},"Name":"Pset_MaterialThermal","Properties":[{"@n":"9fe0d247bc3041015a75ada697d05e98"},{"a":{"Name":"ThermalConductivity","NominalValue":{"@t":"IfcThermalConductivityMeasure","v":0.13}},"t":"IfcPropertySingleValue"}]},"t":"IfcMaterialProperties"},"n":1}
