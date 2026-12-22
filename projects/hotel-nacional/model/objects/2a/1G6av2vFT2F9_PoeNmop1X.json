@@ -1,1 +1,1 @@
-{"a":{"GlobalId":"1G6av2vFT2F9_PoeNmop1X","HasProperties":[{"a":{"Name":"SeedX","NominalValue":{"@t":"IfcReal","v":-43.768}},"t":"IfcPropertySingleValue"},{"a":{"Name":"SeedY","NominalValue":{"@t":"IfcReal","v":12.581}},"t":"IfcPropertySingleValue"}],"Name":"KIMBIM_Room"},"t":"IfcPropertySet"}
+{"a":{"GlobalId":"1G6av2vFT2F9_PoeNmop1X","HasProperties":[{"@n":"d0520afe9d158d49e54167396ed1a0fa"},{"@n":"f861a565a98cdf70e98356143967900f"}],"Name":"KIMBIM_Room"},"t":"IfcPropertySet"}

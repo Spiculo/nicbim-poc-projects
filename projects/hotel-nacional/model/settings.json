@@ -6598,6 +6598,11 @@
      "source": "attribute"
     },
     {
+     "label": "Rooms",
+     "name": "count",
+     "source": "quantity"
+    },
+    {
      "label": "Area m²",
      "name": "area",
      "source": "quantity"
@@ -6677,7 +6682,7 @@
  "selection_criteria": {},
  "selection_sets": {},
  "sheet_files": [
-  "d5bfde3da3b4f7fce7feabe7072878205133210f.png"
+  "c51088b26a208d0f951a6a0c13bbbde9a1ef68e7.png"
  ],
  "sheet_paper": "A1",
  "sheet_purposes": {
