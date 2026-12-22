@@ -660,6 +660,28 @@
       "core": true
      }
     ]
+   },
+   {
+    "name": "Steel post 120",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Steel",
+      "thickness": 0.12,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Timber post 140",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Timber",
+      "thickness": 0.14,
+      "core": true
+     }
+    ]
    }
   ]
  },

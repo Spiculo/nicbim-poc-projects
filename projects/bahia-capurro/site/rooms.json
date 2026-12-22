@@ -1,0 +1,163 @@
+[
+{
+"level": "Beach",
+"name": "First aid",
+"area": 37.2,
+"x": 146.99,
+"y": -287.48
+},
+{
+"level": "Beach",
+"name": "Lifeguards",
+"area": 67.0,
+"x": 144.69,
+"y": -294.4
+},
+{
+"level": "Beach",
+"name": "Staff room",
+"area": 29.0,
+"x": 151.01,
+"y": -290.37
+},
+{
+"level": "Beach",
+"name": "Women's showers",
+"area": 37.6,
+"x": 158.63,
+"y": -295.6
+},
+{
+"level": "Beach",
+"name": "Women's toilets",
+"area": 37.9,
+"x": 163.49,
+"y": -299.09
+},
+{
+"level": "Beach",
+"name": "Women's changing room",
+"area": 85.7,
+"x": 157.01,
+"y": -303.0
+},
+{
+"level": "Beach",
+"name": "Men's showers",
+"area": 37.9,
+"x": 171.61,
+"y": -304.93
+},
+{
+"level": "Beach",
+"name": "Men's toilets",
+"area": 37.6,
+"x": 176.47,
+"y": -308.42
+},
+{
+"level": "Beach",
+"name": "Family changing room",
+"area": 26.5,
+"x": 163.37,
+"y": -307.82
+},
+{
+"level": "Beach",
+"name": "Family changing room",
+"area": 0.5,
+"x": 165.4,
+"y": -305.0
+},
+{
+"level": "Beach",
+"name": "Family changing room",
+"area": 26.5,
+"x": 167.43,
+"y": -302.17
+},
+{
+"level": "Beach",
+"name": "Men's changing room",
+"area": 85.7,
+"x": 169.97,
+"y": -312.32
+},
+{
+"level": "Beach",
+"name": "Kiosk",
+"area": 54.0,
+"x": 190.85,
+"y": -326.09
+},
+{
+"level": "Beach",
+"name": "Kiosk store",
+"area": 25.9,
+"x": 185.2,
+"y": -313.46
+},
+{
+"level": "Beach",
+"name": "Kiosk",
+"area": 54.0,
+"x": 181.14,
+"y": -319.11
+},
+{
+"level": "Beach",
+"name": "Kiosk",
+"area": 54.3,
+"x": 186.0,
+"y": -322.6
+},
+{
+"level": "Beach",
+"name": "Kiosk store",
+"area": 26.1,
+"x": 190.06,
+"y": -316.95
+},
+{
+"level": "Float",
+"name": "Filter plant",
+"area": 26.3,
+"x": 59.51,
+"y": -393.76
+},
+{
+"level": "Float",
+"name": "Toilets",
+"area": 24.1,
+"x": 61.94,
+"y": -390.37
+},
+{
+"level": "Beach",
+"name": "Kiosk store",
+"area": 25.9,
+"x": 194.92,
+"y": -320.44
+},
+{
+"level": "Beach",
+"name": "Sorting hut",
+"area": 92.0,
+"x": -128.05,
+"y": -175.28
+},
+{
+"level": "Float",
+"name": "Toilets",
+"area": 24.1,
+"x": 64.28,
+"y": -387.12
+},
+{
+"level": "Float",
+"name": "Lifeguards",
+"area": 21.3,
+"x": 66.48,
+"y": -384.05
+}
+]

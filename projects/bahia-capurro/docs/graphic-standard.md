@@ -14,7 +14,7 @@ project's own identity, and lists the shared rules that this project changes.
 | Base colours | Bay grey-blue `#43606C`, sand `#EDE3D1` |
 | Accent 1 | Sunset over the Cerro `#E07A3F` |
 | Accent 2 | Reed green `#6B8F4E` |
-| Render mood | An evening sun from the west, people swimming and walking on the boardwalk |
+| Render mood | An evening sun from the west |
 
 ### Identity surfaces
 
@@ -32,6 +32,6 @@ project's own identity, and lists the shared rules that this project changes.
 
 | Rule | Shared value | Project value | Reason |
 |---|---|---|---|
-| Default paper | A3 landscape | A1 landscape | The 530 m beach does not fit A3 at a readable scale. |
+| Default paper | A3 landscape | A1 landscape | The 447 m shore does not fit A3 at a readable scale. |
 | Plans, sections, elevations | 1:100 | 1:1000, 1:250 and 1:200 | The beach plan at 1:1000; the bath, the sections and the bath house at 1:250 and 1:200. |
 | Construction detail | 1:20 | 1:50 (the pool edge) | It shows the pontoon, the pool wall and the water levels together. |

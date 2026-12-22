@@ -13,10 +13,22 @@ local repository `~/nicbim-projects/bahia-capurro` (decision P19); `model/` mirr
 | M4 Openings | Doors and kiosk hatches of the bath house; the pool openings in the pontoon | M2 Bay baths (`program`) | **Done** |
 | M5 Rooms and areas | The bath house rooms and the room schedule | M2 and M4 (`program`, `documents`) | **Done** |
 | M6 Design options | Option B (a sea pool at the shore) as a NicBim design option, compared in the booklet | M2 Option B (`options`) | **Done** (no NicGit proposal: NicGit is not reachable, Q10) |
-| M7 Drawings | Beach plan 1:1000, bath 1:250, bath house 1:200, three sections 1:250, pool edge 1:50, site plan 1:2000 | M4 Drawings and sheets (`documents`) | **Done** |
+| M7 Drawings | Beach plan 1:1000, bath 1:250, bath house 1:200, three sections 1:250, pool edge 1:50, site plan 1:1500 | M4 Drawings and sheets (`documents`) | **Done** |
 | M8 Sheets | Eight A1 sheets in the Estuary print pen set, with the room schedule | M4 Drawings and sheets (`documents`) | **Done** |
 | M9 Renders | Bath, beach, pier, wetland, footbridge, kiosks, lawn, boardwalk and aerial renders; option views | `outputs.py renders options` | **Done** |
 | M10 Release | NicBim milestone `concept-v1`, outputs, monorepo tag `bahia-capurro/concept-v1` | — | **Done** |
+
+## Revision C2 (integral review)
+
+The table above keeps the history up to the release before it. What changed and why:
+[review of December 2026](../../../docs/review-2026-12.md).
+
+| Milestone | Content | Stage | Status |
+|---|---|---|---|
+| Model | The integral review | `review facing` | **Done** |
+| M7, M8 Drawings and sheets | Every drawing and sheet again, revision C2 | `documents2` | **Done** |
+| M9 Renders and booklet | Path-traced views, plans and sections | `book.py views`, `tools/render/render.py`, `book.py booklet` | **Done** |
+| M10 Release | `concept-v2` files | `outputs.py exports` | Files made; not tagged yet |
 
 ## Design options
 

@@ -108,14 +108,24 @@ WETWALK = [(-150, -12), (-160, -40), (-176, -62), (-204, -74), (-222, -62), (-21
 BRIDGE = ((-196.0, 86.0), (-196.0, -21.0))
 
 
+# revision C2: what the 2017 aerial photograph shows (decision B12). The land from u 213 is a truck depot; sand and
+# shingle lie only from u 0 to 172; west of u 0 the shore is rock armour. The model above is the one of revision C1.
+SITE_U1 = 211.0                       # the depot's wall is at 213
+HOUSE2 = (146.0, 34.3, 210.0, 48.3)
+LAWN2 = band(48.0, 140.0, lambda u: vs(u) + 16.0, lambda u: vk(u) - 9.0)
+STAGE2 = (126.0, 22.7, 136.0, 36.7)
+EAST2 = 0.65                          # the level of the boardwalk and the bath house floor
+SITE2 = band(U0, SITE_U1, lambda u: vs(u) - 4.0, lambda u: vk(u) - 1.0)
+
+
 def context_config() -> dict:
     """The context choices: the project's site excluded, the beach graded from the shore, two level pads."""
-    pads = [[world(LAWN), 2.5, 8], [world(band(HOUSE[0] - 4, HOUSE[2] + 4, lambda u: HOUSE[1] - 5, lambda u: vk(u) - 1)),
-                                    2.6, 6]]
-    beach = Polygon(world(BEACH)).buffer(3)
+    pads = [[world(LAWN2), 2.5, 8], [world(band(HOUSE2[0] - 5, SITE_U1, lambda u: HOUSE2[1] - 10, lambda u: vk(u) - 1)),
+                                     2.6, 6]]
+    beach = Polygon(world(SITE2)).buffer(1)
     roads = [world(band(-300.0, -110.0, lambda u: vk(u) - 1.0, lambda u: 58.0)), 3.0, 18]   # the motorway, at grade
     return {"radius": 560, "terrain_radius": 600, "exclude_buildings": [],
-            "exclude_areas": [world(BEACH)], "zero": ZERO,
+            "exclude_areas": [world(SITE2)], "zero": ZERO,
             "flatten": pads + [roads] + [[[list(c) for c in beach.exterior.coords][:-1], {"shore": [0.4, 0.07, 2.6]}, 20]],
             "trees": 26, "cars": 0.5, "people": 50, "people_radius": 260, "seed": 1910}
 
@@ -521,7 +531,7 @@ def _box(u0, v0, u1, v1, z0=0.0, z1=0.0):
 def _sheet(s, number, title, purpose="Estuary presentation", paper="A1"):
     s.sheet(number, title, paper=paper, purpose=purpose)
     s.title_block(number, project="Bahía Capurro: bay baths", project_number="CAP-01",
-                  client="Intendencia de Montevideo", address="Playa Capurro, Montevideo",
+                  client="Spiculo", address="Playa Capurro, Montevideo",
                   date="December 2026", issued="Concept design", revision="C1")
     return number
 
@@ -530,9 +540,9 @@ def site_plan_png():
     sys.path.insert(0, str(PROJECT.parents[1] / "tools" / "geo"))
     import map as M
 
-    style = {**json.loads((SITE / "map-style.json").read_text()), "size_mm": [640, 400],
-             "extent": [-640, -400, 640, 400], "scale_bar": 100}
-    return M.to_png(M.render(site, style), SITE / "context" / "site-plan-2000.png", dpi=200, font="Work Sans")
+    style = {**json.loads((SITE / "map-style.json").read_text()), "size_mm": [800, 500],
+             "extent": [-600, -375, 600, 375], "scale_bar": 100}
+    return M.to_png(M.render(site, style), SITE / "context" / "site-plan-1500.png", dpi=200, font="Work Sans")
 
 
 def hidden_sets(s):
@@ -551,7 +561,7 @@ def hidden_sets(s):
 def documents(s: Studio):
     with s.milestone("M4 Drawings and sheets",
                      "The beach plan at 1:1000, the harbour bath at 1:250, the bath house at 1:200, sections "
-                     "through the footbridge, the bath and the pier at 1:250, the site plan at 1:2000, the existing "
+                     "through the footbridge, the bath and the pier at 1:250, the site plan at 1:1500, the existing "
                      "and demolition plan, the pool edge at 1:50 and the room schedule, on A1 sheets in the Estuary "
                      "print pen set."):
         s.t("project.set_settings", changes={"sun": IDENT["sun"]})
@@ -588,7 +598,7 @@ def documents(s: Studio):
                     group_by=["attribute:LongName"], sort=[{"field": {"source": "attribute", "name": "LongName"}}])["id"]
 
         _sheet(s, "A-100", "Site plan")
-        s.t("sheets.place_picture", sheet="A-100", path=str(site_plan_png()), at=[20, 20], width=640)
+        s.t("sheets.place_picture", sheet="A-100", path=str(site_plan_png()), at=[20, 20], width=800)
         _sheet(s, "A-101", "Beach plan")
         s.put("A-101", "Beach Floor Plan", (20, 40), 1000)
         s.t("sheets.place_symbol", sheet="A-101", kind="north", at=[800, 40])
@@ -621,6 +631,12 @@ STAGES = {"setup": setup, "existing": existing, "program": program, "options": o
           "documents": documents}
 
 if __name__ == "__main__":
+    sys.modules["build"] = sys.modules["__main__"]           # the revision stages import this file as "build"
+    import importlib.util as _u
+    _spec = _u.spec_from_file_location("revision_stages", HERE / "review.py")
+    _mod = _u.module_from_spec(_spec)
+    _spec.loader.exec_module(_mod)
+    STAGES.update(_mod.STAGES)
     with Studio("bahia-capurro", "Bahía Capurro") as studio:
         studio.load_grid(SITE / "context")
         for stage in sys.argv[1:]:
