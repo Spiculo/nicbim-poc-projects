@@ -11,7 +11,8 @@ the version "M2 The tower". The chosen design is on `main`.
 | B. Two towers of about 105 m | `Option B - two towers` | The tower ends with its third sky garden; a second tower of the same plan stands 52 m south, over the same bars. 384 homes. | Lower buildings, closer to the city's heights; two smaller cooperatives' groups per tower. | The second tower shades the plaza and the school; twice the cores and the transfer slabs; no high viewpoint. |
 
 **Decision:** option A. One slim tower leaves more of the ground in the sun and gives the city its viewpoint.
-The two options are compared with the same two views in the booklet.
+The booklet of `concept-v1` compares the
+two options. The booklet of `concept-v2` shows only the chosen design.
 
 ## Smaller choices
 

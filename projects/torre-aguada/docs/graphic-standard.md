@@ -14,7 +14,7 @@ project's own identity, and lists the shared rules that this project changes.
 | Base colours | Night blue `#1F2A44`, river mist `#E9ECEF` |
 | Accent 1 | Ceibo red `#D2382C` (the national flower) |
 | Accent 2 | Garden green `#4E7D4F` |
-| Render mood | Evening light, people on the sky gardens and the balconies, the bay behind |
+| Render mood | Evening light on the sky gardens and the balconies, the bay behind |
 
 ### Identity surfaces
 

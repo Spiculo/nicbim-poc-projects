@@ -21,7 +21,8 @@
 | Levels | Ground 0.0, level 1 +5.0, level 2 +9.0; the tower from level 3 (+13.0): eight floors of homes at 3.2 m and a double-height sky garden, five times, then six floors, the viewpoint (+192.2) and the roof (+197.2); the crown to about 200 m |
 | Base | Two bars of three floors, 24 × 88 m, along a covered passage 12 m wide. West: the health centre, shops, a café, a bike store, the cooperatives' hall. East: childcare, the school, shops. A lobby for each core on the passage |
 | Tower | 60 × 24.8 m over the passage, on two concrete cores at its ends (a stair and three lifts each) and concrete party walls; a transfer slab over the passage |
-| Homes | Eight to a floor on a central corridor: four with three bedrooms (about 106 m²), four with two bedrooms (about 70 m²); a balcony 2.4 m deep along every home, between concrete fins, with planters |
+| Homes | Eight to a floor on a central corridor: four with two bedrooms and a study (about 106 m²), four with one bedroom and a study (about 70 m²); a balcony 2.4 m deep along every home, behind a glass door, between concrete fins, with planters |
+| Roofs of the base | West: the cooperatives' garden, from the west core. East: the school's playground, from the school's own stair. North: green roofs, for maintenance only |
 | Tenure | Cooperatives on levels 3 to 18 (128 homes), social rent on 19 to 34 (128), market homes on 35 to 48 (112) |
 | Sky gardens | Five, one after every eight floors: double height, glass wind screens, planting and trees, a glass garden room with a kitchen, a lawn, a place to play |
 | Viewpoint | The top floor, glazed on both long faces, free and open to everyone, under a red steel crown |
@@ -40,7 +41,8 @@
 
 ## Sensitivities
 
-Height rules and views; wind at the base and on the balconies (the screens and fins are first answers, a wind
+Height rules and views; the structure (a transfer slab over the passage carries the middle of the tower); fire escape with two stairs;
+wind at the base and on the balconies (the screens and fins are first answers, a wind
 study is needed); the land status of the rail plots; the cost of a tall building for social and cooperative
 housing.
 

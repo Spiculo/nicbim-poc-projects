@@ -1,0 +1,5434 @@
+[
+{
+"level": "Level 35",
+"name": "Market home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 33",
+"name": "Social rent home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 38",
+"name": "Market home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 44",
+"name": "Market home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 46",
+"name": "Market home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 43",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 42",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 32",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 47",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 37",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 48",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 45",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 39",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 36",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 21",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 34",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 29",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 26",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 7",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 3",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 6",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 28",
+"name": "Social rent home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 22",
+"name": "Social rent home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 20",
+"name": "Social rent home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 23",
+"name": "Social rent home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 31",
+"name": "Social rent home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 10",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 24",
+"name": "Social rent home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 27",
+"name": "Social rent home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 15",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 8",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 18",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 11",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 17",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 19",
+"name": "Social rent home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 25",
+"name": "Social rent home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 16",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 30",
+"name": "Social rent home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 13",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 3",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 6",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 7",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 44",
+"name": "Market home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 38",
+"name": "Market home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 33",
+"name": "Social rent home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 35",
+"name": "Market home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 46",
+"name": "Market home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 38",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 33",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 35",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 46",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 44",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 19",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 15",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 25",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 31",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 27",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 23",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 20",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 22",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 17",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 13",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 24",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 11",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 8",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 28",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 16",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 10",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 30",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 18",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 6",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 3",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 7",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 42",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 6",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 3",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 7",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 39",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 36",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 48",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 21",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 45",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 43",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 37",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 26",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 34",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 32",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 47",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 29",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 14",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 12",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 9",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 10",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 4",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 19",
+"name": "Social rent home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 20",
+"name": "Social rent home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 28",
+"name": "Social rent home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 27",
+"name": "Social rent home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 15",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 30",
+"name": "Social rent home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 22",
+"name": "Social rent home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 11",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 13",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 25",
+"name": "Social rent home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 31",
+"name": "Social rent home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 8",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 16",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 23",
+"name": "Social rent home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 24",
+"name": "Social rent home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 18",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 17",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 3",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 7",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 6",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 14",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 12",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 9",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 4",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 36",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 21",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 34",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 26",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 37",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 42",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 39",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 29",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 43",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 47",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 45",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 48",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 32",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Sky garden 3",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Sky garden 5",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Sky garden 4",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 42",
+"name": "Market home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 48",
+"name": "Market home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 36",
+"name": "Market home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 39",
+"name": "Market home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 47",
+"name": "Market home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 21",
+"name": "Social rent home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 1",
+"name": "Corridor",
+"area": 248.3,
+"x": 25.17,
+"y": 2.1
+},
+{
+"level": "Level 43",
+"name": "Market home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 34",
+"name": "Social rent home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 26",
+"name": "Social rent home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 37",
+"name": "Market home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 32",
+"name": "Social rent home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 29",
+"name": "Social rent home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 45",
+"name": "Market home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 2",
+"name": "Corridor",
+"area": 248.3,
+"x": 25.17,
+"y": 2.1
+},
+{
+"level": "Level 14",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 4",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 12",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 9",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 46",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 44",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 33",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 35",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 23",
+"name": "Social rent home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 20",
+"name": "Social rent home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 8",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 30",
+"name": "Social rent home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 16",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 19",
+"name": "Social rent home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 38",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 31",
+"name": "Social rent home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 13",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 17",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 27",
+"name": "Social rent home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 10",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 18",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 28",
+"name": "Social rent home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 25",
+"name": "Social rent home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 11",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 22",
+"name": "Social rent home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 15",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 24",
+"name": "Social rent home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 11",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 18",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 27",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 30",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 8",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 17",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 24",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 16",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 25",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 10",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 13",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 19",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 23",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 31",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 15",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 20",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 22",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 28",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 46",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 35",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 38",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 2",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Sky garden 5",
+"name": "Sky garden",
+"area": 106.7,
+"x": 4.97,
+"y": 21.06
+},
+{
+"level": "Level 33",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 44",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Sky garden 3",
+"name": "Sky garden",
+"area": 106.7,
+"x": 4.97,
+"y": 21.06
+},
+{
+"level": "Level 1",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Sky garden 4",
+"name": "Sky garden",
+"area": 106.7,
+"x": 4.97,
+"y": 21.06
+},
+{
+"level": "Level 6",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 7",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 3",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 4",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 9",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 14",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 12",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 9",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 12",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 14",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 6",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 4",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 3",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 7",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 48",
+"name": "Market home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 29",
+"name": "Social rent home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 39",
+"name": "Market home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 37",
+"name": "Market home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 36",
+"name": "Market home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 47",
+"name": "Market home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 21",
+"name": "Social rent home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 42",
+"name": "Market home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 43",
+"name": "Market home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 26",
+"name": "Social rent home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 34",
+"name": "Social rent home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 45",
+"name": "Market home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 32",
+"name": "Social rent home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 46",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 33",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 38",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 35",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 44",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 42",
+"name": "Market home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 26",
+"name": "Social rent home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 45",
+"name": "Market home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 47",
+"name": "Market home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 29",
+"name": "Social rent home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 43",
+"name": "Market home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 34",
+"name": "Social rent home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 39",
+"name": "Market home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 21",
+"name": "Social rent home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 48",
+"name": "Market home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 36",
+"name": "Market home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 32",
+"name": "Social rent home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 37",
+"name": "Market home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 9",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 4",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 14",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 35",
+"name": "Market home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 46",
+"name": "Market home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 33",
+"name": "Social rent home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 12",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 44",
+"name": "Market home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 11",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 27",
+"name": "Social rent home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 28",
+"name": "Social rent home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 38",
+"name": "Market home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 16",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 13",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 25",
+"name": "Social rent home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 18",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 15",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 22",
+"name": "Social rent home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 17",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 30",
+"name": "Social rent home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 8",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 20",
+"name": "Social rent home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 10",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 24",
+"name": "Social rent home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 12",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 19",
+"name": "Social rent home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 31",
+"name": "Social rent home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 14",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 23",
+"name": "Social rent home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 4",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 9",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 11",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 23",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 13",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 15",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 28",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 19",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Sky garden 4",
+"name": "Sky garden",
+"area": 974.1,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 20",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 18",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Sky garden 5",
+"name": "Sky garden",
+"area": 974.1,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 16",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 8",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 27",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 22",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 30",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 10",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 17",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Sky garden 3",
+"name": "Sky garden",
+"area": 974.1,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 24",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 31",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 25",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 6",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 7",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 7",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 3",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 6",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 3",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 35",
+"name": "Market home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 46",
+"name": "Market home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 33",
+"name": "Social rent home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 44",
+"name": "Market home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 38",
+"name": "Market home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 21",
+"name": "Social rent home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 42",
+"name": "Market home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 48",
+"name": "Market home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 29",
+"name": "Social rent home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 32",
+"name": "Social rent home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 45",
+"name": "Market home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 39",
+"name": "Market home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 26",
+"name": "Social rent home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 43",
+"name": "Market home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 36",
+"name": "Market home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 34",
+"name": "Social rent home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 47",
+"name": "Market home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 1",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 37",
+"name": "Market home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Sky garden 4",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Sky garden 5",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Sky garden 3",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 2",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 38",
+"name": "Market home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 46",
+"name": "Market home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 33",
+"name": "Social rent home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 35",
+"name": "Market home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 44",
+"name": "Market home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 9",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 4",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 12",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 14",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 32",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 26",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 29",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 21",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 47",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 42",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 45",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 37",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 34",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 48",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 36",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 13",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 39",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 16",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 43",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 24",
+"name": "Social rent home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 10",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 8",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 15",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 23",
+"name": "Social rent home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 31",
+"name": "Social rent home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 17",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 18",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 28",
+"name": "Social rent home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 25",
+"name": "Social rent home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 19",
+"name": "Social rent home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 20",
+"name": "Social rent home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 22",
+"name": "Social rent home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 27",
+"name": "Social rent home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 11",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 30",
+"name": "Social rent home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Sky garden 3",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Sky garden 5",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 14",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 12",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Sky garden 4",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 4",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 9",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 38",
+"name": "Market home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 35",
+"name": "Market home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 33",
+"name": "Social rent home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 46",
+"name": "Market home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 44",
+"name": "Market home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 47",
+"name": "Market home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 37",
+"name": "Market home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 45",
+"name": "Market home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 36",
+"name": "Market home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 42",
+"name": "Market home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 21",
+"name": "Social rent home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 26",
+"name": "Social rent home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 48",
+"name": "Market home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 32",
+"name": "Social rent home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 39",
+"name": "Market home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 43",
+"name": "Market home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 29",
+"name": "Social rent home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 34",
+"name": "Social rent home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 6",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 7",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 3",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 14",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 4",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 9",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 12",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 1",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 34",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 32",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 2",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 47",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 42",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 37",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 48",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 21",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 43",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 26",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 45",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 39",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 36",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 29",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 27",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 23",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 22",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 10",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 17",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 28",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 13",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 31",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 25",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 20",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 8",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 16",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 19",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 11",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 9",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 24",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 4",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 30",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 15",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 12",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 14",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 32",
+"name": "Social rent home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 37",
+"name": "Market home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 18",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 34",
+"name": "Social rent home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 29",
+"name": "Social rent home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 26",
+"name": "Social rent home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 47",
+"name": "Market home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 36",
+"name": "Market home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 43",
+"name": "Market home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 42",
+"name": "Market home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 21",
+"name": "Social rent home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 48",
+"name": "Market home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 39",
+"name": "Market home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 45",
+"name": "Market home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 1",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 2",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 44",
+"name": "Market home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 46",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 35",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 33",
+"name": "Social rent home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 38",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 33",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 44",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 38",
+"name": "Market home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 46",
+"name": "Market home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 35",
+"name": "Market home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Sky garden 3",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Sky garden 5",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Sky garden 4",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 28",
+"name": "Social rent home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 19",
+"name": "Social rent home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 24",
+"name": "Social rent home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 17",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 11",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 27",
+"name": "Social rent home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 31",
+"name": "Social rent home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 30",
+"name": "Social rent home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 22",
+"name": "Social rent home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 18",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 23",
+"name": "Social rent home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 8",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 25",
+"name": "Social rent home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 20",
+"name": "Social rent home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 16",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 13",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 15",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 10",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 12",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 9",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 14",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 4",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 11",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 22",
+"name": "Social rent home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 16",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 30",
+"name": "Social rent home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 19",
+"name": "Social rent home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 8",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 15",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 25",
+"name": "Social rent home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 17",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 18",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 13",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 27",
+"name": "Social rent home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 20",
+"name": "Social rent home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 23",
+"name": "Social rent home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 10",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 31",
+"name": "Social rent home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 22",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 24",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 23",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 24",
+"name": "Social rent home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 8",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 28",
+"name": "Social rent home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 16",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 27",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 17",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 30",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 11",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 10",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 13",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 20",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 25",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 28",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 31",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 18",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 15",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 19",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 4",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 14",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 12",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 9",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 17",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 19",
+"name": "Social rent home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 27",
+"name": "Social rent home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 20",
+"name": "Social rent home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 28",
+"name": "Social rent home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 24",
+"name": "Social rent home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 25",
+"name": "Social rent home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 15",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 18",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 13",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 31",
+"name": "Social rent home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 30",
+"name": "Social rent home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 10",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 23",
+"name": "Social rent home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 8",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 11",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 16",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 26",
+"name": "Social rent home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 22",
+"name": "Social rent home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 36",
+"name": "Market home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 48",
+"name": "Market home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 32",
+"name": "Social rent home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 45",
+"name": "Market home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 47",
+"name": "Market home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 37",
+"name": "Market home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 29",
+"name": "Social rent home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 42",
+"name": "Market home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 39",
+"name": "Market home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 21",
+"name": "Social rent home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 3",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 36",
+"name": "Market home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 43",
+"name": "Market home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 26",
+"name": "Social rent home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 45",
+"name": "Market home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 6",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 34",
+"name": "Social rent home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 7",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 42",
+"name": "Market home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 48",
+"name": "Market home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 37",
+"name": "Market home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 29",
+"name": "Social rent home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 43",
+"name": "Market home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 32",
+"name": "Social rent home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 47",
+"name": "Market home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 35",
+"name": "Market home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 33",
+"name": "Social rent home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 21",
+"name": "Social rent home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 34",
+"name": "Social rent home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 39",
+"name": "Market home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 38",
+"name": "Market home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 46",
+"name": "Market home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 44",
+"name": "Market home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 6",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 3",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 7",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 7",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 3",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 6",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 41",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 5",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 40",
+"name": "Market home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Sky garden 2",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Ground",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 5",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 41",
+"name": "Market home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 5",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 40",
+"name": "Market home",
+"area": 105.7,
+"x": -8.47,
+"y": 14.3
+},
+{
+"level": "Level 5",
+"name": "Cooperative home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Sky garden 1",
+"name": "Sky garden",
+"area": 106.7,
+"x": 4.97,
+"y": 21.06
+},
+{
+"level": "Level 41",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Ground",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 5",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Level 40",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 40",
+"name": "Market home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 5",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 40",
+"name": "Market home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 41",
+"name": "Market home",
+"area": 105.7,
+"x": -9.41,
+"y": 25.2
+},
+{
+"level": "Level 41",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Sky garden 2",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 5",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 5",
+"name": "Cooperative home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Sky garden 1",
+"name": "Sky garden",
+"area": 974.1,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 41",
+"name": "Market home",
+"area": 70.2,
+"x": 9.44,
+"y": 15.85
+},
+{
+"level": "Level 40",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 5",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Sky garden 1",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Level 5",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Sky garden 2",
+"name": "Sky garden",
+"area": 974.1,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 41",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 41",
+"name": "Market home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Sky garden 2",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 40",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Sky garden 2",
+"name": "Sky garden",
+"area": 106.7,
+"x": 4.97,
+"y": 21.06
+},
+{
+"level": "Level 40",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Sky garden 1",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Level 41",
+"name": "Market home",
+"area": 70.2,
+"x": 1.47,
+"y": 15.16
+},
+{
+"level": "Ground",
+"name": "Garden",
+"area": 891.8,
+"x": 48.81,
+"y": -17.81
+},
+{
+"level": "Ground",
+"name": "Corridor",
+"area": 248.3,
+"x": 25.17,
+"y": 2.1
+},
+{
+"level": "Level 5",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Ground",
+"name": "Corridor",
+"area": 248.3,
+"x": -11.67,
+"y": -1.09
+},
+{
+"level": "Level 40",
+"name": "Market home",
+"area": 70.2,
+"x": 8.49,
+"y": 26.75
+},
+{
+"level": "Level 41",
+"name": "Market home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 41",
+"name": "Market home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Ground",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Sky garden 1",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Level 2",
+"name": "Corridor",
+"area": 248.3,
+"x": -11.67,
+"y": -1.09
+},
+{
+"level": "Level 41",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 41",
+"name": "Market home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Ground",
+"name": "Core",
+"area": 70.3,
+"x": -19.89,
+"y": 18.81
+},
+{
+"level": "Viewpoint",
+"name": "Viewpoint",
+"area": 943.3,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Level 5",
+"name": "Corridor",
+"area": 65.5,
+"x": 4.98,
+"y": 20.96
+},
+{
+"level": "Sky garden 2",
+"name": "Core",
+"area": 56.1,
+"x": 30.44,
+"y": 16.27
+},
+{
+"level": "Sky garden 1",
+"name": "Core",
+"area": 70.3,
+"x": 29.85,
+"y": 23.11
+},
+{
+"level": "Level 40",
+"name": "Market home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 5",
+"name": "Cooperative home",
+"area": 105.7,
+"x": 19.38,
+"y": 16.71
+},
+{
+"level": "Level 40",
+"name": "Market home",
+"area": 70.2,
+"x": 0.52,
+"y": 26.06
+},
+{
+"level": "Level 40",
+"name": "Market home",
+"area": 105.7,
+"x": 18.43,
+"y": 27.61
+},
+{
+"level": "Level 40",
+"name": "Core",
+"area": 56.1,
+"x": -19.3,
+"y": 11.97
+},
+{
+"level": "Ground",
+"name": "Schoolyard",
+"area": 890.8,
+"x": 45.03,
+"y": 26.03
+},
+{
+"level": "Level 1",
+"name": "Corridor",
+"area": 248.3,
+"x": -11.67,
+"y": -1.09
+},
+{
+"level": "Ground",
+"name": "Café",
+"area": 171.9,
+"x": -1.6,
+"y": -36.16
+},
+{
+"level": "Ground",
+"name": "Bakery",
+"area": 86.1,
+"x": -2.63,
+"y": -24.27
+},
+{
+"level": "Ground",
+"name": "Bike store",
+"area": 128.7,
+"x": -21.33,
+"y": 35.57
+},
+{
+"level": "Ground",
+"name": "Pharmacy",
+"area": 86.1,
+"x": -4.0,
+"y": -8.33
+},
+{
+"level": "Ground",
+"name": "Bookshop",
+"area": 86.1,
+"x": -3.32,
+"y": -16.3
+},
+{
+"level": "Ground",
+"name": "Childcare",
+"area": 153.8,
+"x": 34.7,
+"y": -33.02
+},
+{
+"level": "Ground",
+"name": "Greengrocer",
+"area": 86.1,
+"x": -4.69,
+"y": -0.36
+},
+{
+"level": "Ground",
+"name": "School workshop",
+"area": 128.7,
+"x": 28.39,
+"y": 39.87
+},
+{
+"level": "Ground",
+"name": "Childcare",
+"area": 155.0,
+"x": 33.32,
+"y": -17.14
+},
+{
+"level": "Ground",
+"name": "Bicycle repair",
+"area": 84.7,
+"x": -8.14,
+"y": 39.43
+},
+{
+"level": "Ground",
+"name": "School entrance",
+"area": 173.2,
+"x": 18.52,
+"y": -2.36
+},
+{
+"level": "Ground",
+"name": "Stationery shop",
+"area": 173.2,
+"x": 19.9,
+"y": -18.3
+},
+{
+"level": "Ground",
+"name": "School dining room",
+"area": 215.7,
+"x": 31.67,
+"y": 1.9
+},
+{
+"level": "Level 1",
+"name": "Waiting room",
+"area": 155.0,
+"x": -16.39,
+"y": -21.44
+},
+{
+"level": "Ground",
+"name": "Childcare reception",
+"area": 171.9,
+"x": 21.27,
+"y": -34.18
+},
+{
+"level": "Level 1",
+"name": "Toilets",
+"area": 84.9,
+"x": -4.08,
+"y": -8.33
+},
+{
+"level": "Ground",
+"name": "Laundry",
+"area": 84.7,
+"x": 14.73,
+"y": 41.41
+},
+{
+"level": "Level 1",
+"name": "Physiotherapy",
+"area": 153.8,
+"x": -15.02,
+"y": -37.32
+},
+{
+"level": "Level 2",
+"name": "Assembly hall",
+"area": 309.8,
+"x": -15.71,
+"y": -29.35
+},
+{
+"level": "Level 1",
+"name": "Meeting room",
+"area": 83.6,
+"x": -8.21,
+"y": 39.43
+},
+{
+"level": "Level 1",
+"name": "Health office",
+"area": 84.9,
+"x": -7.53,
+"y": 31.52
+},
+{
+"level": "Level 1",
+"name": "Health classroom",
+"area": 215.7,
+"x": -18.04,
+"y": -2.4
+},
+{
+"level": "Level 1",
+"name": "Staff room",
+"area": 128.7,
+"x": -21.33,
+"y": 35.57
+},
+{
+"level": "Level 2",
+"name": "Homework club",
+"area": 215.7,
+"x": -18.04,
+"y": -2.4
+},
+{
+"level": "Level 2",
+"name": "Cooperative office",
+"area": 83.6,
+"x": -1.32,
+"y": -40.15
+},
+{
+"level": "Level 2",
+"name": "Meeting room",
+"area": 84.9,
+"x": -2.01,
+"y": -32.24
+},
+{
+"level": "Level 2",
+"name": "Co-working",
+"area": 84.9,
+"x": -2.7,
+"y": -24.27
+},
+{
+"level": "Level 2",
+"name": "Laundry",
+"area": 84.9,
+"x": -4.77,
+"y": -0.36
+},
+{
+"level": "Level 2",
+"name": "Toilets",
+"area": 84.9,
+"x": -4.08,
+"y": -8.33
+},
+{
+"level": "Level 2",
+"name": "Reading room",
+"area": 84.9,
+"x": -6.15,
+"y": 15.58
+},
+{
+"level": "Level 2",
+"name": "Music room",
+"area": 84.9,
+"x": -6.84,
+"y": 23.55
+},
+{
+"level": "Level 2",
+"name": "Shared kitchen",
+"area": 84.9,
+"x": -5.46,
+"y": 7.61
+},
+{
+"level": "Level 2",
+"name": "Tool library",
+"area": 83.6,
+"x": -8.21,
+"y": 39.43
+},
+{
+"level": "Level 2",
+"name": "Toy library",
+"area": 84.9,
+"x": -3.39,
+"y": -16.3
+},
+{
+"level": "Level 2",
+"name": "Craft room",
+"area": 84.9,
+"x": -7.53,
+"y": 31.52
+},
+{
+"level": "Level 1",
+"name": "Classroom",
+"area": 74.8,
+"x": 34.39,
+"y": -29.44
+},
+{
+"level": "Level 1",
+"name": "Classroom",
+"area": 74.8,
+"x": 33.72,
+"y": -21.7
+},
+{
+"level": "Level 1",
+"name": "Classroom",
+"area": 73.6,
+"x": 35.05,
+"y": -37.12
+},
+{
+"level": "Level 2",
+"name": "Workshop",
+"area": 128.7,
+"x": -21.33,
+"y": 35.57
+},
+{
+"level": "Level 1",
+"name": "Classroom",
+"area": 74.8,
+"x": 33.05,
+"y": -13.95
+},
+{
+"level": "Level 1",
+"name": "Classroom",
+"area": 74.8,
+"x": 31.71,
+"y": 1.53
+},
+{
+"level": "Level 1",
+"name": "Classroom",
+"area": 64.1,
+"x": 28.1,
+"y": 43.17
+},
+{
+"level": "Level 1",
+"name": "Classroom",
+"area": 73.1,
+"x": 31.04,
+"y": 9.19
+},
+{
+"level": "Level 1",
+"name": "Classroom",
+"area": 84.9,
+"x": 21.01,
+"y": -30.25
+},
+{
+"level": "Level 1",
+"name": "Staff room",
+"area": 83.6,
+"x": 21.69,
+"y": -38.16
+},
+{
+"level": "Level 1",
+"name": "Classroom",
+"area": 74.8,
+"x": 32.38,
+"y": -6.21
+},
+{
+"level": "Level 1",
+"name": "Library",
+"area": 84.9,
+"x": 20.32,
+"y": -22.28
+},
+{
+"level": "Level 1",
+"name": "Toilets",
+"area": 84.9,
+"x": 18.25,
+"y": 1.63
+},
+{
+"level": "Level 1",
+"name": "School stair",
+"area": 84.9,
+"x": 18.94,
+"y": -6.34
+},
+{
+"level": "Level 1",
+"name": "Classroom",
+"area": 63.6,
+"x": 28.68,
+"y": 36.55
+},
+{
+"level": "Level 1",
+"name": "Library",
+"area": 84.9,
+"x": 19.63,
+"y": -14.31
+},
+{
+"level": "Level 1",
+"name": "Classroom",
+"area": 84.9,
+"x": 17.56,
+"y": 9.6
+},
+{
+"level": "Level 1",
+"name": "Classroom",
+"area": 84.9,
+"x": 16.87,
+"y": 17.57
+},
+{
+"level": "Level 1",
+"name": "Head's office",
+"area": 84.9,
+"x": 16.18,
+"y": 25.54
+},
+{
+"level": "Level 1",
+"name": "Classroom",
+"area": 83.6,
+"x": 14.8,
+"y": 41.42
+},
+{
+"level": "Level 2",
+"name": "Classroom",
+"area": 74.8,
+"x": 34.39,
+"y": -29.44
+},
+{
+"level": "Level 2",
+"name": "Classroom",
+"area": 73.6,
+"x": 35.05,
+"y": -37.12
+},
+{
+"level": "Level 1",
+"name": "Classroom",
+"area": 84.9,
+"x": 15.49,
+"y": 33.51
+},
+{
+"level": "Level 2",
+"name": "Classroom",
+"area": 74.8,
+"x": 33.72,
+"y": -21.7
+},
+{
+"level": "Level 2",
+"name": "Classroom",
+"area": 74.8,
+"x": 32.38,
+"y": -6.21
+},
+{
+"level": "Level 2",
+"name": "Classroom",
+"area": 74.8,
+"x": 31.71,
+"y": 1.53
+},
+{
+"level": "Level 2",
+"name": "Classroom",
+"area": 74.8,
+"x": 33.05,
+"y": -13.95
+},
+{
+"level": "Level 2",
+"name": "Classroom",
+"area": 73.1,
+"x": 31.04,
+"y": 9.19
+},
+{
+"level": "Level 2",
+"name": "Classroom",
+"area": 64.1,
+"x": 28.1,
+"y": 43.17
+},
+{
+"level": "Level 2",
+"name": "Classroom",
+"area": 63.6,
+"x": 28.68,
+"y": 36.55
+},
+{
+"level": "Level 2",
+"name": "Art room",
+"area": 83.6,
+"x": 21.69,
+"y": -38.16
+},
+{
+"level": "Level 2",
+"name": "Classroom",
+"area": 84.9,
+"x": 21.01,
+"y": -30.25
+},
+{
+"level": "Level 2",
+"name": "School stair",
+"area": 84.9,
+"x": 18.94,
+"y": -6.34
+},
+{
+"level": "Level 2",
+"name": "Music room",
+"area": 84.9,
+"x": 19.63,
+"y": -14.31
+},
+{
+"level": "Level 2",
+"name": "Science room",
+"area": 84.9,
+"x": 20.32,
+"y": -22.28
+},
+{
+"level": "Level 2",
+"name": "Toilets",
+"area": 84.9,
+"x": 18.25,
+"y": 1.63
+},
+{
+"level": "Level 2",
+"name": "Classroom",
+"area": 84.9,
+"x": 17.56,
+"y": 9.6
+},
+{
+"level": "Level 2",
+"name": "Computer room",
+"area": 84.9,
+"x": 16.18,
+"y": 25.54
+},
+{
+"level": "Level 2",
+"name": "Classroom",
+"area": 84.9,
+"x": 16.87,
+"y": 17.57
+},
+{
+"level": "Level 2",
+"name": "Classroom",
+"area": 83.6,
+"x": 14.8,
+"y": 41.42
+},
+{
+"level": "Level 2",
+"name": "Classroom",
+"area": 84.9,
+"x": 15.49,
+"y": 33.51
+},
+{
+"level": "Level 1",
+"name": "Consulting room",
+"area": 16.1,
+"x": 2.07,
+"y": -41.86
+},
+{
+"level": "Level 1",
+"name": "Consulting room",
+"area": 16.7,
+"x": 1.73,
+"y": -37.94
+},
+{
+"level": "Level 1",
+"name": "Treatment room",
+"area": 17.7,
+"x": -3.29,
+"y": -42.83
+},
+{
+"level": "Level 1",
+"name": "Clinic passage",
+"area": 12.1,
+"x": -3.5,
+"y": -40.4
+},
+{
+"level": "Level 1",
+"name": "Nurses' room",
+"area": 18.5,
+"x": -3.71,
+"y": -37.91
+},
+{
+"level": "Level 1",
+"name": "Consulting room",
+"area": 16.7,
+"x": 1.39,
+"y": -33.96
+},
+{
+"level": "Level 1",
+"name": "Consulting room",
+"area": 16.7,
+"x": 1.04,
+"y": -29.97
+},
+{
+"level": "Level 1",
+"name": "Nurses' room",
+"area": 18.5,
+"x": -4.4,
+"y": -29.94
+},
+{
+"level": "Level 1",
+"name": "Treatment room",
+"area": 18.5,
+"x": -3.97,
+"y": -34.92
+},
+{
+"level": "Level 1",
+"name": "Clinic passage",
+"area": 12.1,
+"x": -4.19,
+"y": -32.43
+},
+{
+"level": "Level 1",
+"name": "Consulting room",
+"area": 16.7,
+"x": 0.7,
+"y": -25.99
+},
+{
+"level": "Level 1",
+"name": "Treatment room",
+"area": 18.5,
+"x": -4.66,
+"y": -26.95
+},
+{
+"level": "Level 1",
+"name": "Nurses' room",
+"area": 18.5,
+"x": -5.09,
+"y": -21.97
+},
+{
+"level": "Level 1",
+"name": "Consulting room",
+"area": 16.7,
+"x": 0.36,
+"y": -22.0
+},
+{
+"level": "Level 1",
+"name": "Clinic passage",
+"area": 12.1,
+"x": -4.88,
+"y": -24.46
+},
+{
+"level": "Level 1",
+"name": "Consulting room",
+"area": 16.7,
+"x": -0.33,
+"y": -14.03
+},
+{
+"level": "Level 1",
+"name": "Treatment room",
+"area": 18.5,
+"x": -5.35,
+"y": -18.98
+},
+{
+"level": "Level 1",
+"name": "Consulting room",
+"area": 16.7,
+"x": 0.01,
+"y": -18.02
+},
+{
+"level": "Level 1",
+"name": "Nurses' room",
+"area": 18.5,
+"x": -5.78,
+"y": -14.0
+},
+{
+"level": "Level 1",
+"name": "Clinic passage",
+"area": 12.1,
+"x": -5.57,
+"y": -16.49
+},
+{
+"level": "Level 1",
+"name": "Consulting room",
+"area": 16.7,
+"x": -1.37,
+"y": -2.08
+},
+{
+"level": "Level 1",
+"name": "Nurses' room",
+"area": 18.5,
+"x": -7.16,
+"y": 1.94
+},
+{
+"level": "Level 1",
+"name": "Treatment room",
+"area": 18.5,
+"x": -6.73,
+"y": -3.04
+},
+{
+"level": "Level 1",
+"name": "Clinic passage",
+"area": 12.1,
+"x": -6.95,
+"y": -0.55
+},
+{
+"level": "Level 1",
+"name": "Consulting room",
+"area": 16.7,
+"x": -1.71,
+"y": 1.91
+},
+{
+"level": "Level 1",
+"name": "Consulting room",
+"area": 16.7,
+"x": -2.06,
+"y": 5.89
+},
+{
+"level": "Level 1",
+"name": "Nurses' room",
+"area": 18.5,
+"x": -7.85,
+"y": 9.91
+},
+{
+"level": "Level 1",
+"name": "Treatment room",
+"area": 18.5,
+"x": -7.42,
+"y": 4.93
+},
+{
+"level": "Level 1",
+"name": "Consulting room",
+"area": 16.7,
+"x": -2.4,
+"y": 9.88
+},
+{
+"level": "Level 1",
+"name": "Clinic passage",
+"area": 12.1,
+"x": -7.64,
+"y": 7.42
+},
+{
+"level": "Level 1",
+"name": "Consulting room",
+"area": 16.7,
+"x": -2.75,
+"y": 13.86
+},
+{
+"level": "Level 1",
+"name": "Treatment room",
+"area": 18.5,
+"x": -8.11,
+"y": 12.9
+},
+{
+"level": "Level 1",
+"name": "Consulting room",
+"area": 16.7,
+"x": -3.09,
+"y": 17.85
+},
+{
+"level": "Level 1",
+"name": "Nurses' room",
+"area": 18.5,
+"x": -8.54,
+"y": 17.88
+},
+{
+"level": "Level 1",
+"name": "Clinic passage",
+"area": 12.1,
+"x": -8.33,
+"y": 15.39
+},
+{
+"level": "Level 1",
+"name": "Consulting room",
+"area": 16.7,
+"x": -3.44,
+"y": 21.84
+},
+{
+"level": "Level 1",
+"name": "Treatment room",
+"area": 18.5,
+"x": -8.8,
+"y": 20.87
+},
+{
+"level": "Level 1",
+"name": "Nurses' room",
+"area": 18.5,
+"x": -9.23,
+"y": 25.85
+},
+{
+"level": "Level 1",
+"name": "Consulting room",
+"area": 16.7,
+"x": -3.78,
+"y": 25.82
+},
+{
+"level": "Level 1",
+"name": "Clinic passage",
+"area": 12.1,
+"x": -9.02,
+"y": 23.36
+},
+{
+"level": "Ground",
+"name": "Health administration",
+"area": 75.8,
+"x": -14.67,
+"y": -41.31
+},
+{
+"level": "Ground",
+"name": "Health centre reception",
+"area": 233.0,
+"x": -16.05,
+"y": -25.43
+},
+{
+"level": "Ground",
+"name": "Emergency care",
+"area": 59.7,
+"x": -18.73,
+"y": 5.57
+},
+{
+"level": "Ground",
+"name": "Blood tests",
+"area": 77.0,
+"x": -18.12,
+"y": -1.52
+},
+{
+"level": "Ground",
+"name": "Post and parcels",
+"area": 86.1,
+"x": -5.38,
+"y": 7.61
+},
+{
+"level": "Ground",
+"name": "Residents' lobby",
+"area": 173.2,
+"x": -6.42,
+"y": 19.57
+},
+{
+"level": "Ground",
+"name": "Vaccination",
+"area": 77.0,
+"x": -17.43,
+"y": -9.49
+},
+{
+"level": "Ground",
+"name": "Residents' lounge",
+"area": 86.1,
+"x": -7.45,
+"y": 31.52
+},
+{
+"level": "Ground",
+"name": "Post and parcels",
+"area": 86.1,
+"x": 17.48,
+"y": 9.59
+},
+{
+"level": "Ground",
+"name": "Pram store",
+"area": 86.1,
+"x": 15.42,
+"y": 33.5
+},
+{
+"level": "Ground",
+"name": "Residents' lobby",
+"area": 173.2,
+"x": 16.45,
+"y": 21.55
+}
+]

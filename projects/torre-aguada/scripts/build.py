@@ -46,7 +46,7 @@ FAC = (62.4, 82.4)                      # the glass facades behind the balconies
 COR = (71.5, 73.3)                      # the corridor
 CORE_W = (-90.0, -80.0)                 # the west core; the east core is its mirror round u = -60
 CB = FAC                                # the core band in the bars
-APTS = [(-80.0, -68.0, 3), (-68.0, -60.0, 2), (-60.0, -52.0, 2), (-52.0, -40.0, 3)]   # u0, u1, bedrooms
+APTS = [(-80.0, -68.0, 3), (-68.0, -60.0, 2), (-60.0, -52.0, 2), (-52.0, -40.0, 3)]   # u0, u1, rooms (a study is one of them)
 PARTY = [-68.0, -60.0, -52.0]
 FINS = [-80.0, -68.0, -60.0, -52.0, -40.0]
 FLOOR_H, GARDEN_H, VIEW_H = 3.2, 6.4, 5.0
@@ -490,7 +490,7 @@ def shell(s, mk, level):
 
 def inside(s, mk, level):
     """The rooms inside the homes: a 3-bedroom home is 12 m wide, a 2-bedroom home 8 m; living rooms and the main
-    bedrooms on the balcony, the kitchen, the bathroom and a bedroom on the corridor side."""
+    bedrooms on the balcony, the kitchen, the bathroom and a study on the corridor side."""
     h = FLOOR_H - 0.3
     made = []
     for side in ("S", "N"):
@@ -588,7 +588,7 @@ def viewpoint(s, mk):
 def tower(s: Studio):
     with s.milestone("M2 The tower",
                      "A slim tower over the passage, its long faces to the north sun and the bay: two concrete cores "
-                     "at the ends, 46 floors of homes (eight to a floor, three and two bedrooms, deep balconies "
+                     "at the ends, 46 floors of homes (eight to a floor, with one or two bedrooms and a study, deep balconies "
                      "between concrete fins), a sky garden after every eight floors, the free viewpoint at the top "
                      "under a red crown. Cooperatives on levels 3 to 18, social rent on 19 to 34, market homes on "
                      "35 to 48."):
@@ -886,9 +886,9 @@ SECTIONS = {  # name: (grid line start, end, depth m)
 }
 ELEVATIONS = {  # each line just outside the lot, so the plaza and the streets do not load into the view
     "South elevation": ((-118.0, 4.0), (-3.0, 4.0), 62.0),   # to the tower's south homes: the rest is hidden
-    "North elevation": ((-3.0, 100.0), (-118.0, 100.0), 92.0),
-    "West elevation": ((-115.0, 100.0), (-115.0, 4.0), 106.0),
-    "East elevation": ((-6.0, 4.0), (-6.0, 100.0), 106.0),
+    "North elevation": ((-3.0, 100.0), (-118.0, 100.0), 44.0),
+    "West elevation": ((-115.0, 100.0), (-115.0, 4.0), 76.0),
+    "East elevation": ((-6.0, 4.0), (-6.0, 100.0), 76.0),
 }
 DETAILS = {  # name: (line start, end, depth, (z0, z1), scale)
     "Balcony detail": ((-56.0, 58.0), (-56.0, 66.0), 0.6, (ELEV[SHOW] - 0.8, ELEV[SHOW] + 3.8), 20),
@@ -912,8 +912,8 @@ def site_plan_png():
     sys.path.insert(0, str(PROJECT.parents[1] / "tools" / "geo"))
     import map as M
 
-    style = {**json.loads((SITE / "map-style.json").read_text()), "size_mm": [640, 440],
-             "extent": [-400, -280, 400, 280], "scale_bar": 100}
+    style = {**json.loads((SITE / "map-style.json").read_text()), "size_mm": [800, 500],
+             "extent": [-400, -250, 400, 250], "scale_bar": 100}
     return M.to_png(M.render(site, style), SITE / "context" / "site-plan.png", dpi=200, font="Inter")
 
 
@@ -987,12 +987,12 @@ def documents(s: Studio):
                      sort=[{"field": lname}])["id"]
 
         _sheet(s, "A-100", "Site plan")
-        s.t("sheets.place_picture", sheet="A-100", path=str(site_plan_png()), at=[20, 20], width=640)
+        s.t("sheets.place_picture", sheet="A-100", path=str(site_plan_png()), at=[20, 20], width=800)
         for num, title, pair in (("A-101", "Ground floor and level 1", ("Ground", "Level 1")),
                                  ("A-102", "Level 2 and the podium roof", ("Level 2", "Level 3"))):
             _sheet(s, num, title)
             for i, level in enumerate(pair):
-                s.put(num, f"{level} Floor Plan", (30 + 380 * i, 30), 200)
+                s.put(num, f"{level} Floor Plan", (30 + 380 * i, 12), 200)      # clear of the title block
             s.t("sheets.place_symbol", sheet=num, kind="north", at=[790, 40])
             s.t("sheets.place_symbol", sheet=num, kind="scalebar", at=[640, 500], drawing=f"{pair[0]} Floor Plan")
         for num, title, level in (("A-103", "A floor of homes", SHOW), ("A-104", "A sky garden", "Sky garden 3")):
@@ -1028,6 +1028,12 @@ def documents(s: Studio):
 STAGES = {"setup": setup, "base": base, "tower": tower, "options": options, "life": life, "documents": documents}
 
 if __name__ == "__main__":
+    sys.modules["build"] = sys.modules["__main__"]           # the revision stages import this file as "build"
+    import importlib.util as _u
+    _spec = _u.spec_from_file_location("revision_stages", HERE / "review.py")
+    _mod = _u.module_from_spec(_spec)
+    _spec.loader.exec_module(_mod)
+    STAGES.update(_mod.STAGES)
     with Studio("torre-aguada", "Torre Aguada") as studio:
         studio.load_grid(SITE / "context") if (SITE / "context" / "terrain.json").exists() else None
         for stage in sys.argv[1:]:
