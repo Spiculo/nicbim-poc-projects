@@ -7,12 +7,12 @@ One folder per project. Each folder is its own scope: a commit changes one proje
 
 | Project | Slug | NicGit | Latest release | Status |
 |---|---|---|---|---|
-| [F. Club Neptuno, "Open water"](club-neptuno/README.md) | `club-neptuno` | local (P19, Q10) | `club-neptuno/concept-v3` | Revision C4 (`concept-v4`) ready, not tagged |
-| [C. Estación Central, "The station returns"](estacion-central/README.md) | `estacion-central` | local (P19, Q10) | `estacion-central/concept-v1` | Revision C2 (`concept-v2`) ready, not tagged |
-| [A. Plaza Independencia, "A plaza of shade"](plaza-independencia/README.md) | `plaza-independencia` | local (P19, Q10) | `plaza-independencia/concept-v1` | Revision C2 (`concept-v2`) ready, not tagged |
-| [B. Bahía Capurro, "Bay baths"](bahia-capurro/README.md) | `bahia-capurro` | local (P19, Q10) | `bahia-capurro/concept-v1` | Revision C2 (`concept-v2`) ready, not tagged |
-| [E. Hotel Nacional, "Open house"](hotel-nacional/README.md) | `hotel-nacional` | local (P19, Q10) | `hotel-nacional/concept-v1` | Revision C2 (`concept-v2`) ready, not tagged |
-| [D. Torre Aguada, "Vertical neighbourhood"](torre-aguada/README.md) | `torre-aguada` | local (P19, Q10) | `torre-aguada/concept-v1` | Revision C2 (`concept-v2`) ready, not tagged |
+| [F. Club Neptuno, "Open water"](club-neptuno/README.md) | `club-neptuno` | local (P19, Q10) | `club-neptuno/concept-v4` | Revision C4, integral review |
+| [C. Estación Central, "The station returns"](estacion-central/README.md) | `estacion-central` | local (P19, Q10) | `estacion-central/concept-v2` | Revision C2, integral review |
+| [A. Plaza Independencia, "A plaza of shade"](plaza-independencia/README.md) | `plaza-independencia` | local (P19, Q10) | `plaza-independencia/concept-v2` | Revision C2, integral review |
+| [B. Bahía Capurro, "Bay baths"](bahia-capurro/README.md) | `bahia-capurro` | local (P19, Q10) | `bahia-capurro/concept-v2` | Revision C2, integral review |
+| [E. Hotel Nacional, "Open house"](hotel-nacional/README.md) | `hotel-nacional` | local (P19, Q10) | `hotel-nacional/concept-v2` | Revision C2, integral review |
+| [D. Torre Aguada, "Vertical neighbourhood"](torre-aguada/README.md) | `torre-aguada` | local (P19, Q10) | `torre-aguada/concept-v2` | Revision C2, integral review |
 
 ## Folder layout
 
