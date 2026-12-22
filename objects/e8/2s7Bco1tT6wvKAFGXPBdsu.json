@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2s7Bco1tT6wvKAFGXPBdsu","RelatedObjects":[{"@o":"1x35KxebTBlfAt70f80PTe"}],"RelatingMaterial":{"a":{"LayerSetName":"Court line 20","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":20.0,"Material":{"@n":"02bc5e5fda9dc1c960d5ab224e79a5cd"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
