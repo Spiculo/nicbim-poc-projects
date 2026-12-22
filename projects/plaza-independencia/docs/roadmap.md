@@ -27,7 +27,7 @@ local repository `~/nicbim-projects/plaza-independencia` (decision P19); `model/
 |---|---|---|---|
 | M0 to M4 | Site, existing plaza, shade and access, option B, furniture, drawings | `setup existing program options life documents` | **Done** |
 | M9 Renders and booklet | Path-traced views, plans and sections | `book.py views`, `tools/render/render.py`, `book.py booklet` | **Done** |
-| M10 Release | `concept-v2` files | `outputs.py exports` | Files made; not tagged yet |
+| M10 Release | NicBim milestone `concept-v2`, outputs, monorepo tag `plaza-independencia/concept-v2` | `outputs.py exports` | **Done** |
 
 ## Design options
 
