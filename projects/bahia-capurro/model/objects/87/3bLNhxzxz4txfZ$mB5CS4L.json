@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3bLNhxzxz4txfZ$mB5CS4L","RelatedObjects":[{"@o":"2M7BTbHCT8uemHP9WcuaYN"}],"RelatingMaterial":{"a":{"LayerSetName":"Timber post 140","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":140.0,"Material":{"@n":"3c2dcebde4aa6a9614e37744579972dc"},"Priority":55},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
