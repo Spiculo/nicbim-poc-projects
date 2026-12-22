@@ -14,8 +14,8 @@ them.
 | B. The mansards rebuilt | `Option B - the mansards rebuilt` | Eight zinc pavilions with dormers on the four chamfers and the four middle bays, with studio flats under them; the attics go. | The original skyline, a landmark of the peninsula; about 600 m² more. | It needs a structural survey first; it rebuilds from photographs what is not there; it takes most of the roof terrace. |
 
 **Decision:** option A. The building is restored as it stands. The mansards stay as a study for a later
-phase, once a structural survey shows the walls can carry them. The two options are compared with the same
-two views in the booklet.
+phase, once a structural survey shows the walls can carry them. The booklet of `concept-v1` compares the
+two options. The booklet of `concept-v2` shows only the chosen design.
 
 ## Smaller choices
 

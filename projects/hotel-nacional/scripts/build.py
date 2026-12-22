@@ -1105,8 +1105,8 @@ def site_plan_png():
     sys.path.insert(0, str(PROJECT.parents[1] / "tools" / "geo"))
     import map as M
 
-    style = {**json.loads((SITE / "map-style.json").read_text()), "size_mm": [640, 440],
-             "extent": [-320, -220, 320, 220], "scale_bar": 50}
+    style = {**json.loads((SITE / "map-style.json").read_text()), "size_mm": [800, 500],
+             "extent": [-400, -250, 400, 250], "scale_bar": 50}
     return M.to_png(M.render(site, style), SITE / "context" / "site-plan-1000.png", dpi=200, font="IBM Plex Sans")
 
 
@@ -1190,7 +1190,7 @@ def documents(s: Studio):
                            sort=[{"field": {"source": "attribute", "name": "Name"}}])["id"]
 
         _sheet(s, "A-100", "Site plan")
-        s.t("sheets.place_picture", sheet="A-100", path=str(site_plan_png()), at=[20, 20], width=640)
+        s.t("sheets.place_picture", sheet="A-100", path=str(site_plan_png()), at=[20, 20], width=800)
         for pair, num, title in ((PLANS[0:2], "A-101", "Basement and ground floor"),
                                  (PLANS[2:4], "A-102", "Levels 1 and 2"),
                                  (PLANS[4:6], "A-103", "Level 3 and roof")):
@@ -1231,6 +1231,12 @@ STAGES = {"setup": setup, "existing": existing, "program": program, "options": o
           "documents": documents}
 
 if __name__ == "__main__":
+    sys.modules["build"] = sys.modules["__main__"]           # the revision stages import this file as "build"
+    import importlib.util as _u
+    _spec = _u.spec_from_file_location("revision_stages", HERE / "review.py")
+    _mod = _u.module_from_spec(_spec)
+    _spec.loader.exec_module(_mod)
+    STAGES.update(_mod.STAGES)
     with Studio("hotel-nacional", "Hotel Nacional") as studio:
         studio.load_grid(SITE / "context") if (SITE / "context" / "terrain.json").exists() else None
         for stage in sys.argv[1:]:

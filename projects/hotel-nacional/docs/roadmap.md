@@ -18,6 +18,18 @@ local repository `~/nicbim-projects/hotel-nacional` (decision P19); `model/` mir
 | M9 Renders | Aerial, street, courtyard, balcony, stair hall, library, café, room, roof and cutaway renders; floor diagrams; option views | `outputs.py renders options diagrams` | **Done** |
 | M10 Release | NicBim milestone `concept-v1`, outputs, monorepo tag `hotel-nacional/concept-v1` | — | **Done** |
 
+## Revision C2 (integral review)
+
+The table above keeps the history up to the release before it. What changed and why:
+[review of December 2026](../../../docs/review-2026-12.md).
+
+| Milestone | Content | Stage | Status |
+|---|---|---|---|
+| Model | The integral review | `review finishes openings facing` | **Done** |
+| M7, M8 Drawings and sheets | Every drawing and sheet again, revision C2 | `documents2` | **Done** |
+| M9 Renders and booklet | Path-traced views, plans and sections | `book.py views`, `tools/render/render.py`, `book.py booklet` | **Done** |
+| M10 Release | `concept-v2` files | `outputs.py exports` | Files made; not tagged yet |
+
 ## Design options
 
 | Option (NicBim branch) | Question | Result |

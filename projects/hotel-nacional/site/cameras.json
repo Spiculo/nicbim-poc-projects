@@ -1,0 +1,2419 @@
+{
+ "Basement / Bike store": {
+  "eye": [
+   -28.96,
+   -27.01,
+   -0.05
+  ],
+  "target": [
+   -28.96,
+   -22.39,
+   -0.35
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.63,
+  "area": 21.4,
+  "height": 1.6
+ },
+ "Basement / Bike store #2": {
+  "eye": [
+   -20.71,
+   -18.47,
+   -0.05
+  ],
+  "target": [
+   -24.04,
+   -24.25,
+   -0.35
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.61,
+  "area": 44.4,
+  "height": 1.6
+ },
+ "Basement / Corridor": {
+  "eye": [
+   -44.04,
+   1.43,
+   -0.05
+  ],
+  "target": [
+   -36.24,
+   -3.07,
+   -0.35
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 0.3,
+  "area": 1610.4,
+  "height": 1.6
+ },
+ "Basement / Laundry store": {
+  "eye": [
+   -32.71,
+   14.22,
+   -0.05
+  ],
+  "target": [
+   -27.47,
+   19.45,
+   -0.35
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.57,
+  "area": 54.8,
+  "height": 1.6
+ },
+ "Basement / Store": {
+  "eye": [
+   -15.06,
+   26.63,
+   -0.05
+  ],
+  "target": [
+   -15.06,
+   22.01,
+   -0.35
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.55,
+  "area": 21.4,
+  "height": 1.6
+ },
+ "Basement / Store #2": {
+  "eye": [
+   -45.8,
+   13.83,
+   -0.05
+  ],
+  "target": [
+   -42.53,
+   10.56,
+   -0.35
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.53,
+  "area": 21.4,
+  "height": 1.6
+ },
+ "Basement / Store #3": {
+  "eye": [
+   1.78,
+   -14.22,
+   -0.05
+  ],
+  "target": [
+   -1.49,
+   -10.95,
+   -0.35
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.53,
+  "area": 21.4,
+  "height": 1.6
+ },
+ "Basement / Store #4": {
+  "eye": [
+   -39.59,
+   -13.05,
+   -0.05
+  ],
+  "target": [
+   -46.5,
+   -9.06,
+   -0.35
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.49,
+  "area": 63.7,
+  "height": 1.6
+ },
+ "Basement / Store #5": {
+  "eye": [
+   -36.65,
+   -20.18,
+   -0.05
+  ],
+  "target": [
+   -42.9,
+   -18.5,
+   -0.35
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.48,
+  "area": 41.9,
+  "height": 1.6
+ },
+ "Basement / Store #6": {
+  "eye": [
+   -3.93,
+   -11.56,
+   -0.05
+  ],
+  "target": [
+   -5.65,
+   -18.0,
+   -0.35
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.44,
+  "area": 44.4,
+  "height": 1.6
+ },
+ "Basement / Store #7": {
+  "eye": [
+   -44.32,
+   -1.57,
+   -0.05
+  ],
+  "target": [
+   -50.57,
+   0.1,
+   -0.35
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.43,
+  "area": 41.9,
+  "height": 1.6
+ },
+ "Basement / Store #8": {
+  "eye": [
+   -19.13,
+   -17.82,
+   -0.05
+  ],
+  "target": [
+   -11.98,
+   -19.74,
+   -0.35
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.3,
+  "area": 54.8,
+  "height": 1.6
+ },
+ "Basement / Store #9": {
+  "eye": [
+   -31.88,
+   7.55,
+   -0.05
+  ],
+  "target": [
+   -31.88,
+   -1.45,
+   -0.35
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.15,
+  "area": 311.4,
+  "height": 1.6
+ },
+ "Basement / Store #10": {
+  "eye": [
+   -11.27,
+   15.95,
+   -0.05
+  ],
+  "target": [
+   -11.27,
+   6.95,
+   -0.35
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.15,
+  "area": 311.4,
+  "height": 1.6
+ },
+ "Basement / Workshop": {
+  "eye": [
+   -3.59,
+   13.01,
+   -0.05
+  ],
+  "target": [
+   2.05,
+   7.36,
+   -0.35
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.48,
+  "area": 63.7,
+  "height": 1.6
+ },
+ "Basement / Workshop #2": {
+  "eye": [
+   -7.09,
+   19.91,
+   -0.05
+  ],
+  "target": [
+   -1.48,
+   16.68,
+   -0.35
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.43,
+  "area": 41.9,
+  "height": 1.6
+ },
+ "Basement / Workshop #3": {
+  "eye": [
+   0.19,
+   1.45,
+   -0.05
+  ],
+  "target": [
+   5.8,
+   -1.79,
+   -0.35
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.41,
+  "area": 41.9,
+  "height": 1.6
+ },
+ "Ground / Caf\u00e9": {
+  "eye": [
+   -2.46,
+   -10.95,
+   3.15
+  ],
+  "target": [
+   0.81,
+   -14.22,
+   2.85
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.38,
+  "area": 21.4,
+  "height": 5.2
+ },
+ "Ground / Caf\u00e9 #2": {
+  "eye": [
+   6.99,
+   -3.49,
+   3.15
+  ],
+  "target": [
+   4.69,
+   -12.06,
+   2.85
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.31,
+  "area": 78.8,
+  "height": 5.2
+ },
+ "Ground / Caf\u00e9 #3": {
+  "eye": [
+   -1.98,
+   -15.87,
+   3.15
+  ],
+  "target": [
+   -8.64,
+   -15.87,
+   2.85
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.29,
+  "area": 44.4,
+  "height": 5.2
+ },
+ "Ground / Courtyard": {
+  "eye": [
+   -12.61,
+   17.53,
+   3.15
+  ],
+  "target": [
+   -12.61,
+   8.53,
+   2.85
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.36,
+  "area": 311.4,
+  "height": 5.2
+ },
+ "Ground / Exhibition": {
+  "eye": [
+   -26.89,
+   -21.32,
+   3.15
+  ],
+  "target": [
+   -20.22,
+   -21.32,
+   2.85
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.63,
+  "area": 44.4,
+  "height": 5.2
+ },
+ "Ground / Exhibition #2": {
+  "eye": [
+   -28.03,
+   -21.7,
+   3.15
+  ],
+  "target": [
+   -29.23,
+   -26.17,
+   2.85
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.56,
+  "area": 21.4,
+  "height": 5.2
+ },
+ "Ground / Hall": {
+  "eye": [
+   -24.64,
+   17.54,
+   3.15
+  ],
+  "target": [
+   -31.87,
+   17.54,
+   2.85
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.7,
+  "area": 52.3,
+  "height": 5.2
+ },
+ "Ground / Hall #2": {
+  "eye": [
+   -11.26,
+   -14.73,
+   3.15
+  ],
+  "target": [
+   -16.37,
+   -19.84,
+   2.85
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.7,
+  "area": 52.3,
+  "height": 5.2
+ },
+ "Ground / Library": {
+  "eye": [
+   -46.64,
+   12.74,
+   3.15
+  ],
+  "target": [
+   -51.08,
+   5.05,
+   2.85
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.3,
+  "area": 78.8,
+  "height": 5.2
+ },
+ "Ground / Library #2": {
+  "eye": [
+   -44.57,
+   -0.97,
+   3.15
+  ],
+  "target": [
+   -44.57,
+   -9.97,
+   2.85
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.29,
+  "area": 150.9,
+  "height": 5.2
+ },
+ "Ground / Reception": {
+  "eye": [
+   -30.15,
+   -27.5,
+   3.15
+  ],
+  "target": [
+   -39.02,
+   -27.5,
+   2.85
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.33,
+  "area": 78.8,
+  "height": 5.2
+ },
+ "Ground / Study room": {
+  "eye": [
+   -42.07,
+   15.5,
+   3.15
+  ],
+  "target": [
+   -35.4,
+   15.5,
+   2.85
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.49,
+  "area": 44.4,
+  "height": 5.2
+ },
+ "Ground / Study room #2": {
+  "eye": [
+   -41.41,
+   10.7,
+   3.15
+  ],
+  "target": [
+   -44.68,
+   13.97,
+   2.85
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.24,
+  "area": 21.4,
+  "height": 5.2
+ },
+ "Ground / Workshop": {
+  "eye": [
+   -4.28,
+   12.73,
+   3.15
+  ],
+  "target": [
+   1.25,
+   7.2,
+   2.85
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.54,
+  "area": 61.2,
+  "height": 5.2
+ },
+ "Ground / Workshop #2": {
+  "eye": [
+   -7.09,
+   19.91,
+   3.15
+  ],
+  "target": [
+   -1.48,
+   16.68,
+   2.85
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.43,
+  "area": 41.9,
+  "height": 5.2
+ },
+ "Ground / Workshop #3": {
+  "eye": [
+   0.19,
+   1.45,
+   3.15
+  ],
+  "target": [
+   5.8,
+   -1.79,
+   2.85
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.41,
+  "area": 41.9,
+  "height": 5.2
+ },
+ "Ground / Workshop #4": {
+  "eye": [
+   -17.04,
+   20.72,
+   3.15
+  ],
+  "target": [
+   -23.7,
+   20.72,
+   2.85
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.38,
+  "area": 44.4,
+  "height": 5.2
+ },
+ "Ground / Workshop #5": {
+  "eye": [
+   -13.8,
+   26.74,
+   3.15
+  ],
+  "target": [
+   -5.23,
+   24.44,
+   2.85
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.38,
+  "area": 78.8,
+  "height": 5.2
+ },
+ "Ground / Workshop #6": {
+  "eye": [
+   -15.45,
+   26.47,
+   3.15
+  ],
+  "target": [
+   -14.25,
+   22.0,
+   2.85
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.24,
+  "area": 21.4,
+  "height": 5.2
+ },
+ "Level 1 / Common room": {
+  "eye": [
+   3.09,
+   -14.02,
+   8.35
+  ],
+  "target": [
+   3.09,
+   -5.02,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.39,
+  "area": 82.2,
+  "height": 4.7
+ },
+ "Level 1 / Common room #2": {
+  "eye": [
+   -51.53,
+   2.94,
+   8.35
+  ],
+  "target": [
+   -45.17,
+   9.31,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.35,
+  "area": 82.2,
+  "height": 4.7
+ },
+ "Level 1 / Laundry": {
+  "eye": [
+   -33.02,
+   14.98,
+   8.35
+  ],
+  "target": [
+   -27.69,
+   20.31,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.54,
+  "area": 56.7,
+  "height": 4.7
+ },
+ "Level 1 / Shared kitchen": {
+  "eye": [
+   -40.62,
+   -23.11,
+   8.35
+  ],
+  "target": [
+   -32.83,
+   -27.61,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.47,
+  "area": 82.2,
+  "height": 4.7
+ },
+ "Level 1 / Shared kitchen #2": {
+  "eye": [
+   -3.57,
+   22.68,
+   8.35
+  ],
+  "target": [
+   -11.36,
+   27.18,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.46,
+  "area": 82.2,
+  "height": 4.7
+ },
+ "Level 1 / Student room": {
+  "eye": [
+   -2.57,
+   -11.0,
+   8.35
+  ],
+  "target": [
+   0.47,
+   -14.04,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.5,
+  "area": 18.5,
+  "height": 4.7
+ },
+ "Level 1 / Student room #2": {
+  "eye": [
+   -41.43,
+   10.63,
+   8.35
+  ],
+  "target": [
+   -44.47,
+   13.67,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.49,
+  "area": 18.5,
+  "height": 4.7
+ },
+ "Level 1 / Student room #3": {
+  "eye": [
+   -33.9,
+   13.73,
+   8.35
+  ],
+  "target": [
+   -36.96,
+   16.79,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.49,
+  "area": 18.7,
+  "height": 4.7
+ },
+ "Level 1 / Student room #4": {
+  "eye": [
+   -26.92,
+   -21.04,
+   8.35
+  ],
+  "target": [
+   -23.86,
+   -24.1,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.49,
+  "area": 18.7,
+  "height": 4.7
+ },
+ "Level 1 / Student room #5": {
+  "eye": [
+   -23.15,
+   -19.48,
+   8.35
+  ],
+  "target": [
+   -20.08,
+   -22.55,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.48,
+  "area": 18.8,
+  "height": 4.7
+ },
+ "Level 1 / Student room #6": {
+  "eye": [
+   -6.35,
+   -12.56,
+   8.35
+  ],
+  "target": [
+   -3.28,
+   -15.63,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.48,
+  "area": 18.8,
+  "height": 4.7
+ },
+ "Level 1 / Student room #7": {
+  "eye": [
+   -37.58,
+   12.21,
+   8.35
+  ],
+  "target": [
+   -40.65,
+   15.28,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.44,
+  "area": 18.8,
+  "height": 4.7
+ },
+ "Level 1 / Student room #8": {
+  "eye": [
+   -43.83,
+   -3.57,
+   8.35
+  ],
+  "target": [
+   -46.78,
+   -6.52,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.38,
+  "area": 17.4,
+  "height": 4.7
+ },
+ "Level 1 / Student room #9": {
+  "eye": [
+   -30.22,
+   -22.39,
+   8.35
+  ],
+  "target": [
+   -28.07,
+   -26.12,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.38,
+  "area": 18.5,
+  "height": 4.7
+ },
+ "Level 1 / Student room #10": {
+  "eye": [
+   -46.77,
+   3.56,
+   8.35
+  ],
+  "target": [
+   -49.72,
+   0.61,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.37,
+  "area": 17.4,
+  "height": 4.7
+ },
+ "Level 1 / Student room #11": {
+  "eye": [
+   -21.47,
+   18.85,
+   8.35
+  ],
+  "target": [
+   -23.64,
+   22.61,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.37,
+  "area": 18.8,
+  "height": 4.7
+ },
+ "Level 1 / Student room #12": {
+  "eye": [
+   -17.18,
+   21.07,
+   8.35
+  ],
+  "target": [
+   -20.24,
+   24.13,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.37,
+  "area": 18.7,
+  "height": 4.7
+ },
+ "Level 1 / Student room #13": {
+  "eye": [
+   -13.68,
+   22.06,
+   8.35
+  ],
+  "target": [
+   -15.83,
+   25.79,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.37,
+  "area": 18.5,
+  "height": 4.7
+ },
+ "Level 1 / Student room #14": {
+  "eye": [
+   -9.66,
+   -13.92,
+   8.35
+  ],
+  "target": [
+   -7.5,
+   -17.67,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.37,
+  "area": 18.7,
+  "height": 4.7
+ },
+ "Level 1 / Student room #15": {
+  "eye": [
+   -39.51,
+   -14.31,
+   8.35
+  ],
+  "target": [
+   -42.46,
+   -17.26,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.35,
+  "area": 17.4,
+  "height": 4.7
+ },
+ "Level 1 / Student room #16": {
+  "eye": [
+   -6.54,
+   17.79,
+   8.35
+  ],
+  "target": [
+   -2.92,
+   19.88,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.35,
+  "area": 17.5,
+  "height": 4.7
+ },
+ "Level 1 / Student room #17": {
+  "eye": [
+   -2.13,
+   7.07,
+   8.35
+  ],
+  "target": [
+   1.52,
+   9.18,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.35,
+  "area": 17.7,
+  "height": 4.7
+ },
+ "Level 1 / Student room #18": {
+  "eye": [
+   -5.09,
+   14.26,
+   8.35
+  ],
+  "target": [
+   -1.48,
+   16.35,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.34,
+  "area": 17.4,
+  "height": 4.7
+ },
+ "Level 1 / Student room #19": {
+  "eye": [
+   -3.6,
+   10.65,
+   8.35
+  ],
+  "target": [
+   0.02,
+   12.75,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.34,
+  "area": 17.5,
+  "height": 4.7
+ },
+ "Level 1 / Student room #20": {
+  "eye": [
+   -0.7,
+   3.6,
+   8.35
+  ],
+  "target": [
+   2.92,
+   5.69,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.34,
+  "area": 17.4,
+  "height": 4.7
+ },
+ "Level 1 / Student room #21": {
+  "eye": [
+   0.77,
+   0.04,
+   8.35
+  ],
+  "target": [
+   4.4,
+   2.13,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.34,
+  "area": 17.5,
+  "height": 4.7
+ },
+ "Level 1 / Student room #22": {
+  "eye": [
+   2.24,
+   -3.53,
+   8.35
+  ],
+  "target": [
+   5.86,
+   -1.44,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.34,
+  "area": 17.4,
+  "height": 4.7
+ },
+ "Level 1 / Student room #23": {
+  "eye": [
+   -40.37,
+   -11.14,
+   8.35
+  ],
+  "target": [
+   -44.0,
+   -13.24,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.33,
+  "area": 17.5,
+  "height": 4.7
+ },
+ "Level 1 / Student room #24": {
+  "eye": [
+   -45.75,
+   -0.81,
+   8.35
+  ],
+  "target": [
+   -48.71,
+   -3.77,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.32,
+  "area": 17.5,
+  "height": 4.7
+ },
+ "Level 1 / Student room #25": {
+  "eye": [
+   -42.81,
+   -7.94,
+   8.35
+  ],
+  "target": [
+   -45.79,
+   -10.92,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.32,
+  "area": 17.7,
+  "height": 4.7
+ },
+ "Level 1 / Student room #26": {
+  "eye": [
+   -38.4,
+   -18.64,
+   8.35
+  ],
+  "target": [
+   -41.36,
+   -21.6,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.32,
+  "area": 17.5,
+  "height": 4.7
+ },
+ "Level 1 / Study room": {
+  "eye": [
+   -17.74,
+   -22.1,
+   8.35
+  ],
+  "target": [
+   -12.41,
+   -16.77,
+   8.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.35,
+  "area": 56.7,
+  "height": 4.7
+ },
+ "Level 2 / Common room": {
+  "eye": [
+   3.09,
+   -14.02,
+   13.05
+  ],
+  "target": [
+   3.09,
+   -5.02,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.39,
+  "area": 82.2,
+  "height": 4.5
+ },
+ "Level 2 / Common room #2": {
+  "eye": [
+   -51.53,
+   2.94,
+   13.05
+  ],
+  "target": [
+   -45.17,
+   9.31,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.35,
+  "area": 82.2,
+  "height": 4.5
+ },
+ "Level 2 / Common room #3": {
+  "eye": [
+   -26.38,
+   21.88,
+   13.05
+  ],
+  "target": [
+   -31.7,
+   16.56,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.32,
+  "area": 56.7,
+  "height": 4.5
+ },
+ "Level 2 / Shared kitchen": {
+  "eye": [
+   -40.62,
+   -23.11,
+   13.05
+  ],
+  "target": [
+   -32.83,
+   -27.61,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.47,
+  "area": 82.2,
+  "height": 4.5
+ },
+ "Level 2 / Shared kitchen #2": {
+  "eye": [
+   -3.57,
+   22.68,
+   13.05
+  ],
+  "target": [
+   -11.36,
+   27.18,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.46,
+  "area": 82.2,
+  "height": 4.5
+ },
+ "Level 2 / Student room": {
+  "eye": [
+   -2.57,
+   -11.0,
+   13.05
+  ],
+  "target": [
+   0.47,
+   -14.04,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.5,
+  "area": 18.5,
+  "height": 4.5
+ },
+ "Level 2 / Student room #2": {
+  "eye": [
+   -41.43,
+   10.63,
+   13.05
+  ],
+  "target": [
+   -44.47,
+   13.67,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.49,
+  "area": 18.5,
+  "height": 4.5
+ },
+ "Level 2 / Student room #3": {
+  "eye": [
+   -33.9,
+   13.73,
+   13.05
+  ],
+  "target": [
+   -36.96,
+   16.79,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.49,
+  "area": 18.7,
+  "height": 4.5
+ },
+ "Level 2 / Student room #4": {
+  "eye": [
+   -26.92,
+   -21.04,
+   13.05
+  ],
+  "target": [
+   -23.86,
+   -24.1,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.49,
+  "area": 18.7,
+  "height": 4.5
+ },
+ "Level 2 / Student room #5": {
+  "eye": [
+   -23.15,
+   -19.48,
+   13.05
+  ],
+  "target": [
+   -20.08,
+   -22.55,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.48,
+  "area": 18.8,
+  "height": 4.5
+ },
+ "Level 2 / Student room #6": {
+  "eye": [
+   -6.35,
+   -12.56,
+   13.05
+  ],
+  "target": [
+   -3.28,
+   -15.63,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.48,
+  "area": 18.8,
+  "height": 4.5
+ },
+ "Level 2 / Student room #7": {
+  "eye": [
+   -37.58,
+   12.21,
+   13.05
+  ],
+  "target": [
+   -40.65,
+   15.28,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.44,
+  "area": 18.8,
+  "height": 4.5
+ },
+ "Level 2 / Student room #8": {
+  "eye": [
+   -43.83,
+   -3.57,
+   13.05
+  ],
+  "target": [
+   -46.78,
+   -6.52,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.38,
+  "area": 17.4,
+  "height": 4.5
+ },
+ "Level 2 / Student room #9": {
+  "eye": [
+   -30.22,
+   -22.39,
+   13.05
+  ],
+  "target": [
+   -28.07,
+   -26.12,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.38,
+  "area": 18.5,
+  "height": 4.5
+ },
+ "Level 2 / Student room #10": {
+  "eye": [
+   -46.77,
+   3.56,
+   13.05
+  ],
+  "target": [
+   -49.72,
+   0.61,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.37,
+  "area": 17.4,
+  "height": 4.5
+ },
+ "Level 2 / Student room #11": {
+  "eye": [
+   -21.47,
+   18.85,
+   13.05
+  ],
+  "target": [
+   -23.64,
+   22.61,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.37,
+  "area": 18.8,
+  "height": 4.5
+ },
+ "Level 2 / Student room #12": {
+  "eye": [
+   -17.18,
+   21.07,
+   13.05
+  ],
+  "target": [
+   -20.24,
+   24.13,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.37,
+  "area": 18.7,
+  "height": 4.5
+ },
+ "Level 2 / Student room #13": {
+  "eye": [
+   -13.68,
+   22.06,
+   13.05
+  ],
+  "target": [
+   -15.83,
+   25.79,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.37,
+  "area": 18.5,
+  "height": 4.5
+ },
+ "Level 2 / Student room #14": {
+  "eye": [
+   -9.66,
+   -13.92,
+   13.05
+  ],
+  "target": [
+   -7.5,
+   -17.67,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.37,
+  "area": 18.7,
+  "height": 4.5
+ },
+ "Level 2 / Student room #15": {
+  "eye": [
+   -39.51,
+   -14.31,
+   13.05
+  ],
+  "target": [
+   -42.46,
+   -17.26,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.35,
+  "area": 17.4,
+  "height": 4.5
+ },
+ "Level 2 / Student room #16": {
+  "eye": [
+   -6.54,
+   17.79,
+   13.05
+  ],
+  "target": [
+   -2.92,
+   19.88,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.35,
+  "area": 17.5,
+  "height": 4.5
+ },
+ "Level 2 / Student room #17": {
+  "eye": [
+   -2.13,
+   7.07,
+   13.05
+  ],
+  "target": [
+   1.52,
+   9.18,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.35,
+  "area": 17.7,
+  "height": 4.5
+ },
+ "Level 2 / Student room #18": {
+  "eye": [
+   -5.09,
+   14.26,
+   13.05
+  ],
+  "target": [
+   -1.48,
+   16.35,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.34,
+  "area": 17.4,
+  "height": 4.5
+ },
+ "Level 2 / Student room #19": {
+  "eye": [
+   -3.6,
+   10.65,
+   13.05
+  ],
+  "target": [
+   0.02,
+   12.75,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.34,
+  "area": 17.5,
+  "height": 4.5
+ },
+ "Level 2 / Student room #20": {
+  "eye": [
+   -0.7,
+   3.6,
+   13.05
+  ],
+  "target": [
+   2.92,
+   5.69,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.34,
+  "area": 17.4,
+  "height": 4.5
+ },
+ "Level 2 / Student room #21": {
+  "eye": [
+   0.77,
+   0.04,
+   13.05
+  ],
+  "target": [
+   4.4,
+   2.13,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.34,
+  "area": 17.5,
+  "height": 4.5
+ },
+ "Level 2 / Student room #22": {
+  "eye": [
+   2.24,
+   -3.53,
+   13.05
+  ],
+  "target": [
+   5.86,
+   -1.44,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.34,
+  "area": 17.4,
+  "height": 4.5
+ },
+ "Level 2 / Student room #23": {
+  "eye": [
+   -40.37,
+   -11.14,
+   13.05
+  ],
+  "target": [
+   -44.0,
+   -13.24,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.33,
+  "area": 17.5,
+  "height": 4.5
+ },
+ "Level 2 / Student room #24": {
+  "eye": [
+   -45.75,
+   -0.81,
+   13.05
+  ],
+  "target": [
+   -48.71,
+   -3.77,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.32,
+  "area": 17.5,
+  "height": 4.5
+ },
+ "Level 2 / Student room #25": {
+  "eye": [
+   -42.81,
+   -7.94,
+   13.05
+  ],
+  "target": [
+   -45.79,
+   -10.92,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.32,
+  "area": 17.7,
+  "height": 4.5
+ },
+ "Level 2 / Student room #26": {
+  "eye": [
+   -38.4,
+   -18.64,
+   13.05
+  ],
+  "target": [
+   -41.36,
+   -21.6,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.32,
+  "area": 17.5,
+  "height": 4.5
+ },
+ "Level 2 / Study room": {
+  "eye": [
+   -17.74,
+   -22.1,
+   13.05
+  ],
+  "target": [
+   -12.41,
+   -16.77,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.35,
+  "area": 56.7,
+  "height": 4.5
+ },
+ "Level 3 / Common room": {
+  "eye": [
+   -47.56,
+   13.67,
+   17.55
+  ],
+  "target": [
+   -47.56,
+   4.67,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.41,
+  "area": 85.6,
+  "height": 4.2
+ },
+ "Level 3 / Common room #2": {
+  "eye": [
+   3.0,
+   -14.04,
+   17.55
+  ],
+  "target": [
+   3.0,
+   -5.04,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.37,
+  "area": 85.6,
+  "height": 4.2
+ },
+ "Level 3 / Common room #3": {
+  "eye": [
+   -17.95,
+   -21.52,
+   17.55
+  ],
+  "target": [
+   -12.53,
+   -16.1,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.31,
+  "area": 58.7,
+  "height": 4.2
+ },
+ "Level 3 / Laundry": {
+  "eye": [
+   -34.67,
+   18.98,
+   17.55
+  ],
+  "target": [
+   -27.27,
+   17.0,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.61,
+  "area": 58.7,
+  "height": 4.2
+ },
+ "Level 3 / Shared kitchen": {
+  "eye": [
+   -40.59,
+   -23.11,
+   17.55
+  ],
+  "target": [
+   -32.8,
+   -27.61,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.47,
+  "area": 85.6,
+  "height": 4.2
+ },
+ "Level 3 / Shared kitchen #2": {
+  "eye": [
+   -13.8,
+   26.75,
+   17.55
+  ],
+  "target": [
+   -5.11,
+   24.42,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.45,
+  "area": 85.6,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat": {
+  "eye": [
+   -2.58,
+   -11.0,
+   17.55
+  ],
+  "target": [
+   0.53,
+   -14.11,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.39,
+  "area": 19.3,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #2": {
+  "eye": [
+   -26.93,
+   -21.04,
+   17.55
+  ],
+  "target": [
+   -23.81,
+   -24.16,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.38,
+  "area": 19.5,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #3": {
+  "eye": [
+   -23.16,
+   -19.48,
+   17.55
+  ],
+  "target": [
+   -20.03,
+   -22.62,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.38,
+  "area": 19.6,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #4": {
+  "eye": [
+   -6.36,
+   -12.56,
+   17.55
+  ],
+  "target": [
+   -3.23,
+   -15.69,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.38,
+  "area": 19.6,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #5": {
+  "eye": [
+   -41.53,
+   11.04,
+   17.55
+  ],
+  "target": [
+   -44.64,
+   14.15,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.36,
+  "area": 19.3,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #6": {
+  "eye": [
+   -30.24,
+   -22.4,
+   17.55
+  ],
+  "target": [
+   -28.04,
+   -26.21,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.28,
+  "area": 19.3,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #7": {
+  "eye": [
+   -9.68,
+   -13.93,
+   17.55
+  ],
+  "target": [
+   -7.47,
+   -17.75,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.26,
+  "area": 19.5,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #8": {
+  "eye": [
+   -0.64,
+   3.47,
+   17.55
+  ],
+  "target": [
+   3.05,
+   5.59,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.25,
+  "area": 18.1,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #9": {
+  "eye": [
+   0.83,
+   -0.1,
+   17.55
+  ],
+  "target": [
+   4.53,
+   2.04,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.25,
+  "area": 18.2,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #10": {
+  "eye": [
+   2.3,
+   -3.67,
+   17.55
+  ],
+  "target": [
+   5.99,
+   -1.54,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.25,
+  "area": 18.1,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #11": {
+  "eye": [
+   -13.33,
+   22.45,
+   17.55
+  ],
+  "target": [
+   -16.44,
+   25.56,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.22,
+  "area": 19.3,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #12": {
+  "eye": [
+   -5.75,
+   17.66,
+   17.55
+  ],
+  "target": [
+   -2.73,
+   20.68,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.21,
+  "area": 18.2,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #13": {
+  "eye": [
+   -4.3,
+   14.15,
+   17.55
+  ],
+  "target": [
+   -1.29,
+   17.16,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.21,
+  "area": 18.1,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #14": {
+  "eye": [
+   -2.81,
+   10.53,
+   17.55
+  ],
+  "target": [
+   0.21,
+   13.55,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.21,
+  "area": 18.2,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #15": {
+  "eye": [
+   -1.35,
+   6.99,
+   17.55
+  ],
+  "target": [
+   1.68,
+   10.03,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.21,
+  "area": 18.4,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #16": {
+  "eye": [
+   -46.58,
+   3.63,
+   17.55
+  ],
+  "target": [
+   -49.59,
+   0.62,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.2,
+  "area": 18.1,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #17": {
+  "eye": [
+   -45.18,
+   0.09,
+   17.55
+  ],
+  "target": [
+   -48.2,
+   -2.92,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.2,
+  "area": 18.2,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #18": {
+  "eye": [
+   -43.64,
+   -3.5,
+   17.55
+  ],
+  "target": [
+   -46.65,
+   -6.51,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.2,
+  "area": 18.1,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #19": {
+  "eye": [
+   -40.77,
+   -10.6,
+   17.55
+  ],
+  "target": [
+   -43.79,
+   -13.62,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.2,
+  "area": 18.2,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #20": {
+  "eye": [
+   -39.23,
+   -14.2,
+   17.55
+  ],
+  "target": [
+   -42.24,
+   -17.21,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.2,
+  "area": 18.1,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #21": {
+  "eye": [
+   -37.83,
+   -17.74,
+   17.55
+  ],
+  "target": [
+   -40.85,
+   -20.76,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.2,
+  "area": 18.2,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #22": {
+  "eye": [
+   -37.7,
+   12.59,
+   17.55
+  ],
+  "target": [
+   -40.83,
+   15.72,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.2,
+  "area": 19.6,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #23": {
+  "eye": [
+   -20.9,
+   19.51,
+   17.55
+  ],
+  "target": [
+   -24.03,
+   22.64,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.2,
+  "area": 19.6,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #24": {
+  "eye": [
+   -42.21,
+   -7.03,
+   17.55
+  ],
+  "target": [
+   -45.24,
+   -10.06,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.19,
+  "area": 18.4,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #25": {
+  "eye": [
+   -34.48,
+   13.49,
+   17.55
+  ],
+  "target": [
+   -35.62,
+   17.76,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.15,
+  "area": 19.5,
+  "height": 4.2
+ },
+ "Level 3 / Studio flat #26": {
+  "eye": [
+   -17.68,
+   20.41,
+   17.55
+  ],
+  "target": [
+   -18.82,
+   24.68,
+   17.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.15,
+  "area": 19.5,
+  "height": 4.2
+ },
+ "view / aerial": {
+  "eye": [
+   -135.639,
+   46.534,
+   55
+  ],
+  "target": [
+   -22.05,
+   -0.749,
+   10
+  ],
+  "fov": 42
+ },
+ "view / piedras": {
+  "eye": [
+   -65.841,
+   13.65,
+   1.25
+  ],
+  "target": [
+   -28.422,
+   22.584,
+   11.0
+  ],
+  "fov": 62
+ },
+ "view / monteverde": {
+  "eye": [
+   -52.554,
+   -31.709,
+   1.81
+  ],
+  "target": [
+   -49.68,
+   -4.566,
+   11.0
+  ],
+  "fov": 62
+ },
+ "view / cerrito": {
+  "eye": [
+   -0.801,
+   -26.061,
+   1.99
+  ],
+  "target": [
+   -13.054,
+   -21.918,
+   7.0
+  ],
+  "fov": 62
+ },
+ "view / corner": {
+  "eye": [
+   -7.788,
+   47.312,
+   1.15
+  ],
+  "target": [
+   -19.039,
+   22.125,
+   9.0
+  ],
+  "fov": 60
+ },
+ "view / courtyard": {
+  "eye": [
+   -27.876,
+   -15.48,
+   3.3
+  ],
+  "target": [
+   -36.712,
+   7.269,
+   11.5
+  ],
+  "fov": 70
+ },
+ "view / terrace": {
+  "eye": [
+   -16.219,
+   15.283,
+   3.3
+  ],
+  "target": [
+   -8.15,
+   -6.917,
+   8.3
+  ],
+  "fov": 70
+ },
+ "view / balcony": {
+  "eye": [
+   -32.692,
+   8.277,
+   13.1
+  ],
+  "target": [
+   -36.187,
+   -16.31,
+   9.3
+  ],
+  "fov": 66
+ },
+ "view / hall": {
+  "eye": [
+   -25.752,
+   8.758,
+   3.3
+  ],
+  "target": [
+   -20.226,
+   -6.486,
+   9.3
+  ],
+  "fov": 70,
+  "interior": true
+ },
+ "view / library": {
+  "eye": [
+   -47.006,
+   2.593,
+   3.3
+  ],
+  "target": [
+   -40.047,
+   -20.064,
+   3.0
+  ],
+  "fov": 70,
+  "interior": true
+ },
+ "view / room": {
+  "eye": [
+   -26.329,
+   -21.332,
+   8.4
+  ],
+  "target": [
+   -23.282,
+   -25.052,
+   7.9
+  ],
+  "fov": 76,
+  "interior": true
+ },
+ "view / cafe": {
+  "eye": [
+   -9.426,
+   -14.582,
+   3.3
+  ],
+  "target": [
+   4.987,
+   -11.237,
+   2.8
+  ],
+  "fov": 72,
+  "interior": true
+ },
+ "view / roof": {
+  "eye": [
+   -12.677,
+   26.37,
+   21.9
+  ],
+  "target": [
+   -52.679,
+   15.831,
+   21.2
+  ],
+  "fov": 66
+ }
+}

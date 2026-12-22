@@ -51,7 +51,7 @@ The sizes are estimates from photographs and the outline; a measured survey must
 
 | Level | Use |
 |---|---|
-| Basement | Bike store, stores, plant, a workshop |
+| Basement | Bike store, stores, plant, a workshop, all on a corridor from the stair hall |
 | Ground floor | The main hall on Cerrito; the library in the old ballroom on Monteverde; a study room on Piedras; a café on Cerrito with its terrace in the east courtyard; workshops on Cuestas and Piedras; an exhibition; the reading garden in the west courtyard |
 | Levels 1 and 2 | 52 student rooms, one to each window, each with a shower room; shared kitchens and common rooms in the corners; a study room, a laundry or a common room over the portals |
 | Level 3 | 26 studio flats for young workers, with kitchenettes; kitchens and common rooms |

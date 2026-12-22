@@ -34,9 +34,6 @@
    40
   ]
  ],
- "trees": 20,
  "cars": 3,
- "people": 70,
- "people_radius": 140,
  "seed": 1888
 }
