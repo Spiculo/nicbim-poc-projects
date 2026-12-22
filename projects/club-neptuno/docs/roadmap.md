@@ -39,7 +39,7 @@ The table above keeps the history up to the release before it. What changed and 
 | Model | The integral review | `review extras finishes court facing desk` | **Done** |
 | M7, M8 Drawings and sheets | Every drawing and sheet again, revision C4 | `documents4` | **Done** |
 | M9 Renders and booklet | Path-traced views, plans and sections | `book.py views`, `tools/render/render.py`, `book.py booklet` | **Done** |
-| M10 Release | `concept-v4` files | `outputs.py exports` | Files made; not tagged yet |
+| M10 Release | NicBim milestone `concept-v4`, outputs, monorepo tag `club-neptuno/concept-v4` | `outputs.py exports` | **Done** |
 
 ## Design options
 

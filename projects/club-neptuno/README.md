@@ -10,7 +10,7 @@ a bar, and a day centre.
 | Slug | `club-neptuno` |
 | Site | Juan Lindolfo Cuestas and Piedras, Ciudad Vieja (real lot, OpenStreetMap; UTM 21S) |
 | Identity | Pool (`identity.json`) |
-| Releases | `concept-v1` (first design); `concept-v2` (revision C2); `concept-v3` (revision C3, no homes); `concept-v4` (revision C4, integral review), not tagged yet. Tags `club-neptuno/concept-v1` to `club-neptuno/concept-v3` |
+| Releases | `concept-v1` (first design); `concept-v2` (revision C2); `concept-v3` (revision C3, no homes); `concept-v4` (revision C4, integral review). Tags `club-neptuno/concept-v1` to `club-neptuno/concept-v4` |
 
 ## Docs
 
