@@ -1,1 +1,1 @@
-{"a":{"GlobalId":"2wn6G5B_jENxtvNZ6qq8Jo","RelatedObjects":[{"@o":"2qa4A838H1TAuRvWpPYOw$"}],"RelatingMaterial":{"a":{"Category":"Wood","Name":"Timber - finish"},"t":"IfcMaterial"}},"t":"IfcRelAssociatesMaterial"}
+{"a":{"GlobalId":"2wn6G5B_jENxtvNZ6qq8Jo","RelatedObjects":[{"@o":"0caf31D6H91fHPxpJ67Rsm"},{"@o":"2qa4A838H1TAuRvWpPYOw$"}],"RelatingMaterial":{"a":{"Category":"Wood","Name":"Timber - finish"},"t":"IfcMaterial"}},"t":"IfcRelAssociatesMaterial"}
