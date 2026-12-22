@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3uEfLAa_v19e_VTkpK3xgq","RelatedObjects":[{"@o":"1etS6TJSbEX8CwOljHJTzp"}],"RelatingMaterial":{"a":{"LayerSetName":"Concrete rib 250","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":250.0,"Material":{"@n":"ccc5bf8f193f2106366bf09c9a2797da"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

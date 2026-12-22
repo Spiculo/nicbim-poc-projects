@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3Omq2PxHTBWhgaHx3_18y1","RelatedObjects":[{"@o":"0FpusKgLPAjfo035jDI8bi"}],"RelatingMaterial":{"a":{"LayerSetName":"Ochre slat 40","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":40.0,"Material":{"@n":"cee48b3bc6e9213c8b895861f65e8965"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

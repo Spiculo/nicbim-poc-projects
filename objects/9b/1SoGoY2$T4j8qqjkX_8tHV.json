@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"1SoGoY2$T4j8qqjkX_8tHV","RelatedObjects":[{"@o":"05TSaEm9vBV8S7TvGY$KFB"}],"RelatingMaterial":{"a":{"LayerSetName":"Black granite 300","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":300.0,"Material":{"@n":"eb80ecb7b2c6a5795b9f8ca8de667131"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

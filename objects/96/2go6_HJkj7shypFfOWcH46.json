@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2go6_HJkj7shypFfOWcH46","RelatedObjects":[{"@o":"1F6gGwdVrBpOKiF2e2ddK2"}],"RelatingMaterial":{"a":{"LayerSetName":"Basin wall 300","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":300.0,"Material":{"@n":"80f988d7e5d43931a7ada5aa3ef8247e"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

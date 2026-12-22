@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"34cjsWIlTBTv1pxyhcDPBV","RelatedObjects":[{"@o":"16IPdETn1CKhtueXOVSW3V"}],"RelatingMaterial":{"a":{"LayerSetName":"Warm paving 120","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":120.0,"Material":{"@n":"265b1e2f9c1ee7f974d31bfdad2be243"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

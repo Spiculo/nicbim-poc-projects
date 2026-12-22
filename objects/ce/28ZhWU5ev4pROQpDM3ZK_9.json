@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"28ZhWU5ev4pROQpDM3ZK_9","RelatedObjects":[{"@o":"2PKY3Kyez89u0rJxZvnG8f"}],"RelatingMaterial":{"a":{"LayerSetName":"Concrete wall 400","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":400.0,"Material":{"@n":"ccc5bf8f193f2106366bf09c9a2797da"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
