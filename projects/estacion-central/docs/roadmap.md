@@ -13,10 +13,22 @@ local repository `~/nicbim-projects/estacion-central` (decision P19); `model/` m
 | M4 Openings | The arcade, windows, platform doors, market and workshop doors | M1 and M2 (`existing`, `program`), M3 (`park`) | **Done** |
 | M5 Rooms and areas | Rooms on every floor, area plans, the room schedule | M2, M3 and M5 (`program`, `park`, `documents`) | **Done** |
 | M6 Design options | Option B (market under the arch) as a NicBim design option, compared in the booklet | M3 Option B (`options`) | **Done** (no NicGit proposal: NicGit is not reachable, Q10) |
-| M7 Drawings | Plans 1:300, sections and elevations 1:200 and 1:300, bay section 1:50, site plan 1:1000 | M5 Drawings and sheets (`documents`) | **Done** |
+| M7 Drawings | Plans 1:400, sections and elevations 1:200 and 1:300, bay section 1:50, site plan 1:1000 | M5 Drawings and sheets (`documents`) | **Done** |
 | M8 Sheets | Eight A1 sheets in the Platform print pen set, with the room schedule | M5 Drawings and sheets (`documents`) | **Done** |
 | M9 Renders | Street, park, market, plaza, aerial and cutaway renders; option views; exploded floors | `outputs.py renders options diagrams` | **Done** |
 | M10 Release | NicBim milestone `concept-v1`, outputs, monorepo tag `estacion-central/concept-v1` | — | **Done** |
+
+## Revision C2 (integral review)
+
+The table above keeps the history up to the release before it. What changed and why:
+[review of December 2026](../../../docs/review-2026-12.md).
+
+| Milestone | Content | Stage | Status |
+|---|---|---|---|
+| Model | The integral review | `review finishes gables openings facing` | **Done** |
+| M7, M8 Drawings and sheets | Every drawing and sheet again, revision C2 | `documents2` | **Done** |
+| M9 Renders and booklet | Path-traced views, plans and sections | `book.py views`, `tools/render/render.py`, `book.py booklet` | **Done** |
+| M10 Release | `concept-v2` files | `outputs.py exports` | Files made; not tagged yet |
 
 ## Design options
 

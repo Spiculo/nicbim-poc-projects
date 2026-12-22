@@ -15,7 +15,8 @@ in a nave.
 | B. A market under the arch | `Option B - market under the arch` | The track beds are paved level with the platforms; six rows of stalls under amber awnings fill the shed; the east nave becomes offices. | A very large market, close to the European market halls of the time. | The shed becomes a commercial space that closes at night; no free space under the arch; the stalls hide the platforms and the ribs; Paraguay gets offices, not a market front. |
 
 **Decision:** option A. It keeps the arch as a public room, free and open, and it still gives the market a
-large hall with doors to the street. The two options are compared with the same two views in the booklet.
+large hall with doors to the street. The booklet of `concept-v1` compares the
+two options. The booklet of `concept-v2` shows only the chosen design.
 
 ## Smaller choices
 

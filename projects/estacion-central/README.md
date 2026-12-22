@@ -12,7 +12,7 @@ This is an independent design study. It is not an official project of the State 
 | Slug | `estacion-central` |
 | Site | La Paz and Paraguay, La Aguada (real outline, OpenStreetMap way 81685413; UTM 21S) |
 | Identity | Platform (`identity.json`) |
-| Releases | `concept-v1`, tag `estacion-central/concept-v1` |
+| Releases | `concept-v2` (revision C2, integral review); `concept-v1`, tag `estacion-central/concept-v1` |
 
 ## Docs
 
@@ -27,11 +27,14 @@ This is an independent design study. It is not an official project of the State 
 | Folder | What it holds |
 |---|---|
 | `model/` | The mirror of the project's local NicBim repository (`main`), added with `git subtree` at each milestone tag. NicBim owns it; do not edit it by hand. |
-| `site/` | Site data: `site.json`, `osm.json`, `dem.json` (OpenStreetMap, Copernicus GLO-90), `context.json` (context choices and the terrain grade), `map-style.json` (the booklet map). `context/` is generated and ignored. |
+| `site/` | Site data: `site.json`, `osm.json`, `dem.json` (OpenStreetMap, IDEuy survey, Copernicus GLO-90), `context.json` (context choices and the terrain grade), `map-style.json` (the booklet map). `context/` is generated and ignored. |
 | `scripts/build.py` | Builds the model, one NicBim version per milestone (M0 to M5) and the design option. |
-| `scripts/outputs.py` | Renders, option views, exploded floors, sheet PDFs, drawing SVGs, IFC and the booklet. |
+| `scripts/review.py` | The stages of the integral review (revision C2), called by `build.py`. |
+| `scripts/book.py` | The views and the booklet. |
+| `scripts/outputs.py` | Sheet PDFs, drawing SVGs, areas and IFC. |
+| `render.json`, `views.json` | Written by `book.py views`: cameras, sun, and the frame of each drawing. |
 | `identity.json` | Fonts, pens, purposes, surfaces, materials, types and room colours. |
-| `outputs/concept-v1/` | The booklet (A3 PDF), the A1 sheet PDFs, drawing SVGs, renders, diagrams and one IFC per design (`.ifczip`). `_work/` holds raw snapshots and is ignored. |
+| `outputs/concept-v2/` | The current release: the booklet (A3 PDF), the A1 sheet PDFs, drawing SVGs, renders and the IFC (`.ifczip`). `_work/` is ignored. |
 
 ## Rebuild
 
@@ -39,10 +42,13 @@ This is an independent design study. It is not an official project of the State 
 pixi run python -I tools/geo/site.py projects/estacion-central/site -34.89854 -56.19381 450   # only to refresh the site data
 pixi run python -I tools/geo/context.py projects/estacion-central/site
 tools/nbkit/run projects/estacion-central/scripts/build.py setup existing program options park life documents
-tools/nbkit/run projects/estacion-central/scripts/outputs.py renders options diagrams exports
-pixi run python -I projects/estacion-central/scripts/outputs.py finish booklet
+tools/nbkit/run projects/estacion-central/scripts/build.py review finishes gables openings facing documents2
+tools/nbkit/run projects/estacion-central/scripts/outputs.py exports
+pixi run python -I projects/estacion-central/scripts/book.py views
+pixi run python tools/render/render.py projects/estacion-central
+pixi run python -I projects/estacion-central/scripts/book.py booklet
 ```
 
 The model is built in `~/nicbim-projects/estacion-central` (decision P19). Remove that folder first for a
-clean build: each stage adds a new NicBim version to what is there. Set `DRAFT=1 RELEASE=draft` for quick
-half-size test renders.
+clean build: each stage adds a new NicBim version to what is there. Set `SCALE=.4 SAMPLES=32` for quick
+test renders.

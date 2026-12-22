@@ -8,8 +8,8 @@
   Rambla Sud América beyond it. To the north, the former track land, empty today, runs towards the bay and
   the Torre de las Telecomunicaciones.
 - Georeference: UTM 21S (EPSG:32721). The project zero is 5.00 m above sea level, at the concourse floor.
-- The ground round the station is graded flat at the project zero (`site/context.json`, `flatten`), because
-  the Copernicus GLO-90 surface model includes buildings and is too coarse at this scale (root P31).
+- The ground at the station is graded flat at the project zero. Buildings, roofs and trees round it come from
+  the national survey (IDEuy, 2017 and 2018).
 
 ## The station today
 
@@ -43,9 +43,9 @@ only later partitions and six of the seven tracks.
 
 | Level | Height (m) | Use |
 |---|---|---|
-| Ground | 0.0 | The arcade on La Paz; the civic hall (the old booking hall, over two floors); a café, a bike hub, toilets and first aid in the headhouse; the market hall in the east nave, open to Paraguay; eight workshops in the west nave, each with a door to Río Negro; the covered park under the arch; stairs and lifts in the four towers |
-| Level 1 | 6.5 | A gallery round the civic hall, a reading room and a co-working space in the headhouse; tech studios over the workshops; a teaching kitchen and the producers' office over the ends of the market hall |
-| Level 2 | 11.5 | Tech studios and meeting rooms under the headhouse roof |
+| Ground | 0.0 | The arcade on La Paz; the civic hall (the old booking hall, over two floors); a café, a bike hub, toilets and first aid in the headhouse; the market hall in the east nave, with stalls in rows, open to Paraguay; eight workshops in the west nave, each with a door to Río Negro; the covered park under the arch; stairs and lifts in the four towers |
+| Level 1 | 6.5 | A gallery round the civic hall, a reading room and a co-working space in the headhouse; tech studios over the workshops, on a gallery along the shed; a teaching kitchen and the producers' office over the ends of the market hall |
+| Level 2 | 11.5 | Tech studios and meeting rooms on a corridor, under the headhouse roof |
 | Roof | 15.0 | The headhouse roof, the towers and the clock pavilion |
 
 - The covered park: the track beds become gardens. A planted strip on track 2, a lawn with tree beds on

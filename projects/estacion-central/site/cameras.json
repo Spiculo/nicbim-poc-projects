@@ -1,0 +1,749 @@
+{
+ "Ground / Arcade": {
+  "eye": [
+   -0.38,
+   -73.95,
+   1.55
+  ],
+  "target": [
+   -9.07,
+   -71.62,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.11,
+  "area": 256.1,
+  "height": 6.5
+ },
+ "Ground / Bike hub": {
+  "eye": [
+   18.63,
+   -67.55,
+   1.55
+  ],
+  "target": [
+   23.13,
+   -59.76,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.47,
+  "area": 120.6,
+  "height": 6.5
+ },
+ "Ground / Caf\u00e9": {
+  "eye": [
+   -29.21,
+   -59.78,
+   1.55
+  ],
+  "target": [
+   -20.52,
+   -62.11,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.3,
+  "area": 283.7,
+  "height": 6.5
+ },
+ "Ground / Civic hall": {
+  "eye": [
+   -5.74,
+   -68.35,
+   1.55
+  ],
+  "target": [
+   2.06,
+   -63.85,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.65,
+  "area": 292.6,
+  "height": 6.5
+ },
+ "Ground / First aid": {
+  "eye": [
+   28.03,
+   -62.08,
+   1.55
+  ],
+  "target": [
+   34.38,
+   -63.78,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.36,
+  "area": 43.2,
+  "height": 6.5
+ },
+ "Ground / Kiosk": {
+  "eye": [
+   -54.75,
+   94.63,
+   1.55
+  ],
+  "target": [
+   -45.75,
+   94.63,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.21,
+  "area": 94.8,
+  "height": 6.5
+ },
+ "Ground / Market hall": {
+  "eye": [
+   23.19,
+   43.31,
+   1.55
+  ],
+  "target": [
+   27.69,
+   35.51,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 0.24,
+  "area": 1889.4,
+  "height": 6.5
+ },
+ "Ground / Store": {
+  "eye": [
+   20.11,
+   57.83,
+   1.55
+  ],
+  "target": [
+   27.91,
+   62.33,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.26,
+  "area": 196.2,
+  "height": 6.5
+ },
+ "Ground / Toilets": {
+  "eye": [
+   27.3,
+   -56.28,
+   1.55
+  ],
+  "target": [
+   35.99,
+   -58.6,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.36,
+  "area": 116.3,
+  "height": 6.5
+ },
+ "Ground / Toilets #2": {
+  "eye": [
+   45.44,
+   -48.74,
+   1.55
+  ],
+  "target": [
+   36.75,
+   -51.07,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.32,
+  "area": 100.4,
+  "height": 6.5
+ },
+ "Ground / Workshop": {
+  "eye": [
+   -27.41,
+   43.38,
+   1.55
+  ],
+  "target": [
+   -35.2,
+   38.88,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.52,
+  "area": 260.9,
+  "height": 6.5
+ },
+ "Ground / Workshop #2": {
+  "eye": [
+   -22.77,
+   -15.94,
+   1.55
+  ],
+  "target": [
+   -30.57,
+   -20.44,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.52,
+  "area": 260.9,
+  "height": 6.5
+ },
+ "Ground / Workshop #3": {
+  "eye": [
+   -25.13,
+   14.29,
+   1.55
+  ],
+  "target": [
+   -32.93,
+   9.79,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.51,
+  "area": 260.9,
+  "height": 6.5
+ },
+ "Ground / Workshop #4": {
+  "eye": [
+   -20.53,
+   -44.65,
+   1.55
+  ],
+  "target": [
+   -28.32,
+   -49.15,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.49,
+  "area": 258.2,
+  "height": 6.5
+ },
+ "Ground / Workshop #5": {
+  "eye": [
+   -26.22,
+   28.24,
+   1.55
+  ],
+  "target": [
+   -34.02,
+   23.74,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.47,
+  "area": 260.9,
+  "height": 6.5
+ },
+ "Ground / Workshop #6": {
+  "eye": [
+   -21.61,
+   -30.77,
+   1.55
+  ],
+  "target": [
+   -29.41,
+   -35.27,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.46,
+  "area": 260.9,
+  "height": 6.5
+ },
+ "Ground / Workshop #7": {
+  "eye": [
+   -23.97,
+   -0.56,
+   1.55
+  ],
+  "target": [
+   -31.77,
+   -5.06,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.45,
+  "area": 260.9,
+  "height": 6.5
+ },
+ "Ground / Workshop #8": {
+  "eye": [
+   -27.64,
+   46.39,
+   1.55
+  ],
+  "target": [
+   -34.01,
+   52.76,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.32,
+  "area": 336.8,
+  "height": 6.5
+ },
+ "Level 1 / Co-working": {
+  "eye": [
+   26.2,
+   -55.43,
+   8.05
+  ],
+  "target": [
+   33.99,
+   -59.93,
+   7.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.42,
+  "area": 216.3,
+  "height": 5.0
+ },
+ "Level 1 / Gallery": {
+  "eye": [
+   9.0,
+   -73.22,
+   8.05
+  ],
+  "target": [
+   1.2,
+   -68.72,
+   7.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.06,
+  "area": 725.6,
+  "height": 5.0
+ },
+ "Level 1 / Market kitchen": {
+  "eye": [
+   45.58,
+   -52.41,
+   8.05
+  ],
+  "target": [
+   37.78,
+   -47.91,
+   7.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.51,
+  "area": 208.3,
+  "height": 5.0
+ },
+ "Level 1 / Producers' office": {
+  "eye": [
+   20.64,
+   53.32,
+   8.05
+  ],
+  "target": [
+   25.14,
+   61.11,
+   7.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.43,
+  "area": 286.3,
+  "height": 5.0
+ },
+ "Level 1 / Reading room": {
+  "eye": [
+   -15.41,
+   -74.59,
+   8.05
+  ],
+  "target": [
+   -19.91,
+   -66.8,
+   7.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.05,
+  "area": 217.2,
+  "height": 5.0
+ },
+ "Level 1 / Tech studio": {
+  "eye": [
+   -21.77,
+   -57.37,
+   8.05
+  ],
+  "target": [
+   -29.56,
+   -52.87,
+   7.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.58,
+  "area": 226.0,
+  "height": 5.0
+ },
+ "Level 1 / Tech studio #2": {
+  "eye": [
+   -29.75,
+   44.72,
+   8.05
+  ],
+  "target": [
+   -36.11,
+   38.36,
+   7.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.55,
+  "area": 228.4,
+  "height": 5.0
+ },
+ "Level 1 / Tech studio #3": {
+  "eye": [
+   -28.59,
+   29.89,
+   8.05
+  ],
+  "target": [
+   -34.95,
+   23.53,
+   7.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.55,
+  "area": 228.4,
+  "height": 5.0
+ },
+ "Level 1 / Tech studio #4": {
+  "eye": [
+   -25.11,
+   -14.6,
+   8.05
+  ],
+  "target": [
+   -31.48,
+   -20.97,
+   7.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.55,
+  "area": 228.4,
+  "height": 5.0
+ },
+ "Level 1 / Tech studio #5": {
+  "eye": [
+   -23.95,
+   -29.43,
+   8.05
+  ],
+  "target": [
+   -30.32,
+   -35.79,
+   7.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.55,
+  "area": 228.4,
+  "height": 5.0
+ },
+ "Level 1 / Tech studio #6": {
+  "eye": [
+   -26.52,
+   1.49,
+   8.05
+  ],
+  "target": [
+   -32.89,
+   7.85,
+   7.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.54,
+  "area": 228.4,
+  "height": 5.0
+ },
+ "Level 1 / Tech studio #7": {
+  "eye": [
+   -40.98,
+   -1.11,
+   8.05
+  ],
+  "target": [
+   -33.19,
+   -5.61,
+   7.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.53,
+  "area": 228.4,
+  "height": 5.0
+ },
+ "Level 1 / Tech studio #8": {
+  "eye": [
+   -29.86,
+   46.17,
+   8.05
+  ],
+  "target": [
+   -36.22,
+   52.53,
+   7.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.53,
+  "area": 232.8,
+  "height": 5.0
+ },
+ "Level 2 / Events room": {
+  "eye": [
+   -15.38,
+   -75.04,
+   13.05
+  ],
+  "target": [
+   -19.88,
+   -67.25,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.2,
+  "area": 221.0,
+  "height": 3.5
+ },
+ "Level 2 / Tech studio": {
+  "eye": [
+   4.49,
+   -73.67,
+   13.05
+  ],
+  "target": [
+   -3.31,
+   -69.17,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.54,
+  "area": 312.8,
+  "height": 3.5
+ },
+ "Level 2 / Tech studio #2": {
+  "eye": [
+   25.83,
+   -72.0,
+   13.05
+  ],
+  "target": [
+   18.04,
+   -67.5,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.52,
+  "area": 312.8,
+  "height": 3.5
+ },
+ "Level 2 / Training room": {
+  "eye": [
+   27.6,
+   -71.87,
+   13.05
+  ],
+  "target": [
+   32.1,
+   -64.07,
+   12.75
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.3,
+  "area": 220.1,
+  "height": 3.5
+ },
+ "view / aerial": {
+  "eye": [
+   -125.02199384834383,
+   166.217400113743,
+   95
+  ],
+  "target": [
+   0.6594559542990535,
+   -4.510960668833931,
+   4
+  ],
+  "fov": 44
+ },
+ "view / forecourt": {
+  "eye": [
+   -48.003683744491845,
+   -100.5937314170589,
+   1.8
+  ],
+  "target": [
+   13.620670581101594,
+   -67.69329139030984,
+   7.5
+  ],
+  "fov": 68
+ },
+ "view / park": {
+  "eye": [
+   -4.0444837743263555,
+   -47.006524567074635,
+   1.7
+  ],
+  "target": [
+   -1.2415624954124898,
+   45.49290047062067,
+   6.5
+  ],
+  "fov": 66
+ },
+ "view / stage": {
+  "eye": [
+   1.5749428569346264,
+   37.688587714189126,
+   1.7
+  ],
+  "target": [
+   5.17615126868365,
+   66.05531642892018,
+   4.5
+  ],
+  "fov": 64
+ },
+ "view / market": {
+  "eye": [
+   33.64065223157259,
+   -44.06194917885675,
+   1.7
+  ],
+  "target": [
+   32.9356282474392,
+   38.13289823375055,
+   3.6
+  ],
+  "fov": 64,
+  "interior": true,
+  "lights": 60,
+  "light_step": 4
+ },
+ "view / studio": {
+  "eye": [
+   -37.816816089299785,
+   -25.57221632055076,
+   8.1
+  ],
+  "target": [
+   -24.949941786454946,
+   -10.524175063470452,
+   7.6
+  ],
+  "fov": 74,
+  "interior": true
+ },
+ "view / gallery": {
+  "eye": [
+   -21.360522156045924,
+   -42.34124700161136,
+   8.1
+  ],
+  "target": [
+   -26.22133669951552,
+   13.449634708341861,
+   7.8
+  ],
+  "fov": 66,
+  "interior": true
+ },
+ "view / hall": {
+  "eye": [
+   -3.3432507728117833,
+   -68.81817907281047,
+   1.7
+  ],
+  "target": [
+   10.76986102337158,
+   -56.8825150599275,
+   2.6
+  ],
+  "fov": 74,
+  "interior": true
+ },
+ "view / cafe": {
+  "eye": [
+   -7.813996723840928,
+   -69.3681160158835,
+   1.65
+  ],
+  "target": [
+   -29.03069095672737,
+   -60.99542912168978,
+   1.5
+  ],
+  "fov": 74,
+  "interior": true
+ },
+ "view / workshop": {
+  "eye": [
+   -36.2745630807436,
+   -32.47304639073792,
+   1.7
+  ],
+  "target": [
+   -22.535078372837106,
+   -41.429974433387585,
+   1.5
+  ],
+  "fov": 72,
+  "interior": true
+ },
+ "view / library": {
+  "eye": [
+   -22.47240025858316,
+   -74.3250511387852,
+   8.1
+  ],
+  "target": [
+   -17.067155716759448,
+   -60.06064328416029,
+   7.6
+  ],
+  "fov": 76,
+  "interior": true
+ }
+}

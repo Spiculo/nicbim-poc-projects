@@ -1,0 +1,331 @@
+[
+{
+"level": "Ground",
+"name": "Arcade",
+"area": 256.1,
+"x": 5.89,
+"y": -71.76
+},
+{
+"level": "Ground",
+"name": "Civic hall",
+"area": 292.6,
+"x": 5.22,
+"y": -62.83
+},
+{
+"level": "Ground",
+"name": "Bike hub",
+"area": 120.6,
+"x": 22.23,
+"y": -61.5
+},
+{
+"level": "Ground",
+"name": "Café",
+"area": 283.7,
+"x": -19.17,
+"y": -63.94
+},
+{
+"level": "Ground",
+"name": "First aid",
+"area": 43.2,
+"x": 31.31,
+"y": -64.19
+},
+{
+"level": "Ground",
+"name": "Toilets",
+"area": 100.4,
+"x": 37.09,
+"y": -50.7
+},
+{
+"level": "Ground",
+"name": "Toilets",
+"area": 116.3,
+"x": 36.29,
+"y": -57.19
+},
+{
+"level": "Level 1",
+"name": "Market kitchen",
+"area": 208.3,
+"x": 36.86,
+"y": -47.69
+},
+{
+"level": "Ground",
+"name": "Kiosk",
+"area": 94.8,
+"x": -49.16,
+"y": 93.91
+},
+{
+"level": "Level 1",
+"name": "Co-working",
+"area": 216.3,
+"x": 33.69,
+"y": -61.27
+},
+{
+"level": "Level 2",
+"name": "Tech studio",
+"area": 312.8,
+"x": -4.98,
+"y": -67.36
+},
+{
+"level": "Level 1",
+"name": "Producers' office",
+"area": 286.3,
+"x": 26.83,
+"y": 61.76
+},
+{
+"level": "Level 2",
+"name": "Tech studio",
+"area": 312.8,
+"x": 16.0,
+"y": -65.72
+},
+{
+"level": "Level 2",
+"name": "Corridor",
+"area": 49.5,
+"x": -5.66,
+"y": -58.65
+},
+{
+"level": "Level 2",
+"name": "Stair",
+"area": 135.1,
+"x": -30.14,
+"y": -71.0
+},
+{
+"level": "Level 2",
+"name": "Events room",
+"area": 221.0,
+"x": -23.21,
+"y": -65.79
+},
+{
+"level": "Level 2",
+"name": "Training room",
+"area": 220.1,
+"x": 33.74,
+"y": -61.34
+},
+{
+"level": "Level 2",
+"name": "Stair",
+"area": 135.1,
+"x": 41.36,
+"y": -65.41
+},
+{
+"level": "Level 1",
+"name": "Stair",
+"area": 131.1,
+"x": -30.2,
+"y": -71.02
+},
+{
+"level": "Ground",
+"name": "Stair",
+"area": 131.1,
+"x": -30.2,
+"y": -71.02
+},
+{
+"level": "Level 1",
+"name": "Stair",
+"area": 131.1,
+"x": 41.43,
+"y": -65.42
+},
+{
+"level": "Ground",
+"name": "Stair",
+"area": 131.1,
+"x": 41.43,
+"y": -65.42
+},
+{
+"level": "Ground",
+"name": "Stair",
+"area": 132.2,
+"x": -40.89,
+"y": 65.72
+},
+{
+"level": "Level 1",
+"name": "Stair",
+"area": 132.2,
+"x": -40.89,
+"y": 65.72
+},
+{
+"level": "Ground",
+"name": "Stair",
+"area": 132.3,
+"x": 30.74,
+"y": 71.31
+},
+{
+"level": "Ground",
+"name": "Workshop",
+"area": 258.2,
+"x": -28.53,
+"y": -51.41
+},
+{
+"level": "Level 1",
+"name": "Stair",
+"area": 132.3,
+"x": 30.74,
+"y": 71.31
+},
+{
+"level": "Level 1",
+"name": "Tech studio",
+"area": 228.4,
+"x": -30.79,
+"y": -36.75
+},
+{
+"level": "Level 1",
+"name": "Tech studio",
+"area": 228.4,
+"x": -31.95,
+"y": -21.92
+},
+{
+"level": "Level 1",
+"name": "Tech studio",
+"area": 228.4,
+"x": -33.11,
+"y": -7.09
+},
+{
+"level": "Ground",
+"name": "Workshop",
+"area": 260.9,
+"x": -32.0,
+"y": -7.0
+},
+{
+"level": "Level 1",
+"name": "Tech studio",
+"area": 228.4,
+"x": -34.27,
+"y": 7.74
+},
+{
+"level": "Ground",
+"name": "Workshop",
+"area": 260.9,
+"x": -33.15,
+"y": 7.83
+},
+{
+"level": "Level 1",
+"name": "Tech studio",
+"area": 228.4,
+"x": -35.42,
+"y": 22.57
+},
+{
+"level": "Ground",
+"name": "Workshop",
+"area": 260.9,
+"x": -34.31,
+"y": 22.66
+},
+{
+"level": "Ground",
+"name": "Workshop",
+"area": 260.9,
+"x": -35.47,
+"y": 37.49
+},
+{
+"level": "Level 1",
+"name": "Tech studio",
+"area": 228.4,
+"x": -36.58,
+"y": 37.4
+},
+{
+"level": "Level 1",
+"name": "Tech studio",
+"area": 232.8,
+"x": -37.74,
+"y": 52.37
+},
+{
+"level": "Ground",
+"name": "Workshop",
+"area": 336.8,
+"x": -35.6,
+"y": 55.37
+},
+{
+"level": "Ground",
+"name": "Market hall",
+"area": 1889.4,
+"x": 32.74,
+"y": 5.02
+},
+{
+"level": "Ground",
+"name": "Store",
+"area": 196.2,
+"x": 21.63,
+"y": 70.87
+},
+{
+"level": "Level 1",
+"name": "Reading room",
+"area": 217.2,
+"x": -23.17,
+"y": -65.73
+},
+{
+"level": "Level 1",
+"name": "Gallery",
+"area": 725.6,
+"x": 5.41,
+"y": -65.28
+},
+{
+"level": "Level 1",
+"name": "Studio gallery",
+"area": 31.6,
+"x": -23.0,
+"y": -21.22
+},
+{
+"level": "Level 1",
+"name": "Tech studio",
+"area": 226.0,
+"x": -29.64,
+"y": -51.5
+},
+{
+"level": "Ground",
+"name": "Workshop",
+"area": 260.9,
+"x": -29.68,
+"y": -36.66
+},
+{
+"level": "Ground",
+"name": "Workshop",
+"area": 260.9,
+"x": -30.84,
+"y": -21.83
+}
+]

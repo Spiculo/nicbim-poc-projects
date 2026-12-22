@@ -14,7 +14,7 @@ project's own identity, and lists the shared rules that this project changes.
 | Base colours | Iron green `#2E4A3F`, stucco cream `#E8DCC4` |
 | Accent 1 | Signal amber `#D99A1E` |
 | Accent 2 | Brick red `#A4462E` |
-| Render mood | Midday light through the skylight, market stalls, people under the iron ribs |
+| Render mood | Midday light through the skylight, market stalls, the iron ribs |
 
 ### Identity surfaces
 
@@ -34,5 +34,5 @@ project's own identity, and lists the shared rules that this project changes.
 | Rule | Shared value | Project value | Reason |
 |---|---|---|---|
 | Default paper | A3 landscape | A1 landscape | The 149 m station does not fit A3 at a readable scale. |
-| Plans, sections, elevations | 1:100 | 1:300 and 1:200 | The station is 84 × 149 m; at 1:100 one plan needs four A1 sheets. At 1:300 two plans fit one A1 sheet; the shorter drawings are at 1:200. |
+| Plans, sections, elevations | 1:100 | 1:400 (plans), 1:300 and 1:200 | The station is 84 × 149 m; at 1:100 one plan needs four A1 sheets. At 1:400 two plans fit one A1 sheet; the shorter drawings are at 1:200. |
 | Construction detail | 1:20 | 1:50 (the bay section) | It shows the whole height of a nave and the arch's springing, 22 m high. |

@@ -696,8 +696,8 @@ SECTIONS = {  # name: (grid line start, end, depth m, z range)
     "Section B-B": ((42, -24), (42, 210), 5, (-3, TOP + 1)),
 }
 ELEVATIONS = {
-    "La Paz elevation": ((-12, -24), (96, -24), 30),
-    "Paraguay elevation": ((90, -6), (90, 156), 8),
+    "La Paz elevation": ((-12, -24), (96, -24), 62),
+    "Paraguay elevation": ((90, -6), (90, 156), 54),
     "North elevation": ((96, 210), (-12, 210), 62),
 }
 DETAIL = ("Bay section", (-8, 68), (30, 68), 1.0)       # through the west nave and the arch springing, 1:50
@@ -710,7 +710,7 @@ def _box(u0, v0, u1, v1, z0=0.0, z1=0.0):
 def _sheet(s, number, title, purpose="Platform presentation", paper="A1"):
     s.sheet(number, title, paper=paper, purpose=purpose)
     s.title_block(number, project="Estación Central: the station returns", project_number="EST-01",
-                  client="Republic of Uruguay", address="La Paz and Paraguay, La Aguada, Montevideo",
+                  client="Spiculo", address="La Paz and Paraguay, La Aguada, Montevideo",
                   date="December 2026", issued="Concept design", revision="C1")
     return number
 
@@ -720,8 +720,8 @@ def site_plan_png():
     sys.path.insert(0, str(PROJECT.parents[1] / "tools" / "geo"))
     import map as M
 
-    style = {**json.loads((SITE / "map-style.json").read_text()), "size_mm": [520, 440],
-             "extent": [-250, -180, 270, 260], "scale_bar": 50}
+    style = {**json.loads((SITE / "map-style.json").read_text()), "size_mm": [800, 500],
+             "extent": [-390, -210, 410, 290], "scale_bar": 50}
     return M.to_png(M.render(site, style), SITE / "context" / "site-plan-1000.png", dpi=200, font="Barlow")
 
 
@@ -740,7 +740,7 @@ def hidden_sets(s):
 
 def documents(s: Studio):
     with s.milestone("M5 Drawings and sheets",
-                     "Plans of every floor at 1:300, the cross section and the long section, the La Paz, "
+                     "Plans of every floor at 1:400, the cross section and the long section, the La Paz, "
                      "Paraguay and north elevations, the site plan at 1:1000, the existing and demolition plans, "
                      "the bay section at 1:50 and the room schedule, on A1 sheets in the Platform print pen set."):
         s.t("project.set_settings", changes={"sun": IDENT["sun"]})   # late morning: sun through the skylight
@@ -750,7 +750,7 @@ def documents(s: Studio):
         context, cars, people, terrain, sea = hidden_sets(s)
         for level, _ in PLANS:
             name = f"{level} Floor Plan"
-            s.t("drawings.set_scale", drawing=name, scale=300)
+            s.t("drawings.set_scale", drawing=name, scale=400)
             s.hide_in([name], terrain + context + sea + cars)
             s.crop_world(name, _box(-11, -9, 85, L + 1.5), margin=3)
         for name, (a, b, depth, (z0, z1)) in SECTIONS.items():
@@ -777,12 +777,12 @@ def documents(s: Studio):
             sort=[{"field": {"source": "info", "name": "level"}}, {"field": {"source": "attribute", "name": "LongName"}}])
 
         _sheet(s, "A-100", "Site plan")
-        s.t("sheets.place_picture", sheet="A-100", path=str(site_plan_png()), at=[20, 20], width=520)
+        s.t("sheets.place_picture", sheet="A-100", path=str(site_plan_png()), at=[20, 20], width=800)
         for pair, num, title in ((PLANS[0:2], "A-101", "Ground floor and level 1"),
                                  (PLANS[2:4], "A-102", "Level 2 and roof")):
             _sheet(s, num, title)
             for i, (level, _) in enumerate(pair):
-                s.put(num, f"{level} Floor Plan", (30 + 330 * i, 20), 300)
+                s.put(num, f"{level} Floor Plan", (60 + 370 * i, 30), 400)
             s.t("sheets.place_symbol", sheet=num, kind="north", at=[780, 40])
             s.t("sheets.place_symbol", sheet=num, kind="scalebar", at=[690, 480], drawing=f"{pair[0][0]} Floor Plan")
         _sheet(s, "A-201", "Sections")
@@ -795,8 +795,8 @@ def documents(s: Studio):
         s.put("A-301", "Paraguay elevation", (20, 420), 300)
         s.t("sheets.place_symbol", sheet="A-301", kind="scalebar", at=[640, 200], drawing="La Paz elevation")
         _sheet(s, "A-401", "Existing and demolition", purpose="Platform renovation")
-        s.put("A-401", "Ground Floor Plan", (30, 20), 300)
-        s.put("A-401", "Level 1 Floor Plan", (360, 20), 300)
+        s.put("A-401", "Ground Floor Plan", (60, 30), 400)
+        s.put("A-401", "Level 1 Floor Plan", (430, 30), 400)
         s.t("sheets.place_legend", sheet="A-401")
         _sheet(s, "A-501", "Bay section")
         s.put("A-501", name, (20, 20), 50)
@@ -809,6 +809,12 @@ STAGES = {"setup": setup, "existing": existing, "program": program, "options": o
           "life": life, "documents": documents}
 
 if __name__ == "__main__":
+    sys.modules["build"] = sys.modules["__main__"]           # the revision stages import this file as "build"
+    import importlib.util as _u
+    _spec = _u.spec_from_file_location("revision_stages", HERE / "review.py")
+    _mod = _u.module_from_spec(_spec)
+    _spec.loader.exec_module(_mod)
+    STAGES.update(_mod.STAGES)
     with Studio("estacion-central", "Estación Central") as studio:
         studio.load_grid(SITE / "context") if (SITE / "context" / "terrain.json").exists() else None
         for stage in sys.argv[1:]:
