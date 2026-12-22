@@ -1,1 +1,1 @@
-{"a":{"GlobalId":"2uH1P2WgDFAPXxibIkpXoO","Name":"Facade sill","ObjectPlacement":{"a":{"PlacementRelTo":{"@a":"1HhKZRylPECe8Uu6vfs_Wc/ObjectPlacement"},"RelativePlacement":{"@n":"c70123120e74332796eba12b8fe4fbee"}},"t":"IfcLocalPlacement"},"Representation":{"@n":"9f2c17ba255fca0eed56900292c1412f"}},"t":"IfcWall"}
+{"a":{"GlobalId":"2uH1P2WgDFAPXxibIkpXoO","Name":"Facade sill","ObjectPlacement":{"@n":"239a14577431471d0d87ea4134239736"},"Representation":{"@n":"9f2c17ba255fca0eed56900292c1412f"}},"t":"IfcWall"}
