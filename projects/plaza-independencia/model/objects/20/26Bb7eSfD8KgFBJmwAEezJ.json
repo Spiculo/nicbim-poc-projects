@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"26Bb7eSfD8KgFBJmwAEezJ","RelatedObjects":[{"@o":"1_WHC460v9UByWt3P5tp3T"}],"RelatingMaterial":{"a":{"LayerSetName":"Parapet 400","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":400.0,"Material":{"@n":"42834d3b888f4ba11ae7cb2fc213aa6a"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

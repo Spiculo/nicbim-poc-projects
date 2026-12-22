@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"03r0rRHgr18eMW86W2BUAQ","RelatedObjects":[{"@o":"2lllNyryDA_PU$YeS4bTtw"}],"RelatingMaterial":{"a":{"LayerSetName":"Gravel 120","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":120.0,"Material":{"@n":"bc7cc24430b8f8adcdd79ec404e03e32"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

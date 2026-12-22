@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"0jIzd0WmzC_x4Q4JTvgYzW","RelatedObjects":[{"@o":"2tBHxSb8P0uQTH7zWuwH1v"}],"RelatingMaterial":{"a":{"LayerSetName":"Skylight glass 40","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":40.0,"Material":{"@n":"a768787d5a749fbc16cc3d369f32765b"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

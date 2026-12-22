@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"0a4fU2wer91AXiBiSMZ1K9","RelatedObjects":[{"@o":"3VHj2ViXX3TQdn8bPItgdt"}],"RelatingMaterial":{"a":{"LayerSetName":"Bronze post 120","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":120.0,"Material":{"@n":"9ba9f43424fa614222ba91c3cbdcc6b1"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

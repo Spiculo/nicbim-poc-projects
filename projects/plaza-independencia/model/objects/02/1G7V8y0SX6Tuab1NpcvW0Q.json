@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"1G7V8y0SX6Tuab1NpcvW0Q","RelatedObjects":[{"@o":"1T6xkRmZn2FBvOmW8iTmlo"}],"RelatingMaterial":{"a":{"LayerSetName":"Tactile paving 20","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":20.0,"Material":{"@n":"e938b75d902cfce607f912f5da29fd52"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

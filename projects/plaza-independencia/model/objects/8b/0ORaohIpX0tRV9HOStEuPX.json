@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"0ORaohIpX0tRV9HOStEuPX","RelatedObjects":[{"@o":"2S9v4nc0b1Yu35PT6HtxhZ"}],"RelatingMaterial":{"a":{"LayerSetName":"Mist rail 100","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":100.0,"Material":{"@n":"3684cde8f6d6a214ebc99dac3e472f20"},"Priority":90},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

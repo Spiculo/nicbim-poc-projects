@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3CiS0kDd12FAMpBwjQ2BFW","RelatedObjects":[{"@o":"3HH5_elwzEluCeXu9kkIiT"}],"RelatingMaterial":{"a":{"LayerSetName":"Stone wall 1200","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":1200.0,"Material":{"@n":"003ce60e46da6094661283b8e175eac9"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

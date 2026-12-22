@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"189W6XFRr0NvBOoPU0Usx6","RelatedObjects":[{"@o":"0JmpWa9zHCN8Ge_dG2oRXN"}],"RelatingMaterial":{"a":{"LayerSetName":"Timber wall 150","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":150.0,"Material":{"@n":"cee48b3bc6e9213c8b895861f65e8965"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

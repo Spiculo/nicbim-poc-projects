@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2$ycyeCGz9P9ac8t2MVnIy","RelatedObjects":[{"@o":"1hbRsy5vPDaPSqQnRtldfA"}],"RelatingMaterial":{"a":{"LayerSetName":"Steel plate 60","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":60.0,"Material":{"@n":"fa4744481346dd86a8f16fd1c3f35d1f"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

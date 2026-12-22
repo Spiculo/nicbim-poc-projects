@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3C3UjjuWbDWfDqDd7CW0FA","RelatedObjects":[{"@o":"0s_eSWC_15wPByyE$Tg6_r"}],"RelatingMaterial":{"a":{"LayerSetName":"Fountain bowl 120","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":120.0,"Material":{"@n":"80f988d7e5d43931a7ada5aa3ef8247e"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

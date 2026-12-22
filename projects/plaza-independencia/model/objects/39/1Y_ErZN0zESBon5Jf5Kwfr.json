@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"1Y_ErZN0zESBon5Jf5Kwfr","RelatedObjects":[{"@o":"299MMUID9DRPT$rHGvSwmb"}],"RelatingMaterial":{"a":{"LayerSetName":"Bronze leaf 60","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":60.0,"Material":{"@n":"9ba9f43424fa614222ba91c3cbdcc6b1"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"3Alx3pQBb7HAvyT0M3XSSM","RelatedObjects":[{"@o":"3nz5bgQGv79eu9ccfaJ2oG"}],"RelatingMaterial":{"a":{"LayerSetName":"Ochre beam 160","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":160.0,"Material":{"@n":"d629d26f6c9d5b92158870253c6ae1d9"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
