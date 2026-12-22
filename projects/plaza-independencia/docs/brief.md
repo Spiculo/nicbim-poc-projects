@@ -8,9 +8,9 @@
 - Around it: the Puerta de la Ciudadela and the Edificio Ciudadela to the west, the Torre Ejecutiva and the
   Palacio Estévez to the south, the Palacio Salvo at the corner of 18 de Julio, the Radisson Victoria Plaza
   to the north, the Teatro Solís one block south-west.
-- Georeference: UTM 21S (EPSG:32721). The project zero is 24.00 m above sea level, at the plaza paving.
-- The ground round the plaza is graded flat at the project zero (`site/context.json`, `flatten`), because
-  the Copernicus GLO-90 surface model includes buildings and is too coarse at this scale (root P31).
+- Georeference: UTM 21S (EPSG:32721). The project zero is 21.00 m above sea level, at the plaza paving.
+- Terrain, buildings, roofs and trees come from the national survey (IDEuy, flight of 2017). Streets come
+  from OpenStreetMap.
 
 ## The plaza today
 
@@ -19,40 +19,42 @@
 - 1905: the landscape architect Charles Thays plants four French parterres with fountains and 33 palms, for
   the Treinta y Tres Orientales.
 - 1923: the monument to Artigas, by the sculptor Angelo Zanelli, opens in the middle of the plaza.
-- 1977: the mausoleum opens under the monument: two granite stairs down to an underground hall with the urn.
+- 1977: the mausoleum opens under the monument: two granite stairs down
+  to a sunken court and an underground crypt with the urn.
 - Since 2010, the president takes office in the plaza.
 
 The plaza is a Monumento Histórico Nacional. It is mostly paving in full sun. People cross it, but few stay.
 
 ## The model of the plaza as it stands
 
-No survey drawings are public. The model takes the outline, the four lawns, the four fountains, the palms
-and the monument's square from OpenStreetMap, and estimates the rest:
+No survey drawings are public. Positions are measured from the aerial photograph of 2017. Heights below the
+paving and the sizes of the crypt come from published figures.
 
 | Part | In the model |
 |---|---|
-| Paving | Granite, on the real outline |
-| Lawns | Thays' four parterres (OpenStreetMap), 0.12 m above the paving |
-| Fountains | Four round basins, 6 m across, on the OpenStreetMap water areas |
-| Palms | The 41 OpenStreetMap trees inside the plaza (the 33 palms and some later trees) |
-| Monument | A granite square 32 × 29 m, raised 0.6 m; two granite steps; a 10 m base; the bronze horseman as simple masses, to about 18 m |
-| Mausoleum | A hall 52 × 18 m, 4.7 m high, 5 m under the plaza, two stairs along the axis, the urn on a granite plinth |
-| Public toilets | Under the south-east lawn, 14 × 9.5 m, one stair; closed today |
-| Puerta de la Ciudadela | Two stone piers, a 4.2 m passage, pilasters and a stepped cornice, about 11 m high |
+| Paving | Light bands and dark fields, as in the photograph |
+| Lawns | Thays' four parterres, and the planted strips along the two long sides |
+| Fountains | Four, with their real shaped outline |
+| Trees | 41 palms and trees |
+| Mausoleum | Granite banks on three sides; a sunken court with a stair on each side; the platform with the monument; the crypt, 29 × 27.5 m, west of the court; the skylight pyramid on the paving |
+| Monument | The pedestal and the bronze rider |
+| Kiosks and beds | Two octagonal kiosks and two small flower squares on the axis |
+| Public toilets | Under the south-west lawn, with one stair; closed today |
+| Puerta de la Ciudadela | The gate at the west end |
 
-Every existing element has status existing. The project removes nothing.
+Every existing element has the status existing. The project removes nothing.
 
 ## Program
 
 | Level | Height (m) | Use |
 |---|---|---|
-| Ground | 0.0 | The open axis and the cross axis; shade frames, granite benches and movable chairs on the two long sides; water plates and mist rings round the four fountains; trees at the edges; ramps to the monument's square; a glass lift to the mausoleum; a glass pavilion and lift for the toilets; a kiosk with tables |
-| Mausoleum | −5.0 | The mausoleum hall with stone benches; the reopened public toilets |
+| Ground | 0.0 | Sixteen shade frames of 6 × 4.4 m over granite benches, along the two long sides; trees between them; movable tables and chairs; timber benches along the lawns; plain column lamps; ramps at four crossings; a small pavilion with two accessible toilets |
+| Toilets | −3.6 | The old public toilets, open again |
+| Mausoleum | −7.0 | The court and the crypt, as they are; a platform lift in the court's north-west corner |
 
-- Nothing new within 11 m of the main axis or 9 m of the cross axis, except the small glass lift beside the
-  mausoleum's east stair.
-- Shade frames: ochre steel, 4.3 m high, frames every 6 m, slats at 0.55 m; four lengths of 54 m.
-- Water plates: about 16 × 12 m round each fountain, a few centimetres deep, flush with the lawn.
+- The frames have no foundations: the benches hold them down ([feasibility.md](feasibility.md)).
+- Nothing new stands on the main axis or the cross axis.
+- The four fountains run again. There is no new water.
 
 ## Make architecture human
 
@@ -60,15 +62,15 @@ Every existing element has status existing. The project removes nothing.
 |---|---|
 | People first | The plaza stays free and open; eye-level views come first. |
 | Open ground floor | The plaza is all ground floor; the shade frames have no walls. |
-| Shade, water, a place to sit | Shade frames, trees, water plates and mist, granite benches and movable chairs. |
+| Shade, water, a place to sit | Shade frames, new trees, the four fountains running again, granite benches and movable chairs. |
 | Use what is there | Paving, lawns, palms, fountains, monument, mausoleum and gate all stay. New work is light and can be removed. |
-| Free and for everyone | Free, step-free, toilets reopened. |
-| Day and night | The kiosk, the chairs and warm lamps along the paths and under the shade. |
+| Free and for everyone | Free; ramps at the crossings, a platform lift to the mausoleum, two accessible toilets at street level. |
+| Day and night | The kiosks, the chairs and warm lamps that light only the ground. |
 
 ## Sensitivities
 
 National heritage protection; the plaza's role in state ceremonies and large public events; the mausoleum
-as a place of respect; the views of the Palacio Salvo and the Puerta de la Ciudadela.
+as a place of respect; the citadel's remains under the paving; the views of the Palacio Salvo and the Puerta de la Ciudadela.
 
 ## Identity
 

@@ -162,7 +162,7 @@
    },
    {
     "name": "Old stone",
-    "colour": "#B8AE9C",
+    "colour": "#B5A48A",
     "transparency": 0.0,
     "shine": 0.05,
     "reflectance": "MATT"
@@ -285,6 +285,62 @@
     "transparency": 0.0,
     "shine": 0.05,
     "reflectance": "MATT"
+   },
+   {
+    "name": "Dark granite",
+    "colour": "#6F6A64",
+    "transparency": 0.0,
+    "shine": 0.25,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Black granite",
+    "colour": "#26262A",
+    "transparency": 0.0,
+    "shine": 0.5,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Exposed concrete",
+    "colour": "#A9A397",
+    "transparency": 0.0,
+    "shine": 0.08,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Old copper",
+    "colour": "#5E8272",
+    "transparency": 0.0,
+    "shine": 0.08,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Gravel",
+    "colour": "#A5674A",
+    "transparency": 0.0,
+    "shine": 0.08,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Timber slats",
+    "colour": "#B4895C",
+    "transparency": 0.0,
+    "shine": 0.08,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Fountain white",
+    "colour": "#E9E5DA",
+    "transparency": 0.0,
+    "shine": 0.08,
+    "reflectance": "MATT"
+   },
+   {
+    "name": "Tactile yellow",
+    "colour": "#D9B34A",
+    "transparency": 0.0,
+    "shine": 0.08,
+    "reflectance": "MATT"
    }
   ],
   "materials": [
@@ -377,6 +433,72 @@
     "category": "Concrete",
     "surface": "Pale granite",
     "pattern": "Concrete"
+   },
+   {
+    "name": "Dark granite",
+    "category": "Stone",
+    "surface": "Dark granite",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Black granite",
+    "category": "Stone",
+    "surface": "Black granite",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Exposed concrete",
+    "category": "Stone",
+    "surface": "Exposed concrete",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Red gravel",
+    "category": "Stone",
+    "surface": "Gravel",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Fountain white",
+    "category": "Stone",
+    "surface": "Fountain white",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Tactile tile",
+    "category": "Stone",
+    "surface": "Tactile yellow",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Slat timber",
+    "category": "Wood",
+    "surface": "Timber slats",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Ochre steel paint",
+    "category": "Metal",
+    "surface": "Salvo ochre",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Bronze metal",
+    "category": "Metal",
+    "surface": "Bronze",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Steel plate",
+    "category": "Metal",
+    "surface": "Steel",
+    "pattern": "Solid"
+   },
+   {
+    "name": "Skylight glazing",
+    "category": "Glass",
+    "surface": "Clear glass",
+    "pattern": "Solid"
    }
   ],
   "composites": [
@@ -429,7 +551,7 @@
     "type": "IfcWallType",
     "layers": [
      {
-      "material": "Fountain stone",
+      "material": "Fountain white",
       "thickness": 0.3,
       "core": true
      }
@@ -706,6 +828,325 @@
      {
       "material": "Old stone",
       "thickness": 2.8,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Pale paving 150",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Pale granite",
+      "thickness": 0.15,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Dark paving 20",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Granite",
+      "thickness": 0.02,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Kerb 300",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Granite",
+      "thickness": 0.3,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Gravel 120",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Red gravel",
+      "thickness": 0.12,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Fountain floor 200",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Fountain white",
+      "thickness": 0.2,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Fountain stone 700",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Fountain white",
+      "thickness": 0.7,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Fountain bowl 120",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Fountain white",
+      "thickness": 0.12,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Dark granite 300",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Dark granite",
+      "thickness": 0.3,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Granite floor 300",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Granite",
+      "thickness": 0.3,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Concrete wall 400",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Exposed concrete",
+      "thickness": 0.4,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Bronze post 120",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Bronze metal",
+      "thickness": 0.12,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Bronze leaf 60",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Bronze metal",
+      "thickness": 0.06,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Black granite 300",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Black granite",
+      "thickness": 0.3,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Bronze 500",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Bronze metal",
+      "thickness": 0.5,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Concrete slab 350",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Exposed concrete",
+      "thickness": 0.35,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Concrete rib 250",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Exposed concrete",
+      "thickness": 0.25,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Skylight glass 40",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Skylight glazing",
+      "thickness": 0.04,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Stone wall 400",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Old stone",
+      "thickness": 0.4,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Stone wall 250",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Old stone",
+      "thickness": 0.25,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Kiosk wall 100",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Oak boards",
+      "thickness": 0.1,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Oak seat 60",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Slat timber",
+      "thickness": 0.06,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Ochre post 100",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Ochre steel paint",
+      "thickness": 0.1,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Ochre beam 160",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Ochre steel paint",
+      "thickness": 0.16,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Timber slat 140",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Slat timber",
+      "thickness": 0.14,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Steel plate 60",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Steel plate",
+      "thickness": 0.06,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Timber wall 150",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Slat timber",
+      "thickness": 0.15,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Roof 120",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Ochre steel paint",
+      "thickness": 0.12,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Tactile paving 20",
+    "type": "IfcSlabType",
+    "layers": [
+     {
+      "material": "Tactile tile",
+      "thickness": 0.02,
+      "core": true
+     }
+    ]
+   },
+   {
+    "name": "Ochre slat 40",
+    "type": "IfcWallType",
+    "layers": [
+     {
+      "material": "Slat timber",
+      "thickness": 0.04,
       "core": true
      }
     ]

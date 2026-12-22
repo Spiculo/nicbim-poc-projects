@@ -1,0 +1,51 @@
+[
+{
+"level": "Toilets",
+"name": "Women's toilets",
+"area": 35.9,
+"x": -63.06,
+"y": -37.28
+},
+{
+"level": "Toilets",
+"name": "Lobby",
+"area": 25.6,
+"x": -69.05,
+"y": -39.86
+},
+{
+"level": "Mausoleum",
+"name": "Court",
+"area": 362.7,
+"x": -12.82,
+"y": -3.56
+},
+{
+"level": "Ground",
+"name": "Accessible toilet",
+"area": 7.8,
+"x": -69.33,
+"y": -46.76
+},
+{
+"level": "Toilets",
+"name": "Men's toilets",
+"area": 35.9,
+"x": -62.72,
+"y": -41.44
+},
+{
+"level": "Mausoleum",
+"name": "Crypt",
+"area": 818.2,
+"x": -31.65,
+"y": -5.86
+},
+{
+"level": "Ground",
+"name": "Accessible toilet",
+"area": 7.8,
+"x": -66.98,
+"y": -46.57
+}
+]

@@ -18,6 +18,17 @@ local repository `~/nicbim-projects/plaza-independencia` (decision P19); `model/
 | M9 Renders | Axis, shade, water, monument, gate, kiosk, mausoleum, aerial and cutaway renders; option views; exploded levels | `outputs.py renders options diagrams` | **Done** |
 | M10 Release | NicBim milestone `concept-v1`, outputs, monorepo tag `plaza-independencia/concept-v1` | — | **Done** |
 
+## Revision C2 (integral review)
+
+`concept-v2` is built again from the start with the same stages (I13). The table above keeps the history of
+`concept-v1`.
+
+| Milestone | Content | Stage | Status |
+|---|---|---|---|
+| M0 to M4 | Site, existing plaza, shade and access, option B, furniture, drawings | `setup existing program options life documents` | **Done** |
+| M9 Renders and booklet | Path-traced views, plans and sections | `book.py views`, `tools/render/render.py`, `book.py booklet` | **Done** |
+| M10 Release | `concept-v2` files | `outputs.py exports` | Files made; not tagged yet |
+
 ## Design options
 
 | Option (NicBim branch) | Question | Result |
