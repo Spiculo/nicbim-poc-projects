@@ -6598,6 +6598,11 @@
      "source": "attribute"
     },
     {
+     "label": "Rooms",
+     "name": "count",
+     "source": "quantity"
+    },
+    {
      "label": "Area m²",
      "name": "area",
      "source": "quantity"
