@@ -1,0 +1,319 @@
+{
+ "Ground": {
+  "ok": true,
+  "gross": 21866.38,
+  "rentable": 6080.271,
+  "rooms": [
+   {
+    "guid": "0UGTwr25n4LwvKhFnOt$0U",
+    "number": "101",
+    "name": "Arcade",
+    "area": 256.074
+   },
+   {
+    "guid": "0Gn6g7P9DBbAejxBNdVVwX",
+    "number": "102",
+    "name": "Civic hall",
+    "area": 292.627
+   },
+   {
+    "guid": "3NIIN1MHr9qfCvxzdBGB3D",
+    "number": "103",
+    "name": "Café",
+    "area": 283.673
+   },
+   {
+    "guid": "0Ig4HF1LfB4QAj_4KZDrCn",
+    "number": "104",
+    "name": "Bike hub",
+    "area": 120.585
+   },
+   {
+    "guid": "0Z2OQdSHDDpROdNXHecdbc",
+    "number": "105",
+    "name": "Toilets",
+    "area": 116.305
+   },
+   {
+    "guid": "3FTxkFK$98vxTod5Hk8tgy",
+    "number": "106",
+    "name": "First aid",
+    "area": 43.169
+   },
+   {
+    "guid": "32F8FSXw58hO2ZL_OY5TWb",
+    "number": "107",
+    "name": "Market hall",
+    "area": 1889.422
+   },
+   {
+    "guid": "31j4XXLQj9rOOXPHuZ4nJG",
+    "number": "108",
+    "name": "Toilets",
+    "area": 100.405
+   },
+   {
+    "guid": "1kuUBly05C6Pe9xvz1grBm",
+    "number": "109",
+    "name": "Store",
+    "area": 196.199
+   },
+   {
+    "guid": "15w8xD3qL6BunpmdzQyyjZ",
+    "number": "110",
+    "name": "Kiosk",
+    "area": 94.811
+   },
+   {
+    "guid": "1n69y3x1r77fyWZHgzi4k3",
+    "number": "111",
+    "name": "Stair",
+    "area": 131.104
+   },
+   {
+    "guid": "0hFW7oNs13OOtXXx7q1dEC",
+    "number": "112",
+    "name": "Stair",
+    "area": 131.094
+   },
+   {
+    "guid": "2Xbl03mTDEouhyKUrk9kC8",
+    "number": "113",
+    "name": "Stair",
+    "area": 132.238
+   },
+   {
+    "guid": "2SZnzyKxj37gIBYhmfiChe",
+    "number": "114",
+    "name": "Stair",
+    "area": 132.255
+   },
+   {
+    "guid": "04yfPh4GH9qRZH$bF3atNm",
+    "number": "115",
+    "name": "Workshop",
+    "area": 258.213
+   },
+   {
+    "guid": "0tzsvk0_P2yvt74VOZUnSe",
+    "number": "116",
+    "name": "Workshop",
+    "area": 260.898
+   },
+   {
+    "guid": "1WPsF78c9CwOY8TF6ea2B7",
+    "number": "117",
+    "name": "Workshop",
+    "area": 260.887
+   },
+   {
+    "guid": "06PpOsZOz2f9z3DgzOx$ck",
+    "number": "118",
+    "name": "Workshop",
+    "area": 260.894
+   },
+   {
+    "guid": "3guOFXL1D4hQ1jMihO5Fid",
+    "number": "119",
+    "name": "Workshop",
+    "area": 260.893
+   },
+   {
+    "guid": "0eg3Tjc_X5Dw8ve59LoWUW",
+    "number": "120",
+    "name": "Workshop",
+    "area": 260.882
+   },
+   {
+    "guid": "1RBajQLen8bRvHBmN5SQJ3",
+    "number": "121",
+    "name": "Workshop",
+    "area": 260.889
+   },
+   {
+    "guid": "3sMllL3RHE6hflH5FkstHJ",
+    "number": "122",
+    "name": "Workshop",
+    "area": 336.755
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 1": {
+  "ok": true,
+  "gross": 6631.019,
+  "rentable": 4041.065,
+  "rooms": [
+   {
+    "guid": "3vDOYNKp94Pw1CQrvh24mI",
+    "number": "201",
+    "name": "Reading room",
+    "area": 217.156
+   },
+   {
+    "guid": "0uHz6vKln77vvw2asjn_7u",
+    "number": "202",
+    "name": "Gallery",
+    "area": 725.551
+   },
+   {
+    "guid": "1PBWnUPnf4$8E9_1dgntLA",
+    "number": "203",
+    "name": "Co-working",
+    "area": 216.31
+   },
+   {
+    "guid": "28xhGFePD8Nww9uuiLtIyg",
+    "number": "204",
+    "name": "Studio gallery",
+    "area": 31.625
+   },
+   {
+    "guid": "30lenxcVj9IvmFbrEn7Ktj",
+    "number": "205",
+    "name": "Market kitchen",
+    "area": 208.311
+   },
+   {
+    "guid": "0zMj3lScrAwvft01ePN0Ms",
+    "number": "206",
+    "name": "Producers' office",
+    "area": 286.256
+   },
+   {
+    "guid": "1Tz8ePLuH9nwks9cS4ILxa",
+    "number": "207",
+    "name": "Stair",
+    "area": 131.104
+   },
+   {
+    "guid": "2gsTX16$XFAudq579ZpTQ$",
+    "number": "208",
+    "name": "Stair",
+    "area": 131.094
+   },
+   {
+    "guid": "1eGbMkE0P4qekqs8sAwuJa",
+    "number": "209",
+    "name": "Stair",
+    "area": 132.238
+   },
+   {
+    "guid": "2rRY9huFnEGOnfsbZ7h9Ff",
+    "number": "210",
+    "name": "Stair",
+    "area": 132.255
+   },
+   {
+    "guid": "0TzQFGARPBAw6lxbW9jtIi",
+    "number": "211",
+    "name": "Tech studio",
+    "area": 226.039
+   },
+   {
+    "guid": "1qDeOHULL1ZO7M_QJKGAC6",
+    "number": "212",
+    "name": "Tech studio",
+    "area": 228.395
+   },
+   {
+    "guid": "1vrvSG5113veIH8vkZuX9_",
+    "number": "213",
+    "name": "Tech studio",
+    "area": 228.387
+   },
+   {
+    "guid": "1Oni00ZMX4Bx_cjIL2i71Q",
+    "number": "214",
+    "name": "Tech studio",
+    "area": 228.394
+   },
+   {
+    "guid": "0Lo0z4GyDFLfdOjLHOypK3",
+    "number": "215",
+    "name": "Tech studio",
+    "area": 228.394
+   },
+   {
+    "guid": "0zqLexUXbF7P0nnsDNIm3s",
+    "number": "216",
+    "name": "Tech studio",
+    "area": 228.384
+   },
+   {
+    "guid": "1G5rgv7q1E4P__0cNVSnV0",
+    "number": "217",
+    "name": "Tech studio",
+    "area": 228.392
+   },
+   {
+    "guid": "1rqQ5tZ2L028ZfjKQgB3Jf",
+    "number": "218",
+    "name": "Tech studio",
+    "area": 232.781
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 2": {
+  "ok": true,
+  "gross": 2231.503,
+  "rentable": 1386.517,
+  "rooms": [
+   {
+    "guid": "1qyCDRKVj0SB6oF0wyZktN",
+    "number": "301",
+    "name": "Tech studio",
+    "area": 312.792
+   },
+   {
+    "guid": "38JRiYy4f28PVHl$uiARak",
+    "number": "302",
+    "name": "Tech studio",
+    "area": 312.786
+   },
+   {
+    "guid": "0tln908d9EIh3S_MuAYiHq",
+    "number": "303",
+    "name": "Corridor",
+    "area": 49.526
+   },
+   {
+    "guid": "09kjmpJgLFTRbRIMy8aN5V",
+    "number": "304",
+    "name": "Events room",
+    "area": 220.998
+   },
+   {
+    "guid": "15kkvQxeT4Xgwg2gzhrEkm",
+    "number": "305",
+    "name": "Training room",
+    "area": 220.141
+   },
+   {
+    "guid": "0KEZ9doLj2IvVyRNd9efgK",
+    "number": "306",
+    "name": "Stair",
+    "area": 135.139
+   },
+   {
+    "guid": "2PMIQ$abX0JuM5oSkv5R5l",
+    "number": "307",
+    "name": "Stair",
+    "area": 135.135
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Roof": {
+  "ok": true,
+  "gross": 1797.682,
+  "rentable": 0,
+  "rooms": [],
+  "boundaries": [],
+  "schemes": {}
+ }
+}
