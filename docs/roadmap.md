@@ -17,10 +17,10 @@ The phases of the programme. Each project also has its own roadmap in `projects/
 | 0 | Set-up | Workflow, rules, decisions, graphic standard, project template | These docs are on `main` | **Done** |
 | 1 | Graphic standard in NicBim | Project fonts in NicBim (D389); identity fonts in `standards/fonts`; each project sets its identity from `identity.json` (the shared template was replaced by per-project identities, P16) | Fonts print in sheet PDFs | **Done** |
 | 2 | Choose the projects | All six go ahead (P24) | Q1 closed | **Done** |
-| 3 | Repository tooling | `tools/nbkit` (build scripts, renders, booklets, sheet PDFs) and `tools/geo` (site, context, terrain grade, maps) done; still planned: `.gitattributes` for `projects/*/model/**`, a scope check for commits | A commit that breaks the scope rule fails the check | In progress |
+| 3 | Repository tooling | `tools/nbkit` (build scripts, renders, booklets, sheet PDFs) and `tools/geo` (site, survey data, context, maps), `tools/render` (path-traced pictures) and `tools/audit` (access and furniture) done; still planned: `.gitattributes` for `projects/*/model/**`, a scope check for commits | A commit that breaks the scope rule fails the check | In progress |
 | 4 | First project | F, Club Neptuno: model, options, drawings, sheets, renders, booklet | Release `concept-v1` mirrored (from the local repository, P19), outputs committed, tagged | **Done** (tag `club-neptuno/concept-v1`) |
 | 5 | Next projects | One after the other, each larger than the last; each reuses what the previous one taught | Release `concept-v1` of each project mirrored and tagged | Done (A, Plaza Independencia, B, Bahía Capurro, C, Estación Central, D, Torre Aguada, and E, Hotel Nacional, released) |
-| 6 | Review | Compare the projects; sort the findings; update the standard | A findings summary goes to the NicBim and NicGit teams | Planned |
+| 6 | Review | Compare the projects; sort the findings; update the standard. The integral review of all six projects is written in [review-2026-12.md](review-2026-12.md) | The new releases are committed and tagged; a findings summary goes to the NicBim and NicGit teams | In progress |
 
 Phases 4 and 5 can overlap: the next project can start once the previous one has passed milestone M3.
 

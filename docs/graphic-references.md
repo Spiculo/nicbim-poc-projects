@@ -1,5 +1,8 @@
 # Graphic references for booklets and diagrams
 
+These references shaped the booklets of `concept-v1`. Since decision P37 the booklets follow the page types in
+[graphic-standard.md](graphic-standard.md#booklets), without exploded floors and without people.
+
 Internal note. Patterns taken from public architecture presentation boards (Pinterest searches "program
 axonometric diagram", "exploded axonometric", "architecture presentation board"). No images are copied into
 this repository. Each pattern says how the kit makes it from NicBim outputs.

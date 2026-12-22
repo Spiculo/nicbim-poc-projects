@@ -79,6 +79,8 @@ Neither file exists yet. Building them is phase 1 of the [roadmap](roadmap.md).
 - The title block sits at the bottom right, where NicBim places it.
 - Drawings align to a common baseline. Drawing titles sit below the drawing, on the left.
 - The right column (notes, key plan, north arrow, title block) has the same width on every sheet.
+- The site plan is a map of 800 × 500 mm that fills an A1 sheet above the title block. Choose a scale that stays
+  inside the map data: 1:1000, or 1:1500 for a large site.
 
 ### Sheet numbers
 
@@ -269,22 +271,35 @@ attention: revision clouds, issue marks, the active design option in diagrams. U
 
 ## Renders
 
-NicBim renders on the local GPU. `kimbim nicgit render --style render` uploads the image to the NicGit
-version. On macOS, the ray-traced styles use the GPU studio profile: shadows, a sky gradient, no
-annotations and 2x supersampling.
+Renders are path-traced from the project's IFC export ([rendering.md](rendering.md), decision P34).
 
 | Item | Choice |
 |---|---|
-| Style | `render` |
-| Size for review | 1920 × 1080 |
-| Size for release | 3840 × 2160 |
-| Set per release | 1 aerial view, 2 eye-level views, 1 interior view per main space |
-| Aerial view | From the south-east (or the main approach), about 30° down |
-| Eye-level view | Camera at 1.60 m above the ground, lens close to human view (no wide-angle distortion) |
-| Context | Terrain and neighbours as plain massing in light grey |
-| People and trees | Always, in eye-level views. Use the NicBim library (*People, plants and cars*). People at real scale, doing what the place is for: sitting, walking, swimming, buying. |
-| Cars | Only where the street needs them to read as a street. |
-| Mood | Set by the project identity: time of day, light, activity. |
+| Size for release | 2480 px on the long side of a full A3 page (150 dpi) |
+| Eye-level view | Camera at 1.55 to 1.60 m above the floor or the ground |
+| Aerial view | From the main approach |
+| Context | The measured city: buildings, roofs, terrain, trees |
+| People | Never |
+| Trees | Always, where the model or the survey has them |
+| Cars | Only parked cars, where the street needs them |
+| Rooms | Furnished by use; lamps on |
+| Mood | Set by the project identity: time of day and light |
+
+## Booklets
+
+Decisions P37, P39 and P41. A3 landscape.
+
+- Every page is a picture or a project colour from edge to edge. No paper margins.
+- Plans and sections are rendered cuts at a standard scale. Names and notes lie on the drawing.
+- Each booklet also shows the building as line drawings on a project colour: plans, sections or elevations, each with its
+  scale and a scale bar.
+- At least one construction detail shows its layers. New work is in the accent colour, kept work in the dark one.
+- One exploded view shows the floors or the parts, with their use.
+- One view of the city shows where the project is. Far views fade into haze; no edge of the city model is visible.
+- No drawing is mirrored, and drawings of the same part on one page line up.
+- Text stands on a solid panel in a project colour: two short paragraphs at most.
+- No page repeats a picture. No page shows an option that was not chosen, except where the client must decide.
+- `tools/audit/white.py` measures the empty paper. The mean must stay under 5 %.
 
 ### Surfaces
 

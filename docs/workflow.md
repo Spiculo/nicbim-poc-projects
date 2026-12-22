@@ -140,7 +140,10 @@ second commit in the same scope.
 
 1. Make the release on NicGit, for example `concept-v1`. NicGit adds the sign-off and the source archive.
 2. Pull the model into the monorepo (step 5).
-3. Export the release outputs (sheets as PDF, IFC, renders) into `projects/<slug>/outputs/<release>/`.
+3. Run the audits in `tools/audit/` ([README](../tools/audit/README.md)): `run.sh` (every room has a way in), `facing.py`
+   (furniture looks the right way) and `openings.py` (no overlaps, no element without a shape).
+   Export the release outputs (sheets as PDF, IFC, renders, booklet) into
+   `projects/<slug>/outputs/<release>/`. Steps: [rendering.md](rendering.md).
    Name files as in the [graphic standard](graphic-standard.md#file-names). Commit in scope `<slug>`.
 4. Tag the monorepo commit: `git tag <slug>/<release>` and `git push origin <slug>/<release>`.
 

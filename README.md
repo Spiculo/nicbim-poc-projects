@@ -11,7 +11,8 @@ built around their surroundings, each with its own character.
 
 ## Status
 
-Building the projects. All six projects in [docs/project-proposals.md](docs/project-proposals.md) go ahead
+Building the projects. All six projects were reviewed in December 2026
+([review](docs/review-2026-12.md)). All six projects in [docs/project-proposals.md](docs/project-proposals.md) go ahead
 (decision P24). NicBim now prints each project's own fonts (NicBim D389). NicGit is not reachable yet, so
 the mirror reads each project's local NicBim repository (decision P19).
 
@@ -46,9 +47,16 @@ docs/
   decisions.md           record of decisions (P1, P2, ...)
   open-questions.md      what is not decided yet
   findings.md            gaps and bugs found in NicBim and NicGit
+  rendering.md           how the pictures and booklets are made, and on which computer
+  review-2026-12.md      the integral review of all six projects
 standards/fonts/         the identity fonts (SIL Open Font License)
 tools/fonts/             fetch and cut the fonts
 tools/nbkit/             build the models with NicBim's agent tools, print the booklets
+tools/render/            path-traced renders from the IFC export (Blender Cycles)
+tools/audit/             access and furniture audit, empty paper in a booklet
+tools/geo/               terrain, buildings, trees and streets round each site, and the city out to 3 km
+tools/entourage/         furniture, plants and street objects
+standards/entourage/     the object library
 templates/project/       starting docs for a new project
 projects/                one folder per project
 ```
@@ -57,12 +65,12 @@ projects/                one folder per project
 
 | Project | Slug | NicGit | Status |
 |---|---|---|---|
-| [F. Club Neptuno, "Open water"](projects/club-neptuno/README.md) | `club-neptuno` | local (P19, Q10) | `concept-v3` released (revision C3) |
-| [A. Plaza Independencia, "A plaza of shade"](projects/plaza-independencia/README.md) | `plaza-independencia` | local (P19, Q10) | `concept-v1` released |
-| [B. Bahía Capurro, "Bay baths"](projects/bahia-capurro/README.md) | `bahia-capurro` | local (P19, Q10) | `concept-v1` released |
-| [C. Estación Central, "The station returns"](projects/estacion-central/README.md) | `estacion-central` | local (P19, Q10) | `concept-v1` released |
-| [E. Hotel Nacional, "Open house"](projects/hotel-nacional/README.md) | `hotel-nacional` | local (P19, Q10) | `concept-v1` released |
-| [D. Torre Aguada, "Vertical neighbourhood"](projects/torre-aguada/README.md) | `torre-aguada` | local (P19, Q10) | `concept-v1` released |
+| [F. Club Neptuno, "Open water"](projects/club-neptuno/README.md) | `club-neptuno` | local (P19, Q10) | `concept-v3` released; `concept-v4` ready (revision C4) |
+| [A. Plaza Independencia, "A plaza of shade"](projects/plaza-independencia/README.md) | `plaza-independencia` | local (P19, Q10) | `concept-v1` released; `concept-v2` ready (revision C2) |
+| [B. Bahía Capurro, "Bay baths"](projects/bahia-capurro/README.md) | `bahia-capurro` | local (P19, Q10) | `concept-v1` released; `concept-v2` ready (revision C2) |
+| [C. Estación Central, "The station returns"](projects/estacion-central/README.md) | `estacion-central` | local (P19, Q10) | `concept-v1` released; `concept-v2` ready (revision C2) |
+| [E. Hotel Nacional, "Open house"](projects/hotel-nacional/README.md) | `hotel-nacional` | local (P19, Q10) | `concept-v1` released; `concept-v2` ready (revision C2) |
+| [D. Torre Aguada, "Vertical neighbourhood"](projects/torre-aguada/README.md) | `torre-aguada` | local (P19, Q10) | `concept-v1` released; `concept-v2` ready (revision C2) |
 
 Add a project: [projects/README.md](projects/README.md).
 
