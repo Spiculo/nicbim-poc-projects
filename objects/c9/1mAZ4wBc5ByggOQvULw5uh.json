@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"1mAZ4wBc5ByggOQvULw5uh","RelatedObjects":[{"@o":"1sqMUzFfL3bgRLEk0zmTqQ"}],"RelatingMaterial":{"a":{"LayerSetName":"Oak finish 20","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":20.0,"Material":{"@n":"b624e75a95623fba90b34eef607cdba6"},"Priority":50},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}
