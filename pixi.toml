@@ -16,6 +16,7 @@ requests = "*"
 ifcopenshell = "*"
 networkx = "*"
 fonttools = "*"
+rasterio = ">=1.5.2,<2"
 
 [tasks]
 fonts = "python -I tools/fonts/build_fonts.py"

@@ -66,7 +66,7 @@ def rotate(points, angle, cx=0.0, cy=0.0):
 
 # ---------------------------------------------------------------- the project
 
-DRAWING_TIMEOUT = 240  # seconds per drawing; a drawing that needs more is too heavy to keep
+DRAWING_TIMEOUT = float(os.environ.get("DRAWING_TIMEOUT", 900))  # seconds per drawing
 PLACE_TIMEOUT = 900  # seconds per drawing when it goes on a sheet
 
 
@@ -93,6 +93,10 @@ class Studio:
             if done.returncode != 0:
                 raise ToolError(done.stderr or done.stdout)
         self.session = Session.open(str(self.folder), client=CLIENT)
+        if os.environ.get("NO_ROOM_REFIT"):              # every room of the model is traced again after each deletion: minutes per
+            from kimbim import rooms                       # edit in a tower (root finding F41). A bulk edit can do without.
+            if rooms._refit in B.AFTER_ACTION:
+                B.AFTER_ACTION.remove(rooms._refit)
         self._load_entourage()
         task = (self.t("task.status") or {}).get("task") or {}
         if task.get("status") == "open":  # left open by a run that failed: its changes are not kept
@@ -128,7 +132,36 @@ class Studio:
 
     # -- tools
 
+    def _keep_shapes(self, guids):
+        """Elements can share one shape in the file, and NicBim deletes that shape with the first of them (finding F53).
+        So the ones that go let go of a shared shape first."""
+        f, todo, go = B._model, [], {}
+        for g in guids if isinstance(guids, list) else []:
+            try:
+                todo.append(f.by_guid(g))
+            except RuntimeError:
+                pass
+        while todo:
+            e = todo.pop()
+            if e.id() in go:
+                continue
+            go[e.id()] = e
+            todo += [r.RelatedOpeningElement for r in getattr(e, "HasOpenings", None) or ()]
+            todo += [r.RelatedBuildingElement for r in getattr(e, "HasFillings", None) or ()]
+            todo += [r.RelatingOpeningElement for r in getattr(e, "FillsVoids", None) or ()]
+            todo += [x for r in getattr(e, "IsDecomposedBy", None) or () for x in r.RelatedObjects]
+        shared = [e for e in go.values() if getattr(e, "Representation", None) and len(f.get_inverse(e.Representation)) > 1]
+
+        def action():
+            for e in shared:
+                e.Representation = None
+            return len(shared), [], []
+        if shared:
+            B._run(action)
+
     def t(self, tool: str, /, **args):
+        if tool == "elements.delete":
+            self._keep_shapes(args.get("elements"))
         r = call_tool(self.session, tool, args, client=CLIENT)
         if not r.get("ok"):
             raise ToolError(f"{tool}: {json.dumps(r.get('error'))[:900]}\nargs: {json.dumps(args)[:600]}")
@@ -236,6 +269,15 @@ class Studio:
                                       "renovation": spec.get("renovation", "Everything")}
         self.t("project.set_settings", changes={"pen_sets": pen_sets, "purposes": purposes,
                                                 "purpose": ident["purpose"]["name"]})
+        self.materials(ident)
+        if ident.get("sun"):
+            self.t("project.set_settings", changes={"sun": ident["sun"]})
+        if ident.get("room_colors"):
+            self.t("project.set_settings", changes={"room_colors": {"field": "name", "entries": ident["room_colors"],
+                                                                     "default": ""}})
+
+    def materials(self, ident: dict):
+        """The surfaces, materials and composites of an identity: updates what exists, creates the rest."""
         mats = json.loads(json.dumps(ident.get("materials", {})))
         if mats:  # update what exists (by key), create the rest
             state = self.bridge("materials_state")
@@ -245,11 +287,6 @@ class Studio:
                     if item["name"] in keys:
                         item["key"] = keys[item["name"]]
             self.bridge("apply_materials", json.dumps(mats))
-        if ident.get("sun"):
-            self.t("project.set_settings", changes={"sun": ident["sun"]})
-        if ident.get("room_colors"):
-            self.t("project.set_settings", changes={"room_colors": {"field": "name", "entries": ident["room_colors"],
-                                                                     "default": ""}})
 
     # -- modelling
 

@@ -16,7 +16,7 @@ See [Project identity](../../../docs/graphic-standard.md#project-identity) for t
 | Base colours | <Dark name `#000000`>, <Light name `#FFFFFF`> (contrast at least 4.5:1) |
 | Accent 1 | <Name `#000000`> (pen 13; not used by another project) |
 | Accent 2 | <Name `#000000`> |
-| Render mood | <Time of day, light, what people are doing> |
+| Render mood | <Time of day, light, weather> |
 
 ### Identity surfaces
 

@@ -1,7 +1,8 @@
 # Entourage library
 
 Trees, plants, people, furniture, street furniture, vehicles, boats and trains for the projects (decision
-P27). Every model is CC0 1.0 (public domain); [CREDITS.md](CREDITS.md) names each source and author.
+P27). The downloaded models are CC0 1.0 (public domain);
+[CREDITS.md](CREDITS.md) names each source and author. The objects in `own.ifc` are our own work.
 
 ![Contact sheet](contact-sheet.png)
 
@@ -9,7 +10,8 @@ P27). Every model is CC0 1.0 (public domain); [CREDITS.md](CREDITS.md) names eac
 |---|---|
 | `trees.ifc` | Plane trees, jacarandas in flower, ceibos in flower, ash, canary and tall palms, maritime pines, poplar, young street tree |
 | `plants.ifc` | Shrubs, reeds, grass tufts, flowers, potted plant, rocks |
-| `people.ifc` | 47 people: eight characters standing, walking and sitting, plus young people, children and a worker |
+| `people.ifc` | 47 people. **Not used any more**: no project and no render shows people (P34) |
+| `own.ifc` | 26 objects made for these projects (P36): column lamp, benches, lockers, gym machines, exam couch, market stall, lounger, train cars, toilet and shower cubicles, washbasins, bike rack, play tower, swing, planter, pictures |
 | `furniture.ifc` | Beds, sofas, chairs, tables, kitchens, bathrooms, shelves, market displays |
 | `street.ifc` | Street lamps, a wooden bench, garden seats, café sets, parasols, shelving |
 | `vehicles.ifc` | Cars, taxi, vans, lorries, boats, ships, containers, trains and trams |
@@ -50,4 +52,5 @@ the project the first time it is placed; later placements reuse it.
 ```sh
 pixi run python -I tools/entourage/fetch.py ~/poc-downloads/entourage
 pixi run python -I tools/entourage/build_library.py ~/poc-downloads/entourage standards/entourage
+pixi run python -I tools/entourage/own.py standards/entourage   # always after build_library.py, which rewrites catalogue.json
 ```

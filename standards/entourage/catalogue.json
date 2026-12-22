@@ -2563,5 +2563,427 @@
   "tags": [
    "rail"
   ]
+ },
+ "column_lamp": {
+  "file": "own.ifc",
+  "guid": "3bdw9K6TbR1BwpznHBOdeQ",
+  "name": "Column lamp",
+  "kind": "street",
+  "category": "own",
+  "size": [
+   0.56,
+   0.56,
+   4.6
+  ],
+  "triangles": 368,
+  "tags": [
+   "street",
+   "plaza"
+  ]
+ },
+ "timber_bench": {
+  "file": "own.ifc",
+  "guid": "3R_ekxeyPIgvJtKFkB1iqe",
+  "name": "Timber bench with back",
+  "kind": "street",
+  "category": "own",
+  "size": [
+   1.8,
+   0.585,
+   0.93
+  ],
+  "triangles": 204,
+  "tags": [
+   "street",
+   "park"
+  ]
+ },
+ "flat_bench": {
+  "file": "own.ifc",
+  "guid": "01BD1y5RrI8uSel1b7gq5d",
+  "name": "Timber bench",
+  "kind": "street",
+  "category": "own",
+  "size": [
+   1.8,
+   0.376,
+   0.455
+  ],
+  "triangles": 120,
+  "tags": [
+   "street",
+   "park",
+   "interior"
+  ]
+ },
+ "lockers": {
+  "file": "own.ifc",
+  "guid": "3gGk_KOY1SA83H22BAZkpL",
+  "name": "Lockers",
+  "kind": "furniture",
+  "category": "own",
+  "size": [
+   1.8,
+   0.512,
+   1.9
+  ],
+  "triangles": 312,
+  "tags": [
+   "interior",
+   "sport"
+  ]
+ },
+ "treadmill": {
+  "file": "own.ifc",
+  "guid": "3bx198u45QLQ0B7zT_plJh",
+  "name": "Treadmill",
+  "kind": "furniture",
+  "category": "own",
+  "size": [
+   0.84,
+   1.9,
+   1.44
+  ],
+  "triangles": 84,
+  "tags": [
+   "sport"
+  ]
+ },
+ "spin_bike": {
+  "file": "own.ifc",
+  "guid": "0e_vpo0l9J6vuok9gmNrpn",
+  "name": "Spin bike",
+  "kind": "furniture",
+  "category": "own",
+  "size": [
+   0.54,
+   1.11,
+   1.05
+  ],
+  "triangles": 236,
+  "tags": [
+   "sport"
+  ]
+ },
+ "weight_rack": {
+  "file": "own.ifc",
+  "guid": "0evzTn21PGgBrjEwUYvwnZ",
+  "name": "Weight rack",
+  "kind": "furniture",
+  "category": "own",
+  "size": [
+   1.9,
+   0.55,
+   1.057
+  ],
+  "triangles": 2556,
+  "tags": [
+   "sport"
+  ]
+ },
+ "exam_couch": {
+  "file": "own.ifc",
+  "guid": "0q16EkuifJ29hd4KsAc2F$",
+  "name": "Examination couch",
+  "kind": "furniture",
+  "category": "own",
+  "size": [
+   0.64,
+   1.9,
+   0.79
+  ],
+  "triangles": 60,
+  "tags": [
+   "health"
+  ]
+ },
+ "reception_desk": {
+  "file": "own.ifc",
+  "guid": "3luf2XXOPUzxhlEkXiOiC4",
+  "name": "Reception desk",
+  "kind": "furniture",
+  "category": "own",
+  "size": [
+   2.68,
+   0.77,
+   1.1
+  ],
+  "triangles": 84,
+  "tags": [
+   "interior"
+  ]
+ },
+ "market_stall": {
+  "file": "own.ifc",
+  "guid": "27asSMLvzPFefNWYv5d8s_",
+  "name": "Market stall",
+  "kind": "furniture",
+  "category": "own",
+  "size": [
+   2.7,
+   1.76,
+   2.68
+  ],
+  "triangles": 1540,
+  "tags": [
+   "market"
+  ]
+ },
+ "sun_lounger": {
+  "file": "own.ifc",
+  "guid": "2_bBwx0eHK7u$GFenl4A0j",
+  "name": "Sun lounger",
+  "kind": "street",
+  "category": "own",
+  "size": [
+   0.66,
+   1.77,
+   0.95
+  ],
+  "triangles": 84,
+  "tags": [
+   "beach",
+   "pool"
+  ]
+ },
+ "work_table": {
+  "file": "own.ifc",
+  "guid": "2g6WSh_nTU8e0HtA0kXb2b",
+  "name": "Work table",
+  "kind": "furniture",
+  "category": "own",
+  "size": [
+   2.4,
+   0.9,
+   0.92
+  ],
+  "triangles": 72,
+  "tags": [
+   "workshop"
+  ]
+ },
+ "canoe": {
+  "file": "own.ifc",
+  "guid": "0K4BPbMMXG58BPqmWztrRX",
+  "name": "Canoe",
+  "kind": "boat",
+  "category": "own",
+  "size": [
+   0.76,
+   5.0,
+   0.46
+  ],
+  "triangles": 168,
+  "tags": [
+   "water"
+  ]
+ },
+ "train_car": {
+  "file": "own.ifc",
+  "guid": "0ZmCqUiD5PT9FMFI0U2P5A",
+  "name": "Suburban train car",
+  "kind": "vehicle",
+  "category": "own",
+  "size": [
+   2.98,
+   22.0,
+   3.88
+  ],
+  "triangles": 940,
+  "tags": [
+   "rail"
+  ]
+ },
+ "train_car_end": {
+  "file": "own.ifc",
+  "guid": "0wF7XoL15PLAEP18NTRc75",
+  "name": "Suburban train car, end",
+  "kind": "vehicle",
+  "category": "own",
+  "size": [
+   2.98,
+   22.03,
+   3.88
+  ],
+  "triangles": 988,
+  "tags": [
+   "rail"
+  ]
+ },
+ "wc_cubicle": {
+  "file": "own.ifc",
+  "guid": "0Lt2ZwutrGQPBh9fpa$bbd",
+  "name": "WC cubicle",
+  "kind": "furniture",
+  "category": "own",
+  "size": [
+   1.0,
+   1.52,
+   2.05
+  ],
+  "triangles": 96,
+  "tags": [
+   "interior"
+  ]
+ },
+ "shower_cubicle": {
+  "file": "own.ifc",
+  "guid": "0BNxW5lUnRd8vMc2U1RLU_",
+  "name": "Shower cubicle",
+  "kind": "furniture",
+  "category": "own",
+  "size": [
+   1.0,
+   1.1,
+   2.152
+  ],
+  "triangles": 176,
+  "tags": [
+   "interior"
+  ]
+ },
+ "washbasins": {
+  "file": "own.ifc",
+  "guid": "0yDbPzUrjTKuahT2w1EX_n",
+  "name": "Washbasins",
+  "kind": "furniture",
+  "category": "own",
+  "size": [
+   1.8,
+   0.52,
+   1.3
+  ],
+  "triangles": 264,
+  "tags": [
+   "interior"
+  ]
+ },
+ "bike_rack": {
+  "file": "own.ifc",
+  "guid": "3pRsQN88vOJviOryfHipPj",
+  "name": "Bicycle rack",
+  "kind": "street",
+  "category": "own",
+  "size": [
+   3.64,
+   1.736,
+   0.998
+  ],
+  "triangles": 4496,
+  "tags": [
+   "street"
+  ]
+ },
+ "play_tower": {
+  "file": "own.ifc",
+  "guid": "1QzOMJLfDNlOfH8R9pkhiT",
+  "name": "Play tower with a slide",
+  "kind": "street",
+  "category": "own",
+  "size": [
+   4.6,
+   2.0,
+   3.6
+  ],
+  "triangles": 330,
+  "tags": [
+   "park"
+  ]
+ },
+ "swing": {
+  "file": "own.ifc",
+  "guid": "3DxujQDBzPZx_PpBZNsNGu",
+  "name": "Swings",
+  "kind": "street",
+  "category": "own",
+  "size": [
+   4.0,
+   1.903,
+   2.476
+  ],
+  "triangles": 304,
+  "tags": [
+   "park"
+  ]
+ },
+ "planter": {
+  "file": "own.ifc",
+  "guid": "2ORSjufOnVfgAM3bxNNZU3",
+  "name": "Planter",
+  "kind": "street",
+  "category": "own",
+  "size": [
+   1.8,
+   0.7,
+   0.56
+  ],
+  "triangles": 24,
+  "tags": [
+   "street"
+  ]
+ },
+ "slat_panel": {
+  "file": "own.ifc",
+  "guid": "36$QUOgvzQQwhqnxY01cbJ",
+  "name": "Timber slat wall panel",
+  "kind": "furniture",
+  "category": "own",
+  "size": [
+   1.201,
+   0.05,
+   2.4
+  ],
+  "triangles": 192,
+  "tags": [
+   "interior"
+  ]
+ },
+ "picture_a": {
+  "file": "own.ifc",
+  "guid": "2x77zmX4nITOkxpD4WObY6",
+  "name": "Framed print",
+  "kind": "furniture",
+  "category": "own",
+  "size": [
+   1.0,
+   0.032,
+   1.0
+  ],
+  "triangles": 60,
+  "tags": [
+   "interior"
+  ]
+ },
+ "picture_b": {
+  "file": "own.ifc",
+  "guid": "0iZnuIHxnOXxaxH3iUV12n",
+  "name": "Framed print",
+  "kind": "furniture",
+  "category": "own",
+  "size": [
+   1.0,
+   0.032,
+   1.0
+  ],
+  "triangles": 60,
+  "tags": [
+   "interior"
+  ]
+ },
+ "pin_board": {
+  "file": "own.ifc",
+  "guid": "0A9DEzZxbHEerzMpkiJJ0N",
+  "name": "Pin board",
+  "kind": "furniture",
+  "category": "own",
+  "size": [
+   2.4,
+   0.033,
+   1.2
+  ],
+  "triangles": 192,
+  "tags": [
+   "interior"
+  ]
  }
 }
