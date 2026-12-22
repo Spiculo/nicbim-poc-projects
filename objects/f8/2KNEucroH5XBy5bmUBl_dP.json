@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"2KNEucroH5XBy5bmUBl_dP","RelatedObjects":[{"@o":"3tBfhMkmrC89HQjSs9I35j"}],"RelatingMaterial":{"a":{"LayerSetName":"Steel post 120","MaterialLayers":[{"a":{"Category":"LoadBearing","LayerThickness":120.0,"Material":{"@n":"3684cde8f6d6a214ebc99dac3e472f20"},"Priority":90},"t":"IfcMaterialLayer"}]},"t":"IfcMaterialLayerSet"}},"t":"IfcRelAssociatesMaterial"}

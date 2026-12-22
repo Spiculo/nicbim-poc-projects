@@ -1,0 +1,1 @@
+{"a":{"GlobalId":"32Zar_Ndf4mx4B8tUvubmn","HasProperties":[{"@n":"4a499cf5751bc48c53e214bfac372f36"},{"@n":"57f5f94d57b060d1ca6a4537a197183a"},{"a":{"Name":"RequiredSlope","NominalValue":{"@t":"IfcPlaneAngleMeasure","v":0.04163792051882804}},"t":"IfcPropertySingleValue"}],"Name":"Pset_RampCommon"},"t":"IfcPropertySet"}
