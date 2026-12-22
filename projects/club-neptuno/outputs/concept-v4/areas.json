@@ -1,0 +1,499 @@
+{
+ "Ground": {
+  "ok": true,
+  "gross": 26663.847,
+  "rentable": 4208.636,
+  "rooms": [
+   {
+    "guid": "0Gx2UvjMD6pf_etQ8Xkv2d",
+    "number": "201",
+    "name": "Pool hall",
+    "area": 2484.539
+   },
+   {
+    "guid": "1XmGLTpWnAQe4wCS972TU3",
+    "number": "202",
+    "name": "Club lobby",
+    "area": 192.624
+   },
+   {
+    "guid": "2gTRU28pv1yOzGVo5OXrE1",
+    "number": "203",
+    "name": "Roof entrance",
+    "area": 111.939
+   },
+   {
+    "guid": "26epaqxvzATvskd8YepewM",
+    "number": "204",
+    "name": "Café",
+    "area": 210.075
+   },
+   {
+    "guid": "2mmqLDeVDAfh72jwrYTHZq",
+    "number": "205",
+    "name": "Changing rooms",
+    "area": 173.636
+   },
+   {
+    "guid": "01k_Tbt3jCLBo6hNY5EO7F",
+    "number": "206",
+    "name": "Changing rooms",
+    "area": 152.874
+   },
+   {
+    "guid": "2Y1fY8F3PC_ODyoNhPBNH$",
+    "number": "207",
+    "name": "Changing rooms",
+    "area": 81.342
+   },
+   {
+    "guid": "35SYt51uDFV8AmlQsUgfoh",
+    "number": "208",
+    "name": "Dry corridor",
+    "area": 40.227
+   },
+   {
+    "guid": "0f7HpNXj99xv5ms_KPKUsE",
+    "number": "209",
+    "name": "Day centre",
+    "area": 159.717
+   },
+   {
+    "guid": "3AIWCmdezEiQuxJft7Ls0T",
+    "number": "210",
+    "name": "First aid",
+    "area": 84.793
+   },
+   {
+    "guid": "0QGVAmV7P47RGgQVmqUk57",
+    "number": "211",
+    "name": "Learner pool",
+    "area": 344.687
+   },
+   {
+    "guid": "0gRbYqh1H668Z4HsGtLbIQ",
+    "number": "212",
+    "name": "Health centre entrance",
+    "area": 105.003
+   },
+   {
+    "guid": "0uZeGNX0jCrQzAfIFAnAbq",
+    "number": "213",
+    "name": "Service",
+    "area": 67.179
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 1": {
+  "ok": true,
+  "gross": 4513.066,
+  "rentable": 2678.211,
+  "rooms": [
+   {
+    "guid": "03fN3tjab6iwE$V9wcUzbM",
+    "number": "301",
+    "name": "Staff room",
+    "area": 58.768
+   },
+   {
+    "guid": "3htLrtsYjCCgqMvAi0os7G",
+    "number": "302",
+    "name": "Physiotherapy",
+    "area": 130.201
+   },
+   {
+    "guid": "3KS3q$Vz57pPYwGtxyjW4b",
+    "number": "303",
+    "name": "Consulting room",
+    "area": 69.888
+   },
+   {
+    "guid": "2jW1SVR4n77h2Gsx70ELsn",
+    "number": "304",
+    "name": "Consulting room",
+    "area": 73.594
+   },
+   {
+    "guid": "06QiOtx199Uv2g8zp_4o$H",
+    "number": "305",
+    "name": "Consulting room",
+    "area": 77.303
+   },
+   {
+    "guid": "0kTmy$Pmj6AAlfK24McZ5F",
+    "number": "306",
+    "name": "Health centre reception",
+    "area": 84.006
+   },
+   {
+    "guid": "130OVNZC997Q8XUs0g4fYP",
+    "number": "307",
+    "name": "Library and study room",
+    "area": 143.372
+   },
+   {
+    "guid": "39Nm35EHb8nO7ITc3PqihJ",
+    "number": "308",
+    "name": "Swim school classroom",
+    "area": 70.623
+   },
+   {
+    "guid": "2S$r0jO718lea5W0mdnM3I",
+    "number": "309",
+    "name": "Club office",
+    "area": 70.621
+   },
+   {
+    "guid": "1DO7Sp4Fn4ZAouWdQiSF41",
+    "number": "310",
+    "name": "Towel laundry",
+    "area": 137.294
+   },
+   {
+    "guid": "3Py3s$quH0TAKNO5Tk1tlG",
+    "number": "311",
+    "name": "Day centre workshop",
+    "area": 159.717
+   },
+   {
+    "guid": "1lPPH5DrTE0BnBTaNaKj3g",
+    "number": "312",
+    "name": "Meeting room",
+    "area": 69.914
+   },
+   {
+    "guid": "2R41ZdWBjAJPnqBXZqacOT",
+    "number": "313",
+    "name": "Stair",
+    "area": 110.055
+   },
+   {
+    "guid": "2hkbYDiJL2LB81MjNqnbVH",
+    "number": "314",
+    "name": "Corridor",
+    "area": 152.13
+   },
+   {
+    "guid": "2$km$U1qv3lvF9DHlNeTFM",
+    "number": "315",
+    "name": "Club gallery",
+    "area": 1270.725
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 2": {
+  "ok": true,
+  "gross": 4513.066,
+  "rentable": 5827.475,
+  "rooms": [
+   {
+    "guid": "1J9Z11Z1T3cBPJR2eAo2ZC",
+    "number": "401",
+    "name": "Sports hall",
+    "area": 1643.746
+   },
+   {
+    "guid": "3IL9iQurP6wPCbWUiy2jFz",
+    "number": "402",
+    "name": "Team changing room",
+    "area": 168.234
+   },
+   {
+    "guid": "1oO85fwY5DMxXEUVhlEmi$",
+    "number": "403",
+    "name": "Team changing room",
+    "area": 179.888
+   },
+   {
+    "guid": "0iuseCtnzFUfZgIIaFFrsu",
+    "number": "404",
+    "name": "Team changing room",
+    "area": 179.866
+   },
+   {
+    "guid": "31EW_L9FP4$OTDuCOxPyuc",
+    "number": "405",
+    "name": "Team changing room",
+    "area": 179.871
+   },
+   {
+    "guid": "3ITjKnCv56lRuST59ZT$Dn",
+    "number": "406",
+    "name": "Referees' room",
+    "area": 98.583
+   },
+   {
+    "guid": "2KNmCrOeb4xO6Xh$T4pi6F",
+    "number": "407",
+    "name": "Equipment store",
+    "area": 44.4
+   },
+   {
+    "guid": "0GLYTxWLD9GeRnBbefO2gT",
+    "number": "408",
+    "name": "Sports first aid",
+    "area": 35.503
+   },
+   {
+    "guid": "2oPzSzEBbCq944TQsLOis2",
+    "number": "409",
+    "name": "Toilets",
+    "area": 38.804
+   },
+   {
+    "guid": "0SJ4UJYwn2uAw0UqJckK9G",
+    "number": "410",
+    "name": "Lockers and showers",
+    "area": 126.494
+   },
+   {
+    "guid": "1z8PGTEA174fYK2L46ZcLR",
+    "number": "411",
+    "name": "Lockers and showers",
+    "area": 101.798
+   },
+   {
+    "guid": "0kyQGOv5H1sfta53q312u_",
+    "number": "412",
+    "name": "Corridor",
+    "area": 2413.971
+   },
+   {
+    "guid": "1uulFY1tzALPWOUHreOell",
+    "number": "413",
+    "name": "Fitness gym",
+    "area": 495.014
+   },
+   {
+    "guid": "37xNSGbQr0lPD_WB3OtcKX",
+    "number": "414",
+    "name": "Stair",
+    "area": 121.304
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 3": {
+  "ok": true,
+  "gross": 4332.105,
+  "rentable": 2604.556,
+  "rooms": [
+   {
+    "guid": "05$mO7Qz937RXJyuTg2XjN",
+    "number": "501",
+    "name": "Studio corridor",
+    "area": 28.061
+   },
+   {
+    "guid": "2MWYYV0nTE2PkqsfvGwdy4",
+    "number": "502",
+    "name": "Spin studio",
+    "area": 76.835
+   },
+   {
+    "guid": "2oJuieRt94P9IgibvGc3DN",
+    "number": "503",
+    "name": "Dance studio",
+    "area": 91.842
+   },
+   {
+    "guid": "0yqBS9mwH1V8KAvj$7QWLw",
+    "number": "504",
+    "name": "Yoga studio",
+    "area": 106.85
+   },
+   {
+    "guid": "3Hj$_JYw5DGeAhMDmh95jq",
+    "number": "505",
+    "name": "Studio lobby",
+    "area": 169.876
+   },
+   {
+    "guid": "39hZ_Bmr9FVvK7IYPx82fm",
+    "number": "506",
+    "name": "Studio changing rooms",
+    "area": 75.409
+   },
+   {
+    "guid": "2Luq52QaL6PRs8l3b662dN",
+    "number": "507",
+    "name": "Community classroom",
+    "area": 171.207
+   },
+   {
+    "guid": "0tRoTmOUj8dPK6gh$cUEgz",
+    "number": "508",
+    "name": "Community classroom",
+    "area": 83.459
+   },
+   {
+    "guid": "32khMk7Y16WPftXqFN5C2W",
+    "number": "509",
+    "name": "Club room",
+    "area": 169.062
+   },
+   {
+    "guid": "1M6eNRg$XDrf5EIBRswIwi",
+    "number": "510",
+    "name": "Multipurpose studio",
+    "area": 355.843
+   },
+   {
+    "guid": "2vicV_oR1ANve_32v0aLoI",
+    "number": "511",
+    "name": "Corridor",
+    "area": 184.264
+   },
+   {
+    "guid": "3vF4fQfU195hmxKvgjDw34",
+    "number": "512",
+    "name": "Studio store",
+    "area": 58.411
+   },
+   {
+    "guid": "0CzwHeOYv69BRQgFuG0yhm",
+    "number": "517",
+    "name": "Stair",
+    "area": 99.364
+   },
+   {
+    "guid": "3wJX_e5s981fzd08OJNmCe",
+    "number": "518",
+    "name": "Club gallery",
+    "area": 934.074
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Level 4": {
+  "ok": true,
+  "gross": 4332.483,
+  "rentable": 3958.767,
+  "rooms": [
+   {
+    "guid": "0vYPn4Xpj7Fv8gM3oH0aeg",
+    "number": "601",
+    "name": "Café",
+    "area": 145.587
+   },
+   {
+    "guid": "3xe_urPZX9cRsCoPLbK4hL",
+    "number": "602",
+    "name": "Bar",
+    "area": 113.788
+   },
+   {
+    "guid": "3KNfuB7gD6GQRWez0tHrcP",
+    "number": "603",
+    "name": "Stair",
+    "area": 123.254
+   },
+   {
+    "guid": "1BZag3_yv7bucTVtIv0gUe",
+    "number": "604",
+    "name": "Bar terrace",
+    "area": 327.751
+   },
+   {
+    "guid": "16bzSv8oj6zeqzAtNVk0yh",
+    "number": "605",
+    "name": "Roof garden",
+    "area": 1749.567
+   },
+   {
+    "guid": "2uejhEkeX9FgUrInzG0OrA",
+    "number": "606",
+    "name": "Store",
+    "area": 208.567
+   },
+   {
+    "guid": "0g$jNv1TP3e8zHkTn5q16c",
+    "number": "607",
+    "name": "Public toilets",
+    "area": 77.763
+   },
+   {
+    "guid": "3ezk2CXav1GuPs_u4vOOJR",
+    "number": "608",
+    "name": "Plant",
+    "area": 242.781
+   },
+   {
+    "guid": "1Lh3KiJwHEHgvQfylOt6PA",
+    "number": "609",
+    "name": "Shop",
+    "area": 81.218
+   },
+   {
+    "guid": "07pPVEMPPEMPKSjMEV_yHG",
+    "number": "610",
+    "name": "Shop",
+    "area": 84.531
+   },
+   {
+    "guid": "1lZeizkczBg92Ok1GkEnYn",
+    "number": "611",
+    "name": "Shop",
+    "area": 87.827
+   },
+   {
+    "guid": "0n74kQiVrAw9ACAMDCLubv",
+    "number": "612",
+    "name": "Shop",
+    "area": 91.122
+   },
+   {
+    "guid": "1nSowzlsbBIgQ7enpjkOXz",
+    "number": "613",
+    "name": "Shop",
+    "area": 94.428
+   },
+   {
+    "guid": "0Xh4t9D3j7Hvos87kr8r$6",
+    "number": "614",
+    "name": "Store",
+    "area": 103.671
+   },
+   {
+    "guid": "054xb2Cub0UPuboKgNxT6j",
+    "number": "615",
+    "name": "Shop",
+    "area": 155.057
+   },
+   {
+    "guid": "2M2kWdsRj4LeT2TmqtfhOr",
+    "number": "616",
+    "name": "Shop",
+    "area": 155.06
+   },
+   {
+    "guid": "3uUFZqnGD6kPE3yEXOanq6",
+    "number": "617",
+    "name": "Bar toilets",
+    "area": 19.066
+   },
+   {
+    "guid": "3MlULI8ELDbv67N7Xus6Mb",
+    "number": "618",
+    "name": "Service room",
+    "area": 97.729
+   }
+  ],
+  "boundaries": [],
+  "schemes": {}
+ },
+ "Roof": {
+  "ok": true,
+  "gross": 4332.111,
+  "rentable": 0,
+  "rooms": [],
+  "boundaries": [],
+  "schemes": {}
+ }
+}
