@@ -29,6 +29,18 @@ local repository `~/nicbim-projects/club-neptuno` (decision P19); `model/` mirro
 | S3 Documents | Every drawing re-cropped, revision C3 on the sheets | M12 (`documents3`) | **Done** |
 | S4 Release | NicBim milestone `concept-v3`, photo renders, outputs, monorepo tag `club-neptuno/concept-v3` | — | **Done** |
 
+## Revision C4 (integral review)
+
+The table above keeps the history up to the release before it. What changed and why:
+[review of December 2026](../../../docs/review-2026-12.md).
+
+| Milestone | Content | Stage | Status |
+|---|---|---|---|
+| Model | The integral review | `review extras finishes court facing desk` | **Done** |
+| M7, M8 Drawings and sheets | Every drawing and sheet again, revision C4 | `documents4` | **Done** |
+| M9 Renders and booklet | Path-traced views, plans and sections | `book.py views`, `tools/render/render.py`, `book.py booklet` | **Done** |
+| M10 Release | `concept-v4` files | `outputs.py exports` | Files made; not tagged yet |
+
 ## Design options
 
 | Option (NicBim branch) | Question | Result |

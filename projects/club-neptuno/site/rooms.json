@@ -1,0 +1,513 @@
+[
+{
+"level": "Level 4",
+"name": "Shop",
+"area": 84.5,
+"x": 26.58,
+"y": -12.43
+},
+{
+"level": "Level 3",
+"name": "Stair",
+"area": 99.4,
+"x": 10.41,
+"y": 34.24
+},
+{
+"level": "Level 2",
+"name": "Sports first aid",
+"area": 35.5,
+"x": 29.44,
+"y": -11.18
+},
+{
+"level": "Ground",
+"name": "Pool hall",
+"area": 2484.5,
+"x": 7.53,
+"y": -4.92
+},
+{
+"level": "Level 2",
+"name": "Lockers and showers",
+"area": 126.5,
+"x": 20.87,
+"y": 10.61
+},
+{
+"level": "Ground",
+"name": "Day centre",
+"area": 159.7,
+"x": -31.83,
+"y": 30.48
+},
+{
+"level": "Level 2",
+"name": "Team changing room",
+"area": 179.9,
+"x": -10.93,
+"y": 19.91
+},
+{
+"level": "Ground",
+"name": "Health centre entrance",
+"area": 105.0,
+"x": 10.05,
+"y": 34.18
+},
+{
+"level": "Level 4",
+"name": "Shop",
+"area": 91.1,
+"x": 20.72,
+"y": 2.46
+},
+{
+"level": "Level 3",
+"name": "Community classroom",
+"area": 83.5,
+"x": -14.19,
+"y": 23.75
+},
+{
+"level": "Level 4",
+"name": "Café",
+"area": 145.6,
+"x": 33.6,
+"y": -30.64
+},
+{
+"level": "Level 1",
+"name": "Library and study room",
+"area": 143.4,
+"x": -14.56,
+"y": 23.59
+},
+{
+"level": "Level 4",
+"name": "Bar terrace",
+"area": 327.8,
+"x": 11.0,
+"y": -35.53
+},
+{
+"level": "Level 2",
+"name": "Sports hall",
+"area": 1643.7,
+"x": 4.81,
+"y": -10.83
+},
+{
+"level": "Level 4",
+"name": "Shop",
+"area": 81.2,
+"x": 29.51,
+"y": -19.88
+},
+{
+"level": "Level 4",
+"name": "Shop",
+"area": 87.8,
+"x": 23.65,
+"y": -4.99
+},
+{
+"level": "Level 4",
+"name": "Shop",
+"area": 94.4,
+"x": 17.79,
+"y": 9.91
+},
+{
+"level": "Level 2",
+"name": "Team changing room",
+"area": 179.9,
+"x": -19.22,
+"y": 16.39
+},
+{
+"level": "Level 2",
+"name": "Fitness gym",
+"area": 243.3,
+"x": 13.55,
+"y": -43.5
+},
+{
+"level": "Level 2",
+"name": "Lockers and showers",
+"area": 101.8,
+"x": 13.24,
+"y": 24.28
+},
+{
+"level": "Ground",
+"name": "Café",
+"area": 210.1,
+"x": 30.18,
+"y": -34.46
+},
+{
+"level": "Level 2",
+"name": "Equipment store",
+"area": 44.4,
+"x": 32.93,
+"y": -20.05
+},
+{
+"level": "Level 3",
+"name": "Community classroom",
+"area": 171.2,
+"x": -25.32,
+"y": 19.0
+},
+{
+"level": "Level 4",
+"name": "Shop",
+"area": 155.1,
+"x": 0.0,
+"y": 25.49
+},
+{
+"level": "Level 1",
+"name": "Club office",
+"area": 70.6,
+"x": 1.09,
+"y": 30.23
+},
+{
+"level": "Ground",
+"name": "Roof entrance",
+"area": 111.9,
+"x": 9.13,
+"y": -41.57
+},
+{
+"level": "Level 2",
+"name": "Toilets",
+"area": 38.8,
+"x": 26.51,
+"y": -3.74
+},
+{
+"level": "Level 2",
+"name": "Team changing room",
+"area": 179.9,
+"x": -2.65,
+"y": 23.42
+},
+{
+"level": "Level 3",
+"name": "Club room",
+"area": 169.1,
+"x": -3.14,
+"y": 28.43
+},
+{
+"level": "Level 1",
+"name": "Swim school classroom",
+"area": 70.6,
+"x": -5.17,
+"y": 27.58
+},
+{
+"level": "Ground",
+"name": "First aid",
+"area": 84.8,
+"x": -29.0,
+"y": 17.48
+},
+{
+"level": "Level 2",
+"name": "Team changing room",
+"area": 168.2,
+"x": -27.16,
+"y": 12.79
+},
+{
+"level": "Level 2",
+"name": "Referees' room",
+"area": 98.6,
+"x": 3.8,
+"y": 26.15
+},
+{
+"level": "Level 4",
+"name": "Stair",
+"area": 123.3,
+"x": -3.4,
+"y": -48.91
+},
+{
+"level": "Level 4",
+"name": "Plant",
+"area": 242.8,
+"x": 9.97,
+"y": 29.87
+},
+{
+"level": "Level 4",
+"name": "Bar toilets",
+"area": 19.1,
+"x": 4.41,
+"y": -48.83
+},
+{
+"level": "Level 4",
+"name": "Bar",
+"area": 113.8,
+"x": 7.44,
+"y": -43.69
+},
+{
+"level": "Level 3",
+"name": "Club gallery",
+"area": 934.1,
+"x": -18.72,
+"y": -11.21
+},
+{
+"level": "Level 4",
+"name": "Roof garden",
+"area": 1749.6,
+"x": -0.2,
+"y": -11.6
+},
+{
+"level": "Ground",
+"name": "Club lobby",
+"area": 192.6,
+"x": -0.64,
+"y": -47.73
+},
+{
+"level": "Level 3",
+"name": "Studio changing rooms",
+"area": 75.4,
+"x": 14.02,
+"y": 25.05
+},
+{
+"level": "Level 4",
+"name": "Shop",
+"area": 155.1,
+"x": -7.82,
+"y": 22.18
+},
+{
+"level": "Level 1",
+"name": "Staff room",
+"area": 58.8,
+"x": 32.29,
+"y": -22.76
+},
+{
+"level": "Level 1",
+"name": "Physiotherapy",
+"area": 130.2,
+"x": 27.58,
+"y": -10.78
+},
+{
+"level": "Level 1",
+"name": "Consulting room",
+"area": 69.9,
+"x": 22.95,
+"y": 0.98
+},
+{
+"level": "Level 1",
+"name": "Consulting room",
+"area": 73.6,
+"x": 19.84,
+"y": 8.89
+},
+{
+"level": "Level 1",
+"name": "Consulting room",
+"area": 77.3,
+"x": 16.73,
+"y": 16.8
+},
+{
+"level": "Level 1",
+"name": "Health centre reception",
+"area": 84.0,
+"x": 13.57,
+"y": 24.85
+},
+{
+"level": "Ground",
+"name": "Changing rooms",
+"area": 152.9,
+"x": -15.02,
+"y": -15.13
+},
+{
+"level": "Ground",
+"name": "Changing rooms",
+"area": 173.6,
+"x": -7.7,
+"y": -33.72
+},
+{
+"level": "Ground",
+"name": "Changing rooms",
+"area": 81.3,
+"x": -20.92,
+"y": -0.11
+},
+{
+"level": "Ground",
+"name": "Dry corridor",
+"area": 40.2,
+"x": -12.87,
+"y": -35.7
+},
+{
+"level": "Ground",
+"name": "Service",
+"area": 67.2,
+"x": -25.61,
+"y": 8.85
+},
+{
+"level": "Level 1",
+"name": "Stair",
+"area": 110.1,
+"x": 9.95,
+"y": 34.04
+},
+{
+"level": "Level 4",
+"name": "Store",
+"area": 208.6,
+"x": -26.13,
+"y": 14.27
+},
+{
+"level": "Level 1",
+"name": "Day centre workshop",
+"area": 159.7,
+"x": -31.83,
+"y": 30.48
+},
+{
+"level": "Level 1",
+"name": "Towel laundry",
+"area": 137.3,
+"x": -26.79,
+"y": 18.36
+},
+{
+"level": "Level 4",
+"name": "Store",
+"area": 103.7,
+"x": -17.91,
+"y": 22.27
+},
+{
+"level": "Level 4",
+"name": "Public toilets",
+"area": 77.8,
+"x": -14.25,
+"y": 13.65
+},
+{
+"level": "Level 3",
+"name": "Studio corridor",
+"area": 28.1,
+"x": 22.44,
+"y": -3.9
+},
+{
+"level": "Level 4",
+"name": "Service room",
+"area": 97.7,
+"x": 14.86,
+"y": 17.35
+},
+{
+"level": "Level 3",
+"name": "Spin studio",
+"area": 76.8,
+"x": 31.9,
+"y": -18.06
+},
+{
+"level": "Level 3",
+"name": "Dance studio",
+"area": 91.8,
+"x": 25.7,
+"y": -2.27
+},
+{
+"level": "Level 3",
+"name": "Yoga studio",
+"area": 106.9,
+"x": 19.49,
+"y": 13.53
+},
+{
+"level": "Level 1",
+"name": "Meeting room",
+"area": 69.9,
+"x": 35.69,
+"y": -31.83
+},
+{
+"level": "Level 1",
+"name": "Corridor",
+"area": 152.1,
+"x": 14.68,
+"y": 7.05
+},
+{
+"level": "Level 2",
+"name": "Stair",
+"area": 121.3,
+"x": 9.49,
+"y": 33.82
+},
+{
+"level": "Level 3",
+"name": "Studio lobby",
+"area": 169.9,
+"x": -1.54,
+"y": -48.12
+},
+{
+"level": "Level 3",
+"name": "Multipurpose studio",
+"area": 355.8,
+"x": 19.5,
+"y": -39.18
+},
+{
+"level": "Level 2",
+"name": "Corridor",
+"area": 2414.0,
+"x": 1.97,
+"y": -14.66
+},
+{
+"level": "Level 3",
+"name": "Studio store",
+"area": 58.4,
+"x": 36.13,
+"y": -31.54
+},
+{
+"level": "Level 3",
+"name": "Corridor",
+"area": 184.3,
+"x": 16.05,
+"y": 6.39
+},
+{
+"level": "Level 1",
+"name": "Club gallery",
+"area": 1270.7,
+"x": -12.47,
+"y": -21.56
+}
+]

@@ -1024,7 +1024,8 @@ def recrop(s):
     s.crop_world(dname, [F(*a0) + [-2.6], F(*a1) + [b.TOP + 0.8]], margin=4)
     v0, v1 = EAST_HOMES[2]
     vb = (v0 + v1) / 2
-    s.crop_world("Balcony section", [F(40, vb) + [-1.5], F(east_u(vb) + 2.5, vb) + [b.TOP + 0.6]], margin=4)
+    if "Balcony section" in s.drawings():
+        s.crop_world("Balcony section", [F(40, vb) + [-1.5], F(east_u(vb) + 2.5, vb) + [b.TOP + 0.6]], margin=4)
 
 
 def documents3(s):

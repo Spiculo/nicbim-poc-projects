@@ -1,0 +1,1134 @@
+{
+ "Ground / Caf\u00e9": {
+  "eye": [
+   23.56,
+   -41.02,
+   1.55
+  ],
+  "target": [
+   29.92,
+   -34.65,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.39,
+  "area": 210.1,
+  "height": 4.8
+ },
+ "Ground / Changing rooms": {
+  "eye": [
+   -7.95,
+   -43.91,
+   1.55
+  ],
+  "target": [
+   -7.95,
+   -34.91,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.47,
+  "area": 173.6,
+  "height": 4.8
+ },
+ "Ground / Changing rooms #2": {
+  "eye": [
+   -20.86,
+   -7.82,
+   1.55
+  ],
+  "target": [
+   -14.5,
+   -14.18,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.3,
+  "area": 152.9,
+  "height": 4.8
+ },
+ "Ground / Changing rooms #3": {
+  "eye": [
+   -25.32,
+   4.0,
+   1.55
+  ],
+  "target": [
+   -18.96,
+   -2.36,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.26,
+  "area": 81.3,
+  "height": 4.8
+ },
+ "Ground / Club lobby": {
+  "eye": [
+   -9.59,
+   -46.29,
+   1.55
+  ],
+  "target": [
+   -0.59,
+   -46.29,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.27,
+  "area": 192.6,
+  "height": 4.8
+ },
+ "Ground / Day centre": {
+  "eye": [
+   -29.37,
+   38.78,
+   1.55
+  ],
+  "target": [
+   -29.37,
+   29.78,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.46,
+  "area": 159.7,
+  "height": 4.8
+ },
+ "Ground / First aid": {
+  "eye": [
+   -30.85,
+   12.13,
+   1.55
+  ],
+  "target": [
+   -30.85,
+   21.13,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.53,
+  "area": 84.8,
+  "height": 4.8
+ },
+ "Ground / Health centre entrance": {
+  "eye": [
+   15.14,
+   31.05,
+   1.55
+  ],
+  "target": [
+   8.77,
+   37.41,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.32,
+  "area": 105.0,
+  "height": 4.8
+ },
+ "Ground / Pool hall": {
+  "eye": [
+   23.78,
+   9.7,
+   1.55
+  ],
+  "target": [
+   17.42,
+   3.33,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 0.61,
+  "area": 2484.5,
+  "height": 4.8
+ },
+ "Ground / Roof entrance": {
+  "eye": [
+   18.85,
+   -34.14,
+   1.55
+  ],
+  "target": [
+   11.05,
+   -38.64,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.07,
+  "area": 111.9,
+  "height": 4.8
+ },
+ "Ground / Service": {
+  "eye": [
+   -30.27,
+   10.54,
+   1.55
+  ],
+  "target": [
+   -24.47,
+   4.75,
+   1.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.03,
+  "area": 67.2,
+  "height": 4.8
+ },
+ "Level 1 / Club gallery": {
+  "eye": [
+   13.47,
+   -33.72,
+   6.35
+  ],
+  "target": [
+   22.17,
+   -36.05,
+   6.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 0.71,
+  "area": 1270.7,
+  "height": 4.2
+ },
+ "Level 1 / Club office": {
+  "eye": [
+   0.69,
+   24.74,
+   6.35
+  ],
+  "target": [
+   0.69,
+   33.14,
+   6.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.52,
+  "area": 70.6,
+  "height": 4.2
+ },
+ "Level 1 / Consulting room": {
+  "eye": [
+   14.24,
+   11.89,
+   6.35
+  ],
+  "target": [
+   18.64,
+   19.5,
+   6.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.33,
+  "area": 77.3,
+  "height": 4.2
+ },
+ "Level 1 / Consulting room #2": {
+  "eye": [
+   17.94,
+   4.04,
+   6.35
+  ],
+  "target": [
+   22.23,
+   11.47,
+   6.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.25,
+  "area": 73.6,
+  "height": 4.2
+ },
+ "Level 1 / Consulting room #3": {
+  "eye": [
+   18.1,
+   2.88,
+   6.35
+  ],
+  "target": [
+   26.46,
+   2.88,
+   6.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.24,
+  "area": 69.9,
+  "height": 4.2
+ },
+ "Level 1 / Day centre workshop": {
+  "eye": [
+   -34.32,
+   22.39,
+   6.35
+  ],
+  "target": [
+   -31.99,
+   31.08,
+   6.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.56,
+  "area": 159.7,
+  "height": 4.2
+ },
+ "Level 1 / Health centre reception": {
+  "eye": [
+   8.06,
+   26.66,
+   6.35
+  ],
+  "target": [
+   17.06,
+   26.66,
+   6.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.36,
+  "area": 84.0,
+  "height": 4.2
+ },
+ "Level 1 / Library and study room": {
+  "eye": [
+   -21.43,
+   25.06,
+   6.35
+  ],
+  "target": [
+   -12.43,
+   25.06,
+   6.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.37,
+  "area": 143.4,
+  "height": 4.2
+ },
+ "Level 1 / Meeting room": {
+  "eye": [
+   36.75,
+   -37.64,
+   6.35
+  ],
+  "target": [
+   36.75,
+   -29.28,
+   6.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.61,
+  "area": 69.9,
+  "height": 4.2
+ },
+ "Level 1 / Physiotherapy": {
+  "eye": [
+   27.24,
+   -2.46,
+   6.35
+  ],
+  "target": [
+   27.24,
+   -11.46,
+   6.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.56,
+  "area": 130.2,
+  "height": 4.2
+ },
+ "Level 1 / Staff room": {
+  "eye": [
+   28.01,
+   -20.6,
+   6.35
+  ],
+  "target": [
+   34.65,
+   -24.43,
+   6.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.38,
+  "area": 58.8,
+  "height": 4.2
+ },
+ "Level 1 / Swim school classroom": {
+  "eye": [
+   -5.63,
+   22.06,
+   6.35
+  ],
+  "target": [
+   -5.63,
+   30.46,
+   6.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.54,
+  "area": 70.6,
+  "height": 4.2
+ },
+ "Level 1 / Towel laundry": {
+  "eye": [
+   -33.88,
+   20.48,
+   6.35
+  ],
+  "target": [
+   -25.19,
+   18.15,
+   6.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.62,
+  "area": 137.3,
+  "height": 4.2
+ },
+ "Level 2 / Equipment store": {
+  "eye": [
+   35.99,
+   -23.93,
+   10.55
+  ],
+  "target": [
+   31.27,
+   -19.22,
+   10.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.3,
+  "area": 44.4,
+  "height": 4.2
+ },
+ "Level 2 / Fitness gym": {
+  "eye": [
+   -0.17,
+   -41.29,
+   10.55
+  ],
+  "target": [
+   6.19,
+   -47.66,
+   10.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 0.66,
+  "area": 243.3,
+  "height": 4.2
+ },
+ "Level 2 / Lockers and showers": {
+  "eye": [
+   23.11,
+   0.87,
+   10.55
+  ],
+  "target": [
+   20.78,
+   9.56,
+   10.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.41,
+  "area": 126.5,
+  "height": 4.2
+ },
+ "Level 2 / Lockers and showers #2": {
+  "eye": [
+   16.11,
+   29.54,
+   10.55
+  ],
+  "target": [
+   11.61,
+   21.75,
+   10.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.16,
+  "area": 101.8,
+  "height": 4.2
+ },
+ "Level 2 / Referees' room": {
+  "eye": [
+   -1.25,
+   34.56,
+   10.55
+  ],
+  "target": [
+   5.12,
+   28.2,
+   10.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.69,
+  "area": 98.6,
+  "height": 4.2
+ },
+ "Level 2 / Sports first aid": {
+  "eye": [
+   32.08,
+   -13.89,
+   10.55
+  ],
+  "target": [
+   27.86,
+   -9.67,
+   10.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.35,
+  "area": 35.5,
+  "height": 4.2
+ },
+ "Level 2 / Team changing room": {
+  "eye": [
+   -18.68,
+   6.07,
+   10.55
+  ],
+  "target": [
+   -18.68,
+   15.07,
+   10.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.48,
+  "area": 179.9,
+  "height": 4.2
+ },
+ "Level 2 / Team changing room #2": {
+  "eye": [
+   -10.39,
+   9.59,
+   10.55
+  ],
+  "target": [
+   -10.39,
+   18.59,
+   10.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.48,
+  "area": 179.9,
+  "height": 4.2
+ },
+ "Level 2 / Team changing room #3": {
+  "eye": [
+   -2.1,
+   13.1,
+   10.55
+  ],
+  "target": [
+   -2.1,
+   22.1,
+   10.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.48,
+  "area": 179.9,
+  "height": 4.2
+ },
+ "Level 2 / Team changing room #4": {
+  "eye": [
+   -33.55,
+   20.31,
+   10.55
+  ],
+  "target": [
+   -27.19,
+   13.95,
+   10.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.39,
+  "area": 168.2,
+  "height": 4.2
+ },
+ "Level 2 / Toilets": {
+  "eye": [
+   29.17,
+   -6.45,
+   10.55
+  ],
+  "target": [
+   24.77,
+   -2.04,
+   10.25
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.17,
+  "area": 38.8,
+  "height": 4.2
+ },
+ "Level 3 / Club gallery": {
+  "eye": [
+   -18.66,
+   -21.41,
+   14.75
+  ],
+  "target": [
+   -12.3,
+   -27.78,
+   14.45
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 0.64,
+  "area": 934.1,
+  "height": 3.6
+ },
+ "Level 3 / Club room": {
+  "eye": [
+   1.96,
+   35.47,
+   14.75
+  ],
+  "target": [
+   -2.54,
+   27.67,
+   14.45
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.41,
+  "area": 169.1,
+  "height": 3.6
+ },
+ "Level 3 / Community classroom": {
+  "eye": [
+   -20.18,
+   26.18,
+   14.75
+  ],
+  "target": [
+   -24.68,
+   18.39,
+   14.45
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.58,
+  "area": 171.2,
+  "height": 3.6
+ },
+ "Level 3 / Community classroom #2": {
+  "eye": [
+   -13.03,
+   29.56,
+   14.75
+  ],
+  "target": [
+   -15.36,
+   20.87,
+   14.45
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.54,
+  "area": 83.5,
+  "height": 3.6
+ },
+ "Level 3 / Dance studio": {
+  "eye": [
+   27.03,
+   -10.56,
+   14.75
+  ],
+  "target": [
+   27.03,
+   -1.56,
+   14.45
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.39,
+  "area": 91.8,
+  "height": 3.6
+ },
+ "Level 3 / Multipurpose studio": {
+  "eye": [
+   30.8,
+   -28.62,
+   14.75
+  ],
+  "target": [
+   24.44,
+   -34.98,
+   14.45
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 0.99,
+  "area": 355.8,
+  "height": 3.6
+ },
+ "Level 3 / Spin studio": {
+  "eye": [
+   33.54,
+   -26.26,
+   14.75
+  ],
+  "target": [
+   33.54,
+   -17.5,
+   14.45
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.6,
+  "area": 76.8,
+  "height": 3.6
+ },
+ "Level 3 / Studio changing rooms": {
+  "eye": [
+   15.9,
+   29.42,
+   14.75
+  ],
+  "target": [
+   13.65,
+   21.04,
+   14.45
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.18,
+  "area": 75.4,
+  "height": 3.6
+ },
+ "Level 3 / Studio lobby": {
+  "eye": [
+   -6.35,
+   -55.06,
+   14.75
+  ],
+  "target": [
+   -4.02,
+   -46.37,
+   14.45
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.43,
+  "area": 169.9,
+  "height": 3.6
+ },
+ "Level 3 / Studio store": {
+  "eye": [
+   36.36,
+   -37.72,
+   14.75
+  ],
+  "target": [
+   36.36,
+   -30.08,
+   14.45
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.35,
+  "area": 58.4,
+  "height": 3.6
+ },
+ "Level 3 / Yoga studio": {
+  "eye": [
+   20.93,
+   5.32,
+   14.75
+  ],
+  "target": [
+   20.93,
+   14.32,
+   14.45
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.36,
+  "area": 106.9,
+  "height": 3.6
+ },
+ "Level 4 / Bar": {
+  "eye": [
+   1.7,
+   -40.91,
+   18.35
+  ],
+  "target": [
+   10.39,
+   -43.23,
+   18.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.29,
+  "area": 113.8,
+  "height": 3.6
+ },
+ "Level 4 / Bar terrace": {
+  "eye": [
+   18.33,
+   -34.0,
+   18.35
+  ],
+  "target": [
+   9.63,
+   -31.67,
+   18.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.45,
+  "area": 327.8,
+  "height": 3.6
+ },
+ "Level 4 / Bar toilets": {
+  "eye": [
+   4.75,
+   -46.37,
+   18.35
+  ],
+  "target": [
+   3.62,
+   -50.59,
+   18.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.1,
+  "area": 19.1,
+  "height": 3.6
+ },
+ "Level 4 / Caf\u00e9": {
+  "eye": [
+   27.05,
+   -25.89,
+   18.35
+  ],
+  "target": [
+   34.84,
+   -30.39,
+   18.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.34,
+  "area": 145.6,
+  "height": 3.6
+ },
+ "Level 4 / Public toilets": {
+  "eye": [
+   -9.05,
+   12.83,
+   18.35
+  ],
+  "target": [
+   -17.86,
+   12.83,
+   18.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.11,
+  "area": 77.8,
+  "height": 3.6
+ },
+ "Level 4 / Roof garden": {
+  "eye": [
+   -15.99,
+   8.07,
+   18.35
+  ],
+  "target": [
+   -8.2,
+   3.57,
+   18.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 0.71,
+  "area": 1749.6,
+  "height": 3.6
+ },
+ "Level 4 / Service room": {
+  "eye": [
+   10.65,
+   12.5,
+   18.35
+  ],
+  "target": [
+   17.02,
+   18.86,
+   18.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.38,
+  "area": 97.7,
+  "height": 3.6
+ },
+ "Level 4 / Shop": {
+  "eye": [
+   -0.94,
+   15.5,
+   18.35
+  ],
+  "target": [
+   -8.74,
+   20.0,
+   18.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.56,
+  "area": 155.1,
+  "height": 3.6
+ },
+ "Level 4 / Shop #2": {
+  "eye": [
+   6.88,
+   18.81,
+   18.35
+  ],
+  "target": [
+   -0.91,
+   23.31,
+   18.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.56,
+  "area": 155.1,
+  "height": 3.6
+ },
+ "Level 4 / Shop #3": {
+  "eye": [
+   14.12,
+   4.55,
+   18.35
+  ],
+  "target": [
+   18.62,
+   12.35,
+   18.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.48,
+  "area": 94.4,
+  "height": 3.6
+ },
+ "Level 4 / Shop #4": {
+  "eye": [
+   17.21,
+   -2.83,
+   18.35
+  ],
+  "target": [
+   21.71,
+   4.97,
+   18.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.47,
+  "area": 91.1,
+  "height": 3.6
+ },
+ "Level 4 / Shop #5": {
+  "eye": [
+   20.45,
+   -10.14,
+   18.35
+  ],
+  "target": [
+   24.95,
+   -2.35,
+   18.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.46,
+  "area": 87.8,
+  "height": 3.6
+ },
+ "Level 4 / Shop #6": {
+  "eye": [
+   23.44,
+   -17.56,
+   18.35
+  ],
+  "target": [
+   27.94,
+   -9.77,
+   18.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.44,
+  "area": 84.5,
+  "height": 3.6
+ },
+ "Level 4 / Shop #7": {
+  "eye": [
+   24.05,
+   -18.45,
+   18.35
+  ],
+  "target": [
+   33.05,
+   -18.45,
+   18.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.44,
+  "area": 81.2,
+  "height": 3.6
+ },
+ "Level 4 / Store": {
+  "eye": [
+   -12.37,
+   19.39,
+   18.35
+  ],
+  "target": [
+   -18.73,
+   25.76,
+   18.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.3,
+  "area": 103.7,
+  "height": 3.6
+ },
+ "Level 4 / Store #2": {
+  "eye": [
+   -27.35,
+   4.3,
+   18.35
+  ],
+  "target": [
+   -27.35,
+   13.3,
+   18.05
+  ],
+  "fov": 74,
+  "interior": true,
+  "score": 1.26,
+  "area": 208.6,
+  "height": 3.6
+ },
+ "view / aerial": {
+  "eye": [
+   120.534,
+   -66.043,
+   68
+  ],
+  "target": [
+   2.328,
+   -7.534,
+   4
+  ],
+  "fov": 38
+ },
+ "view / corner": {
+  "eye": [
+   51.373,
+   -39.965,
+   1.48
+  ],
+  "target": [
+   22.462,
+   -29.411,
+   8.0
+  ],
+  "fov": 58
+ },
+ "view / cuestas": {
+  "eye": [
+   11.675,
+   63.767,
+   0.15
+  ],
+  "target": [
+   29.529,
+   -2.521,
+   7.0
+  ],
+  "fov": 50
+ },
+ "view / garden": {
+  "eye": [
+   18.56,
+   -20.204,
+   18.48
+  ],
+  "target": [
+   -19.708,
+   -1.668,
+   18.4
+  ],
+  "fov": 62
+ },
+ "view / roof": {
+  "eye": [
+   -21.134,
+   -95.679,
+   45
+  ],
+  "target": [
+   4.139,
+   -14.369,
+   16
+  ],
+  "fov": 45
+ },
+ "view / balconies": {
+  "eye": [
+   40.79,
+   -12.954,
+   1.14
+  ],
+  "target": [
+   26.341,
+   4.817,
+   9.0
+  ],
+  "fov": 52
+ }
+}

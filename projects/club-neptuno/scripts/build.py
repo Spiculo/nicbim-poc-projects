@@ -548,7 +548,7 @@ def _box(u0, v0, u1, v1, z0=0.0, z1=0.0):
 def _sheet(s, number, title, purpose="Pool presentation", paper="A1"):
     s.sheet(number, title, paper=paper, purpose=purpose)
     s.title_block(number, project="Club Neptuno: open water", project_number="NEP-01",
-                  client="Intendencia de Montevideo", address="Juan L. Cuestas and Piedras, Ciudad Vieja, Montevideo",
+                  client="Spiculo", address="Juan L. Cuestas and Piedras, Ciudad Vieja, Montevideo",
                   date="December 2026", issued="Concept design", revision="C1")
     return number
 
@@ -558,8 +558,8 @@ def site_plan_png():
     sys.path.insert(0, str(PROJECT.parents[1] / "tools" / "geo"))
     import map as M
 
-    style = {**json.loads((SITE / "map-style.json").read_text()), "size_mm": [440, 440],
-             "extent": [-215, -230, 225, 210], "scale_bar": 50}
+    style = {**json.loads((SITE / "map-style.json").read_text()), "size_mm": [800, 500],
+             "extent": [-395, -260, 405, 240], "scale_bar": 50}
     return M.to_png(M.render(site, style), SITE / "context" / "site-plan-1000.png", dpi=200, font="Archivo")
 
 
@@ -607,7 +607,7 @@ def documents(s: Studio):
         # the site plan: the OpenStreetMap map in the Pool colours, at 1:1000 (440 x 440 m on 440 x 440 mm);
         # the city's meshes draw every triangle in a plan, the map draws the blocks and streets
         _sheet(s, "A-100", "Site plan")
-        s.t("sheets.place_picture", sheet="A-100", path=str(site_plan_png()), at=[20, 20], width=440)
+        s.t("sheets.place_picture", sheet="A-100", path=str(site_plan_png()), at=[20, 20], width=800)
         for pair, num, title in ((PLANS[0:2], "A-101", "Ground floor and level 1"),
                                  (PLANS[2:4], "A-102", "Levels 2 and 3"),
                                  (PLANS[4:6], "A-103", "Level 4, roof garden and roof")):
@@ -638,9 +638,13 @@ STAGES = {"setup": setup, "existing": existing, "program": program, "options": o
           "life": life, "documents": documents}
 
 if __name__ == "__main__":
+    sys.modules["build"] = sys.modules["__main__"]           # the revision stages import this file as "build"
     import revision  # revision C2, after the review of concept-v1 (scripts/revision.py)
 
+    import review    # revision C4, the integral review (scripts/review.py)
+
     STAGES.update(revision.STAGES)
+    STAGES.update(review.STAGES)
     with Studio("club-neptuno", "Club Neptuno") as studio:
         studio.load_grid(SITE / "context")
         for stage in sys.argv[1:]:
