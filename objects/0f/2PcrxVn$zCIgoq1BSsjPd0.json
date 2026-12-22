@@ -1,1 +1,1 @@
-{"a":{"GlobalId":"2PcrxVn$zCIgoq1BSsjPd0","HasProperties":[{"a":{"Name":"All faces","NominalValue":{"@t":"IfcLabel","v":"Asphalt"}},"t":"IfcPropertySingleValue"}],"Name":"KIMBIM_Surfaces"},"t":"IfcPropertySet"}
+{"a":{"GlobalId":"2PcrxVn$zCIgoq1BSsjPd0","HasProperties":[{"@n":"08ca53163c0f39443504556e255bb2e3"}],"Name":"KIMBIM_Surfaces"},"t":"IfcPropertySet"}
